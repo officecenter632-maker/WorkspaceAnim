@@ -768,13 +768,20 @@ Beaucoup d'images sont des **planches** : les pièces d'un personnage sont déj�
 ideaN/animation/etape3_animation/
   index.html            la page : une scène de 1672 x 941 mise à l'échelle de la fenêtre, avec lecture / pause / curseur de temps
   moteur/               COPIE de moteur_commun/ (horloge, pièces, gestes, éléments en code), sans bibliothèque externe ; + BASE.json et AMELIORATIONS.md (voir « Moteur commun »)
-  scenes/beat1.js ...   un fichier par beat : ce qui est placé, quand, et les gestes
+  commun/               ce qui sert à plusieurs beats : beat.js (lancement d'un beat), un fichier par personnage ou groupe partagé
+  beats/beatN/          UN DOSSIER PAR BEAT : index.html (la page du beat seul) + scene.js (ce qui est placé, quand, et les gestes)
 ```
 
+**Un beat = une animation séparée.** On travaille, on regarde et on fait valider **un seul beat à la fois**. Aucune page ne combine plusieurs beats : la fusion viendra plus tard (3.4).
+- **N'ouvrir que le dossier du beat en cours**, `commun/` et les lignes de ce beat dans les fichiers de l'étape 2. Ne pas relire les scènes des autres beats (crédits).
+- **Temps.** La page d'un beat commence à 0 s. La scène s'écrit avec `A.beat({ debut, fin, queue, monter, maj })` : `maj(g)` reçoit l'instant **dans le speech** (`debut` + temps de la page). Les instants écrits dans la scène sont donc ceux de `Liste_assets.md`, sans conversion. `queue` : secondes après `fin` pour la sortie des éléments.
+- **Partage.** Un personnage, un groupe ou une fonction utilisé par plusieurs beats est écrit **une seule fois** dans `commun/` (ex. `commun/famille.js`), jamais copié d'un beat à l'autre. Une scène ne dépend **jamais** d'une autre scène. Si on modifie un fichier de `commun/`, on revérifie les beats qui le chargent.
+- **La page d'un beat** contient `<base href="../../">` : tous les chemins (scripts, assets, décors) partent de `etape3_animation/`. Partir de la page d'un beat existant.
+
 - **Que des chemins.** Chaque pièce est une balise `<img src="assets/...svg">`. Aucun SVG brut dans la page, aucun serveur, aucune bibliothèque téléchargée : la page s'ouvre par double-clic.
-- **Une seule horloge**, en secondes, calée sur les instants du speech (`speech_adapte.md`). Chaque scène lit cette horloge.
+- **Les instants** sont en secondes, calés sur ceux du speech (`speech_adapte.md`).
 - **Les données viennent de l'étape 2** : placements par beat (`Liste_assets.md`, « Mise en place par beat »), gestes (`pieces.json`), éléments en code (`elements_code.json`). L'agent n'invente ni position ni geste qui y figure déjà. Les durées des gestes, que l'étape 2 ne fixe pas, sont calculées à partir des instants des mots.
-- **Un beat à la fois, poussé dès qu'il fonctionne** (« Animation : beat N »). On ouvre la page, on regarde, on passe au suivant.
+- **Un beat à la fois, poussé dès qu'il fonctionne** (« Animation : beat N »). On ouvre `beats/beatN/index.html`, on regarde, on passe au suivant.
 - **Éléments en code** (cartes, compteurs, flèches, étiquettes) : dessinés en HTML/CSS ou SVG dans le moteur, jamais en images.
 
 ### Moteur commun : copier, améliorer sur la copie, noter
@@ -788,13 +795,13 @@ Le moteur est écrit une seule fois dans `moteur_commun/` à la racine du dépô
 5. **Contrôler** : `python3 outils/diff_moteur.py ideaN` donne le patch exact entre le moteur commun et la copie, et signale un moteur modifié sans entrée dans `AMELIORATIONS.md`.
 6. **À la fin**, l'utilisateur et une autre IA relisent les `AMELIORATIONS.md` et les patchs de toutes les idées, choisissent ce qui est retenu et le reportent dans `moteur_commun/` (en changeant `VERSION`). L'agent d'une idée ne fait pas ce report.
 
-**État du moteur (idée 1, beat 1 fait).** `moteur/moteur.js` (horloge, échelle de la scène, lecture / pause / curseur, flèches ← → pour avancer de 0,1 s), `moteur/personnage.js` (personnage articulé : jambes, haut du corps autour de la taille, bras haut > bras bas imbriqués, tête ; respiration, poids, balancement des bras ; `creerBloc` pour une image entière), `moteur/elements.js` (compteur, pictogrammes). Tout est fonction du temps `t` : on peut glisser le curseur n'importe où. La sortie des éléments en code se fait à l'instant du changement de beat : la scène du beat 1 dure donc 5,7 s (5,3 + 0,4). Les pictogrammes de `icones_menages` : 7 maisons dont 4 rouges (choix de l'agent, l'étape 2 ne précise pas le nombre).
+**État du moteur (idée 1, beats 1 et 2 faits).** `moteur/moteur.js` (horloge, échelle de la scène, lecture / pause / curseur, flèches ← → pour avancer de 0,1 s), `moteur/personnage.js` (personnage articulé : jambes, haut du corps autour de la taille, bras haut > bras bas imbriqués, tête ; respiration, poids, balancement des bras ; `creerBloc` pour une image entière), `moteur/elements.js` (compteur, pictogrammes). Tout est fonction du temps `t` : on peut glisser le curseur n'importe où. La sortie des éléments en code se fait à l'instant du changement de beat : elle est dans la `queue` du beat (beat 1 : 5,3 + 0,4 s). Les pictogrammes de `icones_menages` : 7 maisons dont 4 rouges (choix de l'agent, l'étape 2 ne précise pas le nombre).
 
-**Deux versions de la page : l'agent travaille sur l'une, l'utilisateur regarde l'autre.**
-- **Version de travail** : `etape3_animation/index.html`, qui n'appelle que des chemins (aucun SVG brut). C'est la seule que l'agent lit, modifie et commite. Elle reste légère en jetons.
-- **Version à regarder** : une page unique avec scripts et SVG embarqués en base64, faite pour que l'utilisateur voie l'animation et dise les modifications à faire. Elle se fabrique par script : `python3 outils/embarquer.py ideaN <fichier_sortie.html>`. L'agent écrit le fichier **hors du dépôt** (dossier temporaire de la session), le **publie en artifact** pour que l'utilisateur la regarde, **ne la lit jamais** (elle est longue : la relire coûterait des jetons pour rien) et **ne la commite pas**. Seuls les assets cités par les scènes y sont embarqués.
-- **La lecture démarre au début du beat en cours.** Quand l'utilisateur doit valider le beat N, la page à regarder s'ouvre directement à l'instant où ce beat commence (pas à 0 s) : `embarquer.py` le fait par défaut (début du dernier beat), ou `--depart=SECONDES`. Le curseur permet toujours de revenir en arrière, et dans la version de travail on peut ouvrir `index.html#t=SECONDES`.
-- **Quand la fabriquer** : à la fin de chaque beat qui fonctionne (en même temps que le push « Animation : beat N »), et chaque fois que l'utilisateur demande à voir. Après une modification demandée, on corrige la version de travail, on relance `generer_donnees.py` si besoin, puis on regénère et on republie la version à regarder (même artifact).
+**Deux versions de la page d'un beat : l'agent travaille sur l'une, l'utilisateur regarde l'autre.**
+- **Version de travail** : `etape3_animation/beats/beatN/index.html`, qui n'appelle que des chemins (aucun SVG brut). Avec `scene.js` et `commun/`, c'est la seule que l'agent lit, modifie et commite. Elle reste légère en jetons.
+- **Version à regarder** : une page unique **d'un seul beat**, avec scripts et SVG embarqués en base64. Elle se fabrique par script : `python3 outils/embarquer.py ideaN <beat> <fichier_sortie.html>`. Le fichier va **hors du dépôt**, n'est **jamais lu** par l'agent (le relire coûterait des jetons pour rien) et **jamais commité**. Seuls les assets cités par le beat y sont embarqués.
+- **Qui la fabrique.** L'application de coordination la fabrique elle-même à partir du dépôt : l'agent n'a alors qu'à pousser. **Tant que l'application n'existe pas**, l'agent la fabrique à la fin de chaque beat qui fonctionne, et chaque fois que l'utilisateur demande à voir, puis la **publie en artifact** (même artifact pour un même beat).
+- Dans la version de travail, on peut ouvrir `index.html#t=SECONDES` (temps de la page, à partir de 0).
 
 **Animation des visages (3.3 bis).** Tout est fonction du temps `t`, donc sans hasard : le clignement est calculé à partir de `t`, pas tiré au sort, et on peut glisser le curseur sans que ça change.
 - **Clignement** : **régulier**, exactement un clignement par période, toujours le même intervalle, d'environ 3 s (2,8 à 3,4 s selon le personnage : période propre à chacun), phase décalée pour que deux personnages ne clignent jamais ensemble (au moins 0,3 s d'écart entre deux clignements). Durée totale 0,2 s : fermeture 0,06 s, yeux clos 0,04 s, réouverture 0,10 s (assez visible, pas fugitif). **Pour tous les personnages**, enfants compris. Par écrasement des yeux vers leur centre (`scaleY` autour du centre de l'œil, jusqu'à environ 0,1) ou par échange avec la pièce « œil fermé ». **Pas de double clignement ni de variation au hasard** : la régularité est voulue.
@@ -812,7 +819,7 @@ Le moteur est écrit une seule fois dans `moteur_commun/` à la racine du dépô
 
 ### 3.4 et suivantes : à définir
 
-Voix, enchaînement des beats, transitions.
+Voix, **fusion des beats** (enchaînement et transitions dans une seule page). Rien de tout cela ne se fait avant que les beats soient validés séparément.
 
 ---
 

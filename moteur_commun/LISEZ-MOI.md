@@ -10,7 +10,7 @@ Le moteur est écrit **une seule fois**, ici. Aucune idée ne le réécrit : ell
 | `personnage.js` | `Anim.creerPersonnage` (personnage articulé : jambes, torse, bras, tête, visage en pièces), `Anim.creerBloc` (personnage d'un seul bloc, avec son visage), `Anim.clignement` (régulier) |
 | `elements.js` | éléments en code : compteur, icônes |
 
-Sans bibliothèque externe. Les scènes (`scenes/beatN.js`) appellent ces fonctions, elles ne contiennent aucun moteur.
+Sans bibliothèque externe. Les scènes (`beats/beatN/scene.js`) appellent ces fonctions, elles ne contiennent aucun moteur.
 
 ## Règle d'usage (voir `procedure_animation.md`, section « Moteur commun »)
 
