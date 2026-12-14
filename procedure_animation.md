@@ -34,6 +34,28 @@ ideaN/scenario_candidats/
 
 ---
 
+## Structure lue par l'application de coordination (obligatoire)
+
+L'application de coordination (CoordAnim) lit ces fichiers **automatiquement**. Un nom, un titre ou une colonne changés ne provoquent pas toujours une erreur : l'information **disparaît de l'écran sans prévenir**. Ne rien renommer, déplacer ou reformater de ce qui suit. Si un changement est nécessaire, le **demander à l'utilisateur** : l'application devra être modifiée en même temps.
+
+| Fichier (dans `ideaN/`) | Format à respecter |
+|---|---|
+| `scenario_candidats/idea.json` | clé `texte` |
+| `animation/etape1_speech/speech_adapte.md` | tableau des beats : `\| # \| Début (s) \| Fin (s) \| Candidat (frames) \| Point \| Texte \|`. Numéro entier, temps avec un **point** (`5.3`), texte du beat en **dernière** colonne, sans `\|` dedans. Aucun autre tableau de 6 colonnes ou plus commençant par un nombre |
+| `animation/etape2_assets/Liste_assets.md` | titre `## Assets à générer` suivi du tableau : **1re** colonne `id` (minuscules, chiffres, `_`), **2e** les beats (`1, 2`), **6e** la référence (`c10 · t009000`) |
+| `animation/etape2_assets/Liste_assets.md` | un titre `### Beat N · …` par beat ; le résumé de la scène sur une ligne `**Cadrage** : …` |
+| `animation/etape2_assets/pieces.json` | par asset : `animation.mouvements[]` avec `declencheur` et `description` |
+| `animation/etape2_assets/elements_code.json` | par élément : `mouvements[]` avec `declencheur` et `description` |
+| (les deux JSON) | `declencheur` = `beat N, « mot » (7,3 s)` ; transition : `beat 2 → 3, 10,0 s` |
+| `animation/etape2_assets/assets.json` et `generes/` | présence des fichiers ; une image s'appelle exactement comme son `id` |
+| `animation/etape3_animation/index_assets.json` | `etat` = `fait` quand l'asset est détouré |
+| `animation/etape3_animation/beats/beatN/index.html` | sa présence signifie « beat animé ». Garder `<base href="../../">` et les balises sous la forme exacte `<script src="…"></script>` |
+| `animation/etape3_animation/beats/beatN/`, `commun/` | code partagé dans `commun/` ; chemins des SVG écrits en entier entre guillemets (`'decors/x.svg'`) |
+
+**Avant chaque push** qui touche un de ces fichiers : vérifier que les JSON se relisent et que le format ci-dessus est respecté.
+
+---
+
 ## Étape 1 : planifier le scénario, puis écrire le speech de l'idée
 
 **But :** à partir d'un ou de plusieurs candidats, construire le plan du scénario de l'idée, puis écrire un speech fidèle à l'idée, dont la **durée est fixée (30 s maximum par défaut)** et dont la structure et le style s'inspirent des candidats, pour que leurs frames puissent illustrer le texte. Le speech n'est jamais écrit au hasard.
