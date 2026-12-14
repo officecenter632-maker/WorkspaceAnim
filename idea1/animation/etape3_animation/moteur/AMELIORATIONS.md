@@ -40,3 +40,10 @@ Ce fichier est relu a la fin par l'utilisateur et une autre IA pour decider quoi
 - **Compatible avec les autres idees** : oui
 - **Commit** : voir le commit « Depart de la lecture »
 
+### 2026-12-14 - Standard des contrôles de lecture (reçu de moteur_commun 1.1)
+- **Fichier / fonction** : `controles.js` (nouveau, identique à `moteur_commun/controles.js`) ; `moteur.js`, `Anim.demarrer`, `Anim.aller`, `Anim.jouer`, `Anim.pause`, `Anim.arreter` (nouveau), `Anim.brancher`
+- **Pourquoi** : les boutons de contrôle n'avaient jamais été standardisés : chaque page de beat avait son propre style et un bouton « Pause ».
+- **Ce qui change** : bouton Lecture qui devient Stop, bouton Boucle, curseur rempli, style Anthropic, le tout dans `controles.js` ; le moteur appelle des crochets optionnels (`construireControles`, `surEtat`, `surTemps`). Sans `controles.js`, l'ancien comportement est inchangé.
+- **Utilisation** : `<script src="moteur/controles.js"></script>` après `moteur.js` ; la page n'a plus de `<style>` ni de barre.
+- **Compatible avec les autres idees** : oui (déjà reporté dans `moteur_commun/`, version 1.1)
+- **Commit** : voir le commit « Contrôles de lecture standard »

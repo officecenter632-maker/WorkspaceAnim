@@ -51,8 +51,36 @@ L'application de coordination (CoordAnim) lit ces fichiers **automatiquement**. 
 | `animation/etape3_animation/index_assets.json` | `etat` = `fait` quand l'asset est détouré |
 | `animation/etape3_animation/beats/beatN/index.html` | sa présence signifie « beat animé ». Garder `<base href="../../">` et les balises sous la forme exacte `<script src="…"></script>` |
 | `animation/etape3_animation/beats/beatN/`, `commun/` | code partagé dans `commun/` ; chemins des SVG écrits en entier entre guillemets (`'decors/x.svg'`) |
+| `statut.json` (à la racine de `ideaN/`) | JSON décrit dans « Fichier de statut » ci-dessous : `etapes`, et par beat `n`, `debut`, `fin`, `etat`, `speech`, `scenario`, `gestes`, `reference`, `assets`. L'application l'utilise en priorité |
 
 **Avant chaque push** qui touche un de ces fichiers : vérifier que les JSON se relisent et que le format ci-dessus est respecté.
+
+---
+
+## Fichier de statut (`ideaN/statut.json`)
+
+Un petit fichier que l'application lit pour afficher l'avancement, au lieu de le deviner dans les autres fichiers. L'agent le tient à jour.
+
+```json
+{
+ "etapes": { "speech": "fait", "assets": "fait", "images": "fait", "detourage": "" },
+ "beats": [
+  { "n": 1, "debut": 0.0, "fin": 5.3, "etat": "a_valider",
+    "speech": "texte du beat",
+    "scenario": "ce qu'on voit à l'écran, une ou deux phrases",
+    "gestes": [ { "t": 0.66, "mot": "12.1", "qui": "compteur menages", "quoi": "une ligne" } ],
+    "reference": { "candidat": 10, "frame": "t000009000.webp" },
+    "assets": ["decor_maison_rose", "pere_locataire"] }
+ ]
+}
+```
+
+- **Étapes** : `"fait"` ou `""` (vide) pour `speech`, `assets`, `images`, `detourage`.
+- **`etat` d'un beat** : `a_faire`, `a_valider` (la page du beat existe, l'utilisateur ne l'a pas encore validée) ou `valide`.
+- **Règle essentielle : l'agent n'écrit jamais `valide` de lui-même.** Il l'écrit seulement quand l'utilisateur dit, dans le chat, que le beat est bon. Si l'utilisateur demande une correction, le beat revient à `a_valider`.
+- **Quand** : l'agent crée le fichier à la fin de l'étape 1 (tous les beats en `a_faire`), puis le met à jour **dans le même commit** que le travail qu'il décrit (beat animé : `a_valider`).
+- **Format** : temps avec un point, `n` entier, un seul beat par entrée, texte du beat identique à `speech_adapte.md`. `gestes` : une ligne chacun, avec l'instant et le mot.
+- **Avant chaque push** : relire le fichier, vérifier que le JSON est valide et qu'il contient **tous** les beats.
 
 ---
 
@@ -798,13 +826,56 @@ ideaN/animation/etape3_animation/
 - **N'ouvrir que le dossier du beat en cours**, `commun/` et les lignes de ce beat dans les fichiers de l'étape 2. Ne pas relire les scènes des autres beats (crédits).
 - **Temps.** La page d'un beat commence à 0 s. La scène s'écrit avec `A.beat({ debut, fin, queue, monter, maj })` : `maj(g)` reçoit l'instant **dans le speech** (`debut` + temps de la page). Les instants écrits dans la scène sont donc ceux de `Liste_assets.md`, sans conversion. `queue` : secondes après `fin` pour la sortie des éléments.
 - **Partage.** Un personnage, un groupe ou une fonction utilisé par plusieurs beats est écrit **une seule fois** dans `commun/` (ex. `commun/famille.js`), jamais copié d'un beat à l'autre. Une scène ne dépend **jamais** d'une autre scène. Si on modifie un fichier de `commun/`, on revérifie les beats qui le chargent.
-- **La page d'un beat** contient `<base href="../../">` : tous les chemins (scripts, assets, décors) partent de `etape3_animation/`. Partir de la page d'un beat existant.
+- **La page d'un beat** contient `<base href="../../">` : tous les chemins (scripts, assets, décors) partent de `etape3_animation/`. Partir du modèle de « Contrôles de lecture » ci-dessous (ou d'un beat existant) : aucun style ni bouton dans la page.
 
 - **Que des chemins.** Chaque pièce est une balise `<img src="assets/...svg">`. Aucun SVG brut dans la page, aucun serveur, aucune bibliothèque téléchargée : la page s'ouvre par double-clic.
 - **Les instants** sont en secondes, calés sur ceux du speech (`speech_adapte.md`).
 - **Les données viennent de l'étape 2** : placements par beat (`Liste_assets.md`, « Mise en place par beat »), gestes (`pieces.json`), éléments en code (`elements_code.json`). L'agent n'invente ni position ni geste qui y figure déjà. Les durées des gestes, que l'étape 2 ne fixe pas, sont calculées à partir des instants des mots.
 - **Un beat à la fois, poussé dès qu'il fonctionne** (« Animation : beat N »). On ouvre `beats/beatN/index.html`, on regarde, on passe au suivant.
 - **Éléments en code** (cartes, compteurs, flèches, étiquettes) : dessinés en HTML/CSS ou SVG dans le moteur, jamais en images.
+
+### Contrôles de lecture : standard obligatoire
+
+Tous les beats de toutes les idées ont **exactement** les mêmes contrôles, avec le même style (thème Anthropic). Ils sont écrits **une seule fois**, dans `moteur/controles.js` (copie de `moteur_commun/controles.js`). Une page de beat **ne contient ni `<style>` ni bouton** : `controles.js` injecte le style de la page et construit la barre quand `Anim.demarrer()` est appelé.
+
+| Contrôle | Identifiant | Apparence | Comportement |
+|---|---|---|---|
+| **Lecture / Stop** | `#bouton` | carré arrondi de 40 px, orange `#D97757`, icône SVG : triangle (▶) à l'arrêt, carré (■) pendant la lecture | un clic lance la lecture ; pendant la lecture, le même bouton devient **Stop** : il arrête et revient au début du beat (`Anim.depart`, sinon 0). Touche Espace |
+| **Boucle** | `#boucle` | même taille, gris et **coupée par défaut** ; activée : fond brun foncé `#3A2A22`, bordure et icône orange | activée, le beat recommence seul à sa fin ; coupée, il s'arrête sur la dernière image. Touche L. Dans le code : `Anim.boucle` (booléen), `Anim.basculerBoucle(true/false)` |
+| **Curseur** | `#curseur` | trait de 4 px rempli en orange jusqu'à l'instant, pastille crème de 14 px | glisser met en pause et va à l'instant. Flèches ← → : 0,1 s |
+| **Temps** | `#temps` | gris, chiffres de largeur fixe | `3.20 / 5.30 s` |
+
+**Style.** Barre de 56 px. Couleurs : fond de page `#141413`, barre `#1F1E1D`, texte crème `#FAF9F5`, gris `#B0AEA5`, trait `#3D3D3A`, accent `#D97757`. Icônes SVG, jamais d'émoticône ni de texte sur les boutons.
+
+**Modèle de page d'un beat** (le seul à utiliser, en changeant le numéro et le titre) :
+
+```html
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Idée N : beat B</title>
+</head>
+<body>
+<div id="fenetre"><div id="scene"></div></div>
+<script src="donnees.js"></script>
+<script src="moteur/moteur.js"></script>
+<script src="moteur/controles.js"></script>
+<script src="moteur/personnage.js"></script>
+<script src="moteur/elements.js"></script>
+<script src="commun/beat.js"></script>
+<script src="commun/famille.js"></script>
+<script src="beats/beatB/scene.js"></script>
+<script>Anim.demarrer();</script>
+</body>
+</html>
+```
+
+**Interdits.** Ajouter un `<style>` ou un bouton dans une page de beat ; écrire dans `#bouton` à la main (son contenu est géré par `controles.js`) ; changer les couleurs, la taille ou les icônes dans une idée. Si le style ou un comportement doit changer, **l'utilisateur décide** : la modification se fait dans `moteur_commun/controles.js` (et `VERSION`), jamais dans une page. `controles.js` se charge **juste après** `moteur.js`.
+
+**Contrôle visuel.** La barre fait 56 px : la fenêtre de capture de `controler_raccords.py` est de 1672 x 997 (941 de scène + 56).
 
 ### Moteur commun : copier, améliorer sur la copie, noter
 

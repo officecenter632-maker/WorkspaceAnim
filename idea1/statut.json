@@ -1,0 +1,318 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "fait",
+  "images": "fait",
+  "detourage": "fait"
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 5.3,
+   "etat": "a_valider",
+   "speech": "Right now, 12.1 million American renter households spend more than half of their income on rent.",
+   "scenario": "Le père, la mère et les deux enfants dans la maison rose ; le compteur monte à 12.1 en haut à gauche, puis sept icônes de ménages tombent en cascade en haut à droite.",
+   "gestes": [
+    {
+     "t": 0.66,
+     "mot": "12.1",
+     "qui": "compteur menages",
+     "quoi": "Le nombre défile de 0 jusqu'à 12.1 : les chiffres changent en continu, vite au début, de plus en plus lente…"
+    },
+    {
+     "t": 1.99,
+     "mot": "households",
+     "qui": "icones menages",
+     "quoi": "Les 7 pictos entrent en cascade, un à la suite de l'autre, la cascade se déroulant de gauche à droite"
+    },
+    {
+     "t": 2.65,
+     "mot": "more than half",
+     "qui": "compteur menages",
+     "quoi": "La troisième ligne « MORE THAN HALF OF INCOME ON RENT » apparaît en se dépliant vers le bas depuis le bas d…"
+    }
+   ],
+   "reference": {
+    "candidat": 10,
+    "frame": "t000009000.webp"
+   },
+   "assets": [
+    "decor_maison_rose",
+    "pere_locataire",
+    "mere_locataire",
+    "enfants_locataires"
+   ]
+  },
+  {
+   "n": 2,
+   "debut": 5.3,
+   "fin": 10.0,
+   "etat": "a_valider",
+   "speech": "Nearly half of all renters are stretched past the thirty percent line. A record.",
+   "scenario": "Compteur et icônes s'effacent ; la carte donut se dessine à droite jusqu'à 49 %, l'étiquette « record » apparaît, le père se prend la tête puis lève les bras, la mère hoche la tête.",
+   "gestes": [
+    {
+     "t": 5.3,
+     "mot": "Nearly",
+     "qui": "mere locataire",
+     "quoi": "La tête pivote autour du cou : un signe de tête vers le bas puis retour, deux fois (environ 8° de chaque cô…"
+    },
+    {
+     "t": 5.3,
+     "mot": "nearly half",
+     "qui": "carte donut",
+     "quoi": "L'anneau bleu est déjà tracé"
+    },
+    {
+     "t": 7.3,
+     "mot": "stretched",
+     "qui": "pere locataire",
+     "quoi": "Les deux bras montent : chaque bras_haut pivote vers l'avant et le haut autour de l'épaule (environ 70°), c…"
+    },
+    {
+     "t": 8.3,
+     "mot": "thirty",
+     "qui": "mere locataire",
+     "quoi": "Chaque bras_haut revient le long du torse puis pivote vers l'avant autour de l'épaule ; chaque avant-bras s…"
+    },
+    {
+     "t": 8.33,
+     "mot": "thirty percent",
+     "qui": "carte donut",
+     "quoi": "Le titre « PAST THE 30% LINE » apparaît lettre par lettre de gauche à droite, au-dessus du donut"
+    },
+    {
+     "t": 9.67,
+     "mot": "record",
+     "qui": "pere locataire",
+     "quoi": "Geste d'exaspération : les deux bras s'écartent vers l'extérieur et le haut (bras_haut d'environ 80° vers l…"
+    },
+    {
+     "t": 9.67,
+     "mot": "record",
+     "qui": "enfants locataires",
+     "quoi": "Les deux enfants se penchent l'un vers l'autre (rotation d'environ 3° autour des pieds, le garçon vers la d…"
+    },
+    {
+     "t": 9.67,
+     "mot": "record",
+     "qui": "etiquette record",
+     "quoi": "La flèche rouge montante se dessine de sa base vers sa pointe, puis la pointe donne une petite pulsation d'…"
+    }
+   ],
+   "reference": {
+    "candidat": 10,
+    "frame": "t000009000.webp"
+   },
+   "assets": [
+    "decor_maison_rose",
+    "pere_locataire",
+    "mere_locataire",
+    "enfants_locataires"
+   ]
+  },
+  {
+   "n": 3,
+   "debut": 10.0,
+   "fin": 16.0,
+   "etat": "a_faire",
+   "speech": "Why? Paychecks aren't keeping pace. Since 2001, after inflation, rents are up 30 percent. Renter incomes, just 9.",
+   "scenario": "Écran coupé en deux : la maison à louer à gauche, le travailleur au bureau à droite ; la carte 2001, le cercle des loyers et la flèche « 30% » à gauche, l'étiquette des revenus (9 %) à droite.",
+   "gestes": [
+    {
+     "t": 10.0,
+     "mot": "",
+     "qui": "travailleur bureau",
+     "quoi": "Les avant-bras pivotent autour des coudes en alternance irrégulière (environ 6° vers le bas puis retour), l…"
+    },
+    {
+     "t": 10.0,
+     "mot": "",
+     "qui": "texte panneau",
+     "quoi": "Le texte est attaché au panneau de maison_a_louer (parent : le panneau) : il suit sa position, son échelle…"
+    },
+    {
+     "t": 10.0,
+     "mot": "",
+     "qui": "transition T2 3",
+     "quoi": "L'éclaboussure olive part d'un point près du centre-bas et s'étale en projections vers les bords jusqu'à re…"
+    },
+    {
+     "t": 11.0,
+     "mot": "keeping",
+     "qui": "travailleur bureau",
+     "quoi": "La tête pivote autour du cou d'environ 10° vers l'extérieur du panneau, comme s'il regardait vers la maison…"
+    },
+    {
+     "t": 12.0,
+     "mot": "2001",
+     "qui": "carte date 2001",
+     "quoi": "« DATE: » est déjà lisible ; « SINCE 2001 » apparaît lettre par lettre, de gauche à droite, avec l'icône de…"
+    },
+    {
+     "t": 14.0,
+     "mot": "30",
+     "qui": "cercle loyers",
+     "quoi": "La flèche en zigzag se dessine d'un seul tracé, du bas vers le haut, du pied de la flèche jusqu'à sa pointe…"
+    },
+    {
+     "t": 15.67,
+     "mot": "just 9",
+     "qui": "travailleur bureau",
+     "quoi": "Le torse se penche en avant d'environ 5° et la tête baisse d'environ 6° : il se tasse devant l'ordinateur"
+    },
+    {
+     "t": 15.67,
+     "mot": "9",
+     "qui": "etiquette revenus",
+     "quoi": "Le nombre « 9% » apparaît à côté de la flèche, avec un petit rebond d'échelle (environ 10 %) au moment où l…"
+    }
+   ],
+   "reference": {
+    "candidat": 5,
+    "frame": "t000960500.webp"
+   },
+   "assets": [
+    "decor_champ",
+    "maison_a_louer",
+    "decor_bureau",
+    "travailleur_bureau"
+   ]
+  },
+  {
+   "n": 4,
+   "debut": 16.0,
+   "fin": 26.1,
+   "etat": "a_faire",
+   "speech": "And when the squeeze breaks, it ends in court. Last year, landlords filed 1.23 million eviction cases in the places Princeton's Eviction Lab tracks. Around Austin, thirty percent above normal.",
+   "scenario": "Devant la porte du quartier, la famille reçoit l'avis d'expulsion (la porte tremble) ; le compteur de dossiers monte à 1.23, puis la source et l'étiquette Austin apparaissent.",
+   "gestes": [
+    {
+     "t": 16.0,
+     "mot": "",
+     "qui": "transition T3 4",
+     "quoi": "Le tourbillon bleu part du centre : un disque grandit en spirale qui tourne en s'élargissant jusqu'à recouv…"
+    },
+    {
+     "t": 18.7,
+     "mot": "court",
+     "qui": "pere locataire",
+     "quoi": "La tête se tourne vers la porte (environ 8°, vers la droite de l'image), les épaules s'affaissent (torse pe…"
+    },
+    {
+     "t": 18.7,
+     "mot": "court",
+     "qui": "mere locataire",
+     "quoi": "Bras toujours croisés ; la tête s'abaisse (environ 6°) et le torse s'affaisse légèrement (environ 3°)"
+    },
+    {
+     "t": 18.7,
+     "mot": "court",
+     "qui": "porte avis",
+     "quoi": "Au moment où l'avis se colle, le battant tremble autour de la charnière : deux oscillations de ±3°, la seco…"
+    },
+    {
+     "t": 18.7,
+     "mot": "court",
+     "qui": "enfants locataires",
+     "quoi": "Chaque enfant s'incline légèrement vers l'avant (environ 3°) et baisse d'environ 1 % de hauteur, comme s'il…"
+    },
+    {
+     "t": 18.7,
+     "mot": "",
+     "qui": "texte avis",
+     "quoi": "« EVICTION NOTICE » est attaché à l'avis, qui est attaché au battant de porte_avis : il tremble avec la por…"
+    },
+    {
+     "t": 20.4,
+     "mot": "1.23",
+     "qui": "compteur dossiers",
+     "quoi": "Le nombre défile de 0 à 1.23 : les chiffres changent en continu, vite au début, de plus en plus lentement v…"
+    },
+    {
+     "t": 22.7,
+     "mot": "",
+     "qui": "etiquette source",
+     "quoi": "Une fois posée, elle bouge avec compteur_dossiers (parent : le compteur) : même flottaison"
+    },
+    {
+     "t": 24.75,
+     "mot": "thirty",
+     "qui": "etiquette austin",
+     "quoi": "« 30% » apparaît dans l'étiquette, avec un petit rebond d'échelle (environ 10 %) au moment où le mot est dit"
+    }
+   ],
+   "reference": {
+    "candidat": 10,
+    "frame": "t000028500.webp"
+   },
+   "assets": [
+    "decor_quartier",
+    "porte_avis",
+    "papiers"
+   ]
+  },
+  {
+   "n": 5,
+   "debut": 26.1,
+   "fin": 28.7,
+   "etat": "a_faire",
+   "speech": "Paychecks take the stairs. Housing takes the elevator.",
+   "scenario": "Dans l'escalier et l'ascenseur, la fiche de paie monte lentement tandis que la maison à louer monte plus vite dans la cage ; étiquettes « Paychecks » puis « Housing ».",
+   "gestes": [
+    {
+     "t": 26.1,
+     "mot": "Paychecks",
+     "qui": "papiers",
+     "quoi": "Monte l'escalier marche par marche, de la gauche vers le haut à droite : à chaque marche, petit saut vers l…"
+    },
+    {
+     "t": 26.1,
+     "mot": "",
+     "qui": "texte avis",
+     "quoi": "« PAYCHECK » est attaché à la fiche de paie : il monte l'escalier avec elle"
+    },
+    {
+     "t": 26.1,
+     "mot": "",
+     "qui": "escalier ascenseur",
+     "quoi": "Les marches servent de chemin à la fiche de paie : elle les suit une à une, en montant lentement, avec un p…"
+    },
+    {
+     "t": 26.1,
+     "mot": "Paychecks",
+     "qui": "etiquette paies",
+     "quoi": "Une petite flèche se dessine de l'étiquette vers l'escalier, de sa base vers sa pointe"
+    },
+    {
+     "t": 27.4,
+     "mot": "Housing",
+     "qui": "maison a louer",
+     "quoi": "Monte verticalement dans la cage, d'un seul trait, du bas vers le haut : départ doux, vitesse franche, arrê…"
+    },
+    {
+     "t": 27.4,
+     "mot": "Housing",
+     "qui": "escalier ascenseur",
+     "quoi": "Le trait de lumière de la cage accélère pendant la montée de la maison dans la cage, puis revient à son rythme"
+    },
+    {
+     "t": 27.4,
+     "mot": "Housing",
+     "qui": "etiquette logement",
+     "quoi": "Une petite flèche se dessine de l'étiquette vers la cage, de sa base vers sa pointe, puis elle pulse une fo…"
+    }
+   ],
+   "reference": {
+    "candidat": 5,
+    "frame": "t000960500.webp"
+   },
+   "assets": [
+    "maison_a_louer",
+    "decor_quartier",
+    "papiers"
+   ]
+  }
+ ]
+}

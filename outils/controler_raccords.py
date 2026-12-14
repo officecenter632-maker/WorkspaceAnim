@@ -11,7 +11,7 @@ from playwright.sync_api import sync_playwright
 idee = sys.argv[1]; beat = sys.argv[2].replace('beat', ''); sortie = sys.argv[3] if len(sys.argv) > 3 else '/tmp'
 url = 'file://' + os.path.abspath(f'{idee}/animation/etape3_animation/beats/beat{beat}/index.html')
 with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1672, 'height': 989})
+    b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1672, 'height': 997})
     pg.goto(url); pg.wait_for_timeout(600)
     pg.evaluate("Anim.pause(); document.querySelector('#scene').style.background='#f0f'; Anim.monde.firstChild.style.display='none'; Anim.code.style.display='none'")
     duree = pg.evaluate('Anim.duree')

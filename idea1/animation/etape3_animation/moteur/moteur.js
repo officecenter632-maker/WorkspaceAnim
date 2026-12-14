@@ -42,12 +42,12 @@
       Anim.cadrer(); window.addEventListener('resize', Anim.cadrer);
       /* départ de la lecture : Anim.depart (secondes) ou #t=12.5 dans l'adresse ; 0 par défaut */
       var m = /[#&]t=([\d.]+)/.exec(location.hash); if (m) Anim.depart = parseFloat(m[1]);
-      Anim.brancher(); Anim.aller(Anim.depart || 0);
+      if (Anim.construireControles) Anim.construireControles(); Anim.brancher(); Anim.aller(Anim.depart || 0);
       var dernier = null;
       function boucle(ms) {
         if (Anim.lecture) {
           if (dernier !== null) Anim.aller(Anim.t + (ms - dernier) / 1000);
-          if (Anim.t >= Anim.duree) { Anim.aller(Anim.duree); Anim.pause(); }
+          if (Anim.t >= Anim.duree) { if (Anim.boucle) Anim.aller(Anim.depart || 0); else { Anim.aller(Anim.duree); Anim.pause(); } }
         }
         dernier = ms; requestAnimationFrame(boucle);
       }
@@ -65,17 +65,19 @@
       var c = Anim.curseur, tx = Anim.texteTemps;
       if (c) c.value = Anim.t;
       if (tx) tx.textContent = Anim.t.toFixed(2) + ' / ' + Anim.duree.toFixed(2) + ' s';
+      if (Anim.surTemps) Anim.surTemps();
     },
     jouer: function () {
       if (Anim.t >= Anim.duree) Anim.aller(Anim.depart || 0);
-      Anim.lecture = true; if (Anim.bouton) Anim.bouton.textContent = 'Pause';
+      Anim.lecture = true; if (Anim.surEtat) Anim.surEtat(); else if (Anim.bouton) Anim.bouton.textContent = 'Pause';
     },
-    pause: function () { Anim.lecture = false; if (Anim.bouton) Anim.bouton.textContent = 'Lecture'; },
+    pause: function () { Anim.lecture = false; if (Anim.surEtat) Anim.surEtat(); else if (Anim.bouton) Anim.bouton.textContent = 'Lecture'; },
+    arreter: function () { Anim.pause(); Anim.aller(Anim.depart || 0); },
     brancher: function () {
       Anim.bouton = document.getElementById('bouton'); Anim.curseur = document.getElementById('curseur');
       Anim.texteTemps = document.getElementById('temps');
       Anim.curseur.max = Anim.duree; Anim.curseur.step = 0.01;
-      Anim.bouton.onclick = function () { Anim.lecture ? Anim.pause() : Anim.jouer(); };
+      Anim.bouton.onclick = function () { Anim.lecture ? (Anim.surEtat ? Anim.arreter() : Anim.pause()) : Anim.jouer(); };
       Anim.curseur.oninput = function () { Anim.pause(); Anim.aller(parseFloat(Anim.curseur.value)); };
       document.addEventListener('keydown', function (e) {
         if (e.code === 'Space') { e.preventDefault(); Anim.bouton.click(); }
