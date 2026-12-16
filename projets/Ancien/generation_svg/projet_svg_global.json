@@ -1,0 +1,18 @@
+{
+  "projet": "Toutes les idées : SVG des assets",
+  "depot_references": "officecenter632-maker/WorkspaceAnim",
+  "branche_references": "main",
+  "branche_sortie": "main",
+  "images": [
+    {
+      "nom": "idea1__pere_locataire",
+      "source": "projets/Ancien/idea1/animation/etape2_assets/generes/pere_locataire.webp",
+      "chemin_sauvegarde": "projets/Ancien/idea1/animation/etape2_assets/svg/pere_locataire.svg"
+    },
+    {
+      "nom": "idea1__mere_locataire",
+      "source": "projets/Ancien/idea1/animation/etape2_assets/generes/mere_locataire.webp",
+      "chemin_sauvegarde": "projets/Ancien/idea1/animation/etape2_assets/svg/mere_locataire.svg"
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # Procédure de réalisation de l'animation
 
+> **Où sont les idées.** Chaque idée est dans un projet : `projets/<projet>/ideaN/` (exemple : `projets/Ancien/idea1/`).
+> Partout dans ce document, `ideaN` veut dire ce chemin complet, y compris dans les commandes (`python3 outils/detourer.py projets/Ancien/idea1 <asset>`) et dans les liens `github:`.
+> Les commandes se lancent depuis la racine du dépôt. `projet_images.py` et `projet_svg.py` prennent le dossier du projet : `python3 outils/projet_svg.py projets/Ancien`.
+> Un agent ne touche jamais au dossier d'un autre projet.
+
+
 Une idée du JSON devient une animation en plusieurs étapes. Chaque étape produit un fichier qui sert d'entrée à la suivante. On avance idée par idée, en commençant par l'idée 1.
 
 ## Données de départ
@@ -599,8 +605,8 @@ Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du b
     {
       "prompt": "description complète de l'image",
       "generations": 1,
-      "refs": ["github:officecenter632-maker/WorkspaceAnim/idea1/animation/etape2_assets/references/ref_exemple.webp@main"],
-      "destination": "officecenter632-maker/WorkspaceAnim/idea1/animation/etape2_assets/generes@main"
+      "refs": ["github:officecenter632-maker/WorkspaceAnim/projets/Ancien/idea1/animation/etape2_assets/references/ref_exemple.webp@main"],
+      "destination": "officecenter632-maker/WorkspaceAnim/projets/Ancien/idea1/animation/etape2_assets/generes@main"
     }
   ]
 }
@@ -610,7 +616,7 @@ Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du b
 - **Une commande par image différente.** Plusieurs versions de la même image : augmenter `generations` (1 par défaut).
 - **`prompt`** : celui de `assets.json`, **recopié tel quel**, jamais réécrit ni raccourci. Chaque génération part d'une **conversation vierge** : le prompt doit se suffire à lui-même (sujet, style, cadrage, fond) et respecter 2.7.
 - **`refs`** (facultatif) : les références de la tâche, converties au format `github:officecenter632-maker/WorkspaceAnim/<chemin du dépôt>@main`. Elles doivent déjà être poussées sur `main`.
-- **`destination`** : le dossier du dépôt où les images sont poussées, ici `officecenter632-maker/WorkspaceAnim/ideaN/animation/etape2_assets/generes@main`.
+- **`destination`** : le dossier du dépôt où les images sont poussées, ici `officecenter632-maker/WorkspaceAnim/projets/<projet>/ideaN/animation/etape2_assets/generes@main`.
 - **`titre`** : « ideaN, beat B : nom précis de la demande ».
 - **Jamais le jeton** dans la requête, ni dans un fichier du dépôt.
 - Les noms des fichiers poussés changent : l'agent ne suppose aucun nom et attend le message de fin.
@@ -637,7 +643,7 @@ Aucun fichier de test ou refusé ne reste dans `generes/`.
 **Comment.** Depuis la racine du dépôt :
 
 ```
-python3 outils/projet_svg.py
+python3 outils/projet_svg.py projets/<projet>
 ```
 
 Le script assemble le projet sans erreur de copie. Il :

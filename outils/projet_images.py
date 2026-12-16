@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Construit le(s) projet(s) IngXAi « imgen » des images qui restent a generer (procedure_animation.md, 2.12).
 
-Usage, depuis la racine du depot :  python3 outils/projet_images.py
+Usage, depuis la racine du depot :  python3 outils/projet_images.py projets/<projet>
 
 Refuse de produire quoi que ce soit tant qu'une idee n'a pas fini les etapes 1 et 2 (speech, assets, deux passes a true).
 Produit :
@@ -16,6 +16,8 @@ from pathlib import Path
 DEPOT = "officecenter632-maker/WorkspaceAnim"
 BRANCHE = "main"
 RACINE = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
+DEPOT_RACINE = Path(__file__).resolve().parents[1]
+PREFIXE = "" if RACINE == DEPOT_RACINE else RACINE.relative_to(DEPOT_RACINE).as_posix() + "/"
 
 
 def lire(p):
@@ -58,14 +60,14 @@ def main():
     for d in idees:
         n = int(d.name[4:])
         e2 = d / "animation" / "etape2_assets"
-        dossier = lire(e2 / "assets.json").get("dossier") or "%s/animation/etape2_assets/generes" % d.name
+        dossier = lire(e2 / "assets.json").get("dossier") or "%s%s/animation/etape2_assets/generes" % (PREFIXE, d.name)
         presentes = {f.stem for f in (e2 / "generes").glob("*") if f.is_file()} if (e2 / "generes").is_dir() else set()
         restantes = []
         for t in lire(e2 / "assets.json")["taches"]:
             if t.get("desactive") or t["id"] in presentes:
                 continue
             for ref in t.get("references") or []:
-                if not (RACINE / ref).is_file():
+                if not (DEPOT_RACINE / ref).is_file():
                     erreurs.append("%s/%s : reference introuvable : %s" % (d.name, t["id"], ref))
             restantes.append(t)
         # projet de cette idee seule (champs deja reconnus par IngXAi)

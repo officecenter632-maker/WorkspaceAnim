@@ -3,15 +3,15 @@
   "depot_references": "officecenter632-maker/WorkspaceAnim",
   "branche_references": "main",
   "branche_sortie": "main",
-  "dossier_sortie": "idea1/animation/etape2_assets/svg",
+  "dossier_sortie": "projets/Ancien/idea1/animation/etape2_assets/svg",
   "images": [
     {
       "nom": "pere_locataire",
-      "source": "idea1/animation/etape2_assets/generes/pere_locataire.webp"
+      "source": "projets/Ancien/idea1/animation/etape2_assets/generes/pere_locataire.webp"
     },
     {
       "nom": "mere_locataire",
-      "source": "idea1/animation/etape2_assets/generes/mere_locataire.webp"
+      "source": "projets/Ancien/idea1/animation/etape2_assets/generes/mere_locataire.webp"
     }
   ]
 }

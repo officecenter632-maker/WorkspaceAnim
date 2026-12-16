@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Construit le(s) projet(s) GenSVG de vectorisation des images generees (procedure_animation.md, 2.13).
 
-Usage, depuis la racine du depot :  python3 outils/projet_svg.py
+Usage, depuis la racine du depot :  python3 outils/projet_svg.py projets/<projet>
 
 Part TOUJOURS de l'etape 2 : les sources sont les images de ideaN/animation/etape2_assets/generes/, les SVG sont ranges dans
 ideaN/animation/etape2_assets/svg/<id>.svg (pousses par le bot, depuis sAutoniax, des qu'ils sont generes).
@@ -26,6 +26,8 @@ DEPOT = "officecenter632-maker/WorkspaceAnim"
 BRANCHE = "main"
 EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"}      # formats d'image source acceptes par GenSVG
 RACINE = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
+DEPOT_RACINE = Path(__file__).resolve().parents[1]
+PREFIXE = "" if RACINE == DEPOT_RACINE else RACINE.relative_to(DEPOT_RACINE).as_posix() + "/"
 
 
 def lire(p):
@@ -76,7 +78,7 @@ def main():
             ignorees.append("%s : %s" % (d.name, ", ".join(manque)))
             continue
         e2 = d / "animation" / "etape2_assets"
-        dossier_svg = "%s/animation/etape2_assets/svg" % d.name
+        dossier_svg = "%s%s/animation/etape2_assets/svg" % (PREFIXE, d.name)
         generes = e2 / "generes"
         images = {}
         if generes.is_dir():
@@ -111,7 +113,7 @@ def main():
             if nom in noms_vus:
                 erreurs.append("nom en double : " + nom)
             noms_vus.add(nom)
-            lignes.append({"id": aid, "nom": nom, "source": bons[0].relative_to(RACINE).as_posix(),
+            lignes.append({"id": aid, "nom": nom, "source": PREFIXE + bons[0].relative_to(RACINE).as_posix(),
                            "sortie": "%s/%s.svg" % (dossier_svg, aid)})
         rapport.append("%s : %d SVG a generer (%d deja faits, %d image(s) pas encore generee(s), sur %d assets)"
                        % (d.name, len(lignes), nb_deja, nb_attente, sum(1 for t in taches if not t.get("desactive"))))
