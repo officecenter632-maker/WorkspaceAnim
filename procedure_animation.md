@@ -31,6 +31,7 @@ ideaN/scenario_candidats/
 12. **La caméra oscille toujours.** Pendant tout le film, du premier au dernier instant, la caméra bouge légèrement, comme tenue à la main : c'est un effet voulu, présent dans tous les plans, y compris pendant les transitions. Elle ne s'arrête jamais, ne fait jamais de saut à la frontière entre deux beats, et reste assez douce pour ne jamais gêner la lecture. Les détails et les valeurs sont en 3.3 ter.
 13. **Le moteur d'animation n'est jamais réécrit : on copie `moteur_commun/`.** Une idée installe le moteur avec `python3 outils/installer_moteur.py ideaN`, qui le place dans `ideaN/animation/etape3_animation/moteur/`. Toute amélioration se fait **sur cette copie**, jamais dans `moteur_commun/`, et chaque modification est **notée dans `moteur/AMELIORATIONS.md`**, à côté de la copie (section « Moteur commun », étape 3).
 14. **Un asset généré avant une règle est revérifié avant d'être utilisé, et un prompt de personnage dit le sens et les proportions.** Quand une règle d'asset est ajoutée (articulations, torse sans manches, visage en pièces...), tous les assets déjà générés repassent le test d'acceptation (2.4 point 7) avant détourage ou montage : on ne suppose pas qu'un ancien asset convient. Et tout prompt de personnage ou de planche dit explicitement le sens du regard du personnage, la forme des bras (droits, coupés au coude, bouts arrondis) et les proportions entre le personnage et ses accessoires (2.4 point 9).
+15. **L'agent ne génère jamais une image : il écrit une requête JSON, l'utilisateur lance la génération.** Quand une image est à créer ou à refaire, l'agent écrit dans sa réponse une requête au format de 2.12 (bloc de code `json`, une commande par image, prompt de `assets.json` recopié tel quel). L'application affiche un bouton et c'est l'utilisateur qui le clique. L'agent attend ensuite le message « La génération d'images … est terminée », qui donne les liens exacts, puis regarde chaque image avant de l'accepter (2.12). Le jeton GitHub n'est jamais écrit dans une requête ni dans un fichier du dépôt.
 
 ---
 
@@ -376,7 +377,7 @@ Dans `ideaN/animation/etape2_assets/` :
 
 ```
 etape2_assets/
-  assets.json          les générations, au format du projet imgen d'IngXAi
+  assets.json          les images à générer (id, prompt, références) : source des requêtes de 2.12
   Liste_assets.md      la liste en tableau lisible, un récapitulatif par beat (décor, assets, éléments en code), la mise en place par beat (2.5 bis), les fiches des éléments en code, les décisions
   pieces.json          pour **chaque** asset : pièces, parents, articulations et bloc `animation` (2.5 ter)
   elements_code.json   pour **chaque** élément en code et chaque transition : bloc `animation` (2.5 ter)
@@ -451,7 +452,7 @@ etape2_assets/
 
 Le fichier est produit pendant l'étape 2, au même moment que `pieces.json`, et vérifié dans les deux passes. Il n'y a aucune durée dans ses blocs.
 
-Une tâche d'`assets.json` = une génération (un asset avec toutes ses pièces, ou une image de petits éléments). Chaque tâche a au moins une référence. Les images générées prennent le nom de l'`id`. Les chemins sont relatifs au dépôt et le restent : IngXAi les fait télécharger depuis GitHub par sAutoniax (`depot_references`), rien n'est copié sur le PC.
+Une tâche d'`assets.json` = une génération (un asset avec toutes ses pièces, ou une image de petits éléments). Chaque tâche a au moins une référence. Les images générées prennent le nom de l'`id`. Les chemins sont relatifs au dépôt et le restent ; dans les requêtes de 2.12 ils sont écrits au format `github:officecenter632-maker/WorkspaceAnim/<chemin>@main`.
 
 ### 2.9 Checklist de vérification
 
@@ -545,7 +546,7 @@ Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du b
 8. **Un objet tenu dans la référence repris par erreur** (papiers dans les mains du père).
 9. **Une référence qui montre un élément caché** (décor derrière des personnages) : le modèle doit inventer les parties masquées ; le dire dans « à vérifier ».
 10. **Le logo ou les badges de la chaîne des frames** repris dans l'image ou dans le code.
-11. **Une référence qui n'existe pas dans le dépôt** : les chemins du JSON restent relatifs et sAutoniax les télécharge ; un chemin faux donne une erreur 404 à l'envoi. Les vérifier avant de pousser.
+11. **Une référence qui n'existe pas dans le dépôt** : les chemins de `assets.json` restent relatifs et sont convertis en références `github:...@main` dans la requête (2.12) ; un chemin faux fait échouer la génération. Les vérifier avant de pousser.
 12. **Aucun format** précisé : l'image sort carrée ; toujours écrire le format.
 13. **Des jambes ou des chaussures inventées** parce que la frame de référence est en plan serré : deuxième référence en pied.
 14. **Un chiffre exact affiché alors que le speech dit un mot** (« nearly half » écrit « 49 % »).
@@ -580,93 +581,54 @@ Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du b
 43. **Utiliser un ancien asset sans le repasser au test d'acceptation** : le travailleur de bureau, généré avant la règle des bras en deux pièces, avait des bras d'une seule manche coudée (coupés au poignet), des jambes et une chaise tournées à gauche alors que la tête et l'ordinateur regardaient à droite, et une chaise deux fois trop petite. Il a fallu le regénérer. Revérifier tout asset antérieur à une règle (principe 14) et dire sens, bras et proportions dans le prompt (2.4 point 9).
 37. **Réparer au lieu de regénérer** (déplacer des formes, ajouter un recouvrement, reconstruire les bras en vectoriel, décaler le montage pour cacher un défaut de forme) : le défaut revient dans l'animation. Interdit.
 
-### 2.12 Quand toutes les idées ont fini l'étape 2 : le projet de génération des images
+### 2.12 Générer les images : l'agent écrit une requête, l'utilisateur lance la génération
 
-**Quand.** Dès que **toutes** les idées du dépôt (`idea1` ... `ideaN`) ont leurs étapes 1 et 2 faites, c'est-à-dire pour chacune : `etape1_speech/speech_adapte.md`, `etape2_assets/assets.json` et `registre_verification.json` avec `passe_1` et `passe_2` à `true`. Il ne reste alors que la génération des images. L'agent ne demande rien : il lance le script ci-dessous, vérifie son résultat et livre le JSON.
+**Principe.** L'agent ne génère jamais une image lui-même et ne lance aucun script de génération. Il fournit la **liste des images à créer** sous forme d'une **requête JSON**, dans un bloc de code `json` de sa réponse. L'application affiche un bouton : **c'est l'utilisateur qui lance la génération**. Les images arrivent directement dans le dépôt, sur `main`. Le projet IngXAi et `outils/projet_images.py` ne servent plus pour les images.
 
-**Comment.** Depuis la racine du dépôt :
+**Quand.** Dès qu'une idée a fini ses étapes 1 et 2 (speech, `assets.json`, deux passes de 2.10 à `true`) et qu'il lui manque des images dans `ideaN/animation/etape2_assets/generes/`, ou qu'une image refusée doit être refaite (principe 8). L'agent n'attend pas que toutes les idées aient fini et ne demande rien : il écrit la requête.
 
-```
-python3 outils/projet_images.py
-```
+**Quelles images.** Les tâches de `assets.json` non désactivées dont l'`id` n'a **aucun fichier** dans `generes/` (quelle que soit l'extension). Une image déjà présente n'est jamais redemandée. Pour en refaire une, on retire d'abord son fichier de `generes/` (ainsi que son SVG et son détourage).
 
-Le script ne remplace pas le travail de l'agent, il l'assemble sans erreur de copie. Il :
-1. **refuse de produire quoi que ce soit** si une idée n'a pas fini les étapes 1 et 2 (il liste ce qui manque, idée par idée) : l'agent finit alors ces idées d'abord ;
-2. **ne garde que les images absentes** de `ideaN/animation/etape2_assets/generes/` (une image est présente si un fichier a pour nom l'`id` de l'asset, quelle que soit l'extension : `.png`, `.webp`...). Les images déjà générées ne sont jamais redemandées ;
-3. **refuse si une référence n'existe pas** dans le dépôt, ou si deux tâches ont le même `id` ;
-4. écrit les fichiers ci-dessous.
-
-**Fichiers produits**
-
-```
-generation_images/projet_images_global.json              toutes les idées, toutes les images restantes, un seul projet
-ideaN/animation/etape2_assets/projet_images.json         le même projet, pour une seule idée (toujours écrit, même sans image restante)
-```
-
-`projet_images_global.json` est un projet `imgen` d'IngXAi. Chaque tâche porte ses propres champs, parce que chaque image doit partir dans le dossier de **son** idée :
+**Format de la requête.**
 
 ```json
 {
-  "type": "imgen",
-  "projet": "Toutes les idées : images des assets restantes",
-  "depot_references": "officecenter632-maker/WorkspaceAnim",
-  "branche_references": "main",
-  "depot": "officecenter632-maker/WorkspaceAnim",
-  "taches": [
+  "imagegen": 1,
+  "titre": "idea1, beat 3 : nom précis de la demande",
+  "commandes": [
     {
-      "id": "idea2__pere_locataire",
-      "titre": "...",
-      "prompt": "<prompt de assets.json, inchangé>",
-      "references": ["idea2/animation/etape2_assets/references/<fichier>"],
-      "depend_de": [],
-      "desactive": false,
-      "dossier_depot": "idea2/animation/etape2_assets/generes",
-      "nommage": "pere_locataire{ext}",
-      "message_commit": "Idée 2 : image générée {nom}",
-      "validation": "manuelle",
-      "mode_prompt": "fichier",
-      "consigne_prompt": ""
+      "prompt": "description complète de l'image",
+      "generations": 1,
+      "refs": ["github:officecenter632-maker/WorkspaceAnim/idea1/animation/etape2_assets/references/ref_exemple.webp@main"],
+      "destination": "officecenter632-maker/WorkspaceAnim/idea1/animation/etape2_assets/generes@main"
     }
   ]
 }
 ```
 
-- **`id`** : `ideaN__<id de l'asset>`, pour qu'il soit unique dans le projet. Les `depend_de` sont préfixés de la même façon.
-- **`dossier_depot`, `nommage`, `message_commit` par tâche** : le fichier généré s'appelle `<id de l'asset>` + son vrai format (`{ext}`) et arrive dans `ideaN/animation/etape2_assets/generes/`, comme pour l'idée 1. L'étape 3 retrouve donc un asset par son `id` sans préfixe, **quelle que soit l'extension**.
-- Les prompts et les références sont ceux de `assets.json`, **jamais réécrits** par le script.
+**Règles**
+- **Une commande par image différente.** Plusieurs versions de la même image : augmenter `generations` (1 par défaut).
+- **`prompt`** : celui de `assets.json`, **recopié tel quel**, jamais réécrit ni raccourci. Chaque génération part d'une **conversation vierge** : le prompt doit se suffire à lui-même (sujet, style, cadrage, fond) et respecter 2.7.
+- **`refs`** (facultatif) : les références de la tâche, converties au format `github:officecenter632-maker/WorkspaceAnim/<chemin du dépôt>@main`. Elles doivent déjà être poussées sur `main`.
+- **`destination`** : le dossier du dépôt où les images sont poussées, ici `officecenter632-maker/WorkspaceAnim/ideaN/animation/etape2_assets/generes@main`.
+- **`titre`** : « ideaN, beat B : nom précis de la demande ».
+- **Jamais le jeton** dans la requête, ni dans un fichier du dépôt.
+- Les noms des fichiers poussés changent : l'agent ne suppose aucun nom et attend le message de fin.
 
-**Si IngXAi ne lit pas `dossier_depot`, `nommage` et `message_commit` au niveau de la tâche**, le projet global enverrait toutes les images au même endroit : ne pas l'utiliser. Utiliser à la place les `projet_images.json` de chaque idée, un projet par idée : ils n'emploient que des champs au niveau du projet, déjà reconnus par IngXAi (c'est le format du projet de l'idée 1).
+**Après la génération.** L'agent ne fait rien tant que le message « La génération d'images … est terminée » n'est pas arrivé : il contient les liens exacts. Les fichiers sont nommés `AAAAMMJJ_HHMMSS_xxxxxx_image_cN_vM_K.ext` (N = numéro de la commande, M = numéro de la version). Puis, pour chaque image :
+1. récupérer le fichier (`git fetch`) et **l'ouvrir** : une image qu'on n'a pas regardée n'est pas acceptée ;
+2. la contrôler : conforme au prompt, fond uni demandé, aucun texte, aucun élément ajouté ou oublié, et, pour un personnage à pièces, le test d'acceptation de 2.4 point 7 ;
+3. **image acceptée** : la renommer exactement `<id>.<ext>` dans `generes/` (`git mv`), supprimer les autres versions, commit « Idée N : image générée {id} » et push, **une image par commit** (règle de crédit de 3.1) ;
+4. **image refusée** : principe 8. Ajouter au prompt de `assets.json` la phrase qui interdit le défaut observé, supprimer le fichier, écrire une nouvelle requête pour cette seule image. Jamais de réparation.
 
-**Projet d'une seule idée** (`ideaN/animation/etape2_assets/projet_svg.json`). Ici il n'y a pas de `chemin_sauvegarde` par ligne : `nom` est l'`id` seul et `dossier_sortie` donne le dossier des SVG (le SVG est poussé dans `dossier_sortie/<nom>.svg`) :
+Aucun fichier de test ou refusé ne reste dans `generes/`.
 
-```json
-{
-  "projet": "Idée 2 : SVG des assets",
-  "depot_references": "officecenter632-maker/WorkspaceAnim",
-  "branche_references": "main",
-  "branche_sortie": "main",
-  "dossier_sortie": "idea2/animation/etape2_assets/svg",
-  "images": [
-    { "nom": "pere_locataire", "source": "idea2/animation/etape2_assets/generes/pere_locataire.webp" }
-  ]
-}
-```
-
-**Écrire le JSON à la main** (si le script est indisponible, ou pour ajouter une seule ligne avec le bouton « + ») : reprendre exactement les champs ci-dessus.
-- Projet global : chaque ligne a `nom` (`ideaN__<id>`), `source` (chemin réel, extension comprise) et `chemin_sauvegarde` (`ideaN/animation/etape2_assets/svg/<id>.svg`).
-- Projet d'une idée : chaque ligne a `nom` (l'`id`) et `source` ; le dossier vient de `dossier_sortie`.
-- Toujours `depot_references` et `branche_references` / `branche_sortie` = `main`, jamais de chemin local.
-- Vérifier d'abord que le SVG n'existe pas déjà dans `svg/` (un SVG déjà fait n'est jamais redemandé) et que `nom` est unique.
-
-**Fond uni à retirer (avant l'étape 3).** vectorizer.ai garde le fond uni de l'image : la première forme du SVG est un rectangle plein (vert proche de `#00FF00`, ou magenta pour `maison_a_louer`). Constaté sur 7 SVG sur 11 : `pere_locataire`, `enfants_locataires`, `mere_locataire`, `papiers`, `porte_avis`, `travailleur_bureau`, `maison_a_louer`. Les décors n'en ont pas. Ce rectangle doit être supprimé avant d'animer les personnages et les objets.
-
-**Projets déjà créés.** Un projet sans `dossier_sortie` (ni `branche_sortie`) créé avant ce changement reste en mode PC. Il faut repartir d'un projet neuf, produit par `projet_svg.py`.
-
-**Vérifications avant de livrer** (l'agent les fait, sans demander) :
-- [ ] Le script s'est terminé sans erreur, et le total d'images affiché est égal à la somme des images manquantes de chaque idée.
-- [ ] Les JSON sont valides, aucune image déjà présente dans `generes/` n'y figure.
-- [ ] Le résultat est commité et poussé sur `main` (« Projet de génération des images : N images »).
-- [ ] Le registre de chaque idée n'est pas modifié : cette section ne rouvre pas les passes de 2.10.
+**Vérifications avant d'envoyer la requête** (l'agent les fait, sans demander) :
+- [ ] Le bloc JSON est valide et suit le format ci-dessus.
+- [ ] Chaque commande correspond à une tâche de `assets.json`, avec son prompt identique.
+- [ ] Chaque référence existe sur `main` et est écrite au format `github:...@main`.
+- [ ] Aucune image déjà présente dans `generes/` n'est redemandée.
+- [ ] Aucun jeton dans la requête.
 
 ### 2.13 Vectoriser les images générées : le projet ImageVectorizer
 
@@ -765,7 +727,7 @@ ideaN/animation/etape3_animation/
 
 **Rien n'est animé avant que tous les assets de l'idée soient détourés.** Le détourage part des SVG de `etape2_assets/svg/` et de `pieces.json`.
 
-0. **Contrôle d'acceptation, avant tout détourage.** Pour chaque asset à pièces articulées, l'agent regarde l'image générée (`generes/<asset>`) **agrandie sur chaque articulation** (épaules, coudes, et genoux ou hanches s'ils sont animés) et déroule le test de 2.4, point 7 : extrémités arrondies, même largeur, recouvrement, manche continue, aucun bord plat, torse sans manches. Il écrit le verdict dans `registre_verification.json` (`acceptation: ok` ou `refuse` avec le défaut). **Un seul défaut = refus, sans exception et sans réparation** (principe 8). Un asset refusé est refait ainsi : le fichier est retiré de `generes/` (ainsi que son SVG et son détourage), la phrase qui interdit le défaut est ajoutée au prompt dans `assets.json`, et `python3 outils/projet_images.py` le redemande à la génération (2.12, une image présente n'est jamais redemandée, une image retirée l'est), puis vectorisation (2.13) et détourage. Le détourage ne commence qu'après un verdict `ok`.
+0. **Contrôle d'acceptation, avant tout détourage.** Pour chaque asset à pièces articulées, l'agent regarde l'image générée (`generes/<asset>`) **agrandie sur chaque articulation** (épaules, coudes, et genoux ou hanches s'ils sont animés) et déroule le test de 2.4, point 7 : extrémités arrondies, même largeur, recouvrement, manche continue, aucun bord plat, torse sans manches. Il écrit le verdict dans `registre_verification.json` (`acceptation: ok` ou `refuse` avec le défaut). **Un seul défaut = refus, sans exception et sans réparation** (principe 8). Un asset refusé est refait ainsi : le fichier est retiré de `generes/` (ainsi que son SVG et son détourage), la phrase qui interdit le défaut est ajoutée au prompt dans `assets.json`, et une requête de génération est écrite (2.12 : une image présente n'est jamais redemandée, une image retirée l'est), puis vectorisation (2.13) et détourage. Le détourage ne commence qu'après un verdict `ok`.
 1. **Retirer le fond uni** (rectangle plein vert ou magenta, voir 2.13).
 2. **Détourer chaque élément** : un personnage ou un objet articulé est découpé en une pièce par entrée de `pieces.json`, **un fichier SVG par pièce**. Toutes les pièces d'un même asset gardent le **même cadre (`viewBox`)** que le SVG d'origine : empilées, elles se remettent exactement en place. Un décor, ou un objet sans pièces, reste un seul fichier.
 3. **Écrire le pivot** de chaque pièce dans `pivots.json` (l'articulation notée dans `pieces.json`).
@@ -918,6 +880,6 @@ Voix, **fusion des beats** (enchaînement et transitions dans une seule page). R
 
 ## Étapes suivantes
 
-- Génération des images : quand toutes les idées ont fini l'étape 2, `python3 outils/projet_images.py` produit le projet de génération (2.12).
+- Génération des images : dès qu'une idée a fini l'étape 2, l'agent écrit la requête JSON des images manquantes et l'utilisateur la lance (2.12).
 - Vectorisation : dès que des images sont dans `generes/`, `python3 outils/projet_svg.py` produit le projet ImageVectorizer des SVG (2.13), toujours à partir de l'étape 2.
 - Étape 3 (détourage 3.1) : commence quand `registre_verification.json` a ses deux passes à `true` et que les SVG de l'idée sont dans `svg/`.
