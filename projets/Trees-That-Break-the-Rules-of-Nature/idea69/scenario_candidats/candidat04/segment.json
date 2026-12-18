@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5368,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "PVSAAImlVM0",
+  "titre_video": "Deadliest Drugs You Didn’t Know Existed",
+  "url_video": "https://www.youtube.com/watch?v=PVSAAImlVM0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PVSAAImlVM0&t=16s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pvsaaimlvm0-src",
+  "segment_id": 2,
+  "debut": 16.12,
+  "fin": 85.56,
+  "duree_s": 69.44,
+  "temps_estime": false,
+  "titre": "Jenkem: origin of the first meme drug",
+  "resume": "Number 10 on the list: jenkem, a supposed drug made from fermented human feces. A 1995 Inter Press Service report describes street children in Lusaka, Zambia, fermenting sewage in bags and huffing the gases (methane) as a cheap alternative to glue or gasoline.",
+  "mots_cles": [
+    "jenkem",
+    "Lusaka",
+    "Zambia",
+    "street children",
+    "fermented feces",
+    "huffing",
+    "Inter Press Service",
+    "inhalants"
+  ],
+  "texte": "10. The First Ever Meme Drug Some of you may be old enough to remember the early days of the internet. It was a time when videos like “Shoes” ruled and most users had the good fortune of not knowing what a '4-chan' was. That all changed when a brand new drug called “jenkem” entered the American consciousness, and 4-chan would be largely to thank for that. Jenkem itself is considered by many to be more myth than fact, largely thanks to the 2007 spread of a hoax through American media culture. But we do have a report from 1995 by the Inter Press Service that references the drug being cultivated by street children in Lusaka, capital of Zambia. According to the report, street kids would harvest human feces from sewer ponds using cans and bottles, then cover them up with a plastic bag. The contents would then ferment and release gases like methane. After a week the kids would remove the plastic cover and huff the contents for a powerful but brief high. Technically not considered a drug, use of jenkem may be disgusting but perfectly legal. It would produce a longer lasting high than sniffing glue or gasoline- two other popular ways of getting high for poor street kids.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 139,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

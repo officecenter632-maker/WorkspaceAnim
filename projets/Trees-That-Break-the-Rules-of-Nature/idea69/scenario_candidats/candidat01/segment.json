@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.5669,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "AfOZ-MXe4uQ",
+  "titre_video": "50 Insane Declassified MI6 Secrets You Didn’t Know",
+  "url_video": "https://www.youtube.com/watch?v=AfOZ-MXe4uQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AfOZ-MXe4uQ&t=1031s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-afoz-mxe4uq-src",
+  "segment_id": 34,
+  "debut": 1031.84,
+  "fin": 1093.47,
+  "duree_s": 61.63,
+  "temps_estime": true,
+  "titre": "Invisible ink recipes used by spies",
+  "resume": "Invisible ink dates back to the Greeks and Romans, and field agents needed easy, unsuspicious ingredients. Vinegar with alum wrote on egg shells, lemon juice was revealed by iodine in World War One, and vinegar with red cabbage was betrayed by its smell.",
+  "mots_cles": [
+    "invisible ink",
+    "lemon juice",
+    "iodine",
+    "vinegar",
+    "alum",
+    "egg message",
+    "World War One"
+  ],
+  "texte": "Fact Number Twenty-Seven! You might've thought we were done with Sir Cumming, but that wasn't the last you'll hear of him. Historically, invisible ink was used since the time of the Romans and the Greeks, and was perfected in Europe by the 16th century. The challenge was to find an ink where ingredients could easily be obtained by a field agent, and that would be practical enough to not arouse suspicion if found on the agent's person. Different recipes emerged like one with 8 parts white vinegar and one part alum powder, which would be used to write a message on the shell of an egg. When the egg was hard-boiled, the writing would appear on the egg white upon removing the shell. During World War One, lemon juice was used as a straightforward and effective invisible ink by the allies, which was exposed only to iodine. However, the approach didn't last long because the messages could only be written on paper, and the recipient needed access to iodine in order to see the message. Enemies also learned quickly to watch for lemon scented letters. Vinegar was also paired with red cabbage solution, but like lemons, the smell of vinegar gave away the secret message.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 123,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

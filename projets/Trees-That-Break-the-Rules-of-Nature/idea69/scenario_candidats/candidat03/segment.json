@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5412,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "OOxp8bShXaQ",
+  "titre_video": "The Collapse of the Dollar (And Why You're Already Poorer)",
+  "url_video": "https://www.youtube.com/watch?v=OOxp8bShXaQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=OOxp8bShXaQ&t=4098s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ooxp8bshxaq-src",
+  "segment_id": 100,
+  "debut": 4098.72,
+  "fin": 4136.72,
+  "duree_s": 38.0,
+  "temps_estime": false,
+  "titre": "Parallels with 1920s Germany: printing money",
+  "resume": "The US begins to resemble 1920s Germany, which printed money to pay World War I reparations, collapsing the mark and sending citizens out with wheelbarrows of cash for bread. The video notes a similar drop in the dollar's value occurred during the pandemic when the government printed money to boost the economy.",
+  "mots_cles": [
+    "Weimar Germany",
+    "reparations",
+    "printing money",
+    "German mark collapse",
+    "wheelbarrows of money",
+    "hyperinflation",
+    "pandemic money printing"
+  ],
+  "texte": "United [music] States is quickly becoming reminiscent of 1920s Germany, which was drowning in debt following the First World War. In an attempt to pay off its debt, most of which was reparations to other countries, the German government came up with what seemed like a perfect solution, just print more money. But this caused the value of the German mark to collapse, much like in this scenario with the dollar. In fact, a similar drop in the dollar's value was seen during the pandemic, where the US government attempted to boost the economy by printing more money. Back in Germany, this led to average citizens hauling wheelbarrows full of money just to buy a loaf of bread. It's not dissimilar from what's now facing the citizens of the US after the collapse of their dollar.",
+  "frames": {
+    "archive": null,
+    "nb": 76,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

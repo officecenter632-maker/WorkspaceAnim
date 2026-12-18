@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.5344,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "PVSAAImlVM0",
+  "titre_video": "Deadliest Drugs You Didn’t Know Existed",
+  "url_video": "https://www.youtube.com/watch?v=PVSAAImlVM0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PVSAAImlVM0&t=995s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pvsaaimlvm0-src",
+  "segment_id": 21,
+  "debut": 995.24,
+  "fin": 1031.96,
+  "duree_s": 36.72,
+  "temps_estime": false,
+  "titre": "Spice: synthetic cannabis intro",
+  "resume": "Number 3: Spice, a catch-all term for synthetic cannabis or fake weed, introduced with a Dune joke about sandworms and Arrakis. These products were sold from the late 2000s to give a mellow marijuana-like high but are known for driving users out of control.",
+  "mots_cles": [
+    "Spice",
+    "synthetic cannabis",
+    "fake weed",
+    "K2",
+    "Dune",
+    "late 2000s",
+    "synthetic drugs",
+    "out of control",
+    "marijuana substitute"
+  ],
+  "texte": "3. The Drug That'll Have You Fighting Sandworms We've already chatted about synthetic cannabis and the explosion of synthetic drugs on the market starting in the late 2000s. One of these variants of synthetic cannabis however has garnered a reputation for driving people completely out of control- the opposite of what millions of people hoping for a mellow, marijuana-like high were hoping for. We're not on planet Arrakis and you're no Timothy Chamomile or whatever his name is, but you too can experience the joys of Spice. A synthetic attempt at recreating the high of cannabis, Spice has become a catch-all term for various types of fake weed. And they're",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 73,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

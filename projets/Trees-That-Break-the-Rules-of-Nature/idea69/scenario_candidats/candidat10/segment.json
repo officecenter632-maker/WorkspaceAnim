@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5183,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "YAtrJK4yliM",
+  "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+  "url_video": "https://www.youtube.com/watch?v=YAtrJK4yliM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YAtrJK4yliM&t=518s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yatrjk4ylim-src",
+  "segment_id": 12,
+  "debut": 518.67,
+  "fin": 587.46,
+  "duree_s": 68.79,
+  "temps_estime": true,
+  "titre": "Bleeding, purging and humour treatments",
+  "resume": "Illness was blamed on humour imbalance, treated by blood letting for 'too much blood', purging (induced vomiting), figs soaked in rose water or olive oil. These treatments weakened patients and made infections harder to fight, and humoral theory persisted in medicine until the nineteenth century.",
+  "mots_cles": [
+    "blood letting",
+    "bleeding",
+    "purging",
+    "humour imbalance",
+    "figs and rose water",
+    "olive oil",
+    "nineteenth century medicine",
+    "too much blood"
+  ],
+  "texte": "So, what did any of this have to do with bleeding, or blood letting, as it was more often called? Well, if you were feeling fine and dandy, then your four humours were considered to be in balance. All would be well and good, until you started to feel sick, in which case, the cause of these problems could be considered an imbalance of the humours. Fortunately, there existed treatments to correct this imbalance… Unfortunately for you, those treatments could involve you being prescribed a few rounds of blood letting. Believe it or not, having ‘too much blood’ was a legitimate diagnosis in this ancient part of history. Imbalances of the humours were also treated by ‘purging’, or making yourself throw up, or even weirder prescriptions like eating figs soaked in rose water or drinking olive oil to reduce your black bile. Not sure what’d be worse, that or bleeding all over the place. Well, none of these treatments were exactly ideal. More often than not, they weren’t just exhausting. They could actually weaken the patient to the point where their body was too frail to fight off infections. But hey, at least the humoral theory wasn’t so widely accepted that it stuck around in medicine for centuries… Oh, wait… it was? Until the nineteenth century? Never mind, though—you’re definitely not living that long anyway",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 137,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

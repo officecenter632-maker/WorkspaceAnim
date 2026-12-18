@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5234,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "UEi9MNEP2BU",
+  "titre_video": "Cicada 3301 Super Puzzle - Internet's Biggest Mystery",
+  "url_video": "https://www.youtube.com/watch?v=UEi9MNEP2BU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UEi9MNEP2BU&t=233s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-uei9mnep2bu-src",
+  "segment_id": 8,
+  "debut": 233.94,
+  "fin": 286.77,
+  "duree_s": 52.83,
+  "temps_estime": false,
+  "titre": "Strange references: Agrippa, a floppy disk poem and a musical cryptogram",
+  "resume": "Cicada kept using odd references, including Agrippa (A Book of the Dead), a book printed with photosensitive chemicals that fade over time, and a single-use poem on a floppy disk that encrypts itself after reading. Solvers sometimes had to visit the dark web, and there was even a musical cryptogram with a hidden message.",
+  "mots_cles": [
+    "Agrippa",
+    "A Book of the Dead",
+    "photosensitive ink",
+    "floppy disk",
+    "encryption",
+    "dark web",
+    "musical cryptogram",
+    "references"
+  ],
+  "texte": "The fact the people at cicada kept using strange references just made this whole thing more mysterious and perhaps frightening. At one point they referenced something called, “Agrippa (A Book of the Dead).” The words and images in this book were printed with photosensitive chemicals so with time they’d disappear. There is also a poem stored on a floppy disk, but it’s single use, meaning after use it becomes encrypted and you won’t be able to see it unless you can crack the encryption. Sometimes people had to go to the dark web to get more information, and in every case the person had to know a fair bit about encryption and code breaking to get farther. There was even a musical cryptogram. It sounded like this and contained a hidden message.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 106,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

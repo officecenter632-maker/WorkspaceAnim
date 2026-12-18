@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.5313,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "DO_2lNje_bs",
+  "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+  "url_video": "https://www.youtube.com/watch?v=DO_2lNje_bs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DO_2lNje_bs&t=43s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+  "segment_id": 2,
+  "debut": 43.23,
+  "fin": 103.4,
+  "duree_s": 60.17,
+  "temps_estime": false,
+  "titre": "Why mattress tag laws were created: dirty fillings",
+  "resume": "Can you really get in trouble for cutting off a mattress tag? Yes and no: the consumer cannot. In the 1800s and early 1900s unethical makers filled mattresses with old newspapers, rags and hospital bedding, so sellers had to state what was inside, and the tag stops anyone refilling an old mattress and selling it as new.",
+  "mots_cles": [
+    "mattress tag",
+    "consumer protection",
+    "mattress filling",
+    "old rags",
+    "hospital bedding",
+    "bacteria",
+    "bugs",
+    "label law"
+  ],
+  "texte": "So, what's going on? Can you really [music] get into trouble with the law for cutting off mattress tags? Well, yes and no is the answer. You, the consumer, >> [music] >> can't really get into trouble for the deed. Let us explain. Basically, in the 1800s and some part of the 1900s, when consumers were as excited to buy a mattress as they are to buy a new smartphone now, some rather unethical purveyors of these [music] bedroom items would say they were filled with one thing and actually fill them with something else. >> [music] >> Maybe the consumers thought that they were getting something clean in their mattress when the filling was actually dirty. After all, it's not easy to open one of the things up. To cut costs, some manufacturers fill their mattresses with all sorts [music] of things, from old newspapers to old rags, and sometimes even hospital bedding. That meant that mattresses might contain harmful bacteria or perhaps some kind of bug infestation that could affect a good night's sleep. So, for consumer safety came consumer protections. The sellers of these mattresses had [music] to state exactly what was inside of them. If the tags were cut off, anyone could take an old mattress, refill it, and sell it as new. That's why the new law was created.",
+  "frames": {
+    "archive": null,
+    "nb": 120,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

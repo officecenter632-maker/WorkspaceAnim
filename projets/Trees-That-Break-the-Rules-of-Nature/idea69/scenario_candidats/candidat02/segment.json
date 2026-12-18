@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.5565,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "dnyZG3w8dkM",
+  "titre_video": "Common Myths That Are Still Believed to be Facts",
+  "url_video": "https://www.youtube.com/watch?v=dnyZG3w8dkM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dnyZG3w8dkM&t=145s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dnyzg3w8dkm-src",
+  "segment_id": 7,
+  "debut": 145.95,
+  "fin": 168.66,
+  "duree_s": 22.71,
+  "temps_estime": false,
+  "titre": "The ballpoint pen that really is dangerous",
+  "resume": "A metal ballpoint pen with a shirt clip is actually dangerous to drop from a skyscraper. The clip acts like arrow fletching, keeping the pen pointed down so it accelerates to about 190 mph and could punch a hole in a human head.",
+  "mots_cles": [
+    "ballpoint pen",
+    "pen clip",
+    "fletching",
+    "190 mph",
+    "skyscraper",
+    "momentum",
+    "falling objects"
+  ],
+  "texte": "An ordinary item actually dangerous to drop off a skyscraper is a metal ballpoint pen with a shirt clip. The clip acts like the fletching on an arrow and keeps the pen pointed down. The aerodynamics of the pen can cause it to ac­celerate to around 190 mph. When the pen hits, it slams into a small area with a lot of momentum. It could quite possibly punch a hole in a human head.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 46,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

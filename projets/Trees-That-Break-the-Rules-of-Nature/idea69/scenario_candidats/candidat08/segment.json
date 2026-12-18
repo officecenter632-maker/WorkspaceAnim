@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5204,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "L4Bobswuv8k",
+  "titre_video": "The Fat-Cure Hype Faces COLLAPSE. Tesamorelin Peptide Has a Cancer Warning.",
+  "url_video": "https://www.youtube.com/watch?v=L4Bobswuv8k",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=L4Bobswuv8k&t=93s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-l4bobswuv8k-src",
+  "segment_id": 3,
+  "debut": 93.68,
+  "fin": 156.48,
+  "duree_s": 62.8,
+  "temps_estime": false,
+  "titre": "HIV lipodystrophy and the origin of tesamorelin",
+  "resume": "Antiretroviral therapy in the 1990s saved HIV patients but caused lipoatrophy in the face and limbs and dangerous visceral fat buildup, called HIV-associated lipodystrophy. Theratechnologies discovered tesamorelin in 1995 to solve this visceral fat problem.",
+  "mots_cles": [
+    "HIV",
+    "lipodystrophy",
+    "antiretroviral therapy",
+    "lipoatrophy",
+    "Theratechnologies",
+    "1995",
+    "cardiovascular risk"
+  ],
+  "texte": "A critical discovery during the fight against HIV had to happen first. When antiretroviral therapy started saving lives in the 1990s, doctors began noticing something strange in their patients. Fat was disappearing from their faces and limbs. This resulted in a gaunt, hollowed-out look called lipoatrophy. At the same time, dense, painful deposits of visceral fat were building up deep in their abdomens. Essentially, the antiretroviral therapy was saving lives while simultaneously rearranging the patient’s internal furniture in a particularly cruel way. The result is called HIV-associated lipodystrophy, and it was disfiguring, stigmatizing, and medically dangerous, piling cardiovascular risk on top of patients who were already fighting for their lives. It was this exact problem, the dangerous addition of visceral fat, that scientists at the Canadian biopharmaceutical company Theratechnologies were hoping to solve when they discovered tesamorelin back in 1995. But first they needed to understand how the peptide worked.",
+  "frames": {
+    "archive": null,
+    "nb": 125,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5669,
+      "video_id": "AfOZ-MXe4uQ",
+      "titre_video": "50 Insane Declassified MI6 Secrets You Didn’t Know",
+      "segment_id": 34,
+      "debut": 1031.84,
+      "fin": 1093.47,
+      "titre": "Invisible ink recipes used by spies",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5565,
+      "video_id": "dnyZG3w8dkM",
+      "titre_video": "Common Myths That Are Still Believed to be Facts",
+      "segment_id": 7,
+      "debut": 145.95,
+      "fin": 168.66,
+      "titre": "The ballpoint pen that really is dangerous",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5412,
+      "video_id": "OOxp8bShXaQ",
+      "titre_video": "The Collapse of the Dollar (And Why You're Already Poorer)",
+      "segment_id": 100,
+      "debut": 4098.72,
+      "fin": 4136.72,
+      "titre": "Parallels with 1920s Germany: printing money",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5368,
+      "video_id": "PVSAAImlVM0",
+      "titre_video": "Deadliest Drugs You Didn’t Know Existed",
+      "segment_id": 2,
+      "debut": 16.12,
+      "fin": 85.56,
+      "titre": "Jenkem: origin of the first meme drug",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5344,
+      "video_id": "PVSAAImlVM0",
+      "titre_video": "Deadliest Drugs You Didn’t Know Existed",
+      "segment_id": 21,
+      "debut": 995.24,
+      "fin": 1031.96,
+      "titre": "Spice: synthetic cannabis intro",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5313,
+      "video_id": "DO_2lNje_bs",
+      "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "segment_id": 2,
+      "debut": 43.23,
+      "fin": 103.4,
+      "titre": "Why mattress tag laws were created: dirty fillings",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5234,
+      "video_id": "UEi9MNEP2BU",
+      "titre_video": "Cicada 3301 Super Puzzle - Internet's Biggest Mystery",
+      "segment_id": 8,
+      "debut": 233.94,
+      "fin": 286.77,
+      "titre": "Strange references: Agrippa, a floppy disk poem and a musical cryptogram",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5204,
+      "video_id": "L4Bobswuv8k",
+      "titre_video": "The Fat-Cure Hype Faces COLLAPSE. Tesamorelin Peptide Has a Cancer Warning.",
+      "segment_id": 3,
+      "debut": 93.68,
+      "fin": 156.48,
+      "titre": "HIV lipodystrophy and the origin of tesamorelin",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5199,
+      "video_id": "9_uwoyOBaWs",
+      "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+      "segment_id": 8,
+      "debut": 241.28,
+      "fin": 310.64,
+      "titre": "Hanged, Drawn and Quartered: the 'drawing' stage",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5183,
+      "video_id": "YAtrJK4yliM",
+      "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+      "segment_id": 12,
+      "debut": 518.67,
+      "fin": 587.46,
+      "titre": "Bleeding, purging and humour treatments",
+      "frames": true
+    }
+  ]
+}

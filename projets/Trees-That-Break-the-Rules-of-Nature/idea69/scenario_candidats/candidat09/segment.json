@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5199,
+  "idee_recherchee": {
+    "numero": 69,
+    "id": 69,
+    "texte": "Its name comes from something harmless: before modern pens, people cut its seed pods in half to hold sand for drying ink."
+  },
+  "video_id": "9_uwoyOBaWs",
+  "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=9_uwoyOBaWs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9_uwoyOBaWs&t=241s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-9-uwoyobaws-src",
+  "segment_id": 8,
+  "debut": 241.28,
+  "fin": 310.64,
+  "duree_s": 69.36,
+  "temps_estime": false,
+  "titre": "Hanged, Drawn and Quartered: the 'drawing' stage",
+  "resume": "Hanging, Drawing and Quartering was written into law in the Treason Act of 1351 and reserved for men convicted of treason. The first stage, being drawn, meant being dragged through the streets tied to a horse, often stripped of clothing, while crowds jeered, adding public humiliation before death.",
+  "mots_cles": [
+    "hanged drawn and quartered",
+    "Treason Act of 1351",
+    "treason",
+    "drawn",
+    "dragged by horse",
+    "public humiliation",
+    "medieval torture",
+    "crowds"
+  ],
+  "texte": "in the practice known as Quartering. Often reserved for the crime of treason, the punishment of Hanging, Drawing, and Quartering was written into law in the Treason Act of 1351. Specifically, this punishment was reserved for men who had perpetrated treason and was one of the most brutal forms of Medieval torture and execution. First and foremost, before the eventual dismemberment and death that the process entrailed – whoops, we meant entailed – the convicted traitor to the crown would be drawn. This had nothing to do with him having his portrait sketched to remember what he looked like before he would end up a few body parts lighter. Being ‘drawn’ was to be dragged through the streets, tethered to a horse. As was the case with many other forms of execution at the time, this was often a public affair, and grisly as they would’ve been, they rarely failed to draw a crowd. Citizens would line the streets, watching the doomed man as he was drawn through town, often hurling abuse – and sometimes far worse – at him as he was shown being publicly brought to his place of execution. And as if that wasn’t demoralizing and degrading enough, often these condemned men would be stripped of all clothing before a horse dragged them through the streets, adding to the humiliation that preceded their death. Upon reaching the public gallows, the prisoner",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 139,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
