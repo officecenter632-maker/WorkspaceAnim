@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5197,
+  "idee_recherchee": {
+    "numero": 13,
+    "id": 13,
+    "texte": "Even General Sherman isn't the thickest tree in the world: that title belongs to a tree in southern Mexico, so wide that people refused to believe it was a single tree."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=9168s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 229,
+  "debut": 9168.49,
+  "fin": 9199.99,
+  "duree_s": 31.5,
+  "temps_estime": false,
+  "titre": "Manifest destiny and the Treaty of Guadalupe Hidalgo",
+  "resume": "Many Americans believed their country was the future of humanity, a manifest destiny and divine right to expand, and leaders insisted they were not building an empire though that was not entirely true. Indigenous peoples had been pushed off their lands, and Mexico was forced to sign the Treaty of Guadalupe Hidalgo, surrendering half its territory including modern California, Nevada, Utah, Arizona, New Mexico and parts of Colorado and Wyoming.",
+  "mots_cles": [
+    "manifest destiny",
+    "Treaty of Guadalupe Hidalgo",
+    "Mexico territory",
+    "American empire",
+    "indigenous removal",
+    "California Nevada Utah Arizona",
+    "divine right to expand",
+    "westward expansion"
+  ],
+  "texte": "This was a world where anything was possible, where buildings would soon reach the sky. Many Americans believed their country was the future of humanity, a manifest [music] destiny, America's divine right to expand. US leaders had often insisted they were not building an empire, but that wasn't entirely true. [music] Indigenous peoples had already been pushed off their lands. Mexico had been forced to sign the Treaty of Guadalupe Hidalgo, surrendering half of its modern California, Nevada, Utah, Arizona, New Mexico, and parts of Colorado and Wyoming. Hundreds of",
+  "frames": {
+    "archive": null,
+    "nb": 63,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

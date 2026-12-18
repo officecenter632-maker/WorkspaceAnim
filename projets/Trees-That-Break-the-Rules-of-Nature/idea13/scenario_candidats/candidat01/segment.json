@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.5293,
+  "idee_recherchee": {
+    "numero": 13,
+    "id": 13,
+    "texte": "Even General Sherman isn't the thickest tree in the world: that title belongs to a tree in southern Mexico, so wide that people refused to believe it was a single tree."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=8788s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 216,
+  "debut": 8788.19,
+  "fin": 8818.69,
+  "duree_s": 30.5,
+  "temps_estime": false,
+  "titre": "Propaganda and Grant and Sherman's appeal to poor Southern whites",
+  "resume": "Propaganda drove men to fight, with Southerners decrying Northern industrial slums where poor whites lived in horrid conditions. Union generals Ulysses S. Grant and William Tecumseh Sherman saw the war as more than liberating slaves: the South held about 3/5 of the wealthiest Americans but devastating inequality, and Grant promised to remove the shackles of the poor white class too.",
+  "mots_cles": [
+    "Civil War propaganda",
+    "Ulysses S. Grant",
+    "William Tecumseh Sherman",
+    "poor Southern whites",
+    "Southern inequality",
+    "wealthiest individuals",
+    "liberation",
+    "industrial slums"
+  ],
+  "texte": "propaganda motivated men to fight. Southerners decreed Northerners and the fact that [music] slums had grown with industry where poor whites lived in horrid conditions. But to Union generals Ulysses [music] S. Grant and William Tecumseh Sherman, this war wasn't just about liberating slaves. They thought that they could get poor Southern whites on board. The South was home to about 3/5 of the wealthiest individuals in the US, [music] but inequality was devastating. Grant promised to remove the shackles of the poor white class, millions of people, while liberating the",
+  "frames": {
+    "archive": null,
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

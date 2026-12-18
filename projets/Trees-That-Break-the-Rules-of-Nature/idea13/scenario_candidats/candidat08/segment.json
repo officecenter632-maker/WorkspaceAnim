@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.4955,
+  "idee_recherchee": {
+    "numero": 13,
+    "id": 13,
+    "texte": "Even General Sherman isn't the thickest tree in the world: that title belongs to a tree in southern Mexico, so wide that people refused to believe it was a single tree."
+  },
+  "video_id": "Ou_ZjQLUPoo",
+  "titre_video": "Everything You Need to Know About the Coming US-China War",
+  "url_video": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo&t=6828s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ou-zjqlupoo-src",
+  "segment_id": 167,
+  "debut": 6828.77,
+  "fin": 6873.47,
+  "duree_s": 44.7,
+  "temps_estime": false,
+  "titre": "China's land boundaries were never clearly defined",
+  "resume": "In 1758 the William Herbert map called the area dangerous ground, and in the 1880s China told German ships to leave and laid flags on some islands in 1902 and 1907, but that doesn't establish a legal right. Critics argue ancient China never had clearly defined boundaries and is now pretending it did, which is not how China worked in the past.",
+  "mots_cles": [
+    "1758 map",
+    "dangerous ground",
+    "German ships 1880s",
+    "1902 and 1907 flags",
+    "legal right",
+    "undefined boundaries",
+    "ancient China",
+    "Western critics"
+  ],
+  "texte": "Europeans were in the area, too. Although when a 1758 map by a man named William Herbert referred to the Spratly Islands, it just called the area dangerous ground and it didn't mention much else. It's true that in the 1880s, when the Germans started sailing around the Spratly and Paracel Islands, the Chinese told their ships to leave ASAP. And it's true that China laid flags down on some of the islands in 1902 and 1907, but this still doesn't tell us China has the legal right to the territory. In fact, China's history shows us that the country's land boundaries were never clearly defined. The argument against China is that China, the ancient civilization of China, didn't have any clear defined but now it's pretending it did. That's not how China worked in the past, so why is it trying to work this way now, say",
+  "frames": {
+    "archive": null,
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

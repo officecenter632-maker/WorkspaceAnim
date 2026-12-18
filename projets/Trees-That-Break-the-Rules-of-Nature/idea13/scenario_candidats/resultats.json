@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 13,
+    "id": 13,
+    "texte": "Even General Sherman isn't the thickest tree in the world: that title belongs to a tree in southern Mexico, so wide that people refused to believe it was a single tree."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5293,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 216,
+      "debut": 8788.19,
+      "fin": 8818.69,
+      "titre": "Propaganda and Grant and Sherman's appeal to poor Southern whites",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5197,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 229,
+      "debut": 9168.49,
+      "fin": 9199.99,
+      "titre": "Manifest destiny and the Treaty of Guadalupe Hidalgo",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5049,
+      "video_id": "Ou_ZjQLUPoo",
+      "titre_video": "Everything You Need to Know About the Coming US-China War",
+      "segment_id": 161,
+      "debut": 6623.66,
+      "fin": 6652.96,
+      "titre": "The Spratly Islands and who occupies them",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5049,
+      "video_id": "B3VHd2D-SLM",
+      "titre_video": "\"Bloody Mary\" Mary I of England",
+      "segment_id": 10,
+      "debut": 372.75,
+      "fin": 421.47,
+      "titre": "Public support for Mary and her defiance of Henry",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5017,
+      "video_id": "KbUG8ayOFDk",
+      "titre_video": "FBI MOST WANTED - Never Caught",
+      "segment_id": 3,
+      "debut": 125.32,
+      "fin": 192.16,
+      "titre": "The hunt for Corona and the Mexico theory",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5006,
+      "video_id": "XKuXyaGKUSk",
+      "titre_video": "How US Military Plans to Shut Down China in the Pacific",
+      "segment_id": 13,
+      "debut": 560.44,
+      "fin": 587.8,
+      "titre": "Marcos as a staunch US ally and Chinese neo-colonialism",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.4964,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 8,
+      "debut": 139.58,
+      "fin": 161.8,
+      "titre": "The Chicxulub Crater confirms the theory",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.4955,
+      "video_id": "Ou_ZjQLUPoo",
+      "titre_video": "Everything You Need to Know About the Coming US-China War",
+      "segment_id": 167,
+      "debut": 6828.77,
+      "fin": 6873.47,
+      "titre": "China's land boundaries were never clearly defined",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.4947,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 5,
+      "debut": 230.22,
+      "fin": 279.14,
+      "titre": "Number 12: Department of Defense land holdings",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.4935,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 160,
+      "debut": 6743.57,
+      "fin": 6779.17,
+      "titre": "The world decides to invade America",
+      "frames": false
+    }
+  ]
+}

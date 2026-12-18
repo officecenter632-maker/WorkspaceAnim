@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5006,
+  "idee_recherchee": {
+    "numero": 13,
+    "id": 13,
+    "texte": "Even General Sherman isn't the thickest tree in the world: that title belongs to a tree in southern Mexico, so wide that people refused to believe it was a single tree."
+  },
+  "video_id": "XKuXyaGKUSk",
+  "titre_video": "How US Military Plans to Shut Down China in the Pacific",
+  "url_video": "https://www.youtube.com/watch?v=XKuXyaGKUSk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XKuXyaGKUSk&t=560s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xkuxyagkusk-src",
+  "segment_id": 13,
+  "debut": 560.44,
+  "fin": 587.8,
+  "duree_s": 27.36,
+  "temps_estime": false,
+  "titre": "Marcos as a staunch US ally and Chinese neo-colonialism",
+  "resume": "Marcos' victory was a disaster for China because he is a staunch US ally who sees China as an existential threat to the region. China is accused of illegally building military bases in other nations' territorial waters, taking territory by force while the US is criticized for neo-colonialism.",
+  "mots_cles": [
+    "Marcos",
+    "staunch US ally",
+    "existential threat",
+    "China military bases",
+    "territorial waters",
+    "neo-colonialism",
+    "South Pacific",
+    "Philippines"
+  ],
+  "texte": "Marcos' victory was a disaster for China. The Philippines' new president is a staunch US ally, and sees China as an existential threat not just to the Philippines, but to the greater south Pacific region. For his part, Marcos would probably be a lot less outraged at China if the nation hadn't been illegally building military bases in other people's territorial waters. The US has been criticized for 'neo-colonialism', yet China is just doing things the old fashioned away and taking territory by force.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

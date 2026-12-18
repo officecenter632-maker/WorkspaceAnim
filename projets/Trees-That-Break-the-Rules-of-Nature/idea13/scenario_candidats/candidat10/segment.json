@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.4935,
+  "idee_recherchee": {
+    "numero": 13,
+    "id": 13,
+    "texte": "Even General Sherman isn't the thickest tree in the world: that title belongs to a tree in southern Mexico, so wide that people refused to believe it was a single tree."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=6743s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 160,
+  "debut": 6743.57,
+  "fin": 6779.17,
+  "duree_s": 35.6,
+  "temps_estime": false,
+  "titre": "The world decides to invade America",
+  "resume": "After months of bombing and blockades, the world invades, but the US is a logistical nightmare of deserts, mountains, swamps and forests, with over 348 million people, many armed. The world's combined army exceeds 25 million active soldiers, China alone has 2 million, and the US has about 1.3 million, so in a straight numbers game the US is swamped.",
+  "mots_cles": [
+    "invasion of America",
+    "348 million people",
+    "armed population",
+    "25 million soldiers",
+    "China 2 million troops",
+    "1.3 million US troops",
+    "logistics",
+    "ground war"
+  ],
+  "texte": "left. After months of bombing and blockades, the world decides they have to invade. They need to take the fight to America, but it is a logistical nightmare. The United States is huge, deserts, mountains, swamps, and [music] forests. It has more than 348 million people, many of them armed. And while this scenario focuses on the military, the presence of an armed population makes any invasion difficult. The world's army is massive, more than 25 million active soldiers combined. China [music] has 2 million alone. The US has about 1.3 million active troops. In a straight-up numbers game, the US gets swamped. [music]",
+  "frames": {
+    "archive": null,
+    "nb": 71,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

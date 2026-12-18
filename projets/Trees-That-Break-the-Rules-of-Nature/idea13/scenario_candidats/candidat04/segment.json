@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5049,
+  "idee_recherchee": {
+    "numero": 13,
+    "id": 13,
+    "texte": "Even General Sherman isn't the thickest tree in the world: that title belongs to a tree in southern Mexico, so wide that people refused to believe it was a single tree."
+  },
+  "video_id": "B3VHd2D-SLM",
+  "titre_video": "\"Bloody Mary\" Mary I of England",
+  "url_video": "https://www.youtube.com/watch?v=B3VHd2D-SLM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=B3VHd2D-SLM&t=372s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-b3vhd2d-slm-src",
+  "segment_id": 10,
+  "debut": 372.75,
+  "fin": 421.47,
+  "duree_s": 48.72,
+  "temps_estime": false,
+  "titre": "Public support for Mary and her defiance of Henry",
+  "resume": "Many English people believed Henry was bewitched by Anne Boleyn, saw Anne as a homewrecker and regarded Mary as a symbol of rebellion with a rightful claim to the throne. Mary refused to accept the annulment or Anne as queen, angering her father and risking accusations of treason.",
+  "mots_cles": [
+    "public support",
+    "symbol of rebellion",
+    "claim to the throne",
+    "Anne Boleyn hatred",
+    "refusal",
+    "annulment",
+    "treason",
+    "Henry VIII"
+  ],
+  "texte": "While all these changes were taking place, the popular but hushed belief was that the king was making a mistake, that he was being bewitched by Anne Boleyn and that he was turning his back on God by ridding the country of the catholic faith. Many people asserted that Mary still had a rightful claim to the throne even though she had been stripped of her title as princess. The people had adored her mother, Catherine, as their queen, but they hated Anne for being, in essence, a homewrecker. For this reason, Anne was perceived as being the great “whore” and Mary was thought to be a heroic symbol of rebellion among the English people. Not surprisingly, Mary’s refusal to acknowledge the annulment of her mother’s marriage, recognize Anne as queen and relinquish her own position as princess greatly angered her father. During this time, Mary was in a very precarious situation. Her very existence was called into question with whispers of possible allegations of treason to be tried against her.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
