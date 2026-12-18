@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 59,
+    "id": 59,
+    "texte": "In 2015 two powerful cyclones hit Socotra within about a week, something the island had basically never experienced, uprooting thousands of these trees, some centuries old."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5716,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 4,
+      "debut": 182.49,
+      "fin": 242.69,
+      "titre": "The 1908 Tunguska event in Siberia",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5646,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 12,
+      "debut": 298.27,
+      "fin": 318.69,
+      "titre": "Forest burning and the giant lemur collapse",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5614,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 2,
+      "debut": 22.7,
+      "fin": 124.69,
+      "titre": "Number eight: the Chicxulub asteroid and the dinosaur extinction",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5578,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 131,
+      "debut": 7926.88,
+      "fin": 8005.38,
+      "titre": "Number two: supervolcanic eruption and the Toba eruption",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5558,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 249,
+      "debut": 12924.73,
+      "fin": 12966.13,
+      "titre": "Past solar storms: the Carrington Event, Quebec 1989 and the 2012 near miss",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5493,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 3,
+      "debut": 124.69,
+      "fin": 182.49,
+      "titre": "Past impacts: Barringer Crater and the Qingyang event",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5485,
+      "video_id": "QHjI2Hb2xEw",
+      "titre_video": "Why is the UK telling people to stockpile?",
+      "segment_id": 22,
+      "debut": 507.17,
+      "fin": 548.2,
+      "titre": "October 2026 storms Austen and Boelo",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5471,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 20,
+      "debut": 1086.6,
+      "fin": 1154.8,
+      "titre": "The Toba eruption and the genetic bottleneck debate",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5445,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 2,
+      "debut": 34.46,
+      "fin": 111.29,
+      "titre": "1816, the Year Without a Summer",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5444,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 236,
+      "debut": 12394.43,
+      "fin": 12427.13,
+      "titre": "The hypothetical internet apocalypse: a superstorm hits Earth",
+      "frames": false
+    }
+  ]
+}

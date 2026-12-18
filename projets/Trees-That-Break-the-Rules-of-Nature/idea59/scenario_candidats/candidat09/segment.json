@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5445,
+  "idee_recherchee": {
+    "numero": 59,
+    "id": 59,
+    "texte": "In 2015 two powerful cyclones hit Socotra within about a week, something the island had basically never experienced, uprooting thousands of these trees, some centuries old."
+  },
+  "video_id": "PngGVt0ZKoc",
+  "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+  "url_video": "https://www.youtube.com/watch?v=PngGVt0ZKoc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PngGVt0ZKoc&t=34s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pnggvt0zkoc-src",
+  "segment_id": 2,
+  "debut": 34.46,
+  "fin": 111.29,
+  "duree_s": 76.83,
+  "temps_estime": false,
+  "titre": "1816, the Year Without a Summer",
+  "resume": "The 1815 eruption of Mount Tambora in Indonesia threw about 10 billion tonnes of ash and gases into the atmosphere. It caused the 1816 'Year Without a Summer', with June snowfalls in New England, frozen lakes in Pennsylvania and hard freezes in New Hampshire and Maine. Crop failures led to famine, a cholera epidemic, mass migration and apocalyptic religious revivals.",
+  "mots_cles": [
+    "Year Without a Summer",
+    "1816",
+    "Mount Tambora",
+    "volcanic eruption",
+    "famine",
+    "cholera",
+    "crop failure",
+    "climate abnormality",
+    "New England"
+  ],
+  "texte": "There have been a couple of times throughout history where natural phenomena has affected the sun’s ability to reach and warm the earth. Notably, this happened in 1816 which became widely known as ‘The Year Without A Summer’. On April 10, 1815, Mount Tambora in Indonesia erupted spewing an estimated 9.8 cubic miles (41 cubic kilometres) or 10 billion tonnes of pyroclastic ash into the atmosphere along with several gases including carbon dioxide, sulfur dioxide, and hydrogen chloride. Ultimately the volcanic eruption caused severe climate abnormalities for the next few years including limited sun and a lack of summer in the Northern Hemisphere in 1816. In New England, there were several large snow falls in June. Lakes stayed iced over for the entire year in parts of Pennsylvania. Salem, Massachusetts had triple digits in early July, but on the 4th of July reports indicate that the temperature fell into the 30s and 40s. In August a hard freeze dominated New Hampshire and Maine. The temperature fluctuations were detrimental to crops around the world and ultimately caused famine in many regions. Famine led to disease and a cholera epidemic, killing millions. Mass migration happened as people tried to escape food shortages. The Year without a Summer also led to religious revivals as apocalyptic preachers thought the world was ending and urged people to get right with God.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 154,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

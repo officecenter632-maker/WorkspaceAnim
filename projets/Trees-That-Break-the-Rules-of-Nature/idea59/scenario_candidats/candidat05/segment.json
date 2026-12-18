@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5558,
+  "idee_recherchee": {
+    "numero": 59,
+    "id": 59,
+    "texte": "In 2015 two powerful cyclones hit Socotra within about a week, something the island had basically never experienced, uprooting thousands of these trees, some centuries old."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=12924s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 249,
+  "debut": 12924.73,
+  "fin": 12966.13,
+  "duree_s": 41.4,
+  "temps_estime": false,
+  "titre": "Past solar storms: the Carrington Event, Quebec 1989 and the 2012 near miss",
+  "resume": "L'événement Carrington de 1859 a fait surtendre les lignes télégraphiques, étincelles et opérateurs électrocutés, avec des aurores jusqu'en Jamaïque. En 1989 un orage solaire a plongé Québec dans le noir pendant des heures, et en 2012 une tempête massive a manqué la Terre de peu.",
+  "mots_cles": [
+    "Carrington Event",
+    "1859",
+    "telegraph lines",
+    "aurora Jamaica",
+    "Quebec 1989",
+    "2012 near miss",
+    "solar storm history"
+  ],
+  "texte": "important to note that major solar storms have hit Earth in the past and some yielded significant [music] damage. For example, the solar storm known as the Carrington Event occurred in 1859 and resulted in a surge of power through [music] telegraph lines that caused the wires to spark and even electrocuted operators. This solar storm caused the aurora borealis to descend as far south as Jamaica. [music] In 1989, another solar storm overloaded the Quebec power grid, plunging the city into darkness for hours. [music] Then in 2012, scientists reported that a massive solar storm just missed the Earth. The difference between the [music] solar storms of the past and the impact such an event would have on our planet today is that we're much more reliant on electronics than ever before. 1989 might",
+  "frames": {
+    "archive": null,
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

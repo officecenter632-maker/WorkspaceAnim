@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5444,
+  "idee_recherchee": {
+    "numero": 59,
+    "id": 59,
+    "texte": "In 2015 two powerful cyclones hit Socotra within about a week, something the island had basically never experienced, uprooting thousands of these trees, some centuries old."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=12394s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 236,
+  "debut": 12394.43,
+  "fin": 12427.13,
+  "duree_s": 32.7,
+  "temps_estime": false,
+  "titre": "The hypothetical internet apocalypse: a superstorm hits Earth",
+  "resume": "Dans ce scénario, une gigantesque tempête est éjectée du soleil vers la Terre, ses particules et ondes électromagnétiques frappent le champ magnétique en provoquant des aurores, puis traversent la protection et déchirent les infrastructures : on passe de l'ère numérique à l'âge de pierre.",
+  "mots_cles": [
+    "superstorm",
+    "high energy particles",
+    "magnetic field",
+    "aurora borealis",
+    "aurora australis",
+    "infrastructure",
+    "Stone Age",
+    "electromagnetic waves"
+  ],
+  "texte": "doomsday scenario, the perfect series of events would need to occur within and around the surface of the sun. A giant superstorm is ejected from the star and heads straight [music] toward the Earth. The high energy particles and electromagnetic waves slam into our planet's magnetic field, causing brilliant displays of the aurora borealis and aurora australis across the planet. Unfortunately, the immense amount of electromagnetic waves penetrate the Earth's protective field and rip through the infrastructure of our society. One moment the world is in the [music] age of digital information, the next it's back to the Stone Age.",
+  "frames": {
+    "archive": null,
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

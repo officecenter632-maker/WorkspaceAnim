@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5614,
+  "idee_recherchee": {
+    "numero": 59,
+    "id": 59,
+    "texte": "In 2015 two powerful cyclones hit Socotra within about a week, something the island had basically never experienced, uprooting thousands of these trees, some centuries old."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=22s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 2,
+  "debut": 22.7,
+  "fin": 124.69,
+  "duree_s": 101.99,
+  "temps_estime": false,
+  "titre": "Number eight: the Chicxulub asteroid and the dinosaur extinction",
+  "resume": "Asteroid impact opens the countdown with the 66-million-year-old Chicxulub strike off Mexico's Yucatan Peninsula. The 62-mile crater, a roughly 330 ft megatsunami, wildfires, dust and acid rain may have killed 75% of species, including the dinosaurs.",
+  "mots_cles": [
+    "asteroid impact",
+    "Chicxulub crater",
+    "dinosaurs",
+    "mass extinction",
+    "Yucatan",
+    "megatsunami",
+    "66 million years ago",
+    "acid rain"
+  ],
+  "texte": "realistically end. Number eight, asteroid impact. We're going to start with many people's favorite and that's all us guys down here getting wiped out because a giant piece [music] of space rock decided it's time to finally meet our planet face to face. Asteroids are not to be [music] taken lightly. You may have heard about a certain impact event that killed off a lot of living things around 66 million years ago. [music] This thing smacked into the water just off Mexico's Yucatan Peninsula and formed what we call today the Chicxulub Crater. The event might have destroyed 75% of all species on Earth. Yep, that's the one they say ended the dinosaurs. It's theorized [music] that it flew down to Earth traveling in the region of 45,000 miles per hour and no sooner than you could say did you hear that bang? Mexico was on fire. This made [music] a crater that was some 62 miles wide. As for the power, the rough estimate is the impact created the force of 21 to 921 [music] billion times that of the atomic bomb that hit Hiroshima at the end of the Second World War. This set off a series of catastrophic events including a mega tsunami around 330 ft high smacking into [music] the US coast. The impact would have also set off massive wildfires, volcanic eruptions, and earthquakes. [music] Suffice to say there would have been a lot of dust in the sky which would have blocked out the sun. That black [music] cloud that covered the Earth might have hung around for a decade. So whatever was living down there, plant or animal would have had a hard time of it. Add to that a lot of acid rain and there wouldn't have been much plant life left for animals to eat. If you think 2020 and 2021 were bad years, [music] let just say those dinosaurs had it much worse than you. That's why we now call it a mass extinction event. So you could be right now, [music] ah, well, that won't happen again.",
+  "frames": {
+    "archive": null,
+    "nb": 204,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

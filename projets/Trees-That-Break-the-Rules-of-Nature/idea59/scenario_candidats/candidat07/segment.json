@@ -1,0 +1,43 @@
+{
+  "rang": 7,
+  "score": 0.5485,
+  "idee_recherchee": {
+    "numero": 59,
+    "id": 59,
+    "texte": "In 2015 two powerful cyclones hit Socotra within about a week, something the island had basically never experienced, uprooting thousands of these trees, some centuries old."
+  },
+  "video_id": "QHjI2Hb2xEw",
+  "titre_video": "Why is the UK telling people to stockpile?",
+  "url_video": "https://www.youtube.com/watch?v=QHjI2Hb2xEw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=QHjI2Hb2xEw&t=507s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-qhji2hb2xew-src",
+  "segment_id": 22,
+  "debut": 507.17,
+  "fin": 548.2,
+  "duree_s": 41.03,
+  "temps_estime": true,
+  "titre": "October 2026 storms Austen and Boelo",
+  "resume": "Britain's harsh, rainy weather is worsening, with more catastrophic flooding, snow and wind. In October 2026 storms Austen and Boelo brought winds up to 85 mph (136.8 kph) and widespread outages, leaving thousands without power for days, especially in Scotland and northern England. Two people died from falling trees, roads were blocked and the storms showed why Be Ready matters.",
+  "mots_cles": [
+    "storm Austen",
+    "storm Boelo",
+    "October 2026",
+    "85 mph",
+    "power outages",
+    "Scotland",
+    "flooding",
+    "falling trees",
+    "clean-up"
+  ],
+  "texte": "Britain has always been notorious for its harsh, unpredictable weather. Large parts of the country live under grey skies all year round and experience huge amounts of rainfall. Catastrophic flooding, snow and wind are also on the rise. Only recently, in October 2026, the UK was battered by two named storms - Austen and Boelo - with heavy rain and winds of up to 85 miles per hour (136.8 kph) causing widespread power outages. Thousands of people, particularly in Scotland and the north of England, were left without electricity for several days. Two people died in these storms due to falling trees. Roads were completely blocked by floods and debris, triggering a massive clean-up operation. It was undeniable proof of why the Be Ready campaign matters.",
+  "frames": {
+    "archive": null,
+    "nb": 82,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
