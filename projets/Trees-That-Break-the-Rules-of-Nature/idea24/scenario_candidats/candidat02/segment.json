@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5505,
+  "idee_recherchee": {
+    "numero": 24,
+    "id": 24,
+    "texte": "So far the extremes have been above ground; the next tree's most extreme feature is hidden below it."
+  },
+  "video_id": "6A5dqQdGK6Q",
+  "titre_video": "The Solar Storm That Could Shut Down the AI Economy",
+  "url_video": "https://www.youtube.com/watch?v=6A5dqQdGK6Q",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=6A5dqQdGK6Q&t=855s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-6a5dqqdgk6q-src",
+  "segment_id": 22,
+  "debut": 855.04,
+  "fin": 895.84,
+  "duree_s": 40.8,
+  "temps_estime": false,
+  "titre": "Fragile infrastructure, an active sun and hopes for better forecasting",
+  "resume": "Humanity is edging toward a cliff: fast technology, fragile infrastructure, a sun entering a more violent era. With the new data scientists might build more accurate forecasting models to pinpoint when flares and CMEs occur, but until then we must hope the next Carrington Event is still years away.",
+  "mots_cles": [
+    "fragile infrastructure",
+    "forecasting models",
+    "solar flares",
+    "CMEs",
+    "next Carrington Event",
+    "sun's surface physics",
+    "vulnerability",
+    "prediction"
+  ],
+  "texte": "Humanity is edging closer to the edge of a cliff. Our technology is moving faster than ever, but the infrastructure that powers has never been so fragile. We are completely exposed just as our local star is entering a new era of heightened violent activity,. And we’ve just uncovered the truth. But perhaps, with that new data at their disposal, scientists can begin to understand the chaotic physics of the sun’s surface waves. If they move quick enough, they might be able to build stronger, more accurate forecasting models. Models that allow them to pinpoint the moments when flares and CMEs are most likely to occur. Until then, humanity will have to live in hope that the next “Carrington Event” is still several years away. It might be.",
+  "frames": {
+    "archive": null,
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

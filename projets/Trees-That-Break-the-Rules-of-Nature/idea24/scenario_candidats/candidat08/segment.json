@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5463,
+  "idee_recherchee": {
+    "numero": 24,
+    "id": 24,
+    "texte": "So far the extremes have been above ground; the next tree's most extreme feature is hidden below it."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=8328s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 139,
+  "debut": 8328.58,
+  "fin": 8365.18,
+  "duree_s": 36.6,
+  "temps_estime": false,
+  "titre": "High elevation refuges: the Bolivian Altiplano",
+  "resume": "With rising sea levels a concern, high elevation is one of the best ways to survive an apocalypse. The Bolivian Altiplano, the highest plateau outside Tibet, offers fresh water, a stunning view and plenty of flamingos as food.",
+  "mots_cles": [
+    "high elevation",
+    "Altiplano",
+    "Bolivia",
+    "rising sea levels",
+    "plateau",
+    "fresh water",
+    "flamingos",
+    "survival refuge"
+  ],
+  "texte": "part of the year. But what if the oceans themselves are becoming the danger? Rising sea levels are a big concern due to climate change, so one of the best ways to survive the apocalypse is high elevation. Some of these places might be a little more isolated, but can provide long-term safety. While the highest places in the world are inhospitable mountain ranges, a surprising refuge can be found in Bolivia. The Altiplano is the highest plateau outside of Tibet, and it offers a refuge with plenty of fresh water, a brisk, maybe two brisk wind, a stunning view of the mountains, and plenty of food in the form of flamingos. They probably taste like chicken if you can catch them. But",
+  "frames": {
+    "archive": null,
+    "nb": 73,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

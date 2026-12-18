@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 24,
+    "id": 24,
+    "texte": "So far the extremes have been above ground; the next tree's most extreme feature is hidden below it."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5805,
+      "video_id": "6A5dqQdGK6Q",
+      "titre_video": "The Solar Storm That Could Shut Down the AI Economy",
+      "segment_id": 23,
+      "debut": 895.84,
+      "fin": 916.39,
+      "titre": "Conclusion: time to insulate infrastructure is running out",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5505,
+      "video_id": "6A5dqQdGK6Q",
+      "titre_video": "The Solar Storm That Could Shut Down the AI Economy",
+      "segment_id": 22,
+      "debut": 855.04,
+      "fin": 895.84,
+      "titre": "Fragile infrastructure, an active sun and hopes for better forecasting",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5498,
+      "video_id": "jjE0pFUM6FU",
+      "titre_video": "Deadliest Day in Special Forces History",
+      "segment_id": 10,
+      "debut": 512.48,
+      "fin": 566.24,
+      "titre": "Climbing the cliff without equipment",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5479,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 27,
+      "debut": 1027.92,
+      "fin": 1078.0,
+      "titre": "The secondary skylight and Earth overhead",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5471,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 17,
+      "debut": 476.57,
+      "fin": 497.55,
+      "titre": "Day three: emerging and the need for an underground habitat",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5466,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 3,
+      "debut": 42.7,
+      "fin": 66.28,
+      "titre": "Topolandia: the Costa Rican underground mansion",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5464,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 87,
+      "debut": 4366.38,
+      "fin": 4431.32,
+      "titre": "Next-wave strikes on infrastructure and space",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5463,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 139,
+      "debut": 8328.58,
+      "fin": 8365.18,
+      "titre": "High elevation refuges: the Bolivian Altiplano",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5448,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 11,
+      "debut": 281.68,
+      "fin": 309.28,
+      "titre": "2021 report of rising neutrons",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5428,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 17,
+      "debut": 608.35,
+      "fin": 654.64,
+      "titre": "Country Garden buildings tilt in Tangshan",
+      "frames": true
+    }
+  ]
+}

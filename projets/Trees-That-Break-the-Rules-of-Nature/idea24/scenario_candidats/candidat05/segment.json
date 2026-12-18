@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5471,
+  "idee_recherchee": {
+    "numero": 24,
+    "id": 24,
+    "texte": "So far the extremes have been above ground; the next tree's most extreme feature is hidden below it."
+  },
+  "video_id": "PngGVt0ZKoc",
+  "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+  "url_video": "https://www.youtube.com/watch?v=PngGVt0ZKoc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PngGVt0ZKoc&t=476s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pnggvt0zkoc-src",
+  "segment_id": 17,
+  "debut": 476.57,
+  "fin": 497.55,
+  "duree_s": 20.98,
+  "temps_estime": false,
+  "titre": "Day three: emerging and the need for an underground habitat",
+  "resume": "Three days after the sun vanishes the group emerges into a grotesque winter wonderland. Most people are dead and survivors are mostly willing to cooperate. Their only chance is to rapidly build an artificial temperature-controlled habitat, ideally burrowed deep underground.",
+  "mots_cles": [
+    "three days after",
+    "winter wonderland",
+    "survivors cooperate",
+    "artificial habitat",
+    "underground living",
+    "temperature controlled",
+    "burrow"
+  ],
+  "texte": "Three days after the sun vanishes, your group emerges out of hiding to a grotesque winter wonderland. Most of the population is dead, there’s always the potential for violence, however most of the remaining survivors are willing to work together. Your only chance for survival would be to rapidly build an artificial temperature controlled habitat to live in.The best bet would be to burrow into the earth and live deep underground.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 42,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5498,
+  "idee_recherchee": {
+    "numero": 24,
+    "id": 24,
+    "texte": "So far the extremes have been above ground; the next tree's most extreme feature is hidden below it."
+  },
+  "video_id": "jjE0pFUM6FU",
+  "titre_video": "Deadliest Day in Special Forces History",
+  "url_video": "https://www.youtube.com/watch?v=jjE0pFUM6FU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jjE0pFUM6FU&t=512s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jje0pfum6fu-src",
+  "segment_id": 10,
+  "debut": 512.48,
+  "fin": 566.24,
+  "duree_s": 53.76,
+  "temps_estime": false,
+  "titre": "Climbing the cliff without equipment",
+  "resume": "The cliffs were far steeper than briefed and the team had no climbing equipment, with cliffs on three sides and drops behind them. They followed an erosion footpath over loose ground, slipping and falling, and knew advancing under fire would be impossible.",
+  "mots_cles": [
+    "steep cliffs",
+    "no climbing gear",
+    "loose ground",
+    "erosion footpath",
+    "vertical terrain",
+    "advance under fire",
+    "Shok Valley",
+    "mountain assault"
+  ],
+  "texte": "it became evident that the task at hand was not what they had been briefed on. While the team knew that the cliff faces were steep, the pictures did not do justice to the reality of how nearly vertical the cliffs were. With cliff faces surrounding the valley on three sides and several hundred-foot drops behind them, the team should have been provided with climbing equipment to help them move forward. But of course they didn’t have any, so some soldiers found what looked like no more than a footpath made from water erosion that wound its way up the cliff face. As the soldiers and their commando allies advanced up the cliffs, they found the ground was incredibly loose, and the men often slipped and fell while trying to walk forward. As the team fought the environment to even get closer to their objective, it dawned on them that while just making the trek would be difficult, advancing under these conditions while under fire would be impossible. They just hoped that they could clear the cliff before taking any fire.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 108,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

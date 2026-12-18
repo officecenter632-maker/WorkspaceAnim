@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5448,
+  "idee_recherchee": {
+    "numero": 24,
+    "id": 24,
+    "texte": "So far the extremes have been above ground; the next tree's most extreme feature is hidden below it."
+  },
+  "video_id": "Eh3xXKar2uM",
+  "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+  "url_video": "https://www.youtube.com/watch?v=Eh3xXKar2uM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Eh3xXKar2uM&t=281s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-eh3xxkar2um-src",
+  "segment_id": 11,
+  "debut": 281.68,
+  "fin": 309.28,
+  "duree_s": 27.6,
+  "temps_estime": false,
+  "titre": "2021 report of rising neutrons",
+  "resume": "A few years after the NSC was finished, the 100-year promise was put in doubt. In 2021, scientists at Ukraine's Institute for Safety Problems of Nuclear Power Plants reported rising neutron counts in an inaccessible area of the ruins.",
+  "mots_cles": [
+    "2021",
+    "neutron detection",
+    "Institute for Safety Problems of Nuclear Power Plants",
+    "ISPNPP",
+    "NSC",
+    "Ukraine scientists",
+    "warning"
+  ],
+  "texte": "That was the narrative. The unbreakable promise. But with Chernobyl, it’s never wise to make predictions… A few years after the NSC was finished, strange things began happening. Suddenly, the 100 year guarantee started looking like it might have to be revised. In 2021, scientists at Ukraine's Institute for Safety Problems of Nuclear Power Plants reported a troubling development deep inside the ruins: in one inaccessible area, the number of neutrons being detected was rising.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

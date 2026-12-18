@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.5805,
+  "idee_recherchee": {
+    "numero": 24,
+    "id": 24,
+    "texte": "So far the extremes have been above ground; the next tree's most extreme feature is hidden below it."
+  },
+  "video_id": "6A5dqQdGK6Q",
+  "titre_video": "The Solar Storm That Could Shut Down the AI Economy",
+  "url_video": "https://www.youtube.com/watch?v=6A5dqQdGK6Q",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=6A5dqQdGK6Q&t=895s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-6a5dqqdgk6q-src",
+  "segment_id": 23,
+  "debut": 895.84,
+  "fin": 916.39,
+  "duree_s": 20.55,
+  "temps_estime": false,
+  "titre": "Conclusion: time to insulate infrastructure is running out",
+  "resume": "Closing: as the sun begins its next active chapter, the time left to insulate infrastructure is rapidly running out. Much remains unknown about our star and its surroundings, and viewers are pointed to the video \"What's Directly Above And Below The Sun?\".",
+  "mots_cles": [
+    "conclusion",
+    "infrastructure",
+    "solar activity",
+    "protection",
+    "blind spots",
+    "next video",
+    "the sun",
+    "time running out"
+  ],
+  "texte": "But one thing’s for sure: as our star begins its next active chapter, the time we have left to insulate our infrastructure is rapidly running out. There’s still so much we don’t know about our own star, including its surroundings. And those blind spots might be deadly. Watch “What's Directly Above And Below The Sun?” to find out what’s lurking in the void. Or click on this.",
+  "frames": {
+    "archive": null,
+    "nb": 41,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
