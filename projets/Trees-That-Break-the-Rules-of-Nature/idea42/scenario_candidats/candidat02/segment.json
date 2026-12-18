@@ -1,0 +1,43 @@
+{
+  "rang": 2,
+  "score": 0.6057,
+  "idee_recherchee": {
+    "numero": 42,
+    "id": 42,
+    "texte": "Today Methuselah is the oldest single tree we can confirm, but if you count a tree that is technically 47,000 trees at once, things get crazier."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=7926s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 131,
+  "debut": 7926.88,
+  "fin": 8005.38,
+  "duree_s": 78.5,
+  "temps_estime": false,
+  "titre": "Number two: supervolcanic eruption and the Toba eruption",
+  "resume": "About 20 supervolcanoes exist and an eruption is a matter of when, not if; Mount Toba erupted around 74,000 years ago, cooling the Earth by several degrees and causing mass extinctions. Supervolcanoes erupt roughly every 17,000 years and the last was about 26,500 years ago in New Zealand, so we are overdue, with no way to predict them.",
+  "mots_cles": [
+    "supervolcano",
+    "Mount Toba",
+    "Sumatra",
+    "eruption every 17,000 years",
+    "overdue eruption",
+    "volcanic winter",
+    "New Zealand",
+    "Number two",
+    "mass extinction"
+  ],
+  "texte": "Number two, world-ending supervolcanic eruption. There are around 20 known supervolcanoes on planet Earth. [music] Each one has the potential to cause massive amounts of death and destruction when they erupt. And that's the thing. It's not a matter of if these volcanoes will erupt, but when. The buildup of pressure in supervolcanoes will inevitably end in a massive explosion that spews lava, chemicals, and huge quantities of dust and dirt into the atmosphere. Around 74,000 years ago, a supervolcano called Mount Toba [music] erupted in the Barisan Mountains in North Central Sumatra, Indonesia. The eruption deposited so much debris into the atmosphere that it hypothesized the Earth's global temperature decreased by several degrees Celsius. This caused the mass extinction of many different plants and [music] animals as the climate rapidly changed. Scientists theorize that super volcanoes erupt [music] every 17,000 years or so. The last eruption is believed to have occurred around 26,500 years ago in New Zealand. This means we are overdue. Obviously super volcanoes don't wipe out all life on earth since we are still here, but they can have disastrous consequences and we have no idea how a massive eruption would disrupt the world we live in today. The problem with super volcanic eruptions is that there's no way to predict them and plan [music] ahead. There may be indications that an eruption could occur, but by the time signs begin to show, it'll be too late. [music]",
+  "frames": {
+    "archive": null,
+    "nb": 157,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

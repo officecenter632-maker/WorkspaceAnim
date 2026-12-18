@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5904,
+  "idee_recherchee": {
+    "numero": 42,
+    "id": 42,
+    "texte": "Today Methuselah is the oldest single tree we can confirm, but if you count a tree that is technically 47,000 trees at once, things get crazier."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=969s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 18,
+  "debut": 969.0,
+  "fin": 1054.1,
+  "duree_s": 85.1,
+  "temps_estime": false,
+  "titre": "Number four: the Yellowstone supervolcano",
+  "resume": "A 2019 New York Times article said a giant volcano could end human life as we know it, citing Yellowstone's 8 out of 8 on the volcanic explosivity index. It has erupted three times in 2.1 million years, last about 640,000 years ago, and an eruption would bury regions in lava and ash and cool the climate.",
+  "mots_cles": [
+    "supervolcano",
+    "Yellowstone",
+    "volcanic explosivity index",
+    "ash clouds",
+    "New York Times",
+    "crop failure",
+    "volcanic winter"
+  ],
+  "texte": "Okay, now for something a bit more down to earth, but equally frightening. Number four, super volcano. In 2019, an article in the New York Times read, [music] a giant volcano could end human life on Earth as we know it. Hmm, life is really [music] starting to feel tenuous right now. The article talks about the Yellowstone supervolcano, which gets an eight out of eight points in the volcanic explosivity [music] index. the good news is it's only erupted three times in the last 2.1 [music] million years, the last one being some 640,000 years ago. it went off tomorrow, the earthquakes would mean massive eruptions of magma and [music] everything from miles around being buried in lava. That would really suck for people nearby, but for folks in the region, it would mean their world turning dark because of volcanic ash. Those ash clouds [music] would keep moving all over the US, and the result of that would be massive contamination of soil and the possibility of the power [music] grid going down. Outside the US, there would also be mayhem. The article in the Times explained [music] over the short term as the toxic cloud blocked sunlight, the global average temperatures could [music] plunge significantly and not return to normal for several years. Rainfall would decline sharply. That might be enough to trigger a die-off of tropical rainforests. Farming could collapse. The newspaper cited a report written by some European [music] scientists who said the Yellowstone supervolcano going off would become the greatest catastrophe since the dawn of civilization.",
+  "frames": {
+    "archive": null,
+    "nb": 171,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5845,
+  "idee_recherchee": {
+    "numero": 42,
+    "id": 42,
+    "texte": "Today Methuselah is the oldest single tree we can confirm, but if you count a tree that is technically 47,000 trees at once, things get crazier."
+  },
+  "video_id": "r8mu868qqBA",
+  "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+  "url_video": "https://www.youtube.com/watch?v=r8mu868qqBA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=r8mu868qqBA&t=599s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-r8mu868qqba-src",
+  "segment_id": 20,
+  "debut": 599.68,
+  "fin": 641.44,
+  "duree_s": 41.76,
+  "temps_estime": false,
+  "titre": "Scythians and cannabis: princess grave and soothsayers",
+  "resume": "The Scythians ruled huge parts of Eurasia for a thousand years yet little is known about them, mostly from Greek and Persian accounts. A container of cannabis in the grave of a 2,500 year old Scythian princess shows its importance in the afterlife, and soothsayers entered trances to predict the future.",
+  "mots_cles": [
+    "Scythians",
+    "Eurasia",
+    "cannabis",
+    "Scythian princess",
+    "grave goods",
+    "afterlife",
+    "soothsayers",
+    "trance"
+  ],
+  "texte": "Little is known about them compared to other civilizations. That’s despite the fact they ruled huge parts of Eurasia for a thousand years. Most of their history is catalogued by the Greeks and Persians, who lived in fear of them. For years, archaeologists knew that cannabis was important to Scythians. They just didn’t know how much. Archaeologists once found a container of cannabis in a Scythian princess’ grave. She was buried over 2,500 years ago, and the container was among a collection of things she needed in the afterlife. Clearly, the Scythians thought cannabis was such an important personal belonging, it was necessary even in death. The drug also showed up in Scythian religion. Soothsayers entered a trance-like state in order to predict the future for the Scythian people.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
