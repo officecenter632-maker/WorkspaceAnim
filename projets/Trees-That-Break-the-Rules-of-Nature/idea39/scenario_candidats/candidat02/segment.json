@@ -1,0 +1,39 @@
+{
+  "rang": 2,
+  "score": 0.5922,
+  "idee_recherchee": {
+    "numero": 39,
+    "id": 39,
+    "texte": "In bad conditions a bristlecone can let most of itself die, keeping just a thin strip of living bark connecting its roots to a few branches, so some of the oldest look completely dead but are still alive."
+  },
+  "video_id": "ruXxvqZOslI",
+  "titre_video": "Could You Survive the Bite of the World's Most Venomous Snake?",
+  "url_video": "https://www.youtube.com/watch?v=ruXxvqZOslI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ruXxvqZOslI&t=788s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ruxxvqzosli-src",
+  "segment_id": 28,
+  "debut": 788.4,
+  "fin": 816.22,
+  "duree_s": 27.82,
+  "temps_estime": true,
+  "titre": "Do not cut or amputate the bite area",
+  "resume": "Cutting away tissue or amputating a limb does not help because venom is already circulating. A botched amputation in the backcountry is far more likely to kill than the bite.",
+  "mots_cles": [
+    "cut the wound",
+    "amputation",
+    "myth",
+    "first aid mistake",
+    "venom circulation",
+    "backcountry"
+  ],
+  "texte": "3 minutes after being bitten by a venomous snake. The wound is starting to burn, and you are beginning to sweat. You wonder if you can cut the skin and muscle around the snake bite off to stop the venom from spreading. Again, the answer is no. Once the snake bites you, the venom is immediately injected into your bloodstream. Even if you amputate an entire appendage, the toxins are almost certainly already circulating around your body. You are much more likely to die from a poorly executed amputation in the backcountry than the actual bite itself in this scenario.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 56,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

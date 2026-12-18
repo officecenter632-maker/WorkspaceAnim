@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5664,
+  "idee_recherchee": {
+    "numero": 39,
+    "id": 39,
+    "texte": "In bad conditions a bristlecone can let most of itself die, keeping just a thin strip of living bark connecting its roots to a few branches, so some of the oldest look completely dead but are still alive."
+  },
+  "video_id": "TBZ6xp1Ddl0",
+  "titre_video": "Burned Alive - Worst Ways to Die",
+  "url_video": "https://www.youtube.com/watch?v=TBZ6xp1Ddl0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=TBZ6xp1Ddl0&t=305s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tbz6xp1ddl0-src",
+  "segment_id": 13,
+  "debut": 305.26,
+  "fin": 346.95,
+  "duree_s": 41.69,
+  "temps_estime": false,
+  "titre": "Small fires and death by suffocation",
+  "resume": "A very small fire makes the experience far worse, because burning the lower body does not quickly kill, although pain stops where nerves are destroyed. Most victims suffocated before cooking to death, so thick smoke entering the lungs was the best they could hope for.",
+  "mots_cles": [
+    "small fire",
+    "suffocation",
+    "smoke inhalation",
+    "nerve damage",
+    "pain",
+    "burning at the stake",
+    "lungs"
+  ],
+  "texte": "In the case of executions like this and how they went you have to consider the size of the fire. If it was a very small fire, then the experience was absolutely horrendous. People don’t generally die when the lower half of their body is on fire. The good thing is, if we can even say there’s a good thing, is that once the nerves are destroyed the pain goes in that area, but still, the flames keep crawling up the body. What would happen in most cases is the person would die from suffocation before they literally cooked to death. This might only take a few minutes. It sounds strange, but the best thing a person could hope for was a very smokey fire and lots of that smoke entering their lungs. Still, the initial flames on their skin must have been excruciatingly painful. Well, we know it is, but we’ll get to the evidence soon.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

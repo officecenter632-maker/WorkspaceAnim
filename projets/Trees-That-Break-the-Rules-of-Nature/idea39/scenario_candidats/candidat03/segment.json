@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.5886,
+  "idee_recherchee": {
+    "numero": 39,
+    "id": 39,
+    "texte": "In bad conditions a bristlecone can let most of itself die, keeping just a thin strip of living bark connecting its roots to a few branches, so some of the oldest look completely dead but are still alive."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=268s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 13,
+  "debut": 268.42,
+  "fin": 283.03,
+  "duree_s": 14.61,
+  "temps_estime": false,
+  "titre": "Cartilage skeletons leave only teeth",
+  "resume": "Shark skeletons are cartilage that quickly disintegrates in seawater, so only teeth survive after death. This makes finding teeth from modern Megalodons in very deep water astronomically unlikely.",
+  "mots_cles": [
+    "cartilage",
+    "shark skeleton",
+    "teeth",
+    "fossil record",
+    "deep water",
+    "Megalodon evidence",
+    "disintegrates"
+  ],
+  "texte": "Unfortunately because shark skeletons are made of cartilage which quickly disintegrates in sea water, only teeth survive a Megalodon's death, so the odds of finding teeth from modern Megalodons lurking in extremely deep water are astronomically low.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 30,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

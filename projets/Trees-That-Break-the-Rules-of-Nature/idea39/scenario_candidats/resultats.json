@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 39,
+    "id": 39,
+    "texte": "In bad conditions a bristlecone can let most of itself die, keeping just a thin strip of living bark connecting its roots to a few branches, so some of the oldest look completely dead but are still alive."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6321,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5922,
+      "video_id": "ruXxvqZOslI",
+      "titre_video": "Could You Survive the Bite of the World's Most Venomous Snake?",
+      "segment_id": 28,
+      "debut": 788.4,
+      "fin": 816.22,
+      "titre": "Do not cut or amputate the bite area",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5886,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 13,
+      "debut": 268.42,
+      "fin": 283.03,
+      "titre": "Cartilage skeletons leave only teeth",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5863,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 7,
+      "debut": 133.19,
+      "fin": 161.63,
+      "titre": "Why Megalodon went extinct: climate versus competition",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5858,
+      "video_id": "v6dzHolHZpA",
+      "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+      "segment_id": 9,
+      "debut": 387.53,
+      "fin": 439.67,
+      "titre": "3. Cone snail",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5802,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5786,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 14,
+      "debut": 243.26,
+      "fin": 261.38,
+      "titre": "Dust blocks the sun and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5678,
+      "video_id": "ruXxvqZOslI",
+      "titre_video": "Could You Survive the Bite of the World's Most Venomous Snake?",
+      "segment_id": 33,
+      "debut": 929.04,
+      "fin": 987.36,
+      "titre": "Necrosis, gangrene and amputation",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5664,
+      "video_id": "TBZ6xp1Ddl0",
+      "titre_video": "Burned Alive - Worst Ways to Die",
+      "segment_id": 13,
+      "debut": 305.26,
+      "fin": 346.95,
+      "titre": "Small fires and death by suffocation",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5662,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 217,
+      "debut": 11502.22,
+      "fin": 11542.62,
+      "titre": "How phytoplasma rewrites plants into puppets",
+      "frames": false
+    }
+  ]
+}
