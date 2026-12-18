@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.529,
+  "idee_recherchee": {
+    "numero": 58,
+    "id": 58,
+    "texte": "The tree grows only about an inch a year and goats eat the seedlings, so in many places the only young trees are on cliffs goats can't reach."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=482s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 13,
+  "debut": 482.0,
+  "fin": 546.16,
+  "duree_s": 64.16,
+  "temps_estime": false,
+  "titre": "Cage traps with meat, chickens and goats fail",
+  "resume": "Scientists set cage-like traps baited with hanging meat, then live chickens, then live goats, with an infrared camera, but Gustave and other crocs ignored them. One cage slipped into the river in a storm and the goat vanished, leaving its fate unknown.",
+  "mots_cles": [
+    "cage traps",
+    "bait",
+    "live chickens",
+    "goats",
+    "infrared camera",
+    "Jurassic Park",
+    "failed capture",
+    "storm"
+  ],
+  "texte": "set to work setting a series of cage-like traps for Gustaf, baiting them with meat hanging in hooks and an infrared camera to capture images at night. Yet, despite leaving the traps out for weeks, [music] the closest they ever got to luring the croc in was a brief video capture of a very large croc eyeing the hanging meat from the water just outside the cage. Thinking that perhaps Gustaf would respond better to live prey, the scientists [music] switched to placing live chickens inside the traps. Though again, the chickens were ignored. Interestingly enough, not [music] just by Gustaf, but by other crocs as well. When the chickens didn't work, in a scene straight out of Jurassic Park, the scientists [music] put live goats inside the cages. And yet, still Gustaf nor any other crocodile struck. [music] Or so they think. During one particularly violent rainstorm, one of the cages slipped into the river. And when scientists showed up the next morning, they found the goat gone. Whether it had broken free and escaped the sinking cage or had actually been gobbled up by a giant croc and the cage failed to close is anyone's guess.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 129,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5237,
+  "idee_recherchee": {
+    "numero": 58,
+    "id": 58,
+    "texte": "The tree grows only about an inch a year and goats eat the seedlings, so in many places the only young trees are on cliffs goats can't reach."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=4147s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 86,
+  "debut": 4147.44,
+  "fin": 4198.0,
+  "duree_s": 50.56,
+  "temps_estime": false,
+  "titre": "#3 Caucasian wisent",
+  "resume": "The Caucasian wisent was a buffalo of the Caucasus Mountains whose range shrank as human settlement grew, from about 2,000 animals in 1860 to 50 in 1921. Poachers killed the last three in 1927, and hybrid descendants of a captive bull survive but are mostly American bison hybrids.",
+  "mots_cles": [
+    "Caucasian wisent",
+    "Caucasus Mountains",
+    "poaching",
+    "extinct 1927",
+    "bison hybrids",
+    "captive bull",
+    "range shrinkage",
+    "buffalo"
+  ],
+  "texte": "Caucasian vissant was a species of buffalo that roamed the Cauasus Mountains of [music] Eastern Europe. Hunted for centuries, its numbers remained relatively steady until the 17th [music] century when human settlement in the mountains intensified. By the end of the 19th century, its range had shrunk to a mere 1/10enth of its previous habitat. In 1860, its population numbered about 2,000. [music] But by 1917, only 5 to 600 remained. 4 years later, in 1921, its numbers plummeted to just 50. With local poaching of these magnificent beasts, the last three Caucasian vissants [music] were killed in 1927. Descending from a single bull born in 1907 and kept [music] in captivity in Germany, hybrid vissants survive to this day in low numbers. Yet those hybrids are mostly made up of American bison hybrids and they are today described as a different subspecies. [music]",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 101,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.5228,
+  "idee_recherchee": {
+    "numero": 58,
+    "id": 58,
+    "texte": "The tree grows only about an inch a year and goats eat the seedlings, so in many places the only young trees are on cliffs goats can't reach."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=1387s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 33,
+  "debut": 1387.6,
+  "fin": 1437.04,
+  "duree_s": 49.44,
+  "temps_estime": false,
+  "titre": "#7 African crowned eagle",
+  "resume": "The African crowned eagle can capture prey up to 66 lb, about 6 to 7.3 times its body weight, hunting hyraxes, monkeys and small antelope. It has been known to attack human children, including an early human child found in a cave at Taung in 1924.",
+  "mots_cles": [
+    "African crowned eagle",
+    "66 lb prey",
+    "hyrax",
+    "vervet monkeys",
+    "Taung child",
+    "eagle strength",
+    "birds that steal toddlers"
+  ],
+  "texte": "eagle. The African crowned eagle may not be the largest eagle in the world, but it is arguably the strongest when you consider its size and ability. According to the Clof Conservancy bio guide, the adult female of the species is larger than the adult male. The mass of female African crowned eagles is 10.4 lb, while males weigh about 9 lb. They are capable of capturing prey of up to 66 lb, which means they can lift prey that is about 6 to 7.3 times their body weight. Their diet consists of mammals such as hieraxes, vervet monkeys, and small antelope. This powerful eagle also made it on Mother Nature Network's list of five birds that could steal your toddler. The article states that African crowned eagles have been known to occasionally attack or eat human children, including an early human child whose remains were discovered in a cave at Tuang, South Africa in 1924. Number",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 99,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

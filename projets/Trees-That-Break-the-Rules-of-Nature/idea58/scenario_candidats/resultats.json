@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 58,
+    "id": 58,
+    "texte": "The tree grows only about an inch a year and goats eat the seedlings, so in many places the only young trees are on cliffs goats can't reach."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5609,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5375,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 2,
+      "debut": 15.9,
+      "fin": 36.0,
+      "titre": "Cape Buffalo: it will not run, so climb a tree",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5306,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 14,
+      "debut": 243.26,
+      "fin": 261.38,
+      "titre": "Dust blocks the sun and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.529,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 13,
+      "debut": 482.0,
+      "fin": 546.16,
+      "titre": "Cage traps with meat, chickens and goats fail",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5237,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 86,
+      "debut": 4147.44,
+      "fin": 4198.0,
+      "titre": "#3 Caucasian wisent",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5228,
+      "video_id": "XgbbAKqo9fk",
+      "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+      "segment_id": 10,
+      "debut": 250.6,
+      "fin": 283.2,
+      "titre": "Food runs out and starvation begins",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5228,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 33,
+      "debut": 1387.6,
+      "fin": 1437.04,
+      "titre": "#7 African crowned eagle",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5223,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 159,
+      "debut": 9116.69,
+      "fin": 9165.19,
+      "titre": "Low-tech farming, fuel, electricity and the lack of firewood",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.522,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 166,
+      "debut": 8173.04,
+      "fin": 8215.44,
+      "titre": "#7 Eagles",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5199,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 179,
+      "debut": 8850.0,
+      "fin": 8891.12,
+      "titre": "Wolves hunt village children",
+      "frames": true
+    }
+  ]
+}

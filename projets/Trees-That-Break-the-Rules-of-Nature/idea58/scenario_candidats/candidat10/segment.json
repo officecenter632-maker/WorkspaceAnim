@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5199,
+  "idee_recherchee": {
+    "numero": 58,
+    "id": 58,
+    "texte": "The tree grows only about an inch a year and goats eat the seedlings, so in many places the only young trees are on cliffs goats can't reach."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=8850s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 179,
+  "debut": 8850.0,
+  "fin": 8891.12,
+  "duree_s": 41.12,
+  "temps_estime": false,
+  "titre": "Wolves hunt village children",
+  "resume": "Once livestock ran out, wolves began hunting village children, now in packs of up to 50. Children were easy prey, grabbed outside homes and dragged into the forest.",
+  "mots_cles": [
+    "wolves hunting children",
+    "village",
+    "pack of 50",
+    "easy prey",
+    "campfire stories",
+    "German settlements",
+    "child victims"
+  ],
+  "texte": "campfire with the hunting squad and continued to listen to stories from the German soldiers. Apparently, once livestock [music] started to run out in German farming settlements, the wolves turned to a different prey. They started to hunt the children of the village. At this point, the wolves were in smaller packs. The group you hunt now could be as [music] many as 50 strong. A full grown adult can do some serious harm to a single wolf or a small pack with a weapon. But children are little and easy prey to pick off. Wolves will lay and wait until the children of the village come out of their homes and [music] then grab them. They'll pull the child into the forest where they can eat it in peace. War is gruesome enough without wolves hunting children, you say to the others around the campfire. You stand up and stretch. It's time for you to go on",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
