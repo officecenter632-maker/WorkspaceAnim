@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5395,
+  "idee_recherchee": {
+    "numero": 70,
+    "id": 70,
+    "texte": "The sandbox tree belongs to the spurge family, which also contains the tree that holds the record for the most dangerous tree on Earth."
+  },
+  "video_id": "rxLZeydasqo",
+  "titre_video": "13 Most Dangerous Animals in History",
+  "url_video": "https://www.youtube.com/watch?v=rxLZeydasqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rxLZeydasqo&t=779s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rxlzeydasqo-src",
+  "segment_id": 27,
+  "debut": 779.8,
+  "fin": 817.77,
+  "duree_s": 37.97,
+  "temps_estime": false,
+  "titre": "Number 1 most dangerous animal: humans",
+  "resume": "The first most dangerous animal is humans, who have endangered or eliminated many species and caused more extinctions than any other animal. Humans changed the climate and environments of Earth but can also fix the damage and become the most influential protectors of the planet.",
+  "mots_cles": [
+    "humans",
+    "number 1",
+    "extinction",
+    "climate change",
+    "endangered species",
+    "conservation",
+    "environment",
+    "most influential"
+  ],
+  "texte": "This brings us to the end of our list and to number 1. We know that mosquitos are the most deadly animal in human history, so what could be left? The first most dangerous animal in history is… us. We have done a really good job at endangering or eliminating many living things on the planet. We have even caused more species to go extinct than any other animal in history. Humans have changed the climate, and environments of Earth, in a way that no other animal could have. That being said, we also have the ability to fix the damage we’ve done, and save the animals and plants still left on our planet. Even if humans are the most dangerous animals in history, we can also be the most influential animals in protecting and saving planet Earth.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 76,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

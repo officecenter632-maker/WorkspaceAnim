@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 70,
+    "id": 70,
+    "texte": "The sandbox tree belongs to the spurge family, which also contains the tree that holds the record for the most dangerous tree on Earth."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5716,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 3,
+      "debut": 59.68,
+      "fin": 82.74,
+      "titre": "Japanese jungle tripwires in the Pacific",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5559,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 10,
+      "debut": 217.65,
+      "fin": 238.0,
+      "titre": "Hippopotamus: the most dangerous animal in Africa",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5402,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 4,
+      "debut": 56.12,
+      "fin": 91.85,
+      "titre": "Leopards climb trees to reach early humans",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5395,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 27,
+      "debut": 779.8,
+      "fin": 817.77,
+      "titre": "Number 1 most dangerous animal: humans",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5359,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 172,
+      "debut": 8486.88,
+      "fin": 8526.0,
+      "titre": "#1 Humans: the most dangerous animal",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5337,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 3,
+      "debut": 83.59,
+      "fin": 162.64,
+      "titre": "Number 14: Operation Paul Bunyan, the tree-cutting show of force",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5316,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 23,
+      "debut": 983.84,
+      "fin": 1013.28,
+      "titre": "Deaths of Glicken and the Kraffts, and the damage",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5314,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 158,
+      "debut": 7745.52,
+      "fin": 7813.6,
+      "titre": "#13 Leopards: tree-climbing predators of early humans",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5307,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 63,
+      "debut": 2818.48,
+      "fin": 2881.52,
+      "titre": "#3 Inland taipan (fierce snake)",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5304,
+      "video_id": "4uEKLhRc_4I",
+      "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+      "segment_id": 23,
+      "debut": 977.15,
+      "fin": 1012.24,
+      "titre": "Venus: Earth's deceptive twin",
+      "frames": true
+    }
+  ]
+}

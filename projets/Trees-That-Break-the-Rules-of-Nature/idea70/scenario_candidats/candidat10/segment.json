@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5304,
+  "idee_recherchee": {
+    "numero": 70,
+    "id": 70,
+    "texte": "The sandbox tree belongs to the spurge family, which also contains the tree that holds the record for the most dangerous tree on Earth."
+  },
+  "video_id": "4uEKLhRc_4I",
+  "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+  "url_video": "https://www.youtube.com/watch?v=4uEKLhRc_4I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=4uEKLhRc_4I&t=977s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-4ueklhrc-4i-src",
+  "segment_id": 23,
+  "debut": 977.15,
+  "fin": 1012.24,
+  "duree_s": 35.09,
+  "temps_estime": false,
+  "titre": "Venus: Earth's deceptive twin",
+  "resume": "Venus is called the most dangerous planet in the solar system and possibly the galaxy. It is the second planet from the Sun and Earth's closest planetary neighbor, similar in size, mass, composition and proximity to the Sun, yet a small difference in distance makes its conditions among the harshest and completely inhospitable.",
+  "mots_cles": [
+    "Venus",
+    "most dangerous planet",
+    "second planet from the Sun",
+    "similar to Earth",
+    "Earth's twin",
+    "inhospitable",
+    "closest neighbor",
+    "size and mass"
+  ],
+  "texte": "It’s the most dangerous planet in our solar system, perhaps even in our entire galaxy. It’s the second closest planet from the Sun, and our closest neighbor other than Mars and our own Moon. In a lot of ways, Venus is similar to Earth. It’s close to the same size, mass, composition, and even proximity to the Sun. Given all the similarities, you wouldn’t expect it to be all that different from Earth. But you’d be very wrong. What might seem like a slight distance on an astronomical scale can make a huge difference to the environment and conditions of a planet. And Venus’ are some of the harshest around – in fact, the planet is completely inhospitable.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 70,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
