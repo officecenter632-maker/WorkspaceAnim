@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5797,
+  "idee_recherchee": {
+    "numero": 45,
+    "id": 45,
+    "texte": "Pando is estimated to weigh around 13 million pounds, more than four times General Sherman's trunk, making it the heaviest tree on Earth."
+  },
+  "video_id": "rxLZeydasqo",
+  "titre_video": "13 Most Dangerous Animals in History",
+  "url_video": "https://www.youtube.com/watch?v=rxLZeydasqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rxLZeydasqo&t=404s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rxlzeydasqo-src",
+  "segment_id": 16,
+  "debut": 404.61,
+  "fin": 434.82,
+  "duree_s": 30.21,
+  "temps_estime": false,
+  "titre": "Number 8 Komodo dragon: size and bite",
+  "resume": "After the obvious culprits, the Komodo dragon is number 8, a real reptile rather than a mythical dragon. It weighs up to 300 pounds, can outrun a human on open terrain and has pointed teeth that cut flesh and bone.",
+  "mots_cles": [
+    "Komodo dragon",
+    "number 8",
+    "300 pounds",
+    "reptile",
+    "outrun humans",
+    "teeth",
+    "dragon"
+  ],
+  "texte": "We are now at the end of the more obvious culprits for most dangerous animals in history. From here on out you might find yourself surprised; especially because our next animal is a dragon! The Komodo dragon is the 8th most dangerous animal on our list. Obviously the Komodo dragon is not a fire breathing, flying, reptile from the stuff of legends, but it is incredibly dangerous to anybody that comes across one. These dragons weigh up to 300 pounds and can easily outrun a human on open terrain. Their jaws are filled with pointed teeth that make quick work of flesh and bones.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 60,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6107,
+  "idee_recherchee": {
+    "numero": 45,
+    "id": 45,
+    "texte": "Pando is estimated to weigh around 13 million pounds, more than four times General Sherman's trunk, making it the heaviest tree on Earth."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=5008s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 104,
+  "debut": 5008.96,
+  "fin": 5049.04,
+  "duree_s": 40.08,
+  "temps_estime": false,
+  "titre": "#9 Paraceratherium",
+  "resume": "Paraceratherium, a hornless rhino-like giant, stood 24 ft tall and weighed up to 44,000 lb, the largest land mammal ever, towering over the 11-ft African elephant. It ate leaves from tall trees and was doomed as forests became grasslands.",
+  "mots_cles": [
+    "Paraceratherium",
+    "largest land mammal",
+    "hornless rhinoceros",
+    "24 ft tall",
+    "44,000 lb",
+    "grasslands",
+    "extinction",
+    "giant mammal"
+  ],
+  "texte": "nine, paraserium. The African elephant is the largest mammal currently alive, standing at 11 feet and weighing 13,000 lbs. Yet, an African elephant would have barely reached to the shoulders of paraserthetherum, which stood at a whopping 24 ft and weighed up [music] to 44,000 lb. Essentially, a hornless rhinoceros that looked like a cross between a rhino and a dinosaur. Paraserthetherum holds the record for the largest land mammal to have ever lived. With its long neck, it devoured leaves from the tallest trees. But needing to keep that massive bulk fueled, it's thought that as forests turned to grasslands, Paraserthetherum's fate was sealed and extinction was quick to come. Number eight, whale shark.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 45,
+    "id": 45,
+    "texte": "Pando is estimated to weigh around 13 million pounds, more than four times General Sherman's trunk, making it the heaviest tree on Earth."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6107,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 104,
+      "debut": 5008.96,
+      "fin": 5049.04,
+      "titre": "#9 Paraceratherium",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6028,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 29,
+      "debut": 1255.52,
+      "fin": 1271.2,
+      "titre": "#9 Tigers",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6027,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 165,
+      "debut": 8112.24,
+      "fin": 8173.04,
+      "titre": "#8 Komodo dragon",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5857,
+      "video_id": "LOL1Kwd9rnk",
+      "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+      "segment_id": 11,
+      "debut": 159.59,
+      "fin": 200.85,
+      "titre": "Round one: strength",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5841,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 107,
+      "debut": 5117.28,
+      "fin": 5154.32,
+      "titre": "#6 Palaeoloxodon namadicus",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5797,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 16,
+      "debut": 404.61,
+      "fin": 434.82,
+      "titre": "Number 8 Komodo dragon: size and bite",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5704,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 109,
+      "debut": 5195.04,
+      "fin": 5247.84,
+      "titre": "#4 Megalodon",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5693,
+      "video_id": "LOL1Kwd9rnk",
+      "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+      "segment_id": 8,
+      "debut": 114.62,
+      "fin": 131.16,
+      "titre": "Size comparison: silverback vs. grizzly",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5641,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 39,
+      "debut": 1590.88,
+      "fin": 1621.92,
+      "titre": "#1 Oribatid mite",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.562,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 99,
+      "debut": 4766.24,
+      "fin": 4824.16,
+      "titre": "#14 Titanoboa",
+      "frames": true
+    }
+  ]
+}

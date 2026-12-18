@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.6027,
+  "idee_recherchee": {
+    "numero": 45,
+    "id": 45,
+    "texte": "Pando is estimated to weigh around 13 million pounds, more than four times General Sherman's trunk, making it the heaviest tree on Earth."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=8112s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 165,
+  "debut": 8112.24,
+  "fin": 8173.04,
+  "duree_s": 60.8,
+  "temps_estime": false,
+  "titre": "#8 Komodo dragon",
+  "resume": "Komodo dragons weigh up to 300 lb, outrun humans on open ground, and bite with pointed teeth and venom that slowly paralyzes prey. Early humans would have to run for their lives.",
+  "mots_cles": [
+    "Komodo dragon",
+    "venom",
+    "300 lb",
+    "paralysis",
+    "dragon",
+    "lizard",
+    "bite",
+    "outrun humans"
+  ],
+  "texte": "the end of the more obvious culprits for the most dangerous animals in history. From here on, you might find yourself surprised, [music] especially because our next animal is a dragon. The Komodo dragon is the eighth most dangerous animal on our list. Obviously, the Komodo [music] dragon is not a fireb breathing flying reptile from the stuff of legends, but it is incredibly dangerous to anybody that comes across one. [music] These dragons weigh up to 300 lb and can easily outrun a human on open terrain. Their jaws are filled with pointed [music] teeth that make quick work of flesh and bones. But it's not just the teeth that makes their bite so dangerous. If a human comes [music] across a hungry komodo and gets bit, the dragon will inject venom into them. Then if the human makes it out of the death grip [music] of the Komodo dragon's jaws, the venom will slowly paralyze them until they can't move and the Komodo can finish the job. In [music] human history, if someone found themselves face to face with a Komodo dragon, they would have to hope their fight orflight response would immediately tell them to run for their life. Unfortunately for early humans, running would not help [music] them escape from our next animal because it",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 122,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

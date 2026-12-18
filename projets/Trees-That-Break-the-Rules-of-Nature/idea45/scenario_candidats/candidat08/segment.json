@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5693,
+  "idee_recherchee": {
+    "numero": 45,
+    "id": 45,
+    "texte": "Pando is estimated to weigh around 13 million pounds, more than four times General Sherman's trunk, making it the heaviest tree on Earth."
+  },
+  "video_id": "LOL1Kwd9rnk",
+  "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+  "url_video": "https://www.youtube.com/watch?v=LOL1Kwd9rnk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LOL1Kwd9rnk&t=114s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-lol1kwd9rnk-src",
+  "segment_id": 8,
+  "debut": 114.62,
+  "fin": 131.16,
+  "duree_s": 16.54,
+  "temps_estime": false,
+  "titre": "Size comparison: silverback vs. grizzly",
+  "resume": "The Eastern gorilla is the biggest primate; adult male silverbacks weigh around 440 pounds and stand about five feet five inches. A large grizzly can weigh about 790 pounds and stand up to 10 feet tall.",
+  "mots_cles": [
+    "silverback",
+    "440 pounds",
+    "790 pounds",
+    "10 feet tall",
+    "size",
+    "weight",
+    "height",
+    "largest primate"
+  ],
+  "texte": "The Eastern gorilla is the biggest of all primates. The adult males, known as silverbacks, are in the gorilla world pretty big dudes, weighing around 440 pounds and standing about five feet five inches. As for grizzly bears that have been endowed with a fairly large stature, they can weigh around 790 pounds, and when standing can be as tall as 10 feet.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 33,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

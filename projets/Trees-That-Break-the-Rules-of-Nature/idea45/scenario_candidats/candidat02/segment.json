@@ -1,0 +1,38 @@
+{
+  "rang": 2,
+  "score": 0.6028,
+  "idee_recherchee": {
+    "numero": 45,
+    "id": 45,
+    "texte": "Pando is estimated to weigh around 13 million pounds, more than four times General Sherman's trunk, making it the heaviest tree on Earth."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=1255s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 29,
+  "debut": 1255.52,
+  "fin": 1271.2,
+  "duree_s": 15.68,
+  "temps_estime": false,
+  "titre": "#9 Tigers",
+  "resume": "Tigers weighing about 661 lb can drag prey twice their weight, about 1,190 lb, into trees according to a Telegraph article.",
+  "mots_cles": [
+    "tigers",
+    "drag prey into trees",
+    "661 lbs",
+    "1,190 lbs",
+    "double body weight"
+  ],
+  "texte": "tigers. Tigers are stronger than elephants because they have the ability to drag prey that weighs twice as much as they do into trees. A Telegraph article states that tigers weigh close to 661 lbs, but they can carry double their body weight at about 1,190 lb.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 31,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
