@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5158,
+  "idee_recherchee": {
+    "numero": 65,
+    "id": 65,
+    "texte": "The strangler fig is dangerous only to other trees, while the next tree is dangerous to anything that wanders too close."
+  },
+  "video_id": "v6dzHolHZpA",
+  "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+  "url_video": "https://www.youtube.com/watch?v=v6dzHolHZpA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=v6dzHolHZpA&t=299s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-v6dzholhzpa-src",
+  "segment_id": 7,
+  "debut": 299.04,
+  "fin": 345.36,
+  "duree_s": 46.32,
+  "temps_estime": false,
+  "titre": "5. Deathstalker scorpion",
+  "resume": "Scorpions have existed for 400 million years, and of over 1,500 species the deathstalker is one of the dangerous few. Its neurotoxin cocktail causes unbearable pain, fever, convulsions, paralysis, coma and death. Deaths are rare, mostly affecting young children and the elderly, and it lives in North Africa and the Middle East.",
+  "mots_cles": [
+    "deathstalker scorpion",
+    "scorpion",
+    "neurotoxins",
+    "North Africa",
+    "Middle East",
+    "sting",
+    "children at risk"
+  ],
+  "texte": "5. Deathstalker Scorpion Scorpions have been living on earth long before the birth of dinosaurs. These extraordinary hunters have been around for 400 million years and they have evolved to be pretty good at what they do. There are more than 1,500 species of scorpions, and though most are relatively harmless to humans, as stings produce only local effects, the Deathstalker Scorpion is one dangerous critter. Its venom is a powerful cocktail of neurotoxins, which causes unbearable pain, followed by fever, convulsions, paralysis, coma, and death. But deaths are rare, and it’s unlikely it would kill a healthy adult, with young children and the old being more at risk. Deathstalker scorpions are found in North Africa and the Middle East.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 92,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

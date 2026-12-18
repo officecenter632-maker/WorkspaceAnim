@@ -1,0 +1,38 @@
+{
+  "rang": 2,
+  "score": 0.5232,
+  "idee_recherchee": {
+    "numero": 65,
+    "id": 65,
+    "texte": "The strangler fig is dangerous only to other trees, while the next tree is dangerous to anything that wanders too close."
+  },
+  "video_id": "_uvJCjS3_Ao",
+  "titre_video": "Forced to Eat Molten Gold - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=_uvJCjS3_Ao",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=_uvJCjS3_Ao&t=582s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-uvjcjs3-ao-src",
+  "segment_id": 16,
+  "debut": 582.96,
+  "fin": 591.04,
+  "duree_s": 8.08,
+  "temps_estime": false,
+  "titre": "Outro and suggested next videos",
+  "resume": "The narrator suggests the next videos to watch: Choke Pear and Head Crusher, both in the Worst Punishments in the History of Mankind series.",
+  "mots_cles": [
+    "Choke Pear",
+    "Head Crusher",
+    "Worst Punishments in the History of Mankind",
+    "next video",
+    "Infographics Show"
+  ],
+  "texte": "Now you need to watch, “Choke Pear - Worst Punishments in the History of Mankind.” Or, get down with more pain with, “Head Crusher - Worst Punishments in the History of Mankind.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 16,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

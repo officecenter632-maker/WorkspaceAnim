@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5127,
+  "idee_recherchee": {
+    "numero": 65,
+    "id": 65,
+    "texte": "The strangler fig is dangerous only to other trees, while the next tree is dangerous to anything that wanders too close."
+  },
+  "video_id": "PWzQXxpLmB0",
+  "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+  "url_video": "https://www.youtube.com/watch?v=PWzQXxpLmB0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PWzQXxpLmB0&t=27s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pwzqxxplmb0-src",
+  "segment_id": 2,
+  "debut": 27.33,
+  "fin": 59.71,
+  "duree_s": 32.38,
+  "temps_estime": false,
+  "titre": "Ignore government safe zones",
+  "resume": "Opening hack number 10, Go North, the narrator warns against following other survivors toward a supposed government safe zone working on a cure. Chasing it is a pointless side plot that will likely get people killed, so survivors should assume they are on their own.",
+  "mots_cles": [
+    "government safe zone",
+    "cure",
+    "survivors",
+    "self-reliance",
+    "zombie apocalypse",
+    "next move",
+    "bad advice"
+  ],
+  "texte": "10 – Go north. No, even further north. Our first lifehack is not really a hack, more just a general, survive-this-nightmare-and-don't-get-eaten tip. When the zombie apocalypse hits you're going to be joining millions of survivors all trying to figure out their next move. Some guy is always going to suggest you go to a 'government safe zone', because like he totally hears they've been working on a cure there. Don't listen to him, he's just going to send you on a pointless side plot and probably get a person or two killed while he's at it. Forget the government, because you're on your own.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 65,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

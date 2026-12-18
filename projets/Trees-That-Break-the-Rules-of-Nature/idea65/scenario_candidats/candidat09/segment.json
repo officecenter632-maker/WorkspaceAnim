@@ -1,0 +1,39 @@
+{
+  "rang": 9,
+  "score": 0.5145,
+  "idee_recherchee": {
+    "numero": 65,
+    "id": 65,
+    "texte": "The strangler fig is dangerous only to other trees, while the next tree is dangerous to anything that wanders too close."
+  },
+  "video_id": "ruXxvqZOslI",
+  "titre_video": "Could You Survive the Bite of the World's Most Venomous Snake?",
+  "url_video": "https://www.youtube.com/watch?v=ruXxvqZOslI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ruXxvqZOslI&t=507s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ruxxvqzosli-src",
+  "segment_id": 19,
+  "debut": 507.52,
+  "fin": 542.64,
+  "duree_s": 35.12,
+  "temps_estime": true,
+  "titre": "Stepping on an inland taipan",
+  "resume": "The second scenario introduces the inland taipan, whose neurotoxin kills much faster than boomslang venom. While hiking in the Australian backcountry, the victim steps on its tail and is bitten.",
+  "mots_cles": [
+    "inland taipan",
+    "Australia",
+    "hiking",
+    "neurotoxin",
+    "snake bite",
+    "backcountry"
+  ],
+  "texte": "But things are about to get so much worse. The next type of snake uses a different type of venom to kill its prey and defend itself. The inland taipan has a neurotoxin in its venom that targets the nervous system and will kill you much, much quicker than the boomslang venom would. 1 minute after being bitten by an inland taipan snake. It all started with an accident. You didn’t see the inland taipan coiled up on the path, and you stepped on its tail while hiking through the backcountry in Australia. This will be the last mistake you ever make. Your misstep caused the venomous snake to lash out. After its fangs entered your body, it dumped a small amount of venom into your bloodstream.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 70,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

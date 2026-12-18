@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 65,
+    "id": 65,
+    "texte": "The strangler fig is dangerous only to other trees, while the next tree is dangerous to anything that wanders too close."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5453,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 4,
+      "debut": 56.12,
+      "fin": 91.85,
+      "titre": "Leopards climb trees to reach early humans",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5232,
+      "video_id": "_uvJCjS3_Ao",
+      "titre_video": "Forced to Eat Molten Gold - Worst Punishments in the History of Mankind",
+      "segment_id": 16,
+      "debut": 582.96,
+      "fin": 591.04,
+      "titre": "Outro and suggested next videos",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5221,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 10,
+      "debut": 217.65,
+      "fin": 238.0,
+      "titre": "Hippopotamus: the most dangerous animal in Africa",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5201,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 202,
+      "debut": 10828.51,
+      "fin": 10859.81,
+      "titre": "Why go far north: decay, predators and the fear of zombie animals",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5199,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 9,
+      "debut": 336.88,
+      "fin": 381.84,
+      "titre": "Humans as careless, easy prey",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.518,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 158,
+      "debut": 7745.52,
+      "fin": 7813.6,
+      "titre": "#13 Leopards: tree-climbing predators of early humans",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5159,
+      "video_id": "tNTaWbbvfcg",
+      "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+      "segment_id": 4,
+      "debut": 102.21,
+      "fin": 133.19,
+      "titre": "Danger Crossing: A Long Straight Road",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5158,
+      "video_id": "v6dzHolHZpA",
+      "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+      "segment_id": 7,
+      "debut": 299.04,
+      "fin": 345.36,
+      "titre": "5. Deathstalker scorpion",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5145,
+      "video_id": "ruXxvqZOslI",
+      "titre_video": "Could You Survive the Bite of the World's Most Venomous Snake?",
+      "segment_id": 19,
+      "debut": 507.52,
+      "fin": 542.64,
+      "titre": "Stepping on an inland taipan",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5127,
+      "video_id": "PWzQXxpLmB0",
+      "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+      "segment_id": 2,
+      "debut": 27.33,
+      "fin": 59.71,
+      "titre": "Ignore government safe zones",
+      "frames": true
+    }
+  ]
+}

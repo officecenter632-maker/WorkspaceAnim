@@ -1,0 +1,39 @@
+{
+  "rang": 5,
+  "score": 0.5199,
+  "idee_recherchee": {
+    "numero": 65,
+    "id": 65,
+    "texte": "The strangler fig is dangerous only to other trees, while the next tree is dangerous to anything that wanders too close."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=336s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 9,
+  "debut": 336.88,
+  "fin": 381.84,
+  "duree_s": 44.96,
+  "temps_estime": false,
+  "titre": "Humans as careless, easy prey",
+  "resume": "Gustave must exploit every opportunity, and humans, unlike other animals, have not learned to fear the water and put up little fight. He may bite out of instinct, realize a human is a small meal and spit out the victim, explaining the mutilated bodies.",
+  "mots_cles": [
+    "humans careless near water",
+    "easy prey",
+    "instinct",
+    "mutilated bodies",
+    "feeding opportunity",
+    "rivers and lakes"
+  ],
+  "texte": "Gustaf must hunt every opportunity it has. And while other animals have long learned to fear and respect the water, we humans have yet to catch on. Perhaps it's our perceived mastery of the environment, our ability to build cities and towns that has insulated us from the primeval instincts to fear what may lurk in the water. Whatever the reason, humans tend to be a lot less careful in the rivers and lakes that [music] Gustaf prowls than any other animal. And with our pathetically weak bodies, we hardly put up a fight. Gustaf may simply be attacking out of sheer instinct, seeing prey, and snapping at it the moment it has an opportunity. But after dismembering a human, he may realize what a small meal we are and then spit out its victim. That would explain the discovery of so many mutilated bodies after a Gustaf attack. Of course, for",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 90,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

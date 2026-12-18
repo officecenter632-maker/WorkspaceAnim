@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.5159,
+  "idee_recherchee": {
+    "numero": 65,
+    "id": 65,
+    "texte": "The strangler fig is dangerous only to other trees, while the next tree is dangerous to anything that wanders too close."
+  },
+  "video_id": "tNTaWbbvfcg",
+  "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+  "url_video": "https://www.youtube.com/watch?v=tNTaWbbvfcg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=tNTaWbbvfcg&t=102s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tntawbbvfcg-src",
+  "segment_id": 4,
+  "debut": 102.21,
+  "fin": 133.19,
+  "duree_s": 30.98,
+  "temps_estime": true,
+  "titre": "Danger Crossing: A Long Straight Road",
+  "resume": "The pair reaches a road cutting through the woods. Roads are dangerous crossings because anyone within two miles can see you. Ideally you cross at a bend, but this road is long and straight, and detouring would cost miles and hours they can't spare.",
+  "mots_cles": [
+    "road crossing",
+    "danger crossing",
+    "line of sight",
+    "straight road",
+    "bend",
+    "time pressure",
+    "evasion"
+  ],
+  "texte": "eventually my partner and I made our way to a road that cuts through the woods and we approached very carefully roads our danger crossings because the moment you step out of the wood line anybody within two miles could have a clear line of sight of you you typically want to cross a road in the middle of a bend that way no one can have a direct line of sight to you past maybe a few hundred meters no such luck here though this road is a long and straight and though it probably makes a turn a few miles down or up from us we're not sure in can't risk adding miles or hours to our time",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 62,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
