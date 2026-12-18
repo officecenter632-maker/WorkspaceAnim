@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5222,
+  "idee_recherchee": {
+    "numero": 27,
+    "id": 27,
+    "texte": "Stood at the bottom of those roots, Hyperion's top would still be underground."
+  },
+  "video_id": "jC9SVUBk6Fw",
+  "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+  "url_video": "https://www.youtube.com/watch?v=jC9SVUBk6Fw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jC9SVUBk6Fw&t=451s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jc9svubk6fw-src",
+  "segment_id": 12,
+  "debut": 451.36,
+  "fin": 489.2,
+  "duree_s": 37.84,
+  "temps_estime": false,
+  "titre": "The vertical escape is blocked: the interlocked rubble",
+  "resume": "At 80 feet (24 m) the astronaut sees that the collapse compacted into something like solid concrete, which a basic geological core drill and two hands cannot get through. The astronaut lets go, climbs back down, and accepts that the lava tube itself is the only way out.",
+  "mots_cles": [
+    "80 feet",
+    "compacted rubble",
+    "core drill",
+    "blocked escape route",
+    "climb down",
+    "lava tube route",
+    "painful decision"
+  ],
+  "texte": "At 80 feet (24 meters), you stop. You can see what is above you for the first time. It’s a death sentence. The initial collapse piled up, but it also sheared, compacted and interlocked under immense pressure. It’s more like solid concrete than loose debris. You have a basic geological core drill and two hands. You’re not drilling through this stuff… not in your wildest dreams. You must make the most painful decision of your life. You let go… You drop to the lower ledge with a thud and gingerly climb back down the basalt. The vertical escape route is blocked. The pitch black lava tube is your only way out… At least you hope it is.",
+  "frames": {
+    "archive": null,
+    "nb": 76,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

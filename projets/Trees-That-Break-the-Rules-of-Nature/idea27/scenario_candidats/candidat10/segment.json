@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5063,
+  "idee_recherchee": {
+    "numero": 27,
+    "id": 27,
+    "texte": "Stood at the bottom of those roots, Hyperion's top would still be underground."
+  },
+  "video_id": "Eh3xXKar2uM",
+  "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+  "url_video": "https://www.youtube.com/watch?v=Eh3xXKar2uM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Eh3xXKar2uM&t=191s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-eh3xxkar2um-src",
+  "segment_id": 8,
+  "debut": 191.76,
+  "fin": 232.42,
+  "duree_s": 40.66,
+  "temps_estime": true,
+  "titre": "Elephant's Foot and radioactive lava",
+  "resume": "The buried fuel includes core fragments and radioactive lava formed during the meltdown, most famously the Elephant's Foot, a black mass of reactor fuel, concrete and sand. In 1986 a few minutes beside it could be fatal, and it is still dangerous today.",
+  "mots_cles": [
+    "Elephant's Foot",
+    "corium",
+    "radioactive lava",
+    "meltdown",
+    "reactor core fragments",
+    "lethal radiation",
+    "DNA damage"
+  ],
+  "texte": "And the fuel buried down there isn’t like anything else on earth. There are shattered fragments of the original core, all covered in microscopic particles. Then there’s the radioactive lava created during the meltdown While there are several of these hostile mounds but the most infamous is the “Elephant's Foot” – a hideous, twisted black mass of molten reactor fuel, concrete, sand that seeped into the rooms beneath Reactor 4 before cooling down. Back in 1986, it was reported that if you stood next to it for just a few minutes, you’d be going home in a body bag. Even today, you wouldn’t want to hang around. If you did, you’d more or less melt from the inside as radiation ripped through the cells in your body, damaging DNA and destroying tissues.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

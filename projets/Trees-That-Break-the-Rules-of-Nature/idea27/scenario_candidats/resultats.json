@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 27,
+    "id": 27,
+    "texte": "Stood at the bottom of those roots, Hyperion's top would still be underground."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5467,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 3,
+      "debut": 42.7,
+      "fin": 66.28,
+      "titre": "Topolandia: the Costa Rican underground mansion",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5405,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 146,
+      "debut": 8581.89,
+      "fin": 8636.69,
+      "titre": "Underground refuge: Krubera Cave in Georgia",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5403,
+      "video_id": "XTHh64o5k7c",
+      "titre_video": "What Happens At & What Do We Know About Area 51?",
+      "segment_id": 12,
+      "debut": 298.03,
+      "fin": 309.13,
+      "titre": "Underground tunnels full of alien technology",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5357,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5317,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 17,
+      "debut": 476.57,
+      "fin": 497.55,
+      "titre": "Day three: emerging and the need for an underground habitat",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5238,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 13,
+      "debut": 324.58,
+      "fin": 338.27,
+      "titre": "Conclusion: it depends how deep you have to go",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5222,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 12,
+      "debut": 451.36,
+      "fin": 489.2,
+      "titre": "The vertical escape is blocked: the interlocked rubble",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5149,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 1,
+      "debut": 0.16,
+      "fin": 37.52,
+      "titre": "Falling into the lava tube",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5129,
+      "video_id": "vntKopJeeuo",
+      "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+      "segment_id": 11,
+      "debut": 315.71,
+      "fin": 348.8,
+      "titre": "Myth versus reality of the basement entry",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5063,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 8,
+      "debut": 191.76,
+      "fin": 232.42,
+      "titre": "Elephant's Foot and radioactive lava",
+      "frames": true
+    }
+  ]
+}

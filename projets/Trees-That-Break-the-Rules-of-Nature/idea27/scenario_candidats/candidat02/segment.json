@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5405,
+  "idee_recherchee": {
+    "numero": 27,
+    "id": 27,
+    "texte": "Stood at the bottom of those roots, Hyperion's top would still be underground."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=8581s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 146,
+  "debut": 8581.89,
+  "fin": 8636.69,
+  "duree_s": 54.8,
+  "temps_estime": false,
+  "titre": "Underground refuge: Krubera Cave in Georgia",
+  "resume": "If a nuclear disaster or volcanic eruption made the surface inhospitable, caves could shelter survivors; Krubera Cave in Georgia is the second deepest known, with a drop of over 7,000 feet, 8 miles of space and running water. A team with supplies, light and climbing gear could wait out the chaos.",
+  "mots_cles": [
+    "Krubera Cave",
+    "Georgia",
+    "deepest cave",
+    "underground shelter",
+    "cave survival",
+    "nuclear disaster refuge",
+    "running water",
+    "7,000 feet"
+  ],
+  "texte": "things got really really bad? While some regions of the Earth are better for living in crisis, what happens if a nuclear disaster or massive volcanic eruption renders the surface completely inhospitable for a period of time? The good news is there are some isolated locations that just might make it possible to survive. Going back to ancient times, our ancestors frequently survived dangerous climates by hiding in caves, assuming there were no bears inside, of course. In a modern apocalypse, the same holds true with one cave in the nation of Georgia offering enough space to hide an entire city. Krubera Cave is the second [music] deepest cave known to man with a massive drop of over 7,000 ft before you get to the massive cavern within. With 8 miles of real estate far below the surface and running water from natural sources, you could easily deploy a team of survivors down there with supplies to wait out the chaos on the surface. Just make sure you have enough food and plenty of light sources and rock climbing equipment. Of",
+  "frames": {
+    "archive": null,
+    "nb": 110,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

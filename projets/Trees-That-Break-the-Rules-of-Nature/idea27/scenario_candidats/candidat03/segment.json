@@ -1,0 +1,39 @@
+{
+  "rang": 3,
+  "score": 0.5403,
+  "idee_recherchee": {
+    "numero": 27,
+    "id": 27,
+    "texte": "Stood at the bottom of those roots, Hyperion's top would still be underground."
+  },
+  "video_id": "XTHh64o5k7c",
+  "titre_video": "What Happens At & What Do We Know About Area 51?",
+  "url_video": "https://www.youtube.com/watch?v=XTHh64o5k7c",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XTHh64o5k7c&t=298s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xthh64o5k7c-src",
+  "segment_id": 12,
+  "debut": 298.03,
+  "fin": 309.13,
+  "duree_s": 11.1,
+  "temps_estime": false,
+  "titre": "Underground tunnels full of alien technology",
+  "resume": "Since Lazar's claims, many people have asserted without solid proof that Area 51 is riddled with underground tunnels. These would lead to warehouses holding alien technology and even captured aliens.",
+  "mots_cles": [
+    "underground tunnels",
+    "secret warehouses",
+    "alien technology",
+    "captured aliens",
+    "underground base",
+    "Area 51 theories"
+  ],
+  "texte": "From that point on, many people – without entering solid proof – have said the site is riddled with underground tunnels leading to warehouses full of alien technology and even captured aliens.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 22,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

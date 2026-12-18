@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5149,
+  "idee_recherchee": {
+    "numero": 27,
+    "id": 27,
+    "texte": "Stood at the bottom of those roots, Hyperion's top would still be underground."
+  },
+  "video_id": "jC9SVUBk6Fw",
+  "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+  "url_video": "https://www.youtube.com/watch?v=jC9SVUBk6Fw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jC9SVUBk6Fw&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jc9svubk6fw-src",
+  "segment_id": 1,
+  "debut": 0.16,
+  "fin": 37.52,
+  "duree_s": 37.36,
+  "temps_estime": false,
+  "titre": "Falling into the lava tube",
+  "resume": "The narrator puts the listener in the position of an astronaut who falls through the lunar ground into a lava tube untouched by light for 3.5 billion years. Trapped 130 feet (40 meters) under basalt, with a dead radio and a dropping oxygen supply, a survival countdown begins.",
+  "mots_cles": [
+    "lunar lava tube",
+    "fall",
+    "basalt",
+    "darkness",
+    "oxygen supply",
+    "radio static",
+    "survival countdown",
+    "trapped astronaut"
+  ],
+  "texte": "The ground disappears beneath you. One second there’s solid lunar rock, the next…nothing. You are falling into a darkness that has not been touched by light for 3.5 billion years. You hit the floor hard. Lunar dust billows around you in perfect, terrifying silence. You fumble at your radio. Static. Your oxygen supply is dropping. Trapped under 130 feet (40 meters) of solid basalt, you’re inside a colossal lunar tube the size of a cathedral. No human has ever been here. There’s only darkness in every direction. You’re completely alone. And your countdown to survival has just started.",
+  "frames": {
+    "archive": null,
+    "nb": 75,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
