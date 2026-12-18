@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5226,
+  "idee_recherchee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "video_id": "wcZ7q219JS8",
+  "titre_video": "50 Horrifying Auschwitz Facts You Were Never Taught",
+  "url_video": "https://www.youtube.com/watch?v=wcZ7q219JS8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=wcZ7q219JS8&t=179s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-wcz7q219js8-src",
+  "segment_id": 7,
+  "debut": 179.2,
+  "fin": 207.2,
+  "duree_s": 28.0,
+  "temps_estime": false,
+  "titre": "Fritzsch's welcome speech and the Christmas tree",
+  "resume": "Fritzsch greeted the first transport of 728 Polish prisoners in June 1940, telling them the only way out was through the chimney and that Jews had the right to live no longer than two weeks. That Christmas he placed the bodies of prisoners who had frozen to death at roll call beneath the camp's Christmas tree.",
+  "mots_cles": [
+    "Karl Fritzsch",
+    "first transport",
+    "June 1940 speech",
+    "through the chimney",
+    "Christmas tree",
+    "frozen bodies",
+    "roll call",
+    "SS cruelty"
+  ],
+  "texte": "When Fritzsch greeted Auschwitz's first transport. Addressing the initial 728 Polish prisoners in June 1940, he told them: \"You came here not to a sanatorium, but to a German concentration camp, from which there is no other way out but through the chimney… If there are Jews in the transport, they have the right to live no longer than two weeks… the rest three months.\" That Christmas, he had placed the bodies of prisoners who had frozen to death at roll call beneath the camp's Christmas tree.",
+  "frames": {
+    "archive": null,
+    "nb": 56,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

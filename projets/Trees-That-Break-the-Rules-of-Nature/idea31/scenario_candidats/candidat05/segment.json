@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5344,
+  "idee_recherchee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=9549s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 192,
+  "debut": 9549.52,
+  "fin": 9610.08,
+  "duree_s": 60.56,
+  "temps_estime": false,
+  "titre": "The 1,000 mile journey and the denied confrontation",
+  "resume": "Glass finds the camp deserted with a note saying the group moved, and keeps going until reaching the fort in 1824 after about 1,000 miles. He forgives the younger companion but the older man, now a soldier with government protection, is shielded, and Glass vows to wait for revenge.",
+  "mots_cles": [
+    "Hugh Glass",
+    "1,000 miles",
+    "1824",
+    "deserted camp",
+    "revenge",
+    "confrontation denied",
+    "soldier protection",
+    "fort"
+  ],
+  "texte": "Oh, wait, wait, wait. I'm getting this mixed up with something else. Actually, you arrive at a deserted camp. Typical. And instead [music] of your companions, you find a hastily written note saying that the whole group relocated to a new camp. Most people would give up, but not you, not Hugh Glass. You can just keep paddling and scavenging along for a few hundred miles more like it's nothing. Finally, in 1824, having covered around 1,000 mi in total, you reach [music] the base where your ex companions are staying. I'd love to hear that conversation. Why'd you leave me for dead and steal from me, bro? A innocent mistake. You decide not to cast blame on the younger companion. He's inexperienced and was probably easy to influence in such an [music] extreme high pressure situation. The older guy, on the other hand, he knew exactly what he was doing. So, one day you walk into the fort where you know the man is based and demand a confrontation. your mind dizzy at the thought of finally extracting your [music] revenge. Unfortunately, he'd become a soldier, meaning he had government protection, so your request was denied. But you vow you'll wait as long as it takes until you can finally give him what he deserves. [music]",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 121,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

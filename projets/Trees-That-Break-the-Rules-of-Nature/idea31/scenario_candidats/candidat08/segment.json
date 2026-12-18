@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5236,
+  "idee_recherchee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "video_id": "Ou_ZjQLUPoo",
+  "titre_video": "Everything You Need to Know About the Coming US-China War",
+  "url_video": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo&t=6232s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ou-zjqlupoo-src",
+  "segment_id": 151,
+  "debut": 6232.46,
+  "fin": 6289.06,
+  "duree_s": 56.6,
+  "temps_estime": false,
+  "titre": "Imperial China: isolated, advanced and the world's biggest economy in 1820",
+  "resume": "For centuries China was isolated but advanced, calling the first Europeans uncivilized barbarians, and stayed isolated even as Europe industrialized. In 1820 its economy was about six times Britain's and 20 times the USA's, and China and India together made up 49% of world GDP.",
+  "mots_cles": [
+    "China isolationism",
+    "Europeans barbarians",
+    "1820 economy",
+    "six times Britain",
+    "20 times USA",
+    "49% world GDP",
+    "Industrial Revolution",
+    "imperial China"
+  ],
+  "texte": "understand some history to understand China's rather big claim. As some of you know, for centuries China was quite an isolated nation. It was very advanced though, so when those first Europeans went there and marveled at various Chinese inventions, the Chinese would often refer to those Westerners as uncivilized barbarians. When those enterprising Europeans started to exploit the world's natural resources sailing around the world to do business and often kill and conquest. China still remained mostly isolated. During the height of the European Industrial Revolution in 1820, despite the British and the rest of Western Europe churning out newfangled money-making industrial machinery, China easily had the world's largest economy. That year, the country's economy was about six times bigger than Britain's, which was the largest economy in Europe. China's economy at the time also dwarfed the USA by about 20 times. In fact, China and India at that point together made up 49% of the world's GDP. The British went on",
+  "frames": {
+    "archive": null,
+    "nb": 114,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

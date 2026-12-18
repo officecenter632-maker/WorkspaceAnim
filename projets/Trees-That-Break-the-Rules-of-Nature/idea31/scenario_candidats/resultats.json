@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5544,
+      "video_id": "aav24pxczMs",
+      "titre_video": "Coldest Inhabited Place On Earth - Could You Survive Here?",
+      "segment_id": 1,
+      "debut": 0.1,
+      "fin": 47.59,
+      "titre": "Remote places around the world and episode intro",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5495,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 141,
+      "debut": 8397.38,
+      "fin": 8430.18,
+      "titre": "Tristan da Cunha, the most isolated inhabited place",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5455,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 162,
+      "debut": 9248.19,
+      "fin": 9265.59,
+      "titre": "Tristan da Cunha: remoteness from other refugees",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5437,
+      "video_id": "DKO-U2Cc_i0",
+      "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
+      "segment_id": 28,
+      "debut": 2042.05,
+      "fin": 2071.97,
+      "titre": "Days 80 to 91: the treeline and Echelon's red headquarters",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5344,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 192,
+      "debut": 9549.52,
+      "fin": 9610.08,
+      "titre": "The 1,000 mile journey and the denied confrontation",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5336,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 14,
+      "debut": 340.36,
+      "fin": 356.89,
+      "titre": "Sea cow hunted out in 27 years",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5253,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5236,
+      "video_id": "Ou_ZjQLUPoo",
+      "titre_video": "Everything You Need to Know About the Coming US-China War",
+      "segment_id": 151,
+      "debut": 6232.46,
+      "fin": 6289.06,
+      "titre": "Imperial China: isolated, advanced and the world's biggest economy in 1820",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5227,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 100,
+      "debut": 4824.16,
+      "fin": 4884.48,
+      "titre": "#13 Syrian camel",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5226,
+      "video_id": "wcZ7q219JS8",
+      "titre_video": "50 Horrifying Auschwitz Facts You Were Never Taught",
+      "segment_id": 7,
+      "debut": 179.2,
+      "fin": 207.2,
+      "titre": "Fritzsch's welcome speech and the Christmas tree",
+      "frames": false
+    }
+  ]
+}

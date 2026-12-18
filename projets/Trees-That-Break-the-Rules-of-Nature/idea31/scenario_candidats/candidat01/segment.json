@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.5544,
+  "idee_recherchee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "video_id": "aav24pxczMs",
+  "titre_video": "Coldest Inhabited Place On Earth - Could You Survive Here?",
+  "url_video": "https://www.youtube.com/watch?v=aav24pxczMs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=aav24pxczMs&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-aav24pxczms-src",
+  "segment_id": 1,
+  "debut": 0.1,
+  "fin": 47.59,
+  "duree_s": 47.49,
+  "temps_estime": false,
+  "titre": "Remote places around the world and episode intro",
+  "resume": "Opens with examples of remote communities: Tristan da Cunha (258 people, 1,732 miles from Cape Town), Barrow in Alaska (4,200 people, reachable only by plane, dark winters) and Ittoqqortoormiit in Greenland (452 people, shrimp fishing and whale and polar bear hunting). Introduces the episode question of whether you could survive in Siberia.",
+  "mots_cles": [
+    "remote places",
+    "Tristan da Cunha",
+    "Barrow Alaska",
+    "Ittoqqortoormiit Greenland",
+    "isolated communities",
+    "Infographics Show",
+    "survive in Siberia"
+  ],
+  "texte": "People manage to live in some pretty remote places. Take the 258 folks that live on the island of Tristan da Cunha in the South Atlantic. If you want to visit them, you’ll have to take a ship from Cape Town for a journey of 1,732 miles [2,787 km]. For some peace and quiet you might also visit Barrow, Alaska, which is only reachable by plane. The 4,200 inhabitants of this town spend much of their extremely cold winters in total darkness. Even more remote is the town of Ittoqqortoormiit in Greenland, whose 452 population make their money fishing shrimp and hunting whales and polar bears. They are also happy to put the intrepid tourist up for the night. How would you fare in one of these far-flung destinations? That’s what we’ll find out today, in this episode of the Infographics Show, Could you survive in Siberia?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 95,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5495,
+  "idee_recherchee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=8397s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 141,
+  "debut": 8397.38,
+  "fin": 8430.18,
+  "duree_s": 32.8,
+  "temps_estime": false,
+  "titre": "Tristan da Cunha, the most isolated inhabited place",
+  "resume": "Tristan da Cunha is a British overseas territory reachable only by boat, a six-day trip from South Africa, with a main island of under 300 residents who live mostly by fishing. It includes Inaccessible Island and is among the best places to stay out of the fray.",
+  "mots_cles": [
+    "Tristan da Cunha",
+    "most isolated inhabited place",
+    "British overseas territory",
+    "Inaccessible Island",
+    "fishing community",
+    "South Africa",
+    "remote island",
+    "survival"
+  ],
+  "texte": "haven. But what if when you want to get away, you really want to get away? If you've never heard of Tristan da Cunha, you're not the only one. It's the most isolated inhabited place in the world. A British overseas territory, it's only accessible by boat, a six-day trip from South Africa. This archipelago has several main islands, including the pointedly named Inaccessible Island. The main island has under 300 permanent residents who make their living primarily by fishing. They're sure to be surprised when they get some new end-of-the-world neighbors, but if you're looking to stay out of the fray, it's hard to do any better. That is",
+  "frames": {
+    "archive": null,
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

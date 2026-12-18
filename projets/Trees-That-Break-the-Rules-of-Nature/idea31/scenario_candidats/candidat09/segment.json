@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5227,
+  "idee_recherchee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=4824s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 100,
+  "debut": 4824.16,
+  "fin": 4884.48,
+  "duree_s": 60.32,
+  "temps_estime": false,
+  "titre": "#13 Syrian camel",
+  "resume": "The extinct Syrian camel stood 13 ft tall and weighed 5,480 lb, towering over modern camels, and was likely hunted by early humans, as shown by stone tools made from camel bones. It vanished with other Ice Age megafauna, blamed on humans or on a possible asteroid impact.",
+  "mots_cles": [
+    "Syrian camel",
+    "giant camel",
+    "Ice Age megafauna",
+    "extinction",
+    "asteroid impact",
+    "stone tools",
+    "13 ft tall",
+    "iridium"
+  ],
+  "texte": "camel. Modern camels stand about 7 ft in the hump and weigh up to 2,200 lb. But 100,000 years ago, the Syrian camel would have towered over its modern-day counterparts at an astonishing 13 ft in height and weighing 5,480 lb. Living 100,000 years ago, the Syrian camel was not thought to be domesticated by early men. But the discovery of stone tools that used camel footbones likely meant that men actively hunted these giants. The Syrian camel mysteriously disappeared at around the same time as the other great Ice Age mammals. And though some scientists blame humans for hunting them into extinction, many are skeptical that a young humanity would have had the numbers necessary to kill off so many species [music] at once. The discovery of aridium fragments in sedimentary layers around the world from around the extinction of the ice age [music] megapona hints at a possible asteroid impact for the extinction. But with humanity still tens of thousands of years away from inventing, writing, and historical records, we may never truly know the cause. Number 12. Sharks are",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 120,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

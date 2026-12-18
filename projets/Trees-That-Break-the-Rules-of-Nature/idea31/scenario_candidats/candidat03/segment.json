@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.5455,
+  "idee_recherchee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=9248s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 162,
+  "debut": 9248.19,
+  "fin": 9265.59,
+  "duree_s": 17.4,
+  "temps_estime": false,
+  "titre": "Tristan da Cunha: remoteness from other refugees",
+  "resume": "L'île de Tristan da Cunha se trouve à plus de 1 700 miles du continent le plus proche, l'Afrique, ce qui rend peu probable l'arrivée d'autres réfugiés désespérés. Le narrateur ironise sur le fait que regarder des infographies a fini par payer.",
+  "mots_cles": [
+    "Tristan da Cunha",
+    "remoteness",
+    "1,700 miles",
+    "Africa",
+    "refugees",
+    "isolation"
+  ],
+  "texte": "The best part about the island, though, is its remoteness. [music] It's over 1,700 miles from the nearest continent, Africa. That means any other desperate refugees are unlikely to make the journey or even know about the island in the first place. All that binging infographics show really paid off in the end. But there are problems with this",
+  "frames": {
+    "archive": null,
+    "nb": 35,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

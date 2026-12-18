@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5336,
+  "idee_recherchee": {
+    "numero": 31,
+    "id": 31,
+    "texte": "For decades it was the only tree for about 250 miles, often called the most isolated tree on Earth, and an important landmark for camel caravans, the only tree marked on a 1 to 4 million scale map."
+  },
+  "video_id": "IejpU9fpX5s",
+  "titre_video": "Animals That No Longer Exist Because Humans Suck",
+  "url_video": "https://www.youtube.com/watch?v=IejpU9fpX5s",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=IejpU9fpX5s&t=340s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-iejpu9fpx5s-src",
+  "segment_id": 14,
+  "debut": 340.36,
+  "fin": 356.89,
+  "duree_s": 16.53,
+  "temps_estime": false,
+  "titre": "Sea cow hunted out in 27 years",
+  "resume": "Steller's sea cow was already vulnerable because it was confined to the Commander Islands in the Bering Sea. This very slow animal was valued for meat, fat and hide, and hunting drove it extinct 27 years after its discovery.",
+  "mots_cles": [
+    "Steller's sea cow",
+    "overhunting",
+    "Commander Islands",
+    "Bering Sea",
+    "meat",
+    "fat",
+    "hide"
+  ],
+  "texte": "Like many animals on this list, the sea cow was already vulnerable to extinction, having a highly limited range that covered the Commander islands in the Bering Sea. Valued for its meat, fat, and hide, the very slow-moving sea cow was hunted to completely extinction 27 years after its discovery.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 33,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
