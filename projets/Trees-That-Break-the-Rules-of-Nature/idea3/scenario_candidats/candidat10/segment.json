@@ -1,0 +1,44 @@
+{
+  "rang": 10,
+  "score": 0.5609,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Hyperion stands around 380 feet tall, higher than the Statue of Liberty from the ground to the tip of its torch, and is estimated to be 600 to 800 years old."
+  },
+  "video_id": "0DYYdcGrbMM",
+  "titre_video": "History Is Repeating. This Is Where It Goes Wrong.",
+  "url_video": "https://www.youtube.com/watch?v=0DYYdcGrbMM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0DYYdcGrbMM&t=515s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0dyydcgrbmm-src",
+  "segment_id": 10,
+  "debut": 515.44,
+  "fin": 614.88,
+  "duree_s": 99.44,
+  "temps_estime": false,
+  "titre": "The post-WWII High (1945) and why it ends",
+  "resume": "The most recent High began in 1945 when the US emerged as the foremost superpower with most of the world's gold, a booming middle class, affordable homes, pensions and trust in institutions, similar to the post-Civil War High. The generation born into prosperity, bored or oppressed by rigid institutions, brings the next turning, the Awakening.",
+  "mots_cles": [
+    "the High",
+    "1945",
+    "post-war prosperity",
+    "middle class",
+    "social contract",
+    "gold reserves",
+    "superpower",
+    "pensions",
+    "Civil War",
+    "institutions"
+  ],
+  "texte": "Humanity’s most recent High began in 1945. The Second World War came to an end, and the entire global order was subsequently rewritten. The US emerged as the world’s foremost superpower, holding the vast majority of the globe’s gold reserves and cementing its status as an industrial powerhouse. During this time, the Western world enjoyed a period of almost unknown prosperity. The middle class expanded at a record rate. Low level jobs paid more than enough for people to easily afford their own homes, start their own families, and enjoy a good life. And they knew there were hefty pension pots waiting for them in their retirement years. Institutions were highly respected at this stage, too, as they always are during the High. People almost universally bought into the unwritten but universally agreed-upon social contract: study well, work hard and you’ll be rewarded with a good life. We saw a similar High play out around 80 years prior, when the Civil War ended. Slavery was abolished, and the Industrial Revolution gave birth to a new era of infrastructure expansion and commercial prosperity. Highs are often looked back on as the best of times, especially for the generation that lived through the crises that birthed them. They realize just how bad things can get, so they appreciate how much calmer and better their lives have become. But the generation born into this world of prosperity tends to take a different view. They weren’t around for the hard times. The High is all they’ve ever known. While it has its benefits, it’s not perfect. People growing up in an era where institutions hold absolute power and society all seems to conform to the same rules can feel bored or even oppressed by the systems that govern their lives. So, it’s only a matter of time until the next turning comes. The High ends, and the Awakening arrives.",
+  "frames": {
+    "archive": null,
+    "nb": 199,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

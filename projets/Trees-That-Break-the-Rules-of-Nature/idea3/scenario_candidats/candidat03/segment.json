@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5978,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Hyperion stands around 380 feet tall, higher than the Statue of Liberty from the ground to the tip of its torch, and is estimated to be 600 to 800 years old."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=9112s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 227,
+  "debut": 9112.39,
+  "fin": 9150.09,
+  "duree_s": 37.7,
+  "temps_estime": false,
+  "titre": "The Gilded Age: industrial growth, the Statue of Liberty and the climb of the ladder",
+  "resume": "Despite violent times the US enters an astonishing age of industrial growth, a beacon of liberal ideals symbolized by the Statue of Liberty, a gift from the French after the end of slavery. The Gilded Age brought staggering fortunes and slums, yet Americans believed they could climb the ladder, and the country went from subsistence settlements to a continental economy that was a powerhouse by the early 20th century.",
+  "mots_cles": [
+    "Gilded Age",
+    "industrial growth",
+    "Statue of Liberty",
+    "staggering fortunes",
+    "slums",
+    "social mobility",
+    "continental economy",
+    "powerhouse"
+  ],
+  "texte": "violent times, but [music] the US was entering an astonishing age of industrial growth. The country was making good on its promises, a beacon of liberal ideals symbolized in the Statue of Liberty, a gift from the French after ending slavery. The Gilded Age was in full swing. Industrialists accumulated staggering fortunes. [music] Like Europe, America had slums, but many Americans still believed that they could climb the ladder, and they could compared to the underclass in most other nations. America had gone from subsistence settlements and scattered frontier hunters to a continental economy close to rivaling the world's richest civilizations. By the early 20th century, it was a powerhouse. Men",
+  "frames": {
+    "archive": null,
+    "nb": 76,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Hyperion stands around 380 feet tall, higher than the Statue of Liberty from the ground to the tip of its torch, and is estimated to be 600 to 800 years old."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6256,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 26,
+      "debut": 1193.54,
+      "fin": 1215.3,
+      "titre": "Âge du système solaire et Olympus Mons",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6228,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 6,
+      "debut": 131.14,
+      "fin": 164.24,
+      "titre": "45 countries fund the giant arch",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5978,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 227,
+      "debut": 9112.39,
+      "fin": 9150.09,
+      "titre": "The Gilded Age: industrial growth, the Statue of Liberty and the climb of the ladder",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5839,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 14,
+      "debut": 514.64,
+      "fin": 553.28,
+      "titre": "Walking the cathedral-sized tube",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.574,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 3,
+      "debut": 108.96,
+      "fin": 143.04,
+      "titre": "Gustave: size, legend and the mystery of his teeth",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5681,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 12,
+      "debut": 449.84,
+      "fin": 482.0,
+      "titre": "Locating Gustave and estimating 25 feet",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5652,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 104,
+      "debut": 5008.96,
+      "fin": 5049.04,
+      "titre": "#9 Paraceratherium",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5629,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 4,
+      "debut": 89.12,
+      "fin": 103.27,
+      "titre": "Scale of the original sarcophagus",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5622,
+      "video_id": "YAtrJK4yliM",
+      "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+      "segment_id": 19,
+      "debut": 882.55,
+      "fin": 922.24,
+      "titre": "3. Sparta's reputation and brutal life",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5609,
+      "video_id": "0DYYdcGrbMM",
+      "titre_video": "History Is Repeating. This Is Where It Goes Wrong.",
+      "segment_id": 10,
+      "debut": 515.44,
+      "fin": 614.88,
+      "titre": "The post-WWII High (1945) and why it ends",
+      "frames": false
+    }
+  ]
+}

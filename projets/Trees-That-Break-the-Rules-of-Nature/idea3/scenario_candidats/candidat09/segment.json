@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5622,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Hyperion stands around 380 feet tall, higher than the Statue of Liberty from the ground to the tip of its torch, and is estimated to be 600 to 800 years old."
+  },
+  "video_id": "YAtrJK4yliM",
+  "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+  "url_video": "https://www.youtube.com/watch?v=YAtrJK4yliM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YAtrJK4yliM&t=882s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yatrjk4ylim-src",
+  "segment_id": 19,
+  "debut": 882.55,
+  "fin": 922.24,
+  "duree_s": 39.69,
+  "temps_estime": true,
+  "titre": "3. Sparta's reputation and brutal life",
+  "resume": "Sparta was the most heavily militarized city-state, famously without walls around 404 BC. The film version of the Spartans (Zack Snyder's 300) has little basis in reality, and life there was brutal enough to break an average person.",
+  "mots_cles": [
+    "Sparta",
+    "Spartans",
+    "404 BC",
+    "no city walls",
+    "militarized city-state",
+    "Zack Snyder",
+    "300",
+    "Gerard Butler"
+  ],
+  "texte": "Next up, this entry covers arguably the most feared army in Ancient Greece: Meet the Spartans! 3. This Is… Sparta If you’re a Zack Snyder fan- and haven’t yet sought treatment for that lifelong head injury- you’re probably hoping to end up in Sparta, the most heavily militarized city-state in Ancient Greece. Famously, during the height of their power at around 404 BC, Sparta had no walls surrounding their city. They were that confident in the power of the Spartans to defend them. But here’s the sad reality; Snyder’s Spartans have next to no basis in reality. And life in Sparta was brutal enough to break an average person – and they don’t come more average than you.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 79,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

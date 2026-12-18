@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.6256,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Hyperion stands around 380 feet tall, higher than the Statue of Liberty from the ground to the tip of its torch, and is estimated to be 600 to 800 years old."
+  },
+  "video_id": "c8dlJJuqcOQ",
+  "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+  "url_video": "https://www.youtube.com/watch?v=c8dlJJuqcOQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=c8dlJJuqcOQ&t=1193s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-c8dljjuqcoq-src",
+  "segment_id": 26,
+  "debut": 1193.54,
+  "fin": 1215.3,
+  "duree_s": 21.76,
+  "temps_estime": true,
+  "titre": "Âge du système solaire et Olympus Mons",
+  "resume": "The solar system is about 4.6 billion years old and the Sun will become a red giant in roughly 5 billion years. Olympus Mons, an extinct volcano on Mars about 15 miles high, is the tallest known mountain and nearly three times Everest.",
+  "mots_cles": [
+    "solar system age",
+    "4.6 billion years",
+    "red giant",
+    "Sun",
+    "Olympus Mons",
+    "Mars",
+    "tallest mountain",
+    "Mount Everest"
+  ],
+  "texte": "37, our solar system is about 4.6 billion years old and scientists believe it will last another 5 billion years before our sun turns into a red giant. [music] 36, the tallest mountain known to man is Olympus Mons, an extinct volcano on Mars with a peak 15 miles high. It's nearly three times larger than Mount Everest.",
+  "frames": {
+    "archive": null,
+    "nb": 43,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
