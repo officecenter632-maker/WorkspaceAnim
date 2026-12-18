@@ -1,0 +1,43 @@
+{
+  "rang": 1,
+  "score": 0.5958,
+  "idee_recherchee": {
+    "numero": 41,
+    "id": 41,
+    "texte": "The cut tree's rings showed it was at least 4,862 years old, older than Methuselah; he had cut down the oldest known tree in the world, now known as Prometheus."
+  },
+  "video_id": "bmROtxlt1hM",
+  "titre_video": "Disembowelment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=bmROtxlt1hM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=bmROtxlt1hM&t=123s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-bmrotxlt1hm-src",
+  "segment_id": 3,
+  "debut": 123.48,
+  "fin": 174.4,
+  "duree_s": 50.92,
+  "temps_estime": false,
+  "titre": "Mythological origins: Prometheus and Judas",
+  "resume": "Traces disembowelment from animal butchery to human punishment in mythology. Zeus punishes Prometheus for stealing fire by having an eagle eat his regrowing liver every day, and some Christian tellings of Judas's death say his intestines spilled out when he hanged.",
+  "mots_cles": [
+    "Prometheus",
+    "Zeus",
+    "eagle",
+    "liver",
+    "Greek mythology",
+    "Judas",
+    "Christian mythology",
+    "butchery",
+    "fire",
+    "gods"
+  ],
+  "texte": "You may be wondering: Where did human beings get the idea to start ripping people’s guts out? Obviously, it’s been a fixture of animal butchery since we’ve been eating meat. Still, disembowelment has been intertwined with the punishment of humans in mythology for thousands of years - So much so that it’s often a choice favored by actual Gods. Take the Ancient Greek myth of Prometheus, who stole the gift of fire from the gods on behalf of humanity - And Zeus, King of the Greek Gods, wasn’t happy about that. As punishment, he had Prometheus lashed to a rock, where an eagle would turn up daily, chew through his body, and eat his liver. His liver would then grow back so the eagle could return the next day and eat it again. Thousands of years later, in Christian mythology, some tellings of the death of Judas, the disciple who betrayed Jesus to the Romans for silver, report that his intestines spilled out of his body upon his hanging.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 102,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5713,
+  "idee_recherchee": {
+    "numero": 41,
+    "id": 41,
+    "texte": "The cut tree's rings showed it was at least 4,862 years old, older than Methuselah; he had cut down the oldest known tree in the world, now known as Prometheus."
+  },
+  "video_id": "9_uwoyOBaWs",
+  "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=9_uwoyOBaWs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9_uwoyOBaWs&t=115s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-9-uwoyobaws-src",
+  "segment_id": 5,
+  "debut": 115.32,
+  "fin": 145.92,
+  "duree_s": 30.6,
+  "temps_estime": false,
+  "titre": "Code of Hammurabi and 'an eye for an eye'",
+  "resume": "Dismemberment appears in the Code of Hammurabi, laws codified by the Babylonian king in 1772 BC. His justice was brutal and direct, matching the punishment to the crime, so anyone who dismembered someone was dismembered in return. The famous phrase 'an eye for an eye, a tooth for a tooth' comes from this approach.",
+  "mots_cles": [
+    "Code of Hammurabi",
+    "Babylon",
+    "1772 BC",
+    "eye for an eye",
+    "tooth for a tooth",
+    "retributive justice",
+    "ancient law",
+    "punishment fits the crime"
+  ],
+  "texte": "lexicon for a long time, at the very least since the famous Code of Hammurabi, a set of laws codified by the ancient Babylonian King in 1772 BC. If you’ve heard the phrase, “An eye for an eye, a tooth for a tooth”, then you’re already familiar with this. Hammurabi’s approach to justice was brutal and direct, up to and including dismemberment. He made sure the punishment always fit the crime. So if you dismembered someone and got caught, you got dismembered as punishment. In that regard, King Hammurabi was probably the ultimate in “Tough but fair” by technicality.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

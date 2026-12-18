@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 41,
+    "id": 41,
+    "texte": "The cut tree's rings showed it was at least 4,862 years old, older than Methuselah; he had cut down the oldest known tree in the world, now known as Prometheus."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5958,
+      "video_id": "bmROtxlt1hM",
+      "titre_video": "Disembowelment - Worst Punishments in the History of Mankind",
+      "segment_id": 3,
+      "debut": 123.48,
+      "fin": 174.4,
+      "titre": "Mythological origins: Prometheus and Judas",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5782,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 12,
+      "debut": 237.11,
+      "fin": 268.42,
+      "titre": "HMS Challenger Megalodon teeth dated 10,000 years old",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5764,
+      "video_id": "wcZ7q219JS8",
+      "titre_video": "50 Horrifying Auschwitz Facts You Were Never Taught",
+      "segment_id": 7,
+      "debut": 179.2,
+      "fin": 207.2,
+      "titre": "Fritzsch's welcome speech and the Christmas tree",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5749,
+      "video_id": "dg6bbyhFjhc",
+      "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+      "segment_id": 37,
+      "debut": 1702.2,
+      "fin": 1745.57,
+      "titre": "The Lament Configuration and Pinhead's transformation",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5741,
+      "video_id": "0DYYdcGrbMM",
+      "titre_video": "History Is Repeating. This Is Where It Goes Wrong.",
+      "segment_id": 7,
+      "debut": 350.96,
+      "fin": 416.8,
+      "titre": "Strauss-Howe generational theory: saecula and the first turning (the High)",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5738,
+      "video_id": "r8mu868qqBA",
+      "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "segment_id": 15,
+      "debut": 435.52,
+      "fin": 484.32,
+      "titre": "Blue lotus in Ancient Egypt: euphoria and symbol of immortality",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5721,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 26,
+      "debut": 1193.54,
+      "fin": 1215.3,
+      "titre": "Âge du système solaire et Olympus Mons",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5713,
+      "video_id": "9_uwoyOBaWs",
+      "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+      "segment_id": 5,
+      "debut": 115.32,
+      "fin": 145.92,
+      "titre": "Code of Hammurabi and 'an eye for an eye'",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5697,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 3,
+      "debut": 108.96,
+      "fin": 143.04,
+      "titre": "Gustave: size, legend and the mystery of his teeth",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5674,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 6,
+      "debut": 217.36,
+      "fin": 258.24,
+      "titre": "First kills in the 1970s and bodies left uneaten",
+      "frames": true
+    }
+  ]
+}

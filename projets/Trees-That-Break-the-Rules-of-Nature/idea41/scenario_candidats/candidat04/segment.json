@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.5749,
+  "idee_recherchee": {
+    "numero": 41,
+    "id": 41,
+    "texte": "The cut tree's rings showed it was at least 4,862 years old, older than Methuselah; he had cut down the oldest known tree in the world, now known as Prometheus."
+  },
+  "video_id": "dg6bbyhFjhc",
+  "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+  "url_video": "https://www.youtube.com/watch?v=dg6bbyhFjhc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dg6bbyhFjhc&t=1702s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dg6bbyhfjhc-src",
+  "segment_id": 37,
+  "debut": 1702.2,
+  "fin": 1745.57,
+  "duree_s": 43.37,
+  "temps_estime": false,
+  "titre": "The Lament Configuration and Pinhead's transformation",
+  "resume": "Spencer found the Sorrow Configuration, a puzzle box over 200 years old that opens a portal to hell, the kingdom of Leviathan. In hell he experienced all pleasure and torture and became the cenobite Pinhead, merged with a Mayan prince, and now seeks to torture you.",
+  "mots_cles": [
+    "Lament Configuration",
+    "puzzle box",
+    "Leviathan",
+    "hell",
+    "cenobite",
+    "Pinhead",
+    "interdimensional portal",
+    "torture"
+  ],
+  "texte": "And yet, he yearned for something more. Finally, he found The Sorrow Configuration, a puzzle, created by a brilliant engineer over 200 years ago and filled with dark magic. When assembled correctly, the box opens an interdimensional portal to hell, the kingdom of Leviathan. Drawn into hell, Spencer experienced all possible pleasures and tortures, and finally- eventually turned into a cenobite, known like Pinhead when his soul and spirit Mayan prince Si Teuk Teka merged together. So you accidentally caused an interdimensional an entity that now seeks to peel off the skin from your body, forever torturing you with all possible types of pain and pleasure in the universe.",
+  "frames": {
+    "archive": null,
+    "nb": 87,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
