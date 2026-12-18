@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.6372,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=2750s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 53,
+  "debut": 2750.51,
+  "fin": 2816.92,
+  "duree_s": 66.41,
+  "temps_estime": true,
+  "titre": "Uncertainty about nuclear war effects: RAND's Edward Geist",
+  "resume": "The production of black smoke is not disputed but its effects on weather and the environment are unprecedented. RAND researcher Edward Geist stresses the uncertainty, since the only real case is the bombings of Japan and today's weapons differ: Hiroshima and Nagasaki's bombs versus the Tsar Bomba, the largest existing weapon, at about 50 million tons.",
+  "mots_cles": [
+    "Edward Geist",
+    "RAND",
+    "uncertainty",
+    "Hiroshima",
+    "Nagasaki",
+    "Tsar Bomba",
+    "nuclear winter models",
+    "planetary apocalypse"
+  ],
+  "texte": "However, nothing is simple when it comes to the end of the world. The production of massive amounts of black smoke isn't disputed, but the exact effects on global weather and the environment are so unprecedented that no one knows how much the planet would change. In the words of [music] RAND nuclear policy researcher Dr. Edward Geist, \"The main thing to keep in mind is that there is a tremendous amount of uncertainty about what a real nuclear war would be like. [music] The only real-world case we have is the atomic bombings of Japan at the end of World War II, and we have good reason to doubt that nuclear weapons used in today's environment would be similar. For context, the bombs dropped on Hiroshima and Nagasaki in the 1940s were equivalent in power to about 20 million tons of TNT. The modern Tsar Bomba, the largest nuclear weapon that currently exists, is closer to 50 million tons.\" As Geist said, [music] \"So much of the theory we've been discussing comes from the template set by those two fateful bombs, and extrapolating based on the data of modern nuclear arsenals. So, could all of this really turn into a true planetary apocalypse, a nuclear winter, a permanently scarred Earth? And if so, how many nukes would it actually take?\"",
+  "frames": {
+    "archive": null,
+    "nb": 132,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

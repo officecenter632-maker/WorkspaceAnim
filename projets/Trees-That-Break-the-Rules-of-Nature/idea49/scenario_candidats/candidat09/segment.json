@@ -1,0 +1,39 @@
+{
+  "rang": 9,
+  "score": 0.6225,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "vntKopJeeuo",
+  "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+  "url_video": "https://www.youtube.com/watch?v=vntKopJeeuo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vntKopJeeuo&t=508s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vntkopjeeuo-src",
+  "segment_id": 17,
+  "debut": 508.39,
+  "fin": 529.1,
+  "duree_s": 20.71,
+  "temps_estime": false,
+  "titre": "20,000 years of contamination and closing question",
+  "resume": "The areas most exposed to radiation around Chernobyl are said to be unsafe to live in for 20,000 years. Viewers are asked whether they would have gone down to find the valves, then invited to watch a video on the causes of the accident and to subscribe.",
+  "mots_cles": [
+    "20,000 years",
+    "uninhabitable",
+    "long-term contamination",
+    "comments",
+    "subscribe",
+    "outro"
+  ],
+  "texte": "We are told that the areas most exposed to large amounts of radiation won’t be safe to live for 20,000 years. What do you think about this story? Would you have gone down to find those valves? Tell us in the comments. Also, be sure to check out our other video What Caused the Catastrophic Nuclear Accident in Chernobyl?. Thanks for watching, and as always, don’t forget to like, share and subscribe. See you next time.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 42,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

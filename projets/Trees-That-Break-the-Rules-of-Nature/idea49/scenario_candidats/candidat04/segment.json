@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.641,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "UMryoM03Nec",
+  "titre_video": "How To Survive Nuclear Explosion",
+  "url_video": "https://www.youtube.com/watch?v=UMryoM03Nec",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UMryoM03Nec&t=601s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umryom03nec-src",
+  "segment_id": 20,
+  "debut": 601.16,
+  "fin": 629.84,
+  "duree_s": 28.68,
+  "temps_estime": false,
+  "titre": "Timing, location and survival odds",
+  "resume": "Surviving a nuclear attack is largely timing and location: the wrong place at the wrong time offers little chance, but most people would survive an attack on their city. A strike on Los Angeles could kill 1.5 million of 4 million people, and less dense cities fare better; a closing joke warns that a refrigerator won't save you.",
+  "mots_cles": [
+    "survival odds",
+    "Los Angeles",
+    "1.5 million deaths",
+    "population density",
+    "most people survive",
+    "timing and location",
+    "refrigerator joke",
+    "city nuclear attack"
+  ],
+  "texte": "Like many things in life, surviving a nuclear attack is largely a matter of timing and location. If you're in the wrong place at the wrong time, there's little chance of survival for you, but even as destructive as these fearsome weapons are, the fact is that most people would survive a nuclear attack on their city. In a city like Los Angeles for instance, a nuclear attack could kill 1.5 million out of a population of 4 million, but if your city is less densely packed, your odds of survival are much greater. Just whatever you do, don't think you can survive a nuclear explosion inside a refrigerator.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6655,
+      "video_id": "ZWbjwKfH-7o",
+      "titre_video": "Crazy Last Second Decisions That Changed World History",
+      "segment_id": 8,
+      "debut": 460.56,
+      "fin": 507.28,
+      "titre": "Clouds over Kokura divert the second atomic bomb",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6632,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 4,
+      "debut": 182.49,
+      "fin": 242.69,
+      "titre": "The 1908 Tunguska event in Siberia",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6538,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 55,
+      "debut": 2859.16,
+      "fin": 2899.97,
+      "titre": "A 100-kiloton detonation: scale compared with Hiroshima and Nagasaki",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.641,
+      "video_id": "UMryoM03Nec",
+      "titre_video": "How To Survive Nuclear Explosion",
+      "segment_id": 20,
+      "debut": 601.16,
+      "fin": 629.84,
+      "titre": "Timing, location and survival odds",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6372,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 53,
+      "debut": 2750.51,
+      "fin": 2816.92,
+      "titre": "Uncertainty about nuclear war effects: RAND's Edward Geist",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6303,
+      "video_id": "UMryoM03Nec",
+      "titre_video": "How To Survive Nuclear Explosion",
+      "segment_id": 6,
+      "debut": 165.7,
+      "fin": 201.17,
+      "titre": "Hiroshima and Nagasaki and why airbursts cause less fallout",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6296,
+      "video_id": "vntKopJeeuo",
+      "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+      "segment_id": 1,
+      "debut": 0.11,
+      "fin": 17.58,
+      "titre": "Introduction: Chernobyl could have been far worse",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6226,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 245,
+      "debut": 11428.98,
+      "fin": 11467.86,
+      "titre": "Why Hiroshima and Nagasaki are habitable: airburst vs ground burst",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6225,
+      "video_id": "vntKopJeeuo",
+      "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+      "segment_id": 17,
+      "debut": 508.39,
+      "fin": 529.1,
+      "titre": "20,000 years of contamination and closing question",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.6203,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 11,
+      "debut": 634.0,
+      "fin": 698.8,
+      "titre": "Doomsday bombs, 1979 estimates and the verdict on nuclear war",
+      "frames": false
+    }
+  ]
+}

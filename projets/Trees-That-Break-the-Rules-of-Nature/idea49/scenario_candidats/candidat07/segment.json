@@ -1,0 +1,39 @@
+{
+  "rang": 7,
+  "score": 0.6296,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "vntKopJeeuo",
+  "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+  "url_video": "https://www.youtube.com/watch?v=vntKopJeeuo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vntKopJeeuo&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vntkopjeeuo-src",
+  "segment_id": 1,
+  "debut": 0.11,
+  "fin": 17.58,
+  "duree_s": 17.47,
+  "temps_estime": false,
+  "titre": "Introduction: Chernobyl could have been far worse",
+  "resume": "The 1986 Chernobyl nuclear disaster shook the world, but it could have been much worse without a few extremely brave people. The events of the fateful day are to be recalled before turning to them.",
+  "mots_cles": [
+    "Chernobyl",
+    "1986",
+    "nuclear disaster",
+    "heroes",
+    "bravery",
+    "worse catastrophe"
+  ],
+  "texte": "If you caught our show on the Chernobyl nuclear disaster you’ll know all about what happened on April 25, 1986 and how it shook the world. What you might not know is that it could have been much, much worse had it not been for the extremely brave people we are going to talk about today. But first let’s see what happened on that fateful day.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 35,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

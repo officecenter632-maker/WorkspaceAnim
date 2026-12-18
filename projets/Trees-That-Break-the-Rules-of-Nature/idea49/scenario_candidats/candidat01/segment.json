@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6655,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "ZWbjwKfH-7o",
+  "titre_video": "Crazy Last Second Decisions That Changed World History",
+  "url_video": "https://www.youtube.com/watch?v=ZWbjwKfH-7o",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZWbjwKfH-7o&t=460s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zwbjwkfh-7o-src",
+  "segment_id": 8,
+  "debut": 460.56,
+  "fin": 507.28,
+  "duree_s": 46.72,
+  "temps_estime": false,
+  "titre": "Clouds over Kokura divert the second atomic bomb",
+  "resume": "On August 9, 1945, three days after Hiroshima, a B-29 carrying an atomic bomb found Kokura, an industrial hub on Kyushu, hidden by cloud cover and smoke from burning coal tar. The bomber had to give up the primary target.",
+  "mots_cles": [
+    "Kokura",
+    "atomic bomb",
+    "B-29",
+    "August 9 1945",
+    "Hiroshima",
+    "cloud cover",
+    "Kyushu",
+    "Japan surrender"
+  ],
+  "texte": "Cloudy Weather Saves Thousands of Lives From Atomic Hellfire August 9th, 1945. Three days earlier the United States had dropped an atomic bomb on Hiroshima, unleashing untold devastation. Warned of further atomic attacks, Japan still refused to surrender. Now a nuclear-laden B29 bomber crosses the skies over Japan unescorted. The Japanese air force has been so thoroughly decimated that no fighters rise up to meet it. Early in the morning, the B29 had been forced to abandon its original target of Kokura, a heavily industrialized city on the northern tip of Kyushu island. The city is a hub of military production, but that morning heavy cloud clover has obscured the target. The city's plants had been ordered the day before to burn coal tar in order to produce heavy clouds of dark smoke, but the weather has also conspired to save the Japanese city.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 93,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

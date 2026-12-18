@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.6632,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=182s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 4,
+  "debut": 182.49,
+  "fin": 242.69,
+  "duree_s": 60.2,
+  "temps_estime": false,
+  "titre": "The 1908 Tunguska event in Siberia",
+  "resume": "The Tunguska explosion in 1908 released about 15 megatons of TNT, roughly 1,000 times Hiroshima, and flattened some 80 million trees in a sparsely populated area. A witness account describes falling trees, fire and a violent shock wave.",
+  "mots_cles": [
+    "Tunguska",
+    "1908",
+    "Siberia",
+    "15 megatons",
+    "witness account",
+    "80 million trees",
+    "airburst"
+  ],
+  "texte": "We haven't had too many impact events to write home about in modern times. Although in 1908, there was the Tunguska event in Siberia. It's said this produced the power of around 15 megatons of TNT, which is 1,000 times more powerful than the atomic bomb dropped on Hiroshima. Fortunately, not many people lived anywhere near it to be hit, so the explosion just wiped out forest land, and we're talking about 80 million trees. There were quite a few witnesses though. One of them described the event like this. [music] We started crying out, father, mother, brother, but no one answered. There was noise beyond the hut. We could hear trees falling down. She Karen and I got out of our sleeping bags and wanted to run out, but then the thunder struck. This was the first thunder. The earth began to move and rock. The wind hit our hut and knocked it over. My body was pushed down by sticks, but my head was in the clear. Then I saw a wonder. Trees were falling. The branches were on fire. It became mighty bright. Had that thing hit a [music] major city, and for sure it's only a matter of cosmic luck that it didn't, it could have killed many, many",
+  "frames": {
+    "archive": null,
+    "nb": 121,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

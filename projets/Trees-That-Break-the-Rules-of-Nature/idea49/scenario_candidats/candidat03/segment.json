@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.6538,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=2859s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 55,
+  "debut": 2859.16,
+  "fin": 2899.97,
+  "duree_s": 40.81,
+  "temps_estime": true,
+  "titre": "A 100-kiloton detonation: scale compared with Hiroshima and Nagasaki",
+  "resume": "New section on what a nuclear explosion does to the human body, starting with a 100-kiloton weapon detonating over a city and erasing the area around ground zero. For scale, Little Boy at Hiroshima was roughly 15 kilotons and Fat Man at Nagasaki about 21, so this is nearly five times greater than the only nuclear weapons ever used in war.",
+  "mots_cles": [
+    "100-kiloton weapon",
+    "ground zero",
+    "Little Boy",
+    "Fat Man",
+    "Hiroshima",
+    "Nagasaki",
+    "nuclear explosion effects",
+    "blast scale"
+  ],
+  "texte": "The unthinkable has happened. A blinding flash, a thunderous roar, and a towering mushroom cloud rise as the world and you change in an instant. So, what really happens to your body during a nuclear explosion? Brace yourself. The reality of what comes next is devastating. [music] A 100-kiloton nuclear weapon has just detonated over the city. The area around ground zero isn't damaged, [music] it's erased. And as the shockwave races outward, you're about to feel what that level of destruction truly means. For the scale, the Little Boy bomb dropped on Hiroshima was roughly 15 kilotons, and Fat Man over Nagasaki was about 21. What you're in the path of now is nearly five times greater than the [music] only nuclear weapons ever used in war.",
+  "frames": {
+    "archive": null,
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

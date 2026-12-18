@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.6303,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "UMryoM03Nec",
+  "titre_video": "How To Survive Nuclear Explosion",
+  "url_video": "https://www.youtube.com/watch?v=UMryoM03Nec",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UMryoM03Nec&t=165s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umryom03nec-src",
+  "segment_id": 6,
+  "debut": 165.7,
+  "fin": 201.17,
+  "duree_s": 35.47,
+  "temps_estime": false,
+  "titre": "Hiroshima and Nagasaki and why airbursts cause less fallout",
+  "resume": "Hiroshima and Nagasaki are habitable today because the United States chose airbursts; impact detonations would have left them as uninhabitable as Chernobyl. An airburst discharges most radioactive products into the upper atmosphere and space, while a groundburst irradiates millions of tons of soil and debris that rain back down as fallout.",
+  "mots_cles": [
+    "Hiroshima",
+    "Nagasaki",
+    "airburst",
+    "Chernobyl",
+    "radioactive fallout",
+    "irradiated soil and debris",
+    "upper atmosphere",
+    "uninhabitable",
+    "atomic bombings"
+  ],
+  "texte": "The only reason Japanese citizens continue to be able to live in the cities of Nagasaki and Hiroshima is because the United States opted for an airburst over the target. Had the bombs been allowed to detonate on impact as some had wanted, those two cities would remain as uninhabitable as Chernobyl to this day. The reason for the disparity in fallout is because an airburst tends to actually discharge most of its radioactive products into the uppermost layers of the atmosphere and into space, while a groundburst instantly irradiates millions of tons of soil and debris which is vaporized and sucked up into the atmosphere, only to rain back down later like hell's version of snow.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 71,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

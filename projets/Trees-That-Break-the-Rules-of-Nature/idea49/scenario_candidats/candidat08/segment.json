@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.6226,
+  "idee_recherchee": {
+    "numero": 49,
+    "id": 49,
+    "texte": "The next tree survived something far more violent: on August 6th, 1945 an atomic bomb exploded over Hiroshima, devastating most of the city, and some predicted nothing would grow there for 75 years."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=11428s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 245,
+  "debut": 11428.98,
+  "fin": 11467.86,
+  "duree_s": 38.88,
+  "temps_estime": false,
+  "titre": "Why Hiroshima and Nagasaki are habitable: airburst vs ground burst",
+  "resume": "Hiroshima and Nagasaki are habitable today because an attack by another nation would almost certainly use airburst weapons, whereas a ground burst limits destruction but creates massive plumes of irradiated material. An airburst maximizes shock wave and thermal damage while sending much of the radioactive output into the atmosphere or space, and people lived in the ruins within days with few health effects.",
+  "mots_cles": [
+    "Hiroshima",
+    "Nagasaki",
+    "airburst",
+    "ground burst",
+    "shock wave",
+    "thermal radiation",
+    "radioactive output",
+    "habitable"
+  ],
+  "texte": "But, there's a reason why both Hiroshima and Nagasaki are habitable today, and that's because a nuclear attack from another nation will almost certainly [music] be of the airburst variety. A ground burst weapon is one designed to explode when it hits the ground. This greatly limits its destructive potential, but also causes massive plumes of irradiated material. However, [music] an airburst weapon explodes above its target, so the destructive shock wave and thermal radiation can hit as wide an area as possible. This also comes with the benefit of shooting much of the weapon's radioactive [music] output into the atmosphere or into space. Within days of both the Hiroshima and Nagasaki explosions, people were inhabiting the ruins and living lives [music] with few, if any, health effects. So,",
+  "frames": {
+    "archive": null,
+    "nb": 78,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
