@@ -1,0 +1,39 @@
+{
+  "rang": 8,
+  "score": 0.5219,
+  "idee_recherchee": {
+    "numero": 20,
+    "id": 20,
+    "texte": "The record for the biggest canopy belongs to a banyan in southern India called Thimmamma Marrimanu, covering close to 5 acres."
+  },
+  "video_id": "IejpU9fpX5s",
+  "titre_video": "Animals That No Longer Exist Because Humans Suck",
+  "url_video": "https://www.youtube.com/watch?v=IejpU9fpX5s",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=IejpU9fpX5s&t=262s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-iejpu9fpx5s-src",
+  "segment_id": 11,
+  "debut": 262.17,
+  "fin": 298.27,
+  "duree_s": 36.1,
+  "temps_estime": false,
+  "titre": "Megaladapis, the giant koala lemur",
+  "resume": "Number 7, Megaladapis or koala lemur, was a large extinct lemur of Madagascar, about 1.3 to 1.5 m long and 50 kg. Its squat body, long arms and curved grasping hands and feet suited life in trees but not walking on the ground.",
+  "mots_cles": [
+    "Megaladapis",
+    "koala lemur",
+    "Madagascar",
+    "giant lemur",
+    "arboreal",
+    "primate"
+  ],
+  "texte": "7. Megaladapis (Koala Lemur) Megaladapis, or the Koala Lemur, was one of three extinct species of lemurs that inhabited Madagascar. About 4 to 5 feet (1.3 to 1.5 meters) in length and 110 lbs (50 kg) in weight, Koala Lemurs would have been one of the biggest lemurs on the island. Perfectly evolved to live in trees, its body was squat and built more like a modern koala- hence the name- and it had long arms with fingers, feet and toes specialized for grasping trees. Unlike other lemurs, the koala lemur had curved hands and feet and its ankles and wrists lacked the stability needed to travel on the ground.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 72,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

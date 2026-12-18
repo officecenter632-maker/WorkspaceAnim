@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5151,
+  "idee_recherchee": {
+    "numero": 20,
+    "id": 20,
+    "texte": "The record for the biggest canopy belongs to a banyan in southern India called Thimmamma Marrimanu, covering close to 5 acres."
+  },
+  "video_id": "c8dlJJuqcOQ",
+  "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+  "url_video": "https://www.youtube.com/watch?v=c8dlJJuqcOQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=c8dlJJuqcOQ&t=1253s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-c8dljjuqcoq-src",
+  "segment_id": 28,
+  "debut": 1253.03,
+  "fin": 1272.44,
+  "duree_s": 19.41,
+  "temps_estime": true,
+  "titre": "Le Soleil face à VY Canis Majoris",
+  "resume": "The Sun is 300,000 times larger than Earth but a lightweight in the universe. VY Canis Majoris is the largest known star at 1,400 times the Sun's size and would extend past Jupiter if placed in our solar system.",
+  "mots_cles": [
+    "Sun size",
+    "VY Canis Majoris",
+    "largest star",
+    "1,400 times larger",
+    "Jupiter",
+    "stellar size comparison"
+  ],
+  "texte": "32, our sun is 300,000 times larger than the Earth, but in the universe, it's a lightweight. 31, the largest star in the known universe >> [music] >> is VY Canis Majoris. It's 1,400 times larger than our own sun. If you stuck it in our solar system, it would extend all the way past Jupiter.",
+  "frames": {
+    "archive": null,
+    "nb": 38,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

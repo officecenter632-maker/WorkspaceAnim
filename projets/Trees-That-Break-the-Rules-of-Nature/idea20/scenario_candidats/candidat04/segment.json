@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5328,
+  "idee_recherchee": {
+    "numero": 20,
+    "id": 20,
+    "texte": "The record for the biggest canopy belongs to a banyan in southern India called Thimmamma Marrimanu, covering close to 5 acres."
+  },
+  "video_id": "AmXb2s1_UWo",
+  "titre_video": "Could You Survive Living Underground Forever?",
+  "url_video": "https://www.youtube.com/watch?v=AmXb2s1_UWo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AmXb2s1_UWo&t=42s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-amxb2s1-uwo-src",
+  "segment_id": 3,
+  "debut": 42.7,
+  "fin": 66.28,
+  "duree_s": 23.58,
+  "temps_estime": false,
+  "titre": "Topolandia: the Costa Rican underground mansion",
+  "resume": "No one really lives underground full time, but the closest example is a Costa Rican man nicknamed the Hobbit, who lives in Topolandia with his wife and two kids. The 2,000 square foot home lies 15 to 63 feet below ground and has normal amenities including plumbing, which raises the question of how long one could stay down.",
+  "mots_cles": [
+    "Topolandia",
+    "Costa Rica",
+    "underground mansion",
+    "the Hobbit",
+    "2,000 square feet",
+    "plumbing",
+    "living underground",
+    "underground house"
+  ],
+  "texte": "First of all, no one really lives underground and doesn’t come up at all. Perhaps the closest thing we have right now is a Costa Rican man who presently lives in his underground mansion that he calls Topolandia. He’s been called the Hobbit, and he lives down there with his wife and two kids. His 2,000 square foot place is between 15 and 63 feet underground, has all the mod cons of a normal house, including plumbing. So, that’s a start, but how long could he stay down there and not come up?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 47,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

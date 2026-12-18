@@ -1,0 +1,38 @@
+{
+  "rang": 5,
+  "score": 0.5315,
+  "idee_recherchee": {
+    "numero": 20,
+    "id": 20,
+    "texte": "The record for the biggest canopy belongs to a banyan in southern India called Thimmamma Marrimanu, covering close to 5 acres."
+  },
+  "video_id": "IejpU9fpX5s",
+  "titre_video": "Animals That No Longer Exist Because Humans Suck",
+  "url_video": "https://www.youtube.com/watch?v=IejpU9fpX5s",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=IejpU9fpX5s&t=396s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-iejpu9fpx5s-src",
+  "segment_id": 17,
+  "debut": 396.03,
+  "fin": 417.42,
+  "duree_s": 21.39,
+  "temps_estime": false,
+  "titre": "Elephant bird, a giant of Madagascar",
+  "resume": "Number 4, the elephant bird, belonged to a family of huge flightless birds of Madagascar, about 3 m tall and 730 kg. Its eggs weighed up to 10 kg.",
+  "mots_cles": [
+    "elephant bird",
+    "Madagascar",
+    "flightless bird",
+    "giant bird",
+    "giant eggs"
+  ],
+  "texte": "4. Elephant Bird Weighing it at a whopping 1,600 pounds (730 kg) and standing 9.8 feet (3 meters) tall, the Elephant Bird was one of a family of huge flightless birds that lived on the island of Madagascar. Laying eggs that weighed up to 22 pounds (10 kg), elephant birds were an impressive specimen indeed, and their eggs would have made for a hell of an omelette.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 42,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 20,
+    "id": 20,
+    "texte": "The record for the biggest canopy belongs to a banyan in southern India called Thimmamma Marrimanu, covering close to 5 acres."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5541,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 82,
+      "debut": 3947.92,
+      "fin": 4003.2,
+      "titre": "#7 Megaladapis (koala lemur)",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5537,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 12,
+      "debut": 449.84,
+      "fin": 482.0,
+      "titre": "Locating Gustave and estimating 25 feet",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5376,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 107,
+      "debut": 5117.28,
+      "fin": 5154.32,
+      "titre": "#6 Palaeoloxodon namadicus",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5328,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 3,
+      "debut": 42.7,
+      "fin": 66.28,
+      "titre": "Topolandia: the Costa Rican underground mansion",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5315,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 17,
+      "debut": 396.03,
+      "fin": 417.42,
+      "titre": "Elephant bird, a giant of Madagascar",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5275,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.525,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 50,
+      "debut": 2076.4,
+      "fin": 2104.32,
+      "titre": "Corbett's later career, the Bachelor of Powalgarh and Jim Corbett National Park",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5219,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 11,
+      "debut": 262.17,
+      "fin": 298.27,
+      "titre": "Megaladapis, the giant koala lemur",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5151,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 28,
+      "debut": 1253.03,
+      "fin": 1272.44,
+      "titre": "Le Soleil face à VY Canis Majoris",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5143,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 2,
+      "debut": 10.38,
+      "fin": 36.5,
+      "titre": "Largest Great White Sharks and disputed giants",
+      "frames": true
+    }
+  ]
+}

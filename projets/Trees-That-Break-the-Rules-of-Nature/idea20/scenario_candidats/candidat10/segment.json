@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5143,
+  "idee_recherchee": {
+    "numero": 20,
+    "id": 20,
+    "texte": "The record for the biggest canopy belongs to a banyan in southern India called Thimmamma Marrimanu, covering close to 5 acres."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=10s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 2,
+  "debut": 10.38,
+  "fin": 36.5,
+  "duree_s": 26.12,
+  "temps_estime": false,
+  "titre": "Largest Great White Sharks and disputed giants",
+  "resume": "The biggest reliably measured Great White was a 20 ft (6.4 m), 7,330 lb shark caught off Cuba in 1945. Larger sharks were reported in South Australia in 1870 (36 ft) and another at 37 ft, but biologists dismiss them as too big for Great Whites.",
+  "mots_cles": [
+    "Great White Shark",
+    "largest shark",
+    "Cuba 1945",
+    "South Australia 1870",
+    "36 feet",
+    "37 feet",
+    "biologists",
+    "fish stories"
+  ],
+  "texte": "The biggest Great White Shark ever discovered and reliably measured was a 20 foot (6.4 meter) long, 7,330 lb (3,320 kg) shark found off the waters of Cuba in 1945. Yet even larger sharks have reportedly been caught: one in South Australia in 1870 measured at 36 feet (10.97 meters), and another measuring 37 feet (11.28 meters) - though both have been dismissed by biologists due to the sheer size, claiming it's impossible Great Whites could grow that big.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 52,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
