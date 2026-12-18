@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.6204,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Hyperion is close to the limit of what physics allows: a tree has to pull water up from its roots, which gets harder with height, and scientists calculate no tree can grow much past 400 to 425 feet."
+  },
+  "video_id": "SbXNmVsp_t8",
+  "titre_video": "Could Aliens 65 Million Light Years Away from Earth See Dinosaurs Alive?",
+  "url_video": "https://www.youtube.com/watch?v=SbXNmVsp_t8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=SbXNmVsp_t8&t=197s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-sbxnmvsp-t8-src",
+  "segment_id": 10,
+  "debut": 197.65,
+  "fin": 229.77,
+  "duree_s": 32.12,
+  "temps_estime": false,
+  "titre": "Diffraction limit: a 36-million-mile lens for one pixel",
+  "resume": "Quantum properties of light limit how well any lens can focus, and no intelligence can bypass that physics. Seeing Earth as a single pixel would need a lens over 36 million miles across, about a third of the distance to the Sun and half of Mercury's orbit.",
+  "mots_cles": [
+    "resolution limit",
+    "diffraction",
+    "giant lens",
+    "36 million miles",
+    "one pixel",
+    "physics of light",
+    "Mercury orbit",
+    "alien telescope size"
+  ],
+  "texte": "So how big does an alien telescope need to be? Fundamentally, a given lens can only focus light so well due to quantum properties of light. No matter how superintelligent these aliens are, they can’t cheat fundamental physics. Using what we know about the resolution limits of man-made lenses, physicists can calculate that a lens would need to be over 36 million miles across, which is about a third of the distance to the sun. This lens would fill up about half of Mercury’s orbit, and it would only give the aliens a view of the earth as one pixel. And if that wasn’t impossibly huge enough already, these aliens wanted to see dinosaurs, not just the earth.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

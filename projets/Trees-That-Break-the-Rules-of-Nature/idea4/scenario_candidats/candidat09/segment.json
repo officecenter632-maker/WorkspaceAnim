@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.6009,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Hyperion is close to the limit of what physics allows: a tree has to pull water up from its roots, which gets harder with height, and scientists calculate no tree can grow much past 400 to 425 feet."
+  },
+  "video_id": "jC9SVUBk6Fw",
+  "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+  "url_video": "https://www.youtube.com/watch?v=jC9SVUBk6Fw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jC9SVUBk6Fw&t=514s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jc9svubk6fw-src",
+  "segment_id": 14,
+  "debut": 514.64,
+  "fin": 553.28,
+  "duree_s": 38.64,
+  "temps_estime": false,
+  "titre": "Walking the cathedral-sized tube",
+  "resume": "As the astronaut walks, the tube widens from a 98 foot (30 m) ceiling at the entry to 200 feet (61 m) at 1,000 feet (305 m). The walls bow outward and the floor alternates between smooth basalt and cracked polygons formed when lava cooled and contracted.",
+  "mots_cles": [
+    "tube widening",
+    "cathedral of stone",
+    "200 feet ceiling",
+    "basalt floor",
+    "cooling polygons",
+    "contracted lava",
+    "route testing",
+    "helmet beam"
+  ],
+  "texte": "Your suit computer has already updated your heading. 2 degrees north-northeast. The lava tube opens up as you walk. At the entry point, the ceiling was 98 feet (30 meters) overhead. Now, at 1,000 feet (305 meters), it’s 200 feet (61 meters tall). The tube is not a uniform tunnel. It’s a cathedral of stone, getting bigger and more majestic with every step. Its walls bow outward in long curves. The floor is fractured into patches of smooth, basalt alternate with sections that look like cracked tile. It’s lava that cooled and contracted and split into irregular polygons eons ago. You pick your route carefully through the darkness, testing the floor where the beam of light makes depth ambiguous.",
+  "frames": {
+    "archive": null,
+    "nb": 77,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

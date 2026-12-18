@@ -1,0 +1,39 @@
+{
+  "rang": 4,
+  "score": 0.6081,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Hyperion is close to the limit of what physics allows: a tree has to pull water up from its roots, which gets harder with height, and scientists calculate no tree can grow much past 400 to 425 feet."
+  },
+  "video_id": "-ZGD3Vdtrbs",
+  "titre_video": "Astronomers Find Vortex Around A Black Hole Spinning At 70% the Speed of Light",
+  "url_video": "https://www.youtube.com/watch?v=-ZGD3Vdtrbs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=-ZGD3Vdtrbs&t=230s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zgd3vdtrbs-src",
+  "segment_id": 12,
+  "debut": 230.28,
+  "fin": 243.08,
+  "duree_s": 12.8,
+  "temps_estime": false,
+  "titre": "Spaghettification",
+  "resume": "Approaching a black hole, gravity pulls far harder on your feet than on your head. Your body is stretched out at the atomic level in a process called spaghettification.",
+  "mots_cles": [
+    "spaghettification",
+    "tidal forces",
+    "gravity gradient",
+    "stretched",
+    "atomic level",
+    "feet and head"
+  ],
+  "texte": "As you approach the black hole the gravity is so intense that the gravitational force your feet experiences is far greater than your head, and so your body would be stretched out at the atomic level in a process scientists have termed, 'spaghettification'.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 26,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

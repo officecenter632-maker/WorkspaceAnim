@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.6012,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Hyperion is close to the limit of what physics allows: a tree has to pull water up from its roots, which gets harder with height, and scientists calculate no tree can grow much past 400 to 425 feet."
+  },
+  "video_id": "4uEKLhRc_4I",
+  "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+  "url_video": "https://www.youtube.com/watch?v=4uEKLhRc_4I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=4uEKLhRc_4I&t=890s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-4ueklhrc-4i-src",
+  "segment_id": 20,
+  "debut": 890.79,
+  "fin": 934.01,
+  "duree_s": 43.22,
+  "temps_estime": false,
+  "titre": "Deeper inside Jupiter: heat, pressure and no escape",
+  "resume": "Even if a vessel passed Galileo's limit, temperatures would keep rising toward the core and the density would block sight, sound and radio signals. With no way to call for help or turn back, the gravitational pull and temperatures hotter than the Sun's surface would end any traveler.",
+  "mots_cles": [
+    "Jupiter interior",
+    "extreme pressure",
+    "temperature rise",
+    "radio signals cut off",
+    "gravitational pull",
+    "hotter than the Sun's surface",
+    "no escape",
+    "core"
+  ],
+  "texte": "Even if, by some miracle, you were in a vessel that was able to make it past the point that Galileo couldn’t, the temperature within Jupiter would only increase more and more as you got closer to the planet’s core. The temperature and pressure of this planet and its atmosphere are too extreme for living organisms to survive. Even if your spacecraft could protect you against these elements, then the heat and the pressure from the density of Jupiter’s atmosphere would mean you wouldn’t be able to see or hear anything. Radio signals would be cut off, and with no way to call for help, you’d likely be caught in the gravitational pull of the planet, with no way to turn back and fly out. Eventually, temperatures within would be higher than those found on the surface of the Sun, and that would spell a fiery end to anyone unfortunate enough to make it this far.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 87,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

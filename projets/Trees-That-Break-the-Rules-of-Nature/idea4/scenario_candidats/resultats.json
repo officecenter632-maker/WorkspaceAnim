@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Hyperion is close to the limit of what physics allows: a tree has to pull water up from its roots, which gets harder with height, and scientists calculate no tree can grow much past 400 to 425 feet."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.644,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6204,
+      "video_id": "SbXNmVsp_t8",
+      "titre_video": "Could Aliens 65 Million Light Years Away from Earth See Dinosaurs Alive?",
+      "segment_id": 10,
+      "debut": 197.65,
+      "fin": 229.77,
+      "titre": "Diffraction limit: a 36-million-mile lens for one pixel",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6088,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 36,
+      "debut": 1239.12,
+      "fin": 1272.88,
+      "titre": "Water yield per ton of regolith and the scale of mining",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6081,
+      "video_id": "-ZGD3Vdtrbs",
+      "titre_video": "Astronomers Find Vortex Around A Black Hole Spinning At 70% the Speed of Light",
+      "segment_id": 12,
+      "debut": 230.28,
+      "fin": 243.08,
+      "titre": "Spaghettification",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6035,
+      "video_id": "xHnBZng0wHA",
+      "titre_video": "Coast Guard Finally Reveals What Really Happened to OceanGate Titan Disaster",
+      "segment_id": 2,
+      "debut": 30.48,
+      "fin": 62.06,
+      "titre": "Carbon fiber micro-voids as the likely trigger at depth",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6032,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 14,
+      "debut": 431.68,
+      "fin": 487.84,
+      "titre": "One-sixth gravity and the Moon as a gas station",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.603,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6012,
+      "video_id": "4uEKLhRc_4I",
+      "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+      "segment_id": 20,
+      "debut": 890.79,
+      "fin": 934.01,
+      "titre": "Deeper inside Jupiter: heat, pressure and no escape",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6009,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 14,
+      "debut": 514.64,
+      "fin": 553.28,
+      "titre": "Walking the cathedral-sized tube",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5957,
+      "video_id": "RN0r-kljyDY",
+      "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+      "segment_id": 28,
+      "debut": 593.68,
+      "fin": 628.32,
+      "titre": "Why one pair cannot repopulate Earth",
+      "frames": true
+    }
+  ]
+}

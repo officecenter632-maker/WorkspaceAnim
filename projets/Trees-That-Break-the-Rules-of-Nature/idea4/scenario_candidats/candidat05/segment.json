@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.6035,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Hyperion is close to the limit of what physics allows: a tree has to pull water up from its roots, which gets harder with height, and scientists calculate no tree can grow much past 400 to 425 feet."
+  },
+  "video_id": "xHnBZng0wHA",
+  "titre_video": "Coast Guard Finally Reveals What Really Happened to OceanGate Titan Disaster",
+  "url_video": "https://www.youtube.com/watch?v=xHnBZng0wHA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xHnBZng0wHA&t=30s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xhnbzng0wha-src",
+  "segment_id": 2,
+  "debut": 30.48,
+  "fin": 62.06,
+  "duree_s": 31.58,
+  "temps_estime": true,
+  "titre": "Carbon fiber micro-voids as the likely trigger at depth",
+  "resume": "At about 3300 meters, the Titan faced roughly 4900 psi of external pressure. Failure would likely have started with the collapse of a microscopic void in the woven carbon fiber hull, a manufacturing defect OceanGate was likely aware of while still diving an uninspected sub.",
+  "mots_cles": [
+    "carbon fiber hull",
+    "micro-void",
+    "manufacturing defect",
+    "water pressure",
+    "4900 psi",
+    "3300 meters",
+    "implosion cause",
+    "uninspected submersible"
+  ],
+  "texte": "At a depth of around 3300 meters, the external pressure on the Titan’s would have been an astounding 4900 pounds per square inch. Disaster would have likely started with the collapse of a miniature cavity inside the tightly woven layers of carbon fiber making up the hull of the submarine. This small void- and many more like it- would have been only big enough to be spotted on a microscope. It was a manufacturing defect Oceangate were likely to be aware of, and yet continued to use their non-independently inspected submersible to take people down to crushing depths.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.6032,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Hyperion is close to the limit of what physics allows: a tree has to pull water up from its roots, which gets harder with height, and scientists calculate no tree can grow much past 400 to 425 feet."
+  },
+  "video_id": "ZjozDAryWs0",
+  "titre_video": "Inside America's First Permanent Moon Base",
+  "url_video": "https://www.youtube.com/watch?v=ZjozDAryWs0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZjozDAryWs0&t=431s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zjozdaryws0-src",
+  "segment_id": 14,
+  "debut": 431.68,
+  "fin": 487.84,
+  "duree_s": 56.16,
+  "temps_estime": false,
+  "titre": "One-sixth gravity and the Moon as a gas station",
+  "resume": "Lunar gravity is one-sixth of Earth's, so launching water or fuel from the Moon takes a fraction of the energy and cost. A Mars mission would need hundreds of tons of water and propellant, so mining Moon ice and launching from there turns the Moon into a gas station, water plant, construction yard and launchpad.",
+  "mots_cles": [
+    "lunar gravity",
+    "one-sixth gravity",
+    "Mars mission",
+    "gas station in space",
+    "propellant",
+    "ice mining",
+    "launchpad",
+    "239,000 miles"
+  ],
+  "texte": "But the Moon's gravity is one-sixth of ours, about 5.32 feet per second squared (1.6 meters per second squared) versus Earth's crushing 32.2 (9.8). That’s not only easier to launch, it’s significantly cheaper. Sending a ton of water from the lunar surface takes a fraction of the energy, a fraction of the fuel, and a fraction of the cost compared to launching it from Earth. A mission to Mars needs hundreds of tons of water for drinking, oxygen for breathing, and propellant for the journey. Launch all that from Earth, and you’re looking at billions of dollars in fuel costs alone, fighting gravity every part of the way. Or…you could mine the ice on the Moon, process it into fuel and life support, and launch from a celestial body with one-sixth the gravity. The spacecraft leaves the Moon already fueled, already stocked, and ready for the real journey. Suddenly, the Moon becomes a gas station almost 239,000 miles (384633 km) from Earth. Not only that, but a water treatment plant. A construction yard. And a launchpad.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 112,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
