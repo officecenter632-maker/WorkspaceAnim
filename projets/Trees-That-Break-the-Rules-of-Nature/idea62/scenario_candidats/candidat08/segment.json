@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5836,
+  "idee_recherchee": {
+    "numero": 62,
+    "id": 62,
+    "texte": "Once its roots reach the soil, the fig takes off: the roots thicken and fuse into a cage around the host while its leaves steal the host's sunlight, slowly squeezing and starving the tree like a python crushing prey."
+  },
+  "video_id": "zEw3ItQFQbw",
+  "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=zEw3ItQFQbw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zEw3ItQFQbw&t=68s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zew3itqfqbw-src",
+  "segment_id": 4,
+  "debut": 68.8,
+  "fin": 108.4,
+  "duree_s": 39.6,
+  "temps_estime": false,
+  "titre": "How bamboo torture works: the shoot beneath the prisoner",
+  "resume": "A captive is stripped and tied so that his anus sits above the sharp tip of a bamboo shoot growing over an inch an hour. After some hours the pain would push him to talk about his comrades, otherwise the shoot would pierce him and cause fatal blood loss.",
+  "mots_cles": [
+    "bamboo torture method",
+    "prisoner",
+    "interrogation",
+    "sharp bamboo shoot",
+    "impalement",
+    "blood loss",
+    "jungle torture"
+  ],
+  "texte": "Let’s imagine you’ve captured a person and you need to get some information out of him. Let’s also imagine you are in the jungle and don’t have many torture tools at hand. What’s the worst thing you could do to him? The correct answer is to strip him and tie him down so that his anus sits right above the sharp end of a bamboo shoot. You know that this thing will grow over an inch an hour. That’s gonna hurt after a few hours, with maybe the first two hours feeling slightly uncomfortable for the guy. You’re pretty sure that after a few hours your prisoner will be willing to tell you the exact location of all his brothers in arms. If he keeps quiet, and we doubt anyone in this world would, that bamboo will penetrate him and eventually cause a massive amount of blood loss as it makes its way through his body.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 79,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

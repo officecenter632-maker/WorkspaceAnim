@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5774,
+  "idee_recherchee": {
+    "numero": 62,
+    "id": 62,
+    "texte": "Once its roots reach the soil, the fig takes off: the roots thicken and fuse into a cage around the host while its leaves steal the host's sunlight, slowly squeezing and starving the tree like a python crushing prey."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=11362s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 214,
+  "debut": 11362.82,
+  "fin": 11407.72,
+  "duree_s": 44.9,
+  "temps_estime": false,
+  "titre": "The wasp larva that steers a spider's behavior",
+  "resume": "La guêpe cible surtout de jeunes araignées. L'araignée semble consciente des larves mais incapable de les retirer et finit par tisser un cocon qui l'immobilise pendant que la larve émerge et la dévore. Les scientifiques pensent maintenant que la larve émet des hormones guidant le comportement, plutôt qu'une atteinte directe du cerveau.",
+  "mots_cles": [
+    "spider",
+    "larva",
+    "cocoon",
+    "hormones",
+    "behavior manipulation",
+    "host consumed",
+    "brain",
+    "one survivor"
+  ],
+  "texte": "It mostly targets small spiders, usually younger ones, but as the larvae grow inside the spider's body, something unusual happens. The spider might be aware of the creatures growing within it, but it finds itself unable to affect or remove them. As the growth of the larva advances, the spider will eventually build a cocoon to immobilize itself while the larva emerges and consumes its host. The initial thought was that the wasp was directly affecting the brain of the spider, which would be a terrifying prospect. But now scientists believe it's more likely the larva exudes hormones that guide the behavior of the spider in a certain direction. Until the end, the spider doesn't behave in ways that are completely atypical for the species, but instead seems to mutually be protecting itself in the wasp. Of course, there is only going to be one survivor at the end, exactly the way the wasp wants it.",
+  "frames": {
+    "archive": null,
+    "nb": 90,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

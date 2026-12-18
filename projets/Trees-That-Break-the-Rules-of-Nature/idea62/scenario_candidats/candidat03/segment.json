@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.6162,
+  "idee_recherchee": {
+    "numero": 62,
+    "id": 62,
+    "texte": "Once its roots reach the soil, the fig takes off: the roots thicken and fuse into a cage around the host while its leaves steal the host's sunlight, slowly squeezing and starving the tree like a python crushing prey."
+  },
+  "video_id": "HDMAQqoMzfI",
+  "titre_video": "How Did the Dinosaurs Die?",
+  "url_video": "https://www.youtube.com/watch?v=HDMAQqoMzfI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=HDMAQqoMzfI&t=243s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-hdmaqqomzfi-src",
+  "segment_id": 14,
+  "debut": 243.26,
+  "fin": 261.38,
+  "duree_s": 18.12,
+  "temps_estime": false,
+  "titre": "Dust blocks the sun and the food chain collapses",
+  "resume": "Dust and gases thrown into the atmosphere blocked the sun, plunging the earth into darkness and cold. Without sunlight plants and trees rapidly died, the ecosystem collapsed through the whole food chain, and herbivores soon starved.",
+  "mots_cles": [
+    "blocked sunlight",
+    "darkness",
+    "cold temperatures",
+    "ecosystem collapse",
+    "food chain",
+    "plants died",
+    "herbivores starved",
+    "impact winter"
+  ],
+  "texte": "The particles of dust and gases tossed into the atmosphere blocked the sun, plunging the earth into darkness and cold temperatures. The lack of sunlight reaching plants caused a massive collapse of the ecosystem throughout the whole food chain. The majority of plants and trees rapidly died off. Shortly thereafter, herbivores starved to death because they had nothing to eat.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 36,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
