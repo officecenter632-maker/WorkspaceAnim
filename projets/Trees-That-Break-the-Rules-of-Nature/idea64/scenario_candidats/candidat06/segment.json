@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5743,
+  "idee_recherchee": {
+    "numero": 64,
+    "id": 64,
+    "texte": "The Curtain Fig Tree in Queensland, Australia, strangled its host so badly that the host fell sideways into a neighboring tree, and the fig kept going, dropping a wall of roots about 50 feet to the forest floor; it is estimated to be over 500 years old."
+  },
+  "video_id": "IejpU9fpX5s",
+  "titre_video": "Animals That No Longer Exist Because Humans Suck",
+  "url_video": "https://www.youtube.com/watch?v=IejpU9fpX5s",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=IejpU9fpX5s&t=298s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-iejpu9fpx5s-src",
+  "segment_id": 12,
+  "debut": 298.27,
+  "fin": 318.69,
+  "duree_s": 20.42,
+  "temps_estime": false,
+  "titre": "Forest burning and the giant lemur collapse",
+  "resume": "After humans arrived in Madagascar 2,300 years ago, giant lemur populations fell sharply. Controlled burns cleared jungle for farmland and left grassland unsuited to lemurs, leading to extinction 500 to 600 years ago.",
+  "mots_cles": [
+    "giant lemur",
+    "Madagascar",
+    "slash and burn",
+    "deforestation",
+    "farmland",
+    "habitat loss",
+    "extinction"
+  ],
+  "texte": "Soon after the arrival of humans on Madagascar 2,300 years ago, the island's giant lemur populations went into steep decline. As humans cleared the jungle with controlled burns to make room for farmland, the exposed land turned to grassland which did not suit the lemurs. This led to a population crash which ended in extinction 500 to 600 years ago.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 41,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

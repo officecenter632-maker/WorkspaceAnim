@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5845,
+  "idee_recherchee": {
+    "numero": 64,
+    "id": 64,
+    "texte": "The Curtain Fig Tree in Queensland, Australia, strangled its host so badly that the host fell sideways into a neighboring tree, and the fig kept going, dropping a wall of roots about 50 feet to the forest floor; it is estimated to be over 500 years old."
+  },
+  "video_id": "4da9yeucSqo",
+  "titre_video": "Human Arm Found Inside Shark Leads To Bizarre Murder Mystery",
+  "url_video": "https://www.youtube.com/watch?v=4da9yeucSqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=4da9yeucSqo&t=355s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-4da9yeucsqo-src",
+  "segment_id": 13,
+  "debut": 355.68,
+  "fin": 406.67,
+  "duree_s": 50.99,
+  "temps_estime": false,
+  "titre": "Holmes blames Brady; the Sydney send-off",
+  "resume": "After weeks in hospital, Holmes accused Brady of murdering Smith and blackmailing him for 500 pounds. He said Brady dismembered the body, put it in a trunk and threw it into Gunnamatta Bay, a common practice in 1920s-30s Sydney nicknamed the Sydney send-off. Holmes claimed he paid Brady and then threw the arm into the ocean.",
+  "mots_cles": [
+    "Holmes accuses Brady",
+    "500 pounds",
+    "Gunnamatta Bay",
+    "Sydney send-off",
+    "dismemberment",
+    "trunk",
+    "1930s Sydney",
+    "blackmail"
+  ],
+  "texte": "After a few weeks in the hospital where they patched up his head, Holmes pointed the finger for Smith’s murder back at Brady. He told authorities that Brady had murdered Smith and blackmailed Holmes for 500 Australian pounds, showing up to Holmes’ house with a severed arm and threatening to pin Smith’s murder on him. Holmes went on to say that Brady cut up Smith’s body, put the pieces in a trunk, and threw the trunk into Gunnamatta Bay. Even though this may seem like an excessively cruel and brutal way of disposing of a body, it was quite a common practice in Sydney in the 1920s and 30s. It was so common, in fact, that it had a nickname: the “Sydney send-off”. Which goes to show you that the good ol’ days were rarely that good; people just look at the past through rose-colored glasses and forget about all the body dismemberment that happened. Holmes told police he paid Brady off, after which Brady, naturally, left the arm with him, and Holmes decided to throw it into the ocean.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 102,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

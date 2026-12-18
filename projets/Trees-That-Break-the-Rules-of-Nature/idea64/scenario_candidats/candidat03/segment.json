@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5784,
+  "idee_recherchee": {
+    "numero": 64,
+    "id": 64,
+    "texte": "The Curtain Fig Tree in Queensland, Australia, strangled its host so badly that the host fell sideways into a neighboring tree, and the fig kept going, dropping a wall of roots about 50 feet to the forest floor; it is estimated to be over 500 years old."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=295s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 15,
+  "debut": 295.09,
+  "fin": 351.63,
+  "duree_s": 56.54,
+  "temps_estime": false,
+  "titre": "1918 Port Stephens sighting recorded by David Stead",
+  "resume": "In 1918 Australian naturalist David Stead recorded that Port Stephens fishermen refused to go out again after a huge ghostly white shark destroyed their crayfish pots and tackle; they called it 100 feet long. Stead called that impossible but vouched for the men as stolid, experienced and terrified.",
+  "mots_cles": [
+    "David Stead",
+    "1918",
+    "Port Stephens",
+    "ghostly white shark",
+    "crayfish pots",
+    "fishermen",
+    "100 foot shark",
+    "Australia"
+  ],
+  "texte": "In 1918 Australian naturalist David Stead recorded that a group of local fishermen refused to go back out to sea after encountering a shark of incredible proportions. Per Stead's notes, the fishermen of Port Stephens reported working at their fishing grounds in deep water when suddenly an enormous, ghostly white shark rose from the depths and attacked their crayfish pots, devouring the 3 foot 6 inch (1.06 meters) pots and the crayfish inside whole. The giant shark destroyed their tackle and the men returned to port raving about a 100 foot shark, refusing to go back to sea for several days. While Stead notes that the measurement was obviously impossible, he does go on to say that he was familiar with the fishermen for many years and that they were “stolid men, not given to 'fish stories' nor even talking about their catches'. Mr. Stead also notes that all the fishermen involved were experienced men well used to sighting whales and even great whites, yet the men were in a state of outright fear and panic upon returning to shore.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 113,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

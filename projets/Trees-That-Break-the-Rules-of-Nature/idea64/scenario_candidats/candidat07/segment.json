@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5736,
+  "idee_recherchee": {
+    "numero": 64,
+    "id": 64,
+    "texte": "The Curtain Fig Tree in Queensland, Australia, strangled its host so badly that the host fell sideways into a neighboring tree, and the fig kept going, dropping a wall of roots about 50 feet to the forest floor; it is estimated to be over 500 years old."
+  },
+  "video_id": "Uz-SJC_HKwU",
+  "titre_video": "Hanging - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=Uz-SJC_HKwU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Uz-SJC_HKwU&t=431s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-uz-sjc-hkwu-src",
+  "segment_id": 13,
+  "debut": 431.79,
+  "fin": 469.96,
+  "duree_s": 38.17,
+  "temps_estime": false,
+  "titre": "Eva Dugan and Antonio Sprecage",
+  "resume": "As countries refined hanging technique, Eva Dugan was decapitated in Arizona in 1930 and her head rolled toward spectators, making five people faint. In Canada in 1919 Antonio Sprecage took one hour and eleven minutes to die.",
+  "mots_cles": [
+    "Eva Dugan",
+    "Arizona 1930",
+    "decapitation",
+    "Antonio Sprecage",
+    "Canada 1919",
+    "botched execution",
+    "slow death",
+    "public spectators"
+  ],
+  "texte": "Around this time many countries were working on their hanging technique, because a headless criminal just didn’t look good. In 1930, a woman named Eva Dugan was hanged in Arizona and that really turned out to be a dark day for all involved. The science didn’t work for Eva, and she was decapitated. Maybe even worse is the fact her head rolled in the direction of nearby public spectators. At the sight of that, three men and two women fainted. The science proved difficult and hangings went wrong time and again. In Canada in 1919 a man named Antonio Sprecage was hanged and it took one hour and eleven minutes before he finally expired and the surgeons present declared the man dead.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 76,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

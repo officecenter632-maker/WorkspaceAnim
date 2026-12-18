@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5748,
+  "idee_recherchee": {
+    "numero": 64,
+    "id": 64,
+    "texte": "The Curtain Fig Tree in Queensland, Australia, strangled its host so badly that the host fell sideways into a neighboring tree, and the fig kept going, dropping a wall of roots about 50 feet to the forest floor; it is estimated to be over 500 years old."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=934s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 22,
+  "debut": 934.96,
+  "fin": 993.04,
+  "duree_s": 58.08,
+  "temps_estime": false,
+  "titre": "#5 Redback spider",
+  "resume": "Australia's redback spider lives wherever people do and resembles the black widow at a fraction of the size. Female bites are extremely painful and can be lethal to small children, causing nausea, vomiting and convulsions, while males' fangs are too small to penetrate skin.",
+  "mots_cles": [
+    "redback spider",
+    "Australia",
+    "black widow",
+    "female spider",
+    "venom",
+    "bite symptoms",
+    "small children"
+  ],
+  "texte": "is an arachnid from down under. Australia's redback spider makes its home [music] anywhere humans live. Hiding out under floorboards, bookshelves, and in flower pots. Identified by a red or orange strip on top of their abdomen, they bear a striking resemblance to the American [music] black widow spider, but are a fraction of the size. Barely larger than a match head, the redback spider nevertheless packs one of the most painful bites of all spiders. Extremely venomous, bites from a redback spider can be lethal for small children. [music] They cause extreme pain in the affected area, followed by a loss of coordination, nausea, vomiting, and sometimes even convulsions. Luckily, only half of the population is a danger to humans, with a male's fangs being too small to penetrate human skin. Unluckily though, the larger females fully capable of penetrating human skin are also extremely aggressive and will not hesitate to attack anybody that strays into their webs. Four. At number four is",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 117,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

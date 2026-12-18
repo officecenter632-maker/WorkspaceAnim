@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 64,
+    "id": 64,
+    "texte": "The Curtain Fig Tree in Queensland, Australia, strangled its host so badly that the host fell sideways into a neighboring tree, and the fig kept going, dropping a wall of roots about 50 feet to the forest floor; it is estimated to be over 500 years old."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5895,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5845,
+      "video_id": "4da9yeucSqo",
+      "titre_video": "Human Arm Found Inside Shark Leads To Bizarre Murder Mystery",
+      "segment_id": 13,
+      "debut": 355.68,
+      "fin": 406.67,
+      "titre": "Holmes blames Brady; the Sydney send-off",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5784,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 15,
+      "debut": 295.09,
+      "fin": 351.63,
+      "titre": "1918 Port Stephens sighting recorded by David Stead",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5782,
+      "video_id": "CxiNNLEJGs8",
+      "titre_video": "50 Most Painful Punishments in the History of Mankind",
+      "segment_id": 50,
+      "debut": 1755.76,
+      "fin": 1781.04,
+      "titre": "Number 2: The Pear of Anguish",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5748,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 22,
+      "debut": 934.96,
+      "fin": 993.04,
+      "titre": "#5 Redback spider",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5743,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 12,
+      "debut": 298.27,
+      "fin": 318.69,
+      "titre": "Forest burning and the giant lemur collapse",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5736,
+      "video_id": "Uz-SJC_HKwU",
+      "titre_video": "Hanging - Worst Punishments in the History of Mankind",
+      "segment_id": 13,
+      "debut": 431.79,
+      "fin": 469.96,
+      "titre": "Eva Dugan and Antonio Sprecage",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5733,
+      "video_id": "CxiNNLEJGs8",
+      "titre_video": "50 Most Painful Punishments in the History of Mankind",
+      "segment_id": 47,
+      "debut": 1638.68,
+      "fin": 1675.04,
+      "titre": "Number 5: Rat Torture",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5724,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 126,
+      "debut": 6197.52,
+      "fin": 6248.08,
+      "titre": "Box jellyfish: deadliest by human deaths",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5723,
+      "video_id": "wcZ7q219JS8",
+      "titre_video": "50 Horrifying Auschwitz Facts You Were Never Taught",
+      "segment_id": 7,
+      "debut": 179.2,
+      "fin": 207.2,
+      "titre": "Fritzsch's welcome speech and the Christmas tree",
+      "frames": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5733,
+  "idee_recherchee": {
+    "numero": 64,
+    "id": 64,
+    "texte": "The Curtain Fig Tree in Queensland, Australia, strangled its host so badly that the host fell sideways into a neighboring tree, and the fig kept going, dropping a wall of roots about 50 feet to the forest floor; it is estimated to be over 500 years old."
+  },
+  "video_id": "CxiNNLEJGs8",
+  "titre_video": "50 Most Painful Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=CxiNNLEJGs8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=CxiNNLEJGs8&t=1638s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-cxinnlejgs8-src",
+  "segment_id": 47,
+  "debut": 1638.68,
+  "fin": 1675.04,
+  "duree_s": 36.36,
+  "temps_estime": false,
+  "titre": "Number 5: Rat Torture",
+  "resume": "Rat torture, common in the Middle Ages, trapped a rat in a box or bucket against the victim's body and heated it so the panicked rat clawed and chewed through the victim. Reports from the 1960s to the 1990s say South American dictators in Chile and Argentina still used it; Game of Thrones fans will recognize it.",
+  "mots_cles": [
+    "rat torture",
+    "Middle Ages",
+    "heated bucket",
+    "Game of Thrones",
+    "Chile",
+    "Argentina",
+    "South American dictators",
+    "torture"
+  ],
+  "texte": "Number 5: Rat Torture! Game of Thrones fans will be familiar with this nasty little number. Most common in the Middle Ages, this torture involved trapping a rat in a box or bucket up against the body of the victim. A source of heat would be placed up against the bottom of the containment unit, which causes the rat to begin to panic and try to escape the heat. Which it does… By clawing and chewing its way through the victim. While the Middle Ages gave us that one, it didn’t end there. Multiple reports from the 1960s through to the 1990s indicate that a number of South American dictators in countries like Chile and Argentina were still more than happy to use it on their prisoners.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 73,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

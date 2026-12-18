@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5724,
+  "idee_recherchee": {
+    "numero": 64,
+    "id": 64,
+    "texte": "The Curtain Fig Tree in Queensland, Australia, strangled its host so badly that the host fell sideways into a neighboring tree, and the fig kept going, dropping a wall of roots about 50 feet to the forest floor; it is estimated to be over 500 years old."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=6197s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 126,
+  "debut": 6197.52,
+  "fin": 6248.08,
+  "duree_s": 50.56,
+  "temps_estime": false,
+  "titre": "Box jellyfish: deadliest by human deaths",
+  "resume": "The box jellyfish's venom shuts down the nervous system, and since it can't control its tentacles it can kill by accident. Over 5,500 people have died from stings since the 1950s, far more than from the cone snail.",
+  "mots_cles": [
+    "box jellyfish",
+    "5,500 deaths since 1950s",
+    "nervous system",
+    "tentacles",
+    "venom",
+    "accidental kills",
+    "deadly sea creature"
+  ],
+  "texte": "place. It's even more true when you consider the marble cone snail is not the only highly venomous creature that lives in its waters. The box jellyfish is another deadly sea creature that uses venom to protect itself from attackers. However, this jellyfish can sometimes kill other animals by accident due to its powerful [music] toxins. Although the marble cone snail has the most deadly venom, the box jelly is responsible for many more human deaths. Since the 1950s, over 5,500 people have died as a result of the jellyfish stings. But the box jelly's venom evolved to be used for protection and to capture prey, not to kill [music] humans. The sea creature is so deadly because the toxins in the venom shut down the nervous system of any creature that is stung. [music] This is an excellent defense against things that are trying to eat it. But since box jellies don't have much control over their tentacles, this can be deadly for anyone or anything that's just passing by. There's another sea creature with a",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 101,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
