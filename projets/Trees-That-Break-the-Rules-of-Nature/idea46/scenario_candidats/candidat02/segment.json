@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.5493,
+  "idee_recherchee": {
+    "numero": 46,
+    "id": 46,
+    "texte": "Each trunk lives only about a century, but when one dies the roots send up a new one."
+  },
+  "video_id": "RN0r-kljyDY",
+  "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+  "url_video": "https://www.youtube.com/watch?v=RN0r-kljyDY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=RN0r-kljyDY&t=593s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rn0r-kljydy-src",
+  "segment_id": 28,
+  "debut": 593.68,
+  "fin": 628.32,
+  "duree_s": 34.64,
+  "temps_estime": true,
+  "titre": "Why one pair cannot repopulate Earth",
+  "resume": "Genetic flaws from a single pair of ancestors would be passed down and weaken the human genome, buying a few generations at best and collapsing within a century at worst. Even careful planning fails as family trees fold back until only cousins are left.",
+  "mots_cles": [
+    "genetic bottleneck",
+    "inbreeding",
+    "human genome",
+    "family tree",
+    "cousins",
+    "genetic flaws",
+    "minimum population"
+  ],
+  "texte": "A single pair could never repopulate the world - all their genetic flaws would be passed down generation after generation, steadily weakening the human genome. Best case, scientists buy a few generations. Worst case? The family tree collapses in under a century. Even with careful planning, the math catches up fast. Your kids could avoid each other. Their kids might manage too. But within just a few generations, everyone’s family tree starts folding back in on itself. Suddenly, cousins aren’t a distant concept - they’re the only option left. Probably best that every baby born forever doesn’t inherit your bad back.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 69,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

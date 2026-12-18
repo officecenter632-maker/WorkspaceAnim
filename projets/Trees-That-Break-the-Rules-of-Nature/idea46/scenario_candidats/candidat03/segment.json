@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5457,
+  "idee_recherchee": {
+    "numero": 46,
+    "id": 46,
+    "texte": "Each trunk lives only about a century, but when one dies the roots send up a new one."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=9329s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 165,
+  "debut": 9329.9,
+  "fin": 9360.39,
+  "duree_s": 30.49,
+  "temps_estime": false,
+  "titre": "Tristan da Cunha problem three: an aging population and few women",
+  "resume": "La plupart des habitants sont âgés car les jeunes partent vers la Grande-Bretagne ou l'Afrique du Sud, laissant peu de femmes pour repeupler. L'île aurait été peuplée par quatre ou cinq familles, donc il faudrait amener des femmes non apparentées pour éviter une suite de film d'horreur consanguine.",
+  "mots_cles": [
+    "pensioners",
+    "repopulation",
+    "few women",
+    "original settlers",
+    "four or five families",
+    "genetic diversity",
+    "Hills Have Eyes"
+  ],
+  "texte": "major problem, however, is the fact that most of the island's residents are older, leaving few available women for repopulation. This is unsurprising as most of the island's younger residents often choose to leave for Britain or South Africa, leaving behind an island of mostly pensioners. The island is believed to have been originally inhabited by four or five families, though, and most living residents can trace their lineage back to these original settlers. So as long as you brought a few women not related to you, you might have a chance of making a future for humanity that doesn't look like another Hills Have Eyes sequel.",
+  "frames": {
+    "archive": null,
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

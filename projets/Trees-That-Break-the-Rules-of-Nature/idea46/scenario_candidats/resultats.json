@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 46,
+    "id": 46,
+    "texte": "Each trunk lives only about a century, but when one dies the roots send up a new one."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.559,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5493,
+      "video_id": "RN0r-kljyDY",
+      "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+      "segment_id": 28,
+      "debut": 593.68,
+      "fin": 628.32,
+      "titre": "Why one pair cannot repopulate Earth",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5457,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 165,
+      "debut": 9329.9,
+      "fin": 9360.39,
+      "titre": "Tristan da Cunha problem three: an aging population and few women",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.534,
+      "video_id": "jbNtXEPs7a4",
+      "titre_video": "How Nazi Regime Finally Collapsed",
+      "segment_id": 57,
+      "debut": 2236.16,
+      "fin": 2291.44,
+      "titre": "Not a rebirth: returnees, scavenging and the Trümmer years",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.534,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 159,
+      "debut": 9116.69,
+      "fin": 9165.19,
+      "titre": "Low-tech farming, fuel, electricity and the lack of firewood",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5326,
+      "video_id": "0DYYdcGrbMM",
+      "titre_video": "History Is Repeating. This Is Where It Goes Wrong.",
+      "segment_id": 7,
+      "debut": 350.96,
+      "fin": 416.8,
+      "titre": "Strauss-Howe generational theory: saecula and the first turning (the High)",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5256,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 96,
+      "debut": 4927.97,
+      "fin": 4969.31,
+      "titre": "The aftermath: Stone Age and a chain reaction of destruction",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5249,
+      "video_id": "wcZ7q219JS8",
+      "titre_video": "50 Horrifying Auschwitz Facts You Were Never Taught",
+      "segment_id": 7,
+      "debut": 179.2,
+      "fin": 207.2,
+      "titre": "Fritzsch's welcome speech and the Christmas tree",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5239,
+      "video_id": "XgbbAKqo9fk",
+      "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+      "segment_id": 24,
+      "debut": 625.5,
+      "fin": 661.06,
+      "titre": "Later lives of Klaben, Flores and Hamilton",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5219,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 5,
+      "debut": 103.27,
+      "fin": 131.14,
+      "titre": "The old shelter starts to crumble",
+      "frames": true
+    }
+  ]
+}

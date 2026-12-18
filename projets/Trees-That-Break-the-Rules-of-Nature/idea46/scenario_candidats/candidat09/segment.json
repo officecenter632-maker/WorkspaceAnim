@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5239,
+  "idee_recherchee": {
+    "numero": 46,
+    "id": 46,
+    "texte": "Each trunk lives only about a century, but when one dies the roots send up a new one."
+  },
+  "video_id": "XgbbAKqo9fk",
+  "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+  "url_video": "https://www.youtube.com/watch?v=XgbbAKqo9fk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XgbbAKqo9fk&t=625s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xgbbakqo9fk-src",
+  "segment_id": 24,
+  "debut": 625.5,
+  "fin": 661.06,
+  "duree_s": 35.56,
+  "temps_estime": false,
+  "titre": "Later lives of Klaben, Flores and Hamilton",
+  "resume": "Klaben wrote a book, kept travelling in Asia, Europe and the Americas, and died in 2018 at 76; Flores died at 76 in 1997. Hamilton moved to Victoria and keeps a piece of wreckage bearing the serial number N5886; the video then ends by promoting other survival stories.",
+  "mots_cles": [
+    "Klaben's book",
+    "died 2018",
+    "Flores death 1997",
+    "Victoria",
+    "wreckage",
+    "N5886",
+    "legacy",
+    "Chuck Hamilton"
+  ],
+  "texte": "Klaben wrote a book about what happened and never lost her sense of adventure, travelling through many regions of Asia and Europe and the Americas. She died in 2018 aged 76. Flores was also 76 when he passed away in 1997, so we guess these two had one last experience they could share. The now-old Chuck Hamilton left the wilds and moved to Victoria, where he lives today with his family. He keeps a token of the event in his basement; a bit of the wreckage with the serial number: N5886. We have more great tales of survival and many other topics too so go watch another right now! Either this video over here or check out this one over here!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 72,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

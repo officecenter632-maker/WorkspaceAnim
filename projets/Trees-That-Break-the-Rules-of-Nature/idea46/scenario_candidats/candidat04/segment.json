@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.534,
+  "idee_recherchee": {
+    "numero": 46,
+    "id": 46,
+    "texte": "Each trunk lives only about a century, but when one dies the roots send up a new one."
+  },
+  "video_id": "jbNtXEPs7a4",
+  "titre_video": "How Nazi Regime Finally Collapsed",
+  "url_video": "https://www.youtube.com/watch?v=jbNtXEPs7a4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jbNtXEPs7a4&t=2236s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jbntxeps7a4-src",
+  "segment_id": 57,
+  "debut": 2236.16,
+  "fin": 2291.44,
+  "duree_s": 55.28,
+  "temps_estime": false,
+  "titre": "Not a rebirth: returnees, scavenging and the Trümmer years",
+  "resume": "Calling this time a spiritual rebirth was an insult to millions of Germans who returned from formerly occupied territories to hatred, resentment and violence, while returning Jewish survivors were called parasitic foreigners. People scavenged ruins for food and fuel, soldiers looked for work and orphaned boys formed gangs, one making a home in an abandoned swimming pool.",
+  "mots_cles": [
+    "spiritual rebirth",
+    "expellees",
+    "returning Jews",
+    "scavenging",
+    "returning soldiers",
+    "orphan gangs",
+    "ruins",
+    "post-war hardship"
+  ],
+  "texte": "For countless Germans, the war did not end on May 8, it just took on a different form. It would be an insult to call this time rebirth. But that’s what some German and western media called it -- a “spiritual rebirth” and “radical new beginning.” It also didn’t feel like that for the many millions of Germans who flooded into the country from previously occupied territories. Many found hatred, resentment, discrimination and violence. Returning Jews who’d survived the holocaust were sometimes referred to as “parasitic foreigners.” It was as if nothing had changed. Those without money scavenged among the ruins for food and fuel. Returning soldiers wandered bombed-out streets looking for work, some even finding themselves blamed by their wives for losing the war. Children did the same. Reports described gangs of orphaned boys roaming the rubble in search of anything they could eat, burn or sell. In one case, making a home out of an abandoned public swimming pool. But brick by brick, the people re-built their",
+  "frames": {
+    "archive": null,
+    "nb": 110,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

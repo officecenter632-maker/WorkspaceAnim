@@ -1,0 +1,43 @@
+{
+  "rang": 6,
+  "score": 0.5326,
+  "idee_recherchee": {
+    "numero": 46,
+    "id": 46,
+    "texte": "Each trunk lives only about a century, but when one dies the roots send up a new one."
+  },
+  "video_id": "0DYYdcGrbMM",
+  "titre_video": "History Is Repeating. This Is Where It Goes Wrong.",
+  "url_video": "https://www.youtube.com/watch?v=0DYYdcGrbMM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0DYYdcGrbMM&t=350s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0dyydcgrbmm-src",
+  "segment_id": 7,
+  "debut": 350.96,
+  "fin": 416.8,
+  "duree_s": 65.84,
+  "temps_estime": false,
+  "titre": "Strauss-Howe generational theory: saecula and the first turning (the High)",
+  "resume": "The current crisis is not unprecedented: historians Neil Howe and William Strauss proposed in the late 1990s that Western society moves in predictable generational cycles called saecula, lasting 80 to 100 years and divided into four turnings. The first turning, the High or Spring, follows a resolved crisis, with a new order and high trust in institutions.",
+  "mots_cles": [
+    "Strauss-Howe generational theory",
+    "Neil Howe",
+    "William Strauss",
+    "saeculum",
+    "saecula",
+    "four turnings",
+    "the High",
+    "generational cycles",
+    "trust in institutions"
+  ],
+  "texte": "But take a step back and look at the bigger picture, you’ll see something very different. This isn’t an anomaly, and it isn’t as “unprecedented” as it first seems. While the precise parameters of today’s situation may be unique, this sort of situation has played out before. Several times in fact, over the course of human history. But it wasn’t until the late 1990s that historians Neil Howe and William Strauss spotted the trend. Their “Strauss-Howe generational theory” stated that American and Western society doesn’t move in a straight line or random ups and downs, like a rollercoaster. It actually progresses in incredibly predictable generational cycles, called “saecula.” According to Strauss and Howe, each saeculum lasts around 80 to 100 years, or around the length of a healthy human life. And it’s broken down into 4 distinct stages, or “turnings.” The first turning is called the High, or the Spring. It occurs right after a huge crisis has been resolved, when the “old order” is left behind and a new baseline is established. At this point, trust in institutions tends to be extremely high as people look towards a better and brighter future.",
+  "frames": {
+    "archive": null,
+    "nb": 132,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
