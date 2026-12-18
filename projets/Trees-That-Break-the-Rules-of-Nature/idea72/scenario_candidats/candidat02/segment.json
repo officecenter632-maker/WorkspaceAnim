@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.6175,
+  "idee_recherchee": {
+    "numero": 72,
+    "id": 72,
+    "texte": "Every part of the manchineel carries a toxic milky sap, and a single drop can blister skin; you don't even have to touch it, since rain dripping off its leaves can carry the sap onto your skin and burn you."
+  },
+  "video_id": "ZjozDAryWs0",
+  "titre_video": "Inside America's First Permanent Moon Base",
+  "url_video": "https://www.youtube.com/watch?v=ZjozDAryWs0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZjozDAryWs0&t=584s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zjozdaryws0-src",
+  "segment_id": 18,
+  "debut": 584.64,
+  "fin": 626.8,
+  "duree_s": 42.16,
+  "temps_estime": false,
+  "titre": "Lunar hay fever and the health risks of Moon dust",
+  "resume": "Apollo 17 astronauts inhaled dust after removing helmets inside the lunar module and suffered sneezing, watery eyes and sore throats that Harrison Schmitt called lunar hay fever. The dust is not especially poisonous, but it contains sharp crystalline silica like that behind silicosis, and in one-sixth gravity the particles stay suspended longer and penetrate deeper into the lungs.",
+  "mots_cles": [
+    "lunar hay fever",
+    "Apollo 17",
+    "Harrison Schmitt",
+    "crystalline silica",
+    "silicosis",
+    "dust inhalation",
+    "lung tissue",
+    "astronaut health"
+  ],
+  "texte": "And that’s not the worst part. When Apollo 17 astronauts came back inside the Lunar module and removed their helmets, they inhaled trace amounts of dust. Several moonwalkers reported symptoms - sneezing, watery eyes, sore throat, nasal congestion. Harrison Scmidt called it “lunar hay fever,” and in some cases, it lasted for days. Recent studies show this dust isn’t especially poisonous - you’re more likely to get sick from everyday pollution here on Earth than from lunar regolith.But it does contain sharp crystalline silica particles, the same stuff that causes silicosis - permanent lung scoring - in miners. And in the Moon’s one-sixth gravity, these microscopic particles stay suspended longer and penetrate deeper into lung tissue.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 84,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

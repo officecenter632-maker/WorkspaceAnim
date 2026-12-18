@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.6021,
+  "idee_recherchee": {
+    "numero": 72,
+    "id": 72,
+    "texte": "Every part of the manchineel carries a toxic milky sap, and a single drop can blister skin; you don't even have to touch it, since rain dripping off its leaves can carry the sap onto your skin and burn you."
+  },
+  "video_id": "zeVq8Pt2JCc",
+  "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+  "url_video": "https://www.youtube.com/watch?v=zeVq8Pt2JCc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zeVq8Pt2JCc&t=8916s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zevq8pt2jcc-src",
+  "segment_id": 217,
+  "debut": 8916.72,
+  "fin": 8968.48,
+  "duree_s": 51.76,
+  "temps_estime": false,
+  "titre": "Number 9: butterfly disease (epidermolysis bullosa)",
+  "resume": "Epidermolysis bullosa, nicknamed butterfly disease, is a rare genetic condition where the gentlest touch tears skin like tissue paper, leaving open wounds and blisters. Blisters also form in the mouth, throat and eyes, making eating, drinking and blinking excruciating.",
+  "mots_cles": [
+    "butterfly disease",
+    "epidermolysis bullosa",
+    "fragile skin",
+    "blisters",
+    "genetic condition",
+    "open wounds",
+    "mouth and throat blisters",
+    "rare skin disease"
+  ],
+  "texte": "This next entry on our list is a killer that hits fast. So, if you thought Stoneman syndrome sounded painful, [music] we're only just getting started. Number nine, butterfly disease. We all know what it's like to get blisters from a new pair of sneakers. But for people with epidommolysis blossa or EB, every day is a neverending battle against their own skin. Nicknamed the butterfly disease, EB is a rare genetic condition where even the gentlest touch can tear skin, leaving open wounds and blisters in its wake. Just imagine that your skin is as fragile as tissue paper. Any slight friction, like putting on a shirt or even moving, can cause your skin to shear off, exposing the raw flesh beneath. [music] This isn't just on the outside, either. Inside your mouth, down your throat, even in your eyes, blisters can form. It makes the most horrific basic functions of life excruciating.",
+  "frames": {
+    "archive": null,
+    "nb": 103,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

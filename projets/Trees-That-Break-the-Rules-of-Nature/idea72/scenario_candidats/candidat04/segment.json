@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.6121,
+  "idee_recherchee": {
+    "numero": 72,
+    "id": 72,
+    "texte": "Every part of the manchineel carries a toxic milky sap, and a single drop can blister skin; you don't even have to touch it, since rain dripping off its leaves can carry the sap onto your skin and burn you."
+  },
+  "video_id": "PVSAAImlVM0",
+  "titre_video": "Deadliest Drugs You Didn’t Know Existed",
+  "url_video": "https://www.youtube.com/watch?v=PVSAAImlVM0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PVSAAImlVM0&t=1323s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pvsaaimlvm0-src",
+  "segment_id": 30,
+  "debut": 1323.0,
+  "fin": 1367.32,
+  "duree_s": 44.32,
+  "temps_estime": false,
+  "titre": "Krokodil: skin necrosis and the crocodile name",
+  "resume": "Krokodil causes skin necrosis at injection sites: swelling, discoloration, ulcers and sloughing tissue. The damage is attributed to the toxic chemicals used in manufacture rather than the drug itself, and the hardened black skin resembling crocodile hide gave it its name.",
+  "mots_cles": [
+    "krokodil",
+    "necrosis",
+    "injection site",
+    "ulcers",
+    "toxic chemicals",
+    "paint thinner",
+    "gasoline",
+    "crocodile skin",
+    "skin damage"
+  ],
+  "texte": "The drug's curious name came about due to the effects the drug has on the human body. Krokodil results in necrosis of the skin. After injecting the drug, the injection site will become swollen and painful, with the skin soon after becoming discolored. Ulcers will form as the tissue around the injection site begins to die and slough off. It's believed that it's not the drug itself that's causing these effects, but rather the myriad toxic chemicals used in its production and present in the dose being injected. Paint thinner and gasoline can be extremely harmful to skin, but even more destructive when injected directly into the body. The inevitable hardening of the flesh and black discoloration is what earned krokodil its name, due to the resemblance to the scaly hide of a crocodile.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5986,
+  "idee_recherchee": {
+    "numero": 72,
+    "id": 72,
+    "texte": "Every part of the manchineel carries a toxic milky sap, and a single drop can blister skin; you don't even have to touch it, since rain dripping off its leaves can carry the sap onto your skin and burn you."
+  },
+  "video_id": "v6dzHolHZpA",
+  "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+  "url_video": "https://www.youtube.com/watch?v=v6dzHolHZpA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=v6dzHolHZpA&t=166s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-v6dzholhzpa-src",
+  "segment_id": 4,
+  "debut": 166.82,
+  "fin": 212.35,
+  "duree_s": 45.53,
+  "temps_estime": false,
+  "titre": "8. Inland taipan",
+  "resume": "The inland taipan of Australia is the world's most venomous snake, with one bite holding enough venom to kill 100 adults and being 200 to 400 times more toxic than a common cobra. Its neurotoxic venom can kill a human in 45 minutes. It is shy, and no human death is recorded because all known bites were treated with anti-venom.",
+  "mots_cles": [
+    "inland taipan",
+    "western taipan",
+    "most venomous snake",
+    "Australia",
+    "neurotoxic",
+    "anti-venom",
+    "snake bite"
+  ],
+  "texte": "8. The inland taipan The prize for he world’s most venomous snake goes to the Inland Taipan of Australia. The inland taipan, also known as the western taipan, the small-scaled snake, or the fierce snake, is an extremely venomous creature. Just a single bite contains enough venom to kill 100 human adults or an army of 250,000 mice, which make it 200 to 400 times more toxic than a common cobra. The Inland Taipan’s extremely neurotoxic venom can kill an adult human in as little as 45 minutes. But it’s not at number one in the list as, fortunately, this snake is very shy and all known bites were treated with anti-venom, with no record of a human ever being killed.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 91,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

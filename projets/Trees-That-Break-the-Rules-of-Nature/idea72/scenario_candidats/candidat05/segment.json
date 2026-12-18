@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.6112,
+  "idee_recherchee": {
+    "numero": 72,
+    "id": 72,
+    "texte": "Every part of the manchineel carries a toxic milky sap, and a single drop can blister skin; you don't even have to touch it, since rain dripping off its leaves can carry the sap onto your skin and burn you."
+  },
+  "video_id": "H7buemdxULY",
+  "titre_video": "120° Heat - Wear Black Robes!",
+  "url_video": "https://www.youtube.com/watch?v=H7buemdxULY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=H7buemdxULY&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-h7buemdxuly-src",
+  "segment_id": 1,
+  "debut": 0.08,
+  "fin": 21.2,
+  "duree_s": 21.12,
+  "temps_estime": false,
+  "titre": "In extreme heat, stripping down can kill you",
+  "resume": "Opening hook: in unbearable heat the body tries to kill you and the instinct to shed clothing and expose skin is a deadly mistake in the desert. Bedouin and Tuareg nomads learned that survival under the killer sun requires layering up.",
+  "mots_cles": [
+    "extreme heat",
+    "desert survival",
+    "layering clothes",
+    "Bedouin",
+    "Tuareg",
+    "strip clothing mistake",
+    "heatstroke"
+  ],
+  "texte": "When the mercury hits unbearable temperatures, your body will actively try to kill you. Your gut instinct is to shed clothing, to expose your skin to the air. In an arid desert, that one mistake can kill you in hours. It’s something Bedouin and Tuareg nomads learned the hard way. The only way to survive the killer sun is to layer up. The moment you don’t… the real trouble begins.",
+  "frames": {
+    "archive": null,
+    "nb": 42,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

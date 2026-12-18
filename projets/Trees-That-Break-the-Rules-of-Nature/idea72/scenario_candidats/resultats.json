@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 72,
+    "id": 72,
+    "texte": "Every part of the manchineel carries a toxic milky sap, and a single drop can blister skin; you don't even have to touch it, since rain dripping off its leaves can carry the sap onto your skin and burn you."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6387,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 120,
+      "debut": 5788.24,
+      "fin": 5854.08,
+      "titre": "Pygmy slow loris: poison from the armpits",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6175,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 18,
+      "debut": 584.64,
+      "fin": 626.8,
+      "titre": "Lunar hay fever and the health risks of Moon dust",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6154,
+      "video_id": "v6dzHolHZpA",
+      "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+      "segment_id": 9,
+      "debut": 387.53,
+      "fin": 439.67,
+      "titre": "3. Cone snail",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6121,
+      "video_id": "PVSAAImlVM0",
+      "titre_video": "Deadliest Drugs You Didn’t Know Existed",
+      "segment_id": 30,
+      "debut": 1323.0,
+      "fin": 1367.32,
+      "titre": "Krokodil: skin necrosis and the crocodile name",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6112,
+      "video_id": "H7buemdxULY",
+      "titre_video": "120° Heat - Wear Black Robes!",
+      "segment_id": 1,
+      "debut": 0.08,
+      "fin": 21.2,
+      "titre": "In extreme heat, stripping down can kill you",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6026,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 45,
+      "debut": 1743.89,
+      "fin": 1808.06,
+      "titre": "Vaporisation de l'eau du corps, gonflement et conscience",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6021,
+      "video_id": "zeVq8Pt2JCc",
+      "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+      "segment_id": 217,
+      "debut": 8916.72,
+      "fin": 8968.48,
+      "titre": "Number 9: butterfly disease (epidermolysis bullosa)",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6015,
+      "video_id": "kUEkTYd9Bv0",
+      "titre_video": "What Happens When You Overdose",
+      "segment_id": 5,
+      "debut": 139.24,
+      "fin": 196.4,
+      "titre": "Cocaine toxicity stages two and three, and cutting agents",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5992,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 59,
+      "debut": 2547.52,
+      "fin": 2626.48,
+      "titre": "#7 Boomslang",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5986,
+      "video_id": "v6dzHolHZpA",
+      "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+      "segment_id": 4,
+      "debut": 166.82,
+      "fin": 212.35,
+      "titre": "8. Inland taipan",
+      "frames": true
+    }
+  ]
+}

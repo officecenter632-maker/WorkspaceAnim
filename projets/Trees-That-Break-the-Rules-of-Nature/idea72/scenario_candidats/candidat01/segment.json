@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6387,
+  "idee_recherchee": {
+    "numero": 72,
+    "id": 72,
+    "texte": "Every part of the manchineel carries a toxic milky sap, and a single drop can blister skin; you don't even have to touch it, since rain dripping off its leaves can carry the sap onto your skin and burn you."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=5788s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 120,
+  "debut": 5788.24,
+  "fin": 5854.08,
+  "duree_s": 65.84,
+  "temps_estime": false,
+  "titre": "Pygmy slow loris: poison from the armpits",
+  "resume": "The pygmy slow loris of Vietnam and Laos secretes poison from glands in its armpits and rubs it over its body and teeth. The toxin can send a predator into anaphylactic shock and its bite can rot flesh, making it one of the most poisonous mammals.",
+  "mots_cles": [
+    "pygmy slow loris",
+    "poisonous mammal",
+    "armpit glands",
+    "Vietnam",
+    "Laos",
+    "anaphylactic shock",
+    "poisonous bite",
+    "pythons and hawks"
+  ],
+  "texte": "animal that is super cute, but also super deadly. This next animal covers itself in poison that it secretes from its own armpits. The pygmy slow loris can be found in [music] the rainforest of Vietnam and Laos. But don't let those big cute eyes fool you. This animal has a deadly defense mechanism to keep predators from attacking it. Pythons and hawks hunt the pygmy slolorus. However, in order to make itself a less desirable and more deadly target for these animals, the pygmy slowloris secretes poison from its glands and their armpits. They will use their hands to rub this poison all over their body so that if a predator does try to eat them, they'll be [music] poisoned in the process. This serves as a deterrent for predators. The pygmy sloworis lives up to its name as it's only 15 to 25 centimeters in length and is not very fast. But the poison it secretes sends any creature it ingests into anaphylactic shock, causing their airways to close up. The small animal does something even crazier with the poison from its armpits, though it will actually rub it onto their teeth, giving the animal a deadly bite as well. The bite of a pygmy slowloris that has rubbed poison [music] on its teeth can rot flesh. This highly efficient defense mechanism makes this species of slow loris one of the most poisonous mammals on the planet. There are some reptiles",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 132,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

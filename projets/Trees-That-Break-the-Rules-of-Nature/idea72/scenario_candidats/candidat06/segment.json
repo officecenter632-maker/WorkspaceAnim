@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.6026,
+  "idee_recherchee": {
+    "numero": 72,
+    "id": 72,
+    "texte": "Every part of the manchineel carries a toxic milky sap, and a single drop can blister skin; you don't even have to touch it, since rain dripping off its leaves can carry the sap onto your skin and burn you."
+  },
+  "video_id": "c8dlJJuqcOQ",
+  "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+  "url_video": "https://www.youtube.com/watch?v=c8dlJJuqcOQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=c8dlJJuqcOQ&t=1743s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-c8dljjuqcoq-src",
+  "segment_id": 45,
+  "debut": 1743.89,
+  "fin": 1808.06,
+  "duree_s": 64.17,
+  "temps_estime": true,
+  "titre": "Vaporisation de l'eau du corps, gonflement et conscience",
+  "resume": "Without atmospheric pressure the water in your body evaporates and you swell to about twice your size, but elastic skin keeps you from bursting and rescue would restore you. Your circulation keeps blood pressurized, so you stay conscious and in pain until the oxygen in your blood runs out after about 15 seconds.",
+  "mots_cles": [
+    "water vaporization",
+    "swelling",
+    "atmospheric pressure",
+    "skin elasticity",
+    "blood pressure",
+    "consciousness",
+    "vacuum of space"
+  ],
+  "texte": "With no atmospheric pressure squeezing down on your body, the next thing to happen will be the vaporization [music] of water in your body. In a normal situation, water molecules are constantly being blown off, but by [music] being repelled with their air molecules, the water remains in equilibrium with the air. Without any atmosphere, though, water will begin to evaporate throughout your entire body, causing you to start swelling like a naughty kid inside Willy [music] Wonka's chocolate factory. You'll eventually swell to about twice normal size, but because human skin is incredibly elastic and durable, you won't burst like a giant meat [music] balloon. If you get rescued at this point, you'll actually return to normal and you should be fine, though we wouldn't recommend it. If rescue isn't forthcoming, [music] though, then you're going to be in an incredible amount of pain. And if you were hoping to instantly [music] black out due to the lack of blood pressure, then we got some bad news for you. Your circulatory system is so robust that it's able to keep your blood pressurized [music] even in the vacuum of space. So, as you swell up like a party balloon, you can look forward to retaining full consciousness as the blood [music] keeps on pumping, at least until the oxygen stored in your blood runs out after 15 seconds.",
+  "frames": {
+    "archive": null,
+    "nb": 129,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
