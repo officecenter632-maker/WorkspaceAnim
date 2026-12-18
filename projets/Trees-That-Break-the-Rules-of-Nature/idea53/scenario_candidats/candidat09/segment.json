@@ -1,0 +1,39 @@
+{
+  "rang": 9,
+  "score": 0.5841,
+  "idee_recherchee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "video_id": "yRgpAhc3WlA",
+  "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+  "url_video": "https://www.youtube.com/watch?v=yRgpAhc3WlA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=yRgpAhc3WlA&t=840s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yrgpahc3wla-src",
+  "segment_id": 37,
+  "debut": 840.73,
+  "fin": 850.7,
+  "duree_s": 9.97,
+  "temps_estime": false,
+  "titre": "Black holes can die",
+  "resume": "It seems black holes will live forever leaving nothing else, but the video says a black hole can actually die.",
+  "mots_cles": [
+    "black hole death",
+    "black holes live forever",
+    "end of black holes",
+    "dying black hole",
+    "mortality of black holes",
+    "nothing left"
+  ],
+  "texte": "Fact Forty-Two! So that’s it, then. Black holes will live forever, and there will be nothing left. Well, not quite. You see, a black hole can actually die.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 20,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

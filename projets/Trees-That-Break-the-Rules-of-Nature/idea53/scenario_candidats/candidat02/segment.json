@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.6142,
+  "idee_recherchee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "video_id": "WSAOK-saNAU",
+  "titre_video": "Holy s**t.. 30-year-olds are getting stage 4 cancer...",
+  "url_video": "https://www.youtube.com/watch?v=WSAOK-saNAU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=WSAOK-saNAU&t=359s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-wsaok-sanau-src",
+  "segment_id": 15,
+  "debut": 359.04,
+  "fin": 402.44,
+  "duree_s": 43.4,
+  "temps_estime": false,
+  "titre": "Washington University study: younger generations age faster",
+  "resume": "Cancer has been seen as a disease of aging, so doctors watch for damage in older people. A Washington University School of Medicine in St. Louis study confirmed that younger people are aging faster than older generations at the cellular level. The damage may not be visible but keeps accumulating inside.",
+  "mots_cles": [
+    "Washington University",
+    "St. Louis",
+    "aging faster",
+    "cellular aging",
+    "disease of aging",
+    "tumors",
+    "generational shift",
+    "medical timeline"
+  ],
+  "texte": "Cancer is typically considered a disease of aging, the lifetime of cellular damage. Our bodies eventually lose the ability to repair malformed cells, allowing them to mutate into tumors and shut down organs. Because of this, doctors have spent decades to be on the lookout for signs of damage in older people. But now that medical timeline has been shattered. It’s not just that young people are getting cancer faster than expected. On a cellular level, they’re literally aging faster. A major study by researchers at Washington University School of Medicine in St. Louis confirmed the generational shift. Younger people are in fact aging faster than older generations… but not in the way people think. But that doesn’t mean the damage isn’t accumulating inside.",
+  "frames": {
+    "archive": null,
+    "nb": 86,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

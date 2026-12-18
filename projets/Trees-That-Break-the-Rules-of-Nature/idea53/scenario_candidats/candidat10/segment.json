@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5833,
+  "idee_recherchee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=4576s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 94,
+  "debut": 4576.32,
+  "fin": 4601.68,
+  "duree_s": 25.36,
+  "temps_estime": false,
+  "titre": "Living fossils: megamouth shark and coelacanth",
+  "resume": "Proponents point to megamouth sharks, found alive in 1976, and a fish thought extinct for 65 million years, caught in 1938, as proof that large species can hide in the deep. They ask whether a megalodon could still be alive somewhere.",
+  "mots_cles": [
+    "megamouth shark",
+    "coelacanth",
+    "thought extinct",
+    "1938",
+    "1976",
+    "rediscovered species",
+    "living fossil",
+    "megalodon alive"
+  ],
+  "texte": "the megalodon survival also point at the recent discoveries of other fish thought to be extinct for millions of years, such as the mega mouth shark, discovered alive and well in 1976. A bizarrel looking fish was thought extinct for a whopping 65 million years until one was fished up in 1938. So, could a megalodon still be alive somewhere in the deepest oceans today? Is there any evidence? In",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

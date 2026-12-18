@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5889,
+  "idee_recherchee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "video_id": "c8dlJJuqcOQ",
+  "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+  "url_video": "https://www.youtube.com/watch?v=c8dlJJuqcOQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=c8dlJJuqcOQ&t=1901s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-c8dljjuqcoq-src",
+  "segment_id": 49,
+  "debut": 1901.22,
+  "fin": 1956.14,
+  "duree_s": 54.92,
+  "temps_estime": true,
+  "titre": "Un cadavre préservé dans l'espace : pas de décomposition",
+  "resume": "On Earth bacteria in the body decompose a corpse once the immune system fails, but in space extreme radiation and temperatures kill them first. The body stays preserved for millions of years, mummifying like an ancient Egyptian if near a star.",
+  "mots_cles": [
+    "decomposition",
+    "bacteria",
+    "immune system",
+    "corpse preserved",
+    "mummify",
+    "radiation",
+    "dead in space"
+  ],
+  "texte": "Once you're dead though, well, you're not going to change much for a long, long, long time. On Earth we decompose as we're eaten up by the bacteria [music] inside of us. Billions of tiny hungry little life forms just waiting to eat you alive that keeps your body in constant check [music] throughout your immune system. But once that immune system fails, those bacteria finally have their chance to turn you into a buffet and they gorge themselves [music] while rapidly procreating. Think about that next time you buy some probiotic yogurt. You're just making those little bacteria stronger and [music] they're patiently waiting for your immune system to slip up so they can eat you from the inside out. In space though, [music] the extreme radiation and temperatures will kill that bacteria before it can consume much of your body, leaving your [music] corpse perfectly preserved for millions and millions of years. If you're close to a star, you'll mummify much like an ancient Egyptian. Only when aliens find you millions of years later, you'll actually be in a lot better shape than them. >> [music] >>",
+  "frames": {
+    "archive": null,
+    "nb": 110,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

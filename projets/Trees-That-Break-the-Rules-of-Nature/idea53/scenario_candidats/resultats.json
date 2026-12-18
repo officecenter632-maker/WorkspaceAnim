@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6736,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6142,
+      "video_id": "WSAOK-saNAU",
+      "titre_video": "Holy s**t.. 30-year-olds are getting stage 4 cancer...",
+      "segment_id": 15,
+      "debut": 359.04,
+      "fin": 402.44,
+      "titre": "Washington University study: younger generations age faster",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6076,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 71,
+      "debut": 3638.04,
+      "fin": 3677.57,
+      "titre": "Decades later: thyroid cancer, leukemia and solid cancers",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6022,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 4,
+      "debut": 143.04,
+      "fin": 182.32,
+      "titre": "Crocodiles never stop growing; teeth set lifespan",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5974,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 4,
+      "debut": 131.66,
+      "fin": 152.05,
+      "titre": "Why the sun would not simply go out",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5961,
+      "video_id": "LOL1Kwd9rnk",
+      "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+      "segment_id": 10,
+      "debut": 147.51,
+      "fin": 159.59,
+      "titre": "Lifespan and picking adults in their prime",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5889,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 49,
+      "debut": 1901.22,
+      "fin": 1956.14,
+      "titre": "Un cadavre préservé dans l'espace : pas de décomposition",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5853,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 7,
+      "debut": 133.19,
+      "fin": 161.63,
+      "titre": "Why Megalodon went extinct: climate versus competition",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5841,
+      "video_id": "yRgpAhc3WlA",
+      "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+      "segment_id": 37,
+      "debut": 840.73,
+      "fin": 850.7,
+      "titre": "Black holes can die",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5833,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 94,
+      "debut": 4576.32,
+      "fin": 4601.68,
+      "titre": "Living fossils: megamouth shark and coelacanth",
+      "frames": true
+    }
+  ]
+}

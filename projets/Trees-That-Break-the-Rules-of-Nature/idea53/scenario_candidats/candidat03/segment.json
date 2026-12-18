@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.6076,
+  "idee_recherchee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=3638s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 71,
+  "debut": 3638.04,
+  "fin": 3677.57,
+  "duree_s": 39.53,
+  "temps_estime": true,
+  "titre": "Decades later: thyroid cancer, leukemia and solid cancers",
+  "resume": "Decades after exposure the most insidious effects are cancer and chronic disease from DNA damage, notably a spike in thyroid cancer. Studies show a rise in leukemia from 2 to 5 years after exposure, followed by lung, breast and colon cancers that can persist for 50 years or more, and genetic mutations and birth defects could pass to later generations.",
+  "mots_cles": [
+    "thyroid cancer",
+    "leukemia",
+    "lung cancer",
+    "breast cancer",
+    "colon cancer",
+    "DNA damage",
+    "long-term cancer risk",
+    "birth defects"
+  ],
+  "texte": "Decades after exposure, the most insidious [music] long-term effects appear as cancer and chronic diseases due to the initial DNA damage. The most notorious effect is a massive [music] spike in thyroid cancer. Beyond the thyroid, high-energy particles damage DNA throughout the body, causing [music] mutations that trigger uncontrolled cell division and lead to a wide range of cancers. Studies show a significant rise in leukemia beginning just 2 to 5 years after exposure, followed by increased [music] rates of solid cancers such as lung, breast, and colon cancer. These can continue to plague survivors for 50 years or more. The possibility of genetic mutation and birth defects being passed down to subsequent generations is also a real [music] possibility.",
+  "frames": {
+    "archive": null,
+    "nb": 79,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

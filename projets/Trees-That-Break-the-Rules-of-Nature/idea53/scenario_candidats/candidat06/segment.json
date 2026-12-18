@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5961,
+  "idee_recherchee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "video_id": "LOL1Kwd9rnk",
+  "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+  "url_video": "https://www.youtube.com/watch?v=LOL1Kwd9rnk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LOL1Kwd9rnk&t=147s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-lol1kwd9rnk-src",
+  "segment_id": 10,
+  "debut": 147.51,
+  "fin": 159.59,
+  "duree_s": 12.08,
+  "temps_estime": false,
+  "titre": "Lifespan and picking adults in their prime",
+  "resume": "Gorillas live around 35-40 years if they avoid hunters, while grizzlies generally live about 25 years. The fight is set between two adults in their prime.",
+  "mots_cles": [
+    "lifespan",
+    "35-40 years",
+    "25 years",
+    "adults in their prime",
+    "hunting",
+    "gorilla",
+    "grizzly"
+  ],
+  "texte": "Gorillas usually live a lot longer – if they can escape being hunted by pesky people of course – at around 35-40 years old. Grizzly’s generally live to about 25 years old. For the purpose of the hypothetical punch-up we’ll pick two strapping adults in their prime.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 24,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

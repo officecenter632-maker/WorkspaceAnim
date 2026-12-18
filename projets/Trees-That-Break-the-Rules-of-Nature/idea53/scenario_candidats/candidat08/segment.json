@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5853,
+  "idee_recherchee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=133s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 7,
+  "debut": 133.19,
+  "fin": 161.63,
+  "duree_s": 28.44,
+  "temps_estime": false,
+  "titre": "Why Megalodon went extinct: climate versus competition",
+  "resume": "Scientists long assumed Megalodon died out at the start of the last ice age because it could not regulate body temperature and cooling waters killed it. A 2016 study found no correlation with climate change and instead linked its decline to smaller agile predators and the decline of large prey like filter-feeding whales.",
+  "mots_cles": [
+    "Megalodon extinction",
+    "ice age",
+    "cooling waters",
+    "2016 study",
+    "climate change",
+    "agile predators",
+    "filter-feeding whales"
+  ],
+  "texte": "For decades scientists have assumed that Megalodon died out towards the start of the latest ice age, theorizing that because like modern sharks it was unable to regulate its body temperature, cooling waters eventually led to extinction. Yet a 2016 study showed that there seemed to be no correlation between climate change and Megalodon's decline, instead linking the giant shark's extinction to the rise of smaller, more agile predators and the decline of large prey such as filter-feeding whales which began dying off around the same time.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

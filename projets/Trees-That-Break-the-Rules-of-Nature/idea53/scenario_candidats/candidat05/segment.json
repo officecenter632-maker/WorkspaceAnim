@@ -1,0 +1,39 @@
+{
+  "rang": 5,
+  "score": 0.5974,
+  "idee_recherchee": {
+    "numero": 53,
+    "id": 53,
+    "texte": "In 2020, scientists studying ginkgos more than 600 years old found their cells showed almost no signs of aging, so in theory a ginkgo doesn't die of old age and something else has to kill it."
+  },
+  "video_id": "PngGVt0ZKoc",
+  "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+  "url_video": "https://www.youtube.com/watch?v=PngGVt0ZKoc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PngGVt0ZKoc&t=131s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pnggvt0zkoc-src",
+  "segment_id": 4,
+  "debut": 131.66,
+  "fin": 152.05,
+  "duree_s": 20.39,
+  "temps_estime": false,
+  "titre": "Why the sun would not simply go out",
+  "resume": "Scientifically the sun would not just stop burning. Dying stars expand, and the sun will most likely become a red giant that vaporizes the inner planets including Earth. This will take 7 or 8 billion years, so there is no need to worry.",
+  "mots_cles": [
+    "red giant",
+    "star death",
+    "stellar evolution",
+    "7 or 8 billion years",
+    "inner planets vaporized",
+    "sun lifespan"
+  ],
+  "texte": "Scientifically, the sun wouldn’t just stop burning and go out. When stars die, they expand. Most likely, the sun will expand into a into a red giant star, and vaporize the inner planets of our solar system including the earth as it collapses and dies. However, the sun evolving into a red giant star will take 7 or 8 billion years, so don’t worry too much about this happening.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 41,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
