@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5147,
+  "idee_recherchee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "video_id": "dg6bbyhFjhc",
+  "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+  "url_video": "https://www.youtube.com/watch?v=dg6bbyhFjhc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dg6bbyhFjhc&t=6936s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dg6bbyhfjhc-src",
+  "segment_id": 141,
+  "debut": 6936.05,
+  "fin": 6969.72,
+  "duree_s": 33.67,
+  "temps_estime": false,
+  "titre": "Plot twist: Jigsaw is dead and the first trap was the test",
+  "resume": "You cannot meet the killer who imprisoned you because cancer already killed him. The first trap was the real test: if you had sacrificed yourself for the innocent opponent, you would both have been released, but your selfishness left you disfigured and responsible for murders.",
+  "mots_cles": [
+    "Jigsaw dead",
+    "plot twist",
+    "first trap test",
+    "selfishness",
+    "Saw",
+    "moral test",
+    "cancer"
+  ],
+  "texte": "survived the traps of Saw and finally can to meet a diabolical maniac- the murderer who imprisoned you here. But no, you can't because the cancer has already killed him. You see, you were the winner in this game of \"you against everyone\" from the very beginning. In the first game, with an oxygen crusher, well, this was just a test. If you chose the path nobility and killed himself to save another person—we said he was innocent , —the trap would be neutralized and you both would be released. Then, I found out about the fate of the Designer. Instead you were selfish, and now you're not only disfigured by the fact that he himself cut your own flesh, but you also bear responsibility for several murders. Aren't games fun?",
+  "frames": {
+    "archive": null,
+    "nb": 67,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

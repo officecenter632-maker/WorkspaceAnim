@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.544,
+      "video_id": "ptKmVMhbfb0",
+      "titre_video": "Hot Iron Crown - Most Cruel Deaths in Human History",
+      "segment_id": 16,
+      "debut": 441.64,
+      "fin": 456.09,
+      "titre": "Body displayed as a warning; the cannibals freed",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5289,
+      "video_id": "9_uwoyOBaWs",
+      "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+      "segment_id": 10,
+      "debut": 337.16,
+      "fin": 410.6,
+      "titre": "Hanged, Drawn and Quartered: cutting, disembowelment and quartering",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5289,
+      "video_id": "crcFImOwiJg",
+      "titre_video": "Drawn and Quartered - Worst Punishments In History of Mankind",
+      "segment_id": 7,
+      "debut": 177.26,
+      "fin": 208.8,
+      "titre": "The quartering: castration, evisceration and display",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5273,
+      "video_id": "bmROtxlt1hM",
+      "titre_video": "Disembowelment - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 68.76,
+      "fin": 123.48,
+      "titre": "What disembowelment is",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5223,
+      "video_id": "mZpHeuV8PGg",
+      "titre_video": "From Socialite to Serial Killer - Mad Madame LaLaurie",
+      "segment_id": 2,
+      "debut": 21.2,
+      "fin": 48.8,
+      "titre": "Enslaved people chained in the chamber below",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5194,
+      "video_id": "CxiNNLEJGs8",
+      "titre_video": "50 Most Painful Punishments in the History of Mankind",
+      "segment_id": 21,
+      "debut": 724.2,
+      "fin": 747.96,
+      "titre": "Number 31: Gibbeting",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5176,
+      "video_id": "bmROtxlt1hM",
+      "titre_video": "Disembowelment - Worst Punishments in the History of Mankind",
+      "segment_id": 9,
+      "debut": 398.88,
+      "fin": 466.0,
+      "titre": "How hanging, drawing and quartering worked",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5163,
+      "video_id": "YAtrJK4yliM",
+      "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+      "segment_id": 12,
+      "debut": 518.67,
+      "fin": 587.46,
+      "titre": "Bleeding, purging and humour treatments",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5162,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 92,
+      "debut": 4712.04,
+      "fin": 4776.92,
+      "titre": "Weeks two and three: agricultural collapse and bunker starvation",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5147,
+      "video_id": "dg6bbyhFjhc",
+      "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+      "segment_id": 141,
+      "debut": 6936.05,
+      "fin": 6969.72,
+      "titre": "Plot twist: Jigsaw is dead and the first trap was the test",
+      "frames": false
+    }
+  ]
+}

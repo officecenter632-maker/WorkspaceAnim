@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5289,
+  "idee_recherchee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "video_id": "9_uwoyOBaWs",
+  "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=9_uwoyOBaWs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9_uwoyOBaWs&t=337s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-9-uwoyobaws-src",
+  "segment_id": 10,
+  "debut": 337.16,
+  "fin": 410.6,
+  "duree_s": 73.44,
+  "temps_estime": false,
+  "titre": "Hanged, Drawn and Quartered: cutting, disembowelment and quartering",
+  "resume": "After being cut down, the traitor's body was butchered while he was still alive: hands and feet cut off and the body disemboweled. Variations added burning of entrails or beheading, and the body could be split into four parts, hence 'Quartering'. Sometimes a cleaver was used, other times horses pulled the body apart.",
+  "mots_cles": [
+    "quartering",
+    "disemboweled",
+    "hands and feet cut off",
+    "burning entrails",
+    "beheading",
+    "cleaver",
+    "pulled apart by horses",
+    "butchered alive"
+  ],
+  "texte": "The main course of being Hanged, Drawn, and Quartered came after the choked traitor was cut down from the rope they were hanged by. The final course of this brutal execution menu came with a whole lot more cutting. Many who were put to death by this method had their bodies butchered, with a considerable amount of dismemberment taking place. While they still clung to life, some of the condemned had their hands and feet cut off, and many were also cut open and disemboweled – also while they were still alive. The blood-soaked finale of Hanging, Drawing, and Quartering was different depending on where in the world it was being carried out, with some parts of Medieval Europe adding the burning of entrails or beheading to the menu. In some cases where beheading was involved, even after the executioner had removed the traitor’s head, their body would then be split into four parts, hence ‘Quartering.’ Often, although not exclusively, Quartering was achieved through the use of extreme force to pull apart and further dismember the body of an executed man. While sometimes a cleaver would have gotten the gruesome job done, there were multiple instances where, in order to complete the separation, executioners would require a little added horsepower. Yes, we mean that literally – sometimes, in the Middle Ages, people were punished by being literally pulled apart into four by multiple horses.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 147,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

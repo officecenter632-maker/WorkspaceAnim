@@ -1,0 +1,43 @@
+{
+  "rang": 7,
+  "score": 0.5176,
+  "idee_recherchee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "video_id": "bmROtxlt1hM",
+  "titre_video": "Disembowelment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=bmROtxlt1hM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=bmROtxlt1hM&t=398s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-bmrotxlt1hm-src",
+  "segment_id": 9,
+  "debut": 398.88,
+  "fin": 466.0,
+  "duree_s": 67.12,
+  "temps_estime": false,
+  "titre": "How hanging, drawing and quartering worked",
+  "resume": "The condemned was dragged by horse to the execution site, a drag of about three hours according to Richard Clark, while crowds jeered. He was hanged until unconscious, publicly disemboweled, then quartered, and the limbs were parboiled in spices to preserve them for display around town.",
+  "mots_cles": [
+    "dragging by horse",
+    "hanging",
+    "drawing",
+    "quartering",
+    "Richard Clark",
+    "Capital Punishment in Britain",
+    "parboiled",
+    "public execution",
+    "crowds",
+    "limbs"
+  ],
+  "texte": "Marise, or anyone else who is also condemned to hanging, drawing, and quartering, would first be dragged to the execution site by horse. Despite the order in the name, the “drawing” part comes first. Sometimes, they might even be given a lashing as they were dragged. It would be the first bit of agony they would experience prior to the official execution. According to author Richard Clark, who wrote “Capital Punishment in Britain,” it would probably be “a good three-hour drag.” All while crowds would jeer and throw garbage at the condemned. It really brought the community together before tearing the victim’s body apart. Then, they would tie a rope around the victim’s neck to pull them off the ground. Marise would helplessly hang there, thrashing in some futile attempt to free himself. They would wait until he fell unconscious before lowering him back down. After all that, it would be time for the part we’ve all been waiting for: The brutal public disembowelment. By this point the condemned criminal was dead, so the quartering was just a publicity stunt. Executioners would carve up the body and sever the limbs before parboiling them in a blend of spices. Yummy. This was meant to help preserve the flesh before they took the mutilated parts on tour around whatever town the poor sap had been executed in.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 134,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5194,
+  "idee_recherchee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "video_id": "CxiNNLEJGs8",
+  "titre_video": "50 Most Painful Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=CxiNNLEJGs8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=CxiNNLEJGs8&t=724s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-cxinnlejgs8-src",
+  "segment_id": 21,
+  "debut": 724.2,
+  "fin": 747.96,
+  "duree_s": 23.76,
+  "temps_estime": false,
+  "titre": "Number 31: Gibbeting",
+  "resume": "Gibbeting used a full-body cage called a gibbet in which criminals were hung publicly until they died of thirst or exposure, and their bodies were left to rot and be pecked by birds.",
+  "mots_cles": [
+    "gibbeting",
+    "gibbet",
+    "full-body cage",
+    "public execution",
+    "thirst",
+    "exposure",
+    "rotting body",
+    "hung in cage"
+  ],
+  "texte": "Number 31: Gibbeting! Picture a scold’s bridle, but it’s over your entire body, and you’re going to die in there. This device, known as a gibbet, is a particularly cruel form of public execution. Criminals would be locked away in this full-body cage and left to hang in place until they died of thirst or exposure to the elements, at which point their bodies might be left there to rot and be pecked at by birds.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 47,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5289,
+  "idee_recherchee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "video_id": "crcFImOwiJg",
+  "titre_video": "Drawn and Quartered - Worst Punishments In History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=crcFImOwiJg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=crcFImOwiJg&t=177s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-crcfimowijg-src",
+  "segment_id": 7,
+  "debut": 177.26,
+  "fin": 208.8,
+  "duree_s": 31.54,
+  "temps_estime": false,
+  "titre": "The quartering: castration, evisceration and display",
+  "resume": "Usually the traitor was castrated with a knife, disembowelled (evisceration) and then cut into four pieces or torn apart by horses. What remained might be burned, the torso or head hung from London Bridge, or the limbs sent to four corners of the country as a warning.",
+  "mots_cles": [
+    "quartering",
+    "evisceration",
+    "castration",
+    "London Bridge",
+    "burned at the stake",
+    "four limbs",
+    "warning to traitors",
+    "treason"
+  ],
+  "texte": "Now for the end part, quartering. Not all such executions were exactly the same, but usually a traitor would have his manhood removed with a knife, his insides ripped out (evisceration), and then either chopped into four pieces or such as what happened to Damiens, his four limbs pulled apart by horses. For good measure, what was left was sometimes burned at the stake. Other times there was no burning, but the torso or head would be left hanging from London Bridge just as a reminder to anyone else who might go against the state. Also, sometimes the four limbs would be sent to four corners of the country.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 63,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

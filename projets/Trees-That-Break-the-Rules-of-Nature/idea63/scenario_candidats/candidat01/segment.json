@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.544,
+  "idee_recherchee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "video_id": "ptKmVMhbfb0",
+  "titre_video": "Hot Iron Crown - Most Cruel Deaths in Human History",
+  "url_video": "https://www.youtube.com/watch?v=ptKmVMhbfb0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ptKmVMhbfb0&t=441s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ptkmvmhbfb0-src",
+  "segment_id": 16,
+  "debut": 441.64,
+  "fin": 456.09,
+  "duree_s": 14.45,
+  "temps_estime": true,
+  "titre": "Body displayed as a warning; the cannibals freed",
+  "resume": "Dozsa's body was cut into pieces and sent around Hungary for display as a warning to peasants and educated men against threatening the feudal order. The records say the rebels who ate his flesh were set free.",
+  "mots_cles": [
+    "body displayed",
+    "quartered",
+    "warning",
+    "feudal order",
+    "freed rebels",
+    "cannibalized",
+    "Hungary",
+    "aftermath"
+  ],
+  "texte": "The records show Dozsa’s body was sliced into pieces which were then “sent around Hungary for display” as a warning to peasants and educated men that this is what happens when you threaten the feudal order. If there’s a happy ending in this story, it’s that the men who cannibalized their boss were indeed set free.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 29,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

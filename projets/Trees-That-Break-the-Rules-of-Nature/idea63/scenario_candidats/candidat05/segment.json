@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5223,
+  "idee_recherchee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "video_id": "mZpHeuV8PGg",
+  "titre_video": "From Socialite to Serial Killer - Mad Madame LaLaurie",
+  "url_video": "https://www.youtube.com/watch?v=mZpHeuV8PGg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=mZpHeuV8PGg&t=21s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-mzpheuv8pgg-src",
+  "segment_id": 2,
+  "debut": 21.2,
+  "fin": 48.8,
+  "duree_s": 27.6,
+  "temps_estime": false,
+  "titre": "Enslaved people chained in the chamber below",
+  "resume": "Directly beneath the party, enslaved Africans are chained to the walls of a torture chamber, with spiked collars, broken limbs and mutilated faces. One man has maggots in a head wound. Knowing they will soon die, they plot their escape.",
+  "mots_cles": [
+    "torture chamber",
+    "enslaved Africans",
+    "spiked collars",
+    "mutilation",
+    "maggots",
+    "escape plot",
+    "American horror story"
+  ],
+  "texte": "Not a few feet below them is a torture chamber. There, African slaves are chained to the walls. Some of their necks are fitted with spiked collars. Their limbs have been stretched and broken. As they moan in pain, occasionally a slither of light exposes their horribly mutilated faces. One man sits in silence as maggots fester in the hole in his head. It’s only a matter of time before they are dead, and so with their last vestige of strength, they plot their escape. Welcome to a real American horror story.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

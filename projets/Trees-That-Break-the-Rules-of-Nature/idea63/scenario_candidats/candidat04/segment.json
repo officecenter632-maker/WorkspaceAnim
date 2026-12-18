@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.5273,
+  "idee_recherchee": {
+    "numero": 63,
+    "id": 63,
+    "texte": "When the host dies and rots away, the fig stands on its own, hollow in the middle where its victim used to be."
+  },
+  "video_id": "bmROtxlt1hM",
+  "titre_video": "Disembowelment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=bmROtxlt1hM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=bmROtxlt1hM&t=68s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-bmrotxlt1hm-src",
+  "segment_id": 2,
+  "debut": 68.76,
+  "fin": 123.48,
+  "duree_s": 54.72,
+  "temps_estime": false,
+  "titre": "What disembowelment is",
+  "resume": "Defines disembowelment as cutting open a victim's body and removing the organs, distinct from dismemberment, which removes limbs. The victim usually stays conscious until blood loss makes them pass out, and some forms add decapitation and removal of the heart and lungs. The narrator promises many creative variations across history.",
+  "mots_cles": [
+    "disembowelment",
+    "definition",
+    "dismemberment",
+    "intestines",
+    "conscious victim",
+    "blood loss",
+    "worst punishments",
+    "animal slaughter",
+    "organs removed"
+  ],
+  "texte": "Disembowelment. It’s an excruciating and humiliating death, considered by many to be one of the worst punishments in the history of mankind. While we often think of animal slaughter when we think of disembowelment, it’s been used on humans for millennia. Not to be confused with dismemberment - the cutting off of a victim’s limbs - disembowelment is cutting open the victim’s body and ripping out their organs. Yeah, it’s going to be that kind of episode. In most cases, the victim is kept fully conscious during the disembowelment. After watching their intestines being removed, the victim will eventually pass out from blood loss. Some forms of disembowelment involve decapitation and removal of the heart and lungs, like cattle for slaughter. This may seem shocking, but believe us, we’re only getting started - Because when you hear about the sheer number of brutally creative variations on disembowelment that twisted humans have come up with over the years, we guarantee it’ll turn your stomach. Just be grateful that your stomach’s still in your body.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 109,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
