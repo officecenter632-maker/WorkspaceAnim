@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.5537,
+  "idee_recherchee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "video_id": "TBZ6xp1Ddl0",
+  "titre_video": "Burned Alive - Worst Ways to Die",
+  "url_video": "https://www.youtube.com/watch?v=TBZ6xp1Ddl0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=TBZ6xp1Ddl0&t=426s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tbz6xp1ddl0-src",
+  "segment_id": 16,
+  "debut": 426.82,
+  "fin": 489.47,
+  "duree_s": 62.65,
+  "temps_estime": false,
+  "titre": "Woman survives being trapped in a burning car",
+  "resume": "In 1999 a young woman in Texas was trapped in a burning car after a head-on crash with a drunk driver, screaming as a police officer listened. She survived third-degree burns, spent ten months in a coma, had countless surgeries and died of cancer in 2019.",
+  "mots_cles": [
+    "car fire",
+    "Texas 1999",
+    "drunk driver",
+    "third-degree burns",
+    "burn survivor",
+    "coma",
+    "surgeries"
+  ],
+  "texte": "To really know that this is the worst way to die we can’t really go on screams alone. What we have to do is listen to someone who came to the point of death but survived and was well enough to talk about the experience. Many people fall unconscious quickly when they are in a fire, but in 1999 after a young woman in the US was hit head-on by a drunk driver in Texas, the fire took its time to burn through the car where she was trapped. When a cop arrived, he said, “She was screaming, and moaning, and wailing, an almost inhuman sound that I’ve never heard another person make.” She screamed so much that he hoped God would take her and end her suffering. She survived, but the skin on much of her body melted away from third-degree burns. When they finally got her out, she was still moving, still moaning. She spent the next ten months in a coma. After countless surgeries, she got her vision back, only to look at herself and think she was a monster. “I miss my body,” she said in an interview, and while she felt stronger, she said she wasn’t so keen on everyone staring at her. She died in 2019 of cancer. Sorry guys, this all sounds very grim, but it is a worse ways to die video.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 125,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

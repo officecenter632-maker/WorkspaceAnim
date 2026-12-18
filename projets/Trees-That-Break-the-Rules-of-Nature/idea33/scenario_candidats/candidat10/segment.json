@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5427,
+  "idee_recherchee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "video_id": "MtJvqeqlBBg",
+  "titre_video": "50 Insane Facts About Pearl Harbor Nobody Told You",
+  "url_video": "https://www.youtube.com/watch?v=MtJvqeqlBBg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MtJvqeqlBBg&t=1265s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-mtjvqeqlbbg-src",
+  "segment_id": 49,
+  "debut": 1265.28,
+  "fin": 1277.36,
+  "duree_s": 12.08,
+  "temps_estime": false,
+  "titre": "No. 2: Ecological threat from the USS Arizona's oil tanks",
+  "resume": "Scientists worry about a potential local ecological disaster because the USS Arizona's oil tanks may collapse. The leaking fuel would then overwhelm the harbor's waters.",
+  "mots_cles": [
+    "USS Arizona",
+    "oil tanks",
+    "ecological disaster",
+    "oil spill",
+    "tank collapse",
+    "environmental threat",
+    "Pearl Harbor harbor"
+  ],
+  "texte": "Number 2. Today, scientists are actually worried about a potential local ecological disaster, as the oil tanks of the USS Arizona may collapse, meaning that the leaking fuel will completely overwhelm the sea in the harbor.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 24,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

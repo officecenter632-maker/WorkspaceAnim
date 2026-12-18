@@ -1,0 +1,39 @@
+{
+  "rang": 6,
+  "score": 0.5483,
+  "idee_recherchee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "video_id": "GotjWqe1PUM",
+  "titre_video": "What Happens When You're Drunk AND Stoned (At The Same Time)",
+  "url_video": "https://www.youtube.com/watch?v=GotjWqe1PUM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=GotjWqe1PUM&t=309s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-gotjwqe1pum-src",
+  "segment_id": 12,
+  "debut": 309.88,
+  "fin": 337.28,
+  "duree_s": 27.4,
+  "temps_estime": false,
+  "titre": "Crashes involving both cannabis and alcohol have doubled",
+  "resume": "Deadly crashes involving both cannabis and alcohol have more than doubled in the US over 20 years, and many drunk-driving fatalities involve drivers who test positive for cannabis. Driving on both drugs is worse than on either one.",
+  "mots_cles": [
+    "fatal crashes",
+    "cannabis and alcohol",
+    "drunk driving fatalities",
+    "drivers test positive",
+    "doubled",
+    "worse driver"
+  ],
+  "texte": "But as you know, many people smoke and drink at the same time. Studies revealed that “deadly car crashes involving both cannabis and alcohol consumption” had more than doubled in the US over the past 20 years. Of the 25% of drunk driving fatalities, said another study, “many” involve “drivers who test positive for cannabis.” In short, driving on just one of these drugs is bad, but taking both makes you an even worse driver.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

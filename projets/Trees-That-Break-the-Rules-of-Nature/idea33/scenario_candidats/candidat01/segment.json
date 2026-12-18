@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.5655,
+  "idee_recherchee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "video_id": "H0Y6HRMYXQU",
+  "titre_video": "Country With the Biggest Nuclear Bomb",
+  "url_video": "https://www.youtube.com/watch?v=H0Y6HRMYXQU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=H0Y6HRMYXQU&t=735s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-h0y6hrmyxqu-src",
+  "segment_id": 28,
+  "debut": 735.54,
+  "fin": 789.66,
+  "duree_s": 54.12,
+  "temps_estime": false,
+  "titre": "1961 Goldsboro B-52 crash with two bombs",
+  "resume": "In 1961 a B-52 Stratofortress carrying two nuclear bombs developed a severe fuel leak and was ordered back to base. The crew lost control on descent, three men died, and the plane came down near Goldsboro, North Carolina, scattering debris over two square miles of farmland.",
+  "mots_cles": [
+    "Goldsboro incident",
+    "B-52 crash",
+    "North Carolina",
+    "1961",
+    "Broken Arrow",
+    "fuel leak",
+    "nuclear accident"
+  ],
+  "texte": "#7. Whoops When transporting nuclear bombs, it stands to reason that you should be pretty careful. But that doesn’t mean things can’t go wrong - very wrong. That’s what happened near Goldsboro, North Carolina in 1961. A Boeing B-52 Stratofortress was flying overhead when it suddenly sprung a nasty fuel leak. It tried to maintain a holding pattern until it could be fixed, but it lost fuel too much fuel and was about to crash. It was ordered to head back to base and land - because it was carrying precious cargo that couldn’t be lost. Namely, two nuclear bombs. But as it made its descent, things went south in a hurry - literally. The pilots lost control, and had no choice but to abandon the aircraft. Only five of the men survived, with two dying in the crash and one being fatally injured in a failed parachute landing. But the plane, carrying its deadly cargo, made a crash landing near Goldsboro, spreading debris over a two-square-mile area of farmland. And everyone in the know wondered - was the United States about to accidentally nuke itself?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 108,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

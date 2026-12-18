@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5526,
+  "idee_recherchee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "video_id": "XgbbAKqo9fk",
+  "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+  "url_video": "https://www.youtube.com/watch?v=XgbbAKqo9fk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XgbbAKqo9fk&t=194s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xgbbakqo9fk-src",
+  "segment_id": 8,
+  "debut": 194.65,
+  "fin": 220.09,
+  "duree_s": 25.44,
+  "temps_estime": false,
+  "titre": "The plane crashes into a mountainside",
+  "resume": "Klaben realised the pilot was totally lost although he would not admit it, then saw a mountainside and trees and braced for impact. She survived the crash, which happened near the Yukon-British Columbia border.",
+  "mots_cles": [
+    "plane crash",
+    "mountainside",
+    "impact",
+    "surviving a crash",
+    "Yukon border",
+    "panic",
+    "lost pilot"
+  ],
+  "texte": "It was a time of desperation and Klaben started to lose her cool. She knew that the pilot was totally lost but he refused to admit that. Then she suddenly saw a mountainside and some trees and she knew they were going to crash. She said to herself, “O.K., Helen, here it comes.” And it came with a bang. She closed her eyes and just hoped for the best, and when she opened them she was alive. The plane had landed at the side of a mountain close to the Yukon-British Columbia border.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

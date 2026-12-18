@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5554,
+  "idee_recherchee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "video_id": "GotjWqe1PUM",
+  "titre_video": "What Happens When You're Drunk AND Stoned (At The Same Time)",
+  "url_video": "https://www.youtube.com/watch?v=GotjWqe1PUM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=GotjWqe1PUM&t=416s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-gotjwqe1pum-src",
+  "segment_id": 15,
+  "debut": 416.84,
+  "fin": 444.12,
+  "duree_s": 27.28,
+  "temps_estime": false,
+  "titre": "The 2009 Diane Schuler crash",
+  "resume": "A 2009 crash in New York state killed eight people, including several children. Driver Diane Schuler, 36, who had at least ten drinks and smoked a large amount of marijuana per ABC News, drove the wrong way down a highway and hit an SUV head-on.",
+  "mots_cles": [
+    "Diane Schuler",
+    "2009 crash",
+    "New York",
+    "wrong-way driver",
+    "ABC News",
+    "marijuana",
+    "drinks",
+    "fatal accident"
+  ],
+  "texte": "As for real-life consequences of driving after a weed-alcohol combination, we could have picked many cases. A terrifying example is a crash in 2009 in New York state that killed eight people, including several children. Diane Schuler, 36, the driver, also died. ABC News said she had “at least 10 drinks and smoked a large amount of marijuana before driving five children the wrong way down a highway and crashing head-on into an SUV.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

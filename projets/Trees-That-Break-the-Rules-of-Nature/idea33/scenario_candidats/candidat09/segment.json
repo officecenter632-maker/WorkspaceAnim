@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5428,
+  "idee_recherchee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "video_id": "1yMG0yV0LLU",
+  "titre_video": "Could You Survive In An Emergency By Eating Your Family?",
+  "url_video": "https://www.youtube.com/watch?v=1yMG0yV0LLU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=1yMG0yV0LLU&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-1ymg0yv0llu-src",
+  "segment_id": 1,
+  "debut": 0.16,
+  "fin": 36.72,
+  "duree_s": 36.56,
+  "temps_estime": false,
+  "titre": "Survival scenarios and the Andes plane crash",
+  "resume": "Opens with Elon Musk's Boring Company flamethrower joke about a zombie apocalypse and our fascination with survival scenarios. Recounts the 1972 Uruguayan rugby team plane crash in the Andes, where survivors ate the frozen dead to stay alive.",
+  "mots_cles": [
+    "Elon Musk",
+    "Boring Company flamethrower",
+    "zombie apocalypse",
+    "survival scenarios",
+    "Uruguayan rugby team",
+    "Andes plane crash 1972",
+    "cannibalism",
+    "frozen bodies"
+  ],
+  "texte": "As we write this, there is a lot of controversy over Elon Musk’s Boring Company’s flamethrower that may or may not be a joke. Musk said on Twitter that the weapon would come in handy for a future zombie apocalypse. Most of us are fascinated by survival scenarios with many video games and movies depicting them. Some unfortunate people have actually experienced such life or death situations. Take the Uruguayan rugby team whose plane crashed over the Andes in 1972. Those that didn’t die in the crash were left stranded in the snowy mountains and soon food rations ran out. How did they survive? They ate the dead, whose frozen bodies were buried in the snow. If they hadn’t, they would likely have not survived.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 73,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

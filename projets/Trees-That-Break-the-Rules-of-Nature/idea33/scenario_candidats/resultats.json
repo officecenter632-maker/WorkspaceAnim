@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5655,
+      "video_id": "H0Y6HRMYXQU",
+      "titre_video": "Country With the Biggest Nuclear Bomb",
+      "segment_id": 28,
+      "debut": 735.54,
+      "fin": 789.66,
+      "titre": "1961 Goldsboro B-52 crash with two bombs",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5595,
+      "video_id": "KbUG8ayOFDk",
+      "titre_video": "FBI MOST WANTED - Never Caught",
+      "segment_id": 3,
+      "debut": 125.32,
+      "fin": 192.16,
+      "titre": "The hunt for Corona and the Mexico theory",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5554,
+      "video_id": "GotjWqe1PUM",
+      "titre_video": "What Happens When You're Drunk AND Stoned (At The Same Time)",
+      "segment_id": 15,
+      "debut": 416.84,
+      "fin": 444.12,
+      "titre": "The 2009 Diane Schuler crash",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5537,
+      "video_id": "TBZ6xp1Ddl0",
+      "titre_video": "Burned Alive - Worst Ways to Die",
+      "segment_id": 16,
+      "debut": 426.82,
+      "fin": 489.47,
+      "titre": "Woman survives being trapped in a burning car",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5526,
+      "video_id": "XgbbAKqo9fk",
+      "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+      "segment_id": 8,
+      "debut": 194.65,
+      "fin": 220.09,
+      "titre": "The plane crashes into a mountainside",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5483,
+      "video_id": "GotjWqe1PUM",
+      "titre_video": "What Happens When You're Drunk AND Stoned (At The Same Time)",
+      "segment_id": 12,
+      "debut": 309.88,
+      "fin": 337.28,
+      "titre": "Crashes involving both cannabis and alcohol have doubled",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5477,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 3,
+      "debut": 83.59,
+      "fin": 162.64,
+      "titre": "Number 14: Operation Paul Bunyan, the tree-cutting show of force",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5465,
+      "video_id": "DO_2lNje_bs",
+      "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "segment_id": 173,
+      "debut": 6626.55,
+      "fin": 6651.36,
+      "titre": "Drinking and driving: the first laws, 1910 and the 1930s",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5428,
+      "video_id": "1yMG0yV0LLU",
+      "titre_video": "Could You Survive In An Emergency By Eating Your Family?",
+      "segment_id": 1,
+      "debut": 0.16,
+      "fin": 36.72,
+      "titre": "Survival scenarios and the Andes plane crash",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5427,
+      "video_id": "MtJvqeqlBBg",
+      "titre_video": "50 Insane Facts About Pearl Harbor Nobody Told You",
+      "segment_id": 49,
+      "debut": 1265.28,
+      "fin": 1277.36,
+      "titre": "No. 2: Ecological threat from the USS Arizona's oil tanks",
+      "frames": true
+    }
+  ]
+}

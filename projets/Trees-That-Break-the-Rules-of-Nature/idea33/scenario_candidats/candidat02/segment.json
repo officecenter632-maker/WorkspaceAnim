@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5595,
+  "idee_recherchee": {
+    "numero": 33,
+    "id": 33,
+    "texte": "Its biggest threat was not drought or sandstorms but a truck: in 1973 a reportedly drunk driver crashed into the only tree for hundreds of miles and knocked it down."
+  },
+  "video_id": "KbUG8ayOFDk",
+  "titre_video": "FBI MOST WANTED - Never Caught",
+  "url_video": "https://www.youtube.com/watch?v=KbUG8ayOFDk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=KbUG8ayOFDk&t=125s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-kbug8ayofdk-src",
+  "segment_id": 3,
+  "debut": 125.32,
+  "fin": 192.16,
+  "duree_s": 66.84,
+  "temps_estime": false,
+  "titre": "The hunt for Corona and the Mexico theory",
+  "resume": "Police traced Corona's 2005 Toyota Sequoia but he had swapped it for a gold 1991 Ford Ranger taken on a test drive from a Dallas dealership. Relatives across Texas, Oklahoma, Washington and Mexico were investigated. The Ranger never crossed a border checkpoint, so many believe he abandoned it and walked into Mexico near Laredo; he has never been found.",
+  "mots_cles": [
+    "Corona manhunt",
+    "Ford Ranger",
+    "Toyota Sequoia",
+    "car dealership test drive",
+    "Dallas",
+    "Laredo",
+    "Mexico border",
+    "family members",
+    "never found"
+  ],
+  "texte": "The hunt for Jose began, but almost immediately ran into a roadblock. They identified his car as a 2005 Toyota Sequoia SUV and immediately went to work tracking down that car to see where it might have gone. It was only later that they found out that after committing the murder, Jose had gone to a car dealership in Dallas. Persuading the dealership to let him have a test drive, Jose had got into a gold 1991 Ford Ranger and never came back. By the time they’d worked that part out, Jose had had ample time to flee the state in any number of directions. They needed to figure out where he could have gone. The first to be investigated were family members, but Jose had a large extended family that spread all across the US and beyond. Within Texas, he could have gone to Euless, Grapevine, Mineola, Auston, or Houston, but it was also possible that he would have headed further afield to Oklahoma, Washington, or even Mexico. Indeed, Mexico is anyone’s best guess for where Jose ended up. The Ford Ranger did not go through any border checkpoints into Mexico, but many believe that Jose may have ditched the car and walked across the border down into Laredo on the day after the murder was committed. To this day, he has never been found.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 134,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
