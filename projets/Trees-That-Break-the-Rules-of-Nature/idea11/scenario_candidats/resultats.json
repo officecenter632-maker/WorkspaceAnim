@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But in 2020 and 2021 unusually intense wildfires killed an estimated 13 to 19% of all large giant sequoias on Earth."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6506,
+      "video_id": "BYa9DBB71CM",
+      "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+      "segment_id": 12,
+      "debut": 346.96,
+      "fin": 387.35,
+      "titre": "Wildfires: bigger, longer, more frequent",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6138,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 12,
+      "debut": 298.27,
+      "fin": 318.69,
+      "titre": "Forest burning and the giant lemur collapse",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6038,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 18,
+      "debut": 969.0,
+      "fin": 1054.1,
+      "titre": "Number four: the Yellowstone supervolcano",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.593,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 90,
+      "debut": 4595.78,
+      "fin": 4636.65,
+      "titre": "Days four to seven: wildfires, animal die-offs and no nations left",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5903,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 88,
+      "debut": 4431.32,
+      "fin": 4501.12,
+      "titre": "Day one: the environment turns feral and hundreds of millions die",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5792,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 36,
+      "debut": 2097.91,
+      "fin": 2149.11,
+      "titre": "Volcanoes and mass extinctions: the Laki eruption",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5768,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 131,
+      "debut": 7926.88,
+      "fin": 8005.38,
+      "titre": "Number two: supervolcanic eruption and the Toba eruption",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5768,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 163,
+      "debut": 7949.3,
+      "fin": 7993.7,
+      "titre": "Superfires, supercell radiation storms and a global race south",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5753,
+      "video_id": "AVOt4CCwAB4",
+      "titre_video": "How AI quietly rewrote daily life in under 3 years",
+      "segment_id": 61,
+      "debut": 2833.28,
+      "fin": 2905.52,
+      "titre": "Number 1: researchers quit Anthropic and warn of a 10% extinction risk",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5701,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 39,
+      "debut": 2083.48,
+      "fin": 2107.37,
+      "titre": "Nuclear winter: 2 billion deaths from global famine",
+      "frames": false
+    }
+  ]
+}

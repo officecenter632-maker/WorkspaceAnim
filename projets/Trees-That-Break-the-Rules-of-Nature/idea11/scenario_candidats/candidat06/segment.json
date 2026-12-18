@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5792,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But in 2020 and 2021 unusually intense wildfires killed an estimated 13 to 19% of all large giant sequoias on Earth."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=2097s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 36,
+  "debut": 2097.91,
+  "fin": 2149.11,
+  "duree_s": 51.2,
+  "temps_estime": false,
+  "titre": "Volcanoes and mass extinctions: the Laki eruption",
+  "resume": "Volcanoes can end the world: Iceland's Laki eruption in 1783 killed about 9,000 people and cooled the northern hemisphere by almost 9 degrees. Volcanoes likely contributed to several of the five mass extinctions, and a full-scale eruption could make humans extinct.",
+  "mots_cles": [
+    "volcanoes",
+    "Laki eruption 1783",
+    "Iceland",
+    "mass extinctions",
+    "volcanic cooling",
+    "dust blocks sun",
+    "five mass extinctions"
+  ],
+  "texte": "discuss some of the world-ending events that are closer to home. One of the most powerful natural phenomena on the planet are volcanoes. These [music] exploding pieces of earth's crust and mantle can cause such widespread damage that they can actually end the world. [music] For example, 1783, the Laki volcano located in Iceland erupted. The lava, fumes, and ash wiped out around 9,000 people. [music] The dust that was kicked up into the atmosphere blocked out much of the sun's light. This caused temperatures to fall by almost 9° in the northern hemisphere, and that was a relatively small [music] volcano. There have been five mass extinction events during the history of life on earth. [music] Six if you count the one humans are causing right now. It's likely that volcanoes played a role in several of the previous mass [music] extinctions, and if the earth unleashes its full potential like it has in the past, humans and pretty much all life on the planet will become extinct. [music] So, how likely is it",
+  "frames": {
+    "archive": null,
+    "nb": 103,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5768,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But in 2020 and 2021 unusually intense wildfires killed an estimated 13 to 19% of all large giant sequoias on Earth."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=7949s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 163,
+  "debut": 7949.3,
+  "fin": 7993.7,
+  "duree_s": 44.4,
+  "temps_estime": false,
+  "titre": "Superfires, supercell radiation storms and a global race south",
+  "resume": "Sunlight is cut in half, crop productivity falls in the southern hemisphere, and continent-spanning superfires feed supercell radiation storms across the American Midwest. Radioactive dust reaches as far as Australia, and the global rush south sparks a historic outbreak of violence.",
+  "mots_cles": [
+    "sunlight cut in half",
+    "southern hemisphere",
+    "superfires",
+    "supercell radiation storms",
+    "radioactive dust",
+    "Australia",
+    "global violence",
+    "crop productivity"
+  ],
+  "texte": "Sunlight has been cut in half, leading to a dramatic drop in productivity for crops in the southern hemisphere, which has been largely untouched by nuclear strikes. Extreme weather helps to feed massive continent-spanning [music] super fires. The heat from these fires itself only adds to the extremity of the weather, resulting [music] in supercell radiation storms that tear across the American Midwest and down south toward Mexico. Everyone caught in one is poisoned thanks [music] to the radioactive dust carried by the storms. The massive dust clouds themselves get lifted high up into the atmosphere. Once there, high-speed atmospheric winds help spread them around the planet reaching as far south as Australia. The entire world races south to find salvation from the radioactive storms leading to a historical outbreak of global violence. [music]",
+  "frames": {
+    "archive": null,
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

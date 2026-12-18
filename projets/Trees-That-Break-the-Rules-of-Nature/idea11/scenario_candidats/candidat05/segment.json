@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.5903,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But in 2020 and 2021 unusually intense wildfires killed an estimated 13 to 19% of all large giant sequoias on Earth."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=4431s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 88,
+  "debut": 4431.32,
+  "fin": 4501.12,
+  "duree_s": 69.8,
+  "temps_estime": true,
+  "titre": "Day one: the environment turns feral and hundreds of millions die",
+  "resume": "Continent-spanning fires burn unchecked, chemical plants pour toxins into the air, smoke from hundreds of cities in India and China merges into a band visible from orbit and abandoned reactors begin to melt down. On day one fatalities reach hundreds of millions and rise into billions as infrastructure fails, and global civilization is reduced to terrified isolated pockets.",
+  "mots_cles": [
+    "day one",
+    "reactor meltdown",
+    "smoke from burning cities",
+    "hundreds of millions dead",
+    "chemical toxins",
+    "collapse of governance",
+    "soot and fallout",
+    "global civilization ends"
+  ],
+  "texte": "The environment itself is turning [music] feral. The fires have no borders now. Entire regions are burning unchecked. Their chemical plants and industries pouring [music] toxins into the air in billows of toxic smoke. In India and China, the smoke columns from hundreds of cities merge into an unbroken band visible from orbit. [music] Nuclear reactors abandoned or damaged by shock waves are beginning to melt down, adding their own isotopic signatures to the global [music] poison cocktail. The sun dims behind a layer of soot and fallout. Night falls prematurely over half of the planet. Day one. Immediate fatalities number in the hundreds of millions cascading [music] into billions as infrastructure failures, radiation, and secondary explosions bite. In a matter of a few hours, the world has been re-engineered into a planet [music] where organized governance is impossible. The launches stop only because there's nothing left to launch from, and because every last authorized finger has already done its dreadful duty. By the end of the first day, global civilization has been replaced by a scattering of terrified pockets, each convinced they are the last ones alive. Outside the world burns in silence except [music] for the crackle of fire and the soft hiss of fallout.",
+  "frames": {
+    "archive": null,
+    "nb": 140,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

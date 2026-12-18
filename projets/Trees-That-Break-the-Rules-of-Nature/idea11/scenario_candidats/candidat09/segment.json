@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5753,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But in 2020 and 2021 unusually intense wildfires killed an estimated 13 to 19% of all large giant sequoias on Earth."
+  },
+  "video_id": "AVOt4CCwAB4",
+  "titre_video": "How AI quietly rewrote daily life in under 3 years",
+  "url_video": "https://www.youtube.com/watch?v=AVOt4CCwAB4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AVOt4CCwAB4&t=2833s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-avot4ccwab4-src",
+  "segment_id": 61,
+  "debut": 2833.28,
+  "fin": 2905.52,
+  "duree_s": 72.24,
+  "temps_estime": false,
+  "titre": "Number 1: researchers quit Anthropic and warn of a 10% extinction risk",
+  "resume": "In September 2026 top AI researcher Jacob Coxin left his Anthropic job to make a statement, saying AI is spiraling out of control; former colleague Evan Hubinger says humanity is on a path to extinction. Leading experts put the probability of an AI-fueled extinction event by 2036 above 10%, yet executives keep pouring billions into more capable models.",
+  "mots_cles": [
+    "Jacob Coxin",
+    "Anthropic",
+    "Evan Hubinger",
+    "extinction risk",
+    "10% probability",
+    "2036",
+    "AI researchers resign",
+    "Number 1"
+  ],
+  "texte": "In September 2026, one of the world's top AI researchers, Jacob Coxin, decided to pack up his desk, leave his anthropic office, and never look back. He wasn't leaving over a salary dispute or taking a better offer at a rival firm. He was leaving to make a statement, a warning. Coxin believes that AI is spiraling out of control, and neither AI Labs nor the tech giants who fund them are doing enough to stop it. Coxin's former colleague, Evan Hubinger, agrees. According to him, humanity is on a one-way path to extinction, and the people behind it aren't interested in slowing down. Coxin and other leading AI experts believe that there is now a greater than 10% probability of an AI fueled human extinction event occurring by 2036. Imagine an airline saying that each flight had a 10% chance of crashing. Nobody would board their planes. No government would sign a defense deal that gives them a 10% chance of being blown up by a nuclear weapon. And yet, corporate executives driven by pure profit and power are signing up to a 10% risk of wiping out humanity. They're pouring billions of dollars into training increasingly intelligent, hyper capable AI models on a daily basis, knowing that the next big breakthrough could be the one that ends us all. If and when this extinction",
+  "frames": {
+    "archive": null,
+    "nb": 145,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

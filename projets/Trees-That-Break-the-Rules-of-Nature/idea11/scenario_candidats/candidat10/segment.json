@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5701,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But in 2020 and 2021 unusually intense wildfires killed an estimated 13 to 19% of all large giant sequoias on Earth."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=2083s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 39,
+  "debut": 2083.48,
+  "fin": 2107.37,
+  "duree_s": 23.89,
+  "temps_estime": true,
+  "titre": "Nuclear winter: 2 billion deaths from global famine",
+  "resume": "Soot and debris injected into the atmosphere would block sunlight across the northern hemisphere, dropping global temperatures within months and collapsing growing seasons. Crops fail worldwide, the global economy disintegrates and models suggest at least 2 billion more people die from nuclear winter famine.",
+  "mots_cles": [
+    "nuclear winter",
+    "soot",
+    "blocked sunlight",
+    "crop failure",
+    "global famine",
+    "2 billion deaths",
+    "growing seasons",
+    "global economy collapse"
+  ],
+  "texte": "The soot and debris injected into the atmosphere would block sunlight across the northern hemisphere. Global temperatures would drop by a few degrees within months. Growing [music] seasons would collapse and crops would fail worldwide. The global economy already reeling from the strikes [music] on China and the US now completely disintegrates. Models suggest that another 2 billion people minimum die globally from the resulting nuclear winter induced famine.",
+  "frames": {
+    "archive": null,
+    "nb": 48,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
