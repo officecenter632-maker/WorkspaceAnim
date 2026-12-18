@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.6051,
+  "idee_recherchee": {
+    "numero": 66,
+    "id": 66,
+    "texte": "The sandbox tree, or dynamite tree, of the tropical Americas has a trunk covered in sharp cone-shaped spines (nicknamed monkey no-climb) and toxic milky sap that can blister skin, cause blindness, and has been used to poison fish and arrow tips."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=1092s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 25,
+  "debut": 1092.24,
+  "fin": 1150.16,
+  "duree_s": 57.92,
+  "temps_estime": false,
+  "titre": "#2 Stonefish",
+  "resume": "The stonefish of the West Pacific is camouflaged like a stone and injects venom through 13 dorsal spines when stepped on. Untreated stings can kill an adult within an hour, and the pain, like a hot torch and sledgehammer blows, can last for days.",
+  "mots_cles": [
+    "stonefish",
+    "venomous fish",
+    "dorsal spines",
+    "camouflage",
+    "West Pacific",
+    "sting pain",
+    "fatal within an hour"
+  ],
+  "texte": "number two is a bottom dwelling fish from the West Pacific. The infamous stonefish is perfectly camouflaged to look like, well, a stone, leading many halfless swimmers to accidentally step on one. The stonefish is an ambush predator, and its venom is delivered via its 13 dorsal spines and serves only as a protective measure. When a swimmer accidentally steps on one, each spine can shoot several ounces of potent venom deep into tissues of the stonefish's victim. Untreated, a stonefish sting can be fatal to an adult human within an hour. But even if treated, the pain will last far, far longer than that. Victims describe how the pain at first feels like a [music] hot torch lit directly under your foot. The burning sensation then moves up the entire [music] length of your body over the course of hours as the venom courses through your blood, and it's followed by a feeling like a sledgehammer pounding your [music] limbs every 10 seconds. If that doesn't sound bad enough, there's also the fact that the pain can last for days. One at",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 116,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

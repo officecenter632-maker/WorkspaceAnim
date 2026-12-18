@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5974,
+  "idee_recherchee": {
+    "numero": 66,
+    "id": 66,
+    "texte": "The sandbox tree, or dynamite tree, of the tropical Americas has a trunk covered in sharp cone-shaped spines (nicknamed monkey no-climb) and toxic milky sap that can blister skin, cause blindness, and has been used to poison fish and arrow tips."
+  },
+  "video_id": "v6dzHolHZpA",
+  "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+  "url_video": "https://www.youtube.com/watch?v=v6dzHolHZpA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=v6dzHolHZpA&t=265s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-v6dzholhzpa-src",
+  "segment_id": 6,
+  "debut": 265.1,
+  "fin": 299.04,
+  "duree_s": 33.94,
+  "temps_estime": false,
+  "titre": "6. Stonefish",
+  "resume": "The stonefish is the most poisonous fish in the sea and can kill if stepped on. Its back carries 13 spines with venom sacs, causing severe pain, paralysis, tissue death and shock. It lives camouflaged among rocks and coral in tropical waters and is hard to spot.",
+  "mots_cles": [
+    "stonefish",
+    "poisonous fish",
+    "dorsal spines",
+    "venom sacs",
+    "coral reef",
+    "tropical waters",
+    "camouflage",
+    "tissue death"
+  ],
+  "texte": "6. The Stonefish The stonefish is the most poisonous fish in the sea and one of the most dangerous in the world. It can easily kill you if you step on it, injecting its venom deep inside your foot. Its dorsal area is lined with 13 spines that release the venom from two sacs attached to each spine. This nasty stuff causes severe pain with paralysis, tissue death, and possible shock leading to death. Stonefish are bottom-dwelling fish that live among rocks and coral in tropical waters, so take care, as they are not easy to spot.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.6087,
+  "idee_recherchee": {
+    "numero": 66,
+    "id": 66,
+    "texte": "The sandbox tree, or dynamite tree, of the tropical Americas has a trunk covered in sharp cone-shaped spines (nicknamed monkey no-climb) and toxic milky sap that can blister skin, cause blindness, and has been used to poison fish and arrow tips."
+  },
+  "video_id": "zeVq8Pt2JCc",
+  "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+  "url_video": "https://www.youtube.com/watch?v=zeVq8Pt2JCc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zeVq8Pt2JCc&t=11780s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zevq8pt2jcc-src",
+  "segment_id": 259,
+  "debut": 11780.96,
+  "fin": 11859.12,
+  "duree_s": 78.16,
+  "temps_estime": false,
+  "titre": "Number 1: murder hornet stings",
+  "resume": "The Asian giant hornet, called the murder hornet in 2020, is the largest hornet with one of the most painful stings in the animal world. Its venom contains a neurotoxin that damages tissue like acid, is described as a hot nail driven into the leg, can be sprayed into eyes, and swarms can be deadly.",
+  "mots_cles": [
+    "murder hornet",
+    "Asian giant hornet",
+    "sting pain",
+    "neurotoxin venom",
+    "hot nail",
+    "swarm attack",
+    "2020 United States"
+  ],
+  "texte": "pain that might be even worse, and it's exactly how the culprit likes it. Number one, murder hornet stings. The media hypes up a lot of things. So, when they started buzzing about murder hornets in 2020, many people wondered if this might be a false alarm. Nope. These massive 2-in monsters from Japan, actually known as the Asian giant hornet, are not only the largest hornet, but have one of the most painful stings of any animal in the world. These social, highly aggressive insects have a sting that isn't just designed to hurt. Like most stinging insects that want to keep you away from their hive, it is designed to damage and possibly kill. This extremely potent venom contains a neurotoxin that causes significant tissue damage almost like acid. Those who have been stung describe it as having a hot nail driven into the leg. They can reportedly even spray the venom separately in the eyes, damaging the victim's vision. And as if the immediate pain isn't enough, the hornet's venom is potent enough that it can be dangerous even if the person isn't allergic. As these social hornets often attack simultaneously, a swarm can be deadly. Of course, even one is enough to bring a grown man to his knees, which probably explains why when they showed up in the US, it was all hands on deck to wipe them out. These are 50 crazy",
+  "frames": {
+    "archive": null,
+    "nb": 157,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

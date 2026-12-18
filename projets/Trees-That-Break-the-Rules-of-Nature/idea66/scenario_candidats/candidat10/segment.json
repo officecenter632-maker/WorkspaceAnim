@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5954,
+  "idee_recherchee": {
+    "numero": 66,
+    "id": 66,
+    "texte": "The sandbox tree, or dynamite tree, of the tropical Americas has a trunk covered in sharp cone-shaped spines (nicknamed monkey no-climb) and toxic milky sap that can blister skin, cause blindness, and has been used to poison fish and arrow tips."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=11075s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 208,
+  "debut": 11075.81,
+  "fin": 11120.31,
+  "duree_s": 44.5,
+  "temps_estime": false,
+  "titre": "Haiti's real zombie cases: a paralyzing neurotoxin and jimsonweed",
+  "resume": "Pendant l'occupation américaine d'Haïti, des gens disparus des années réapparaissaient en disant avoir été esclaves de sorciers. Les scientifiques y voient un neurotoxique paralysant qui imite la mort, suivi de Datura stramonium (herbe de Jamestown) qui provoque désorientation durable et état de transe très suggestible.",
+  "mots_cles": [
+    "US occupation of Haiti",
+    "missing people",
+    "neurotoxin",
+    "paralysis appearing dead",
+    "Datura stramonium",
+    "jimsonweed",
+    "fugue state",
+    "suggestible"
+  ],
+  "texte": "believed to be an odd tale from a traditional voodoo religion, but during the US occupation of Haiti, they were surprised to discover that people were actually reporting to no residents who were turned into zombies. People would show up after being missing for years and would claim they'd been enslaved by witch doctors with only fitful memories of the missing time. Scientists looked into these claims and found a possible explanation for this. Right down to the supposed return from the dead, these people might have been given a powerful neurotoxin that would have paralyzed them completely and slowed down their body functions to the point of appearing dead. Followed by the application of the toxin Datura stramonium, derived from jimsonweed, this can cause long-term disorientation that would leave someone in a fugue state and highly suggestible, leaving them in a zombie-like trance.",
+  "frames": {
+    "archive": null,
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

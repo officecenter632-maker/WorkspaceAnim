@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5994,
+  "idee_recherchee": {
+    "numero": 66,
+    "id": 66,
+    "texte": "The sandbox tree, or dynamite tree, of the tropical Americas has a trunk covered in sharp cone-shaped spines (nicknamed monkey no-climb) and toxic milky sap that can blister skin, cause blindness, and has been used to poison fish and arrow tips."
+  },
+  "video_id": "SsDoIBqtmr8",
+  "titre_video": "INSANE Conspiracy Theories That Turned Out to be TRUE",
+  "url_video": "https://www.youtube.com/watch?v=SsDoIBqtmr8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=SsDoIBqtmr8&t=494s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ssdoibqtmr8-src",
+  "segment_id": 9,
+  "debut": 494.83,
+  "fin": 550.54,
+  "duree_s": 55.71,
+  "temps_estime": false,
+  "titre": "No. 10: The CIA heart attack gun",
+  "resume": "The 1970s Church Committee, led by Senator Frank Church, exposed CIA abuses including a special handgun that fires projectiles laced with a potent shellfish neurotoxin. The dart melted without a trace and caused a heart attack, so victims who seemed to die naturally may have been murdered. Church demonstrated the weapon at the hearings.",
+  "mots_cles": [
+    "heart attack gun",
+    "Church Committee",
+    "Frank Church",
+    "CIA",
+    "shellfish toxin",
+    "neurotoxin",
+    "assassination weapon",
+    "CIA accountability",
+    "1970s hearings"
+  ],
+  "texte": "Tenth, a gun that causes heart attacks. In the 1970s, the Church Committee, led by Senator Frank Church, fought to increase CIA accountability. And they did it the only way they knew how. By exposing the craziest things they are doing with government funds. Some of these were so horrific that even the biggest conspiracy theorists could not have imagined them. For example, a special handgun that can cause a heart attack. It feels more like a cutting-edge device from a James Bond movie than real life . But all doubts were dispelled when Frank demonstrated it himself during the Church Committee hearings . How does it work? In fact, the gun was designed to fire projectiles laced with a highly potent shellfish neurotoxin . Because the projectile melted without leaving any traces , it would have caused the victim to have a heart attack. It seems that many of those who appear to have died of heart attacks were actually murdered by the CIA on orders from the US government. Yes, if we talk about those whom the US government wanted to kill",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 112,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

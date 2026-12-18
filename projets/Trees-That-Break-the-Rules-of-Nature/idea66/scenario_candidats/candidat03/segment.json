@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.61,
+  "idee_recherchee": {
+    "numero": 66,
+    "id": 66,
+    "texte": "The sandbox tree, or dynamite tree, of the tropical Americas has a trunk covered in sharp cone-shaped spines (nicknamed monkey no-climb) and toxic milky sap that can blister skin, cause blindness, and has been used to poison fish and arrow tips."
+  },
+  "video_id": "1nkWxvUtYuA",
+  "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+  "url_video": "https://www.youtube.com/watch?v=1nkWxvUtYuA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=1nkWxvUtYuA&t=929s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-1nkwxvutyua-src",
+  "segment_id": 28,
+  "debut": 929.6,
+  "fin": 988.16,
+  "duree_s": 58.56,
+  "temps_estime": false,
+  "titre": "Punji pits: sharpened stakes smeared to infect",
+  "resume": "Japanese defenders in Burma, Bataan and other Pacific areas dug camouflaged punji pits lined with sharpened bamboo, wood or metal. Stakes could be smeared with feces or rot to cause sepsis and gangrene.",
+  "mots_cles": [
+    "punji pit",
+    "punji stakes",
+    "bamboo spikes",
+    "Japanese",
+    "Burma",
+    "Bataan",
+    "sepsis",
+    "gangrene"
+  ],
+  "texte": "The next entry is often associated with jungle warfare in the Vietnam war but found equal application in the Pacific theater during World War II. 2. If you want a booby trap that’s equal parts primitive and horribly effective, meet the punji pit. It’s an almost stupidly simple trap to set. Troops would dig a shallow pit, line it with sharpened stakes - bamboo, wood, even sharpened metal - then camouflage the top with foliage or a thin mat, and wait. When a soldier falls in, the stakes do the rest, tearing flesh, breaking bones, and turning a battlefield wound into a nightmare to treat. Japanese defenders used punji pits all over the Pacific, including Burma, Bataan, and countless other islands. They were cheap, quiet, and brutal. What made them especially sickening was the follow-up to the initial injury. Stakes could be smeared with feces or decaying contaminants that all but ensured sepsis and gangrene. A seemingly minor puncture easily became limb-threatening as medics in the jungle scrambled to stave off infection.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 117,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

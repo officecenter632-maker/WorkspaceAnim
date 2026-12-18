@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.6025,
+  "idee_recherchee": {
+    "numero": 66,
+    "id": 66,
+    "texte": "The sandbox tree, or dynamite tree, of the tropical Americas has a trunk covered in sharp cone-shaped spines (nicknamed monkey no-climb) and toxic milky sap that can blister skin, cause blindness, and has been used to poison fish and arrow tips."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=2547s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 59,
+  "debut": 2547.52,
+  "fin": 2626.48,
+  "duree_s": 78.96,
+  "temps_estime": false,
+  "titre": "#7 Boomslang",
+  "resume": "The boomslang is a shy, rear-fanged tree snake of sub-Saharan Africa that must open its mouth up to 170 degrees to bite. Its hemotoxic, anticoagulant venom causes internal bleeding with a slow death over 3 to 5 days, and delayed symptoms can give a false sense of security.",
+  "mots_cles": [
+    "boomslang",
+    "rear-fanged snake",
+    "hemotoxin",
+    "anticoagulant",
+    "internal bleeding",
+    "sub-Saharan Africa",
+    "tree snake",
+    "170 degree gape"
+  ],
+  "texte": "seven, booms slang. The booms slang is a tree snake native to subsaharan Africa. Described as shy and pretty with large eyes and with bright light green color in males and brown in females, booms slangs are rear fanged snakes. Their fangs are far back in their mouths behind their other teeth, which means to invenimate they have to open their mouths really wide up to 170° to grab a chunk of flesh and stab. When venomously bitten by a boom slang, a victim experiences several symptoms such as headache, nausea, and sleepiness. However, the most dangerous aspect of booms slang venom is that it's a heotoxin with anti-coagulating properties. In addition to destroying red blood cells, loosening blood clotting, and tissue degeneration, victims suffer extensive muscle and brain hemorrhaging. Death happens via progressive internal bleeding, and is a slow, excruciating process taking anywhere from 3 to 5 days. It can also be messy and embarrassing as blood leaks out of every orifice. Since booms slang venom is slow acting and symptoms may take several hours to set in after a venomous bite. In the past, victims have been lulled into a false sense of security that the bite was dry or not serious. Symptoms may be counteracted with an antivenenom and also blood transfusions depending on the amount of time between the bite and the [music] victim seeking medical attention. Number",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 157,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
