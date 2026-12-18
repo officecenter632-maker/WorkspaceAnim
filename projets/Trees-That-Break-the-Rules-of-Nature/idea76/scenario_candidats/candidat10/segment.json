@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5384,
+  "idee_recherchee": {
+    "numero": 76,
+    "id": 76,
+    "texte": "Today many manchineels are marked with warning signs or red paint but are rarely cut down, since their roots help protect beaches from erosion."
+  },
+  "video_id": "o4YO_3-MIvA",
+  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+  "url_video": "https://www.youtube.com/watch?v=o4YO_3-MIvA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o4YO_3-MIvA&t=1686s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-o4yo-3-miva-src",
+  "segment_id": 39,
+  "debut": 1686.69,
+  "fin": 1714.57,
+  "duree_s": 27.88,
+  "temps_estime": true,
+  "titre": "No. 9: Coast of Somalia",
+  "resume": "Swiss and Italian companies dumped hazardous waste off Somalia in the 1980s, and a mafia syndicate sank at least 30 waste ships. The 2004 tsunami washed up rusty barrels, and birth defects and cancer remain common.",
+  "mots_cles": [
+    "Somalia",
+    "illegal dumping",
+    "2004 tsunami",
+    "rusty barrels",
+    "birth defects",
+    "cancer",
+    "Italian mafia"
+  ],
+  "texte": "In ninth place is the coast of Somalia. During the 1980s, numerous Swiss and Italian companies secretly dumped hazardous waste along the coast. An Italian crime syndicate has sunk at least 30 ships loaded with waste off the coast of Somalia. The UN Environment Programme believes that rusty barrels of waste washed ashore in Somalia during the 2004 tsunami were dumped as far back as the 1990s. Birth defects and cancer are still common in the area.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 56,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

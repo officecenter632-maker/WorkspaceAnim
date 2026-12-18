@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 76,
+    "id": 76,
+    "texte": "Today many manchineels are marked with warning signs or red paint but are rarely cut down, since their roots help protect beaches from erosion."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5593,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 165,
+      "debut": 9329.9,
+      "fin": 9360.39,
+      "titre": "Tristan da Cunha problem three: an aging population and few women",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5509,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.546,
+      "video_id": "Ou_ZjQLUPoo",
+      "titre_video": "Everything You Need to Know About the Coming US-China War",
+      "segment_id": 175,
+      "debut": 7113.37,
+      "fin": 7138.37,
+      "titre": "The nine dashes implanted in Chinese minds",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5459,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 226,
+      "debut": 11609.28,
+      "fin": 11663.28,
+      "titre": "Shark decline, fear and conservation",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5457,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 159,
+      "debut": 9116.69,
+      "fin": 9165.19,
+      "titre": "Low-tech farming, fuel, electricity and the lack of firewood",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5442,
+      "video_id": "Ou_ZjQLUPoo",
+      "titre_video": "Everything You Need to Know About the Coming US-China War",
+      "segment_id": 172,
+      "debut": 7027.07,
+      "fin": 7058.27,
+      "titre": "Scarborough Shoal and the Great Wall of Sand",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5408,
+      "video_id": "Ou_ZjQLUPoo",
+      "titre_video": "Everything You Need to Know About the Coming US-China War",
+      "segment_id": 262,
+      "debut": 10706.91,
+      "fin": 10740.62,
+      "titre": "Blank-paper protests and the collapse of tourism and investment",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5407,
+      "video_id": "rV1uwPShgWQ",
+      "titre_video": "D-Day But From Nazi Perspective",
+      "segment_id": 18,
+      "debut": 548.82,
+      "fin": 577.2,
+      "titre": "An unfinished Wall focused on Calais",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.54,
+      "video_id": "rV1uwPShgWQ",
+      "titre_video": "D-Day But From Nazi Perspective",
+      "segment_id": 17,
+      "debut": 501.76,
+      "fin": 548.82,
+      "titre": "Bunkers, obstacles, mines and coastal guns",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5384,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 39,
+      "debut": 1686.69,
+      "fin": 1714.57,
+      "titre": "No. 9: Coast of Somalia",
+      "frames": true
+    }
+  ]
+}

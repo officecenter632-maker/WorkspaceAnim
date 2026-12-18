@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.5442,
+  "idee_recherchee": {
+    "numero": 76,
+    "id": 76,
+    "texte": "Today many manchineels are marked with warning signs or red paint but are rarely cut down, since their roots help protect beaches from erosion."
+  },
+  "video_id": "Ou_ZjQLUPoo",
+  "titre_video": "Everything You Need to Know About the Coming US-China War",
+  "url_video": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo&t=7027s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ou-zjqlupoo-src",
+  "segment_id": 172,
+  "debut": 7027.07,
+  "fin": 7058.27,
+  "duree_s": 31.2,
+  "temps_estime": false,
+  "titre": "Scarborough Shoal and the Great Wall of Sand",
+  "resume": "The Philippines was fighting China over Scarborough Shoal, where China wants air and naval bases. For about a decade China has dredged and concreted reefs and shoals into fortified military bases, its Great Wall of Sand with runways, barracks, anti-aircraft and missile defenses, which alarms the Pentagon more than fishing rights or oil.",
+  "mots_cles": [
+    "Scarborough Shoal",
+    "Great Wall of Sand",
+    "fortified bases",
+    "runways and barracks",
+    "missile defense",
+    "Pentagon",
+    "Philippines",
+    "dredging reefs"
+  ],
+  "texte": "was fighting with China over the Scarborough Shoal, an area where China wants air and naval bases. China's been very busy for about a decade turning reefs and shoals into fortified military bases, setting off alarm bells in the Pentagon. In China's so-called Great Wall of Sand, what were small reefs have been dredged and [music] concreted over, after which runways and barracks and anti-aircraft weapons and missile defense systems have [music] popped up. This concerns the US more than fishing rights or oil, but the US can also put pressure on countries to go against [music] China. Then again, China can do",
+  "frames": {
+    "archive": null,
+    "nb": 62,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

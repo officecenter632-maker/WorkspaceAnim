@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5459,
+  "idee_recherchee": {
+    "numero": 76,
+    "id": 76,
+    "texte": "Today many manchineels are marked with warning signs or red paint but are rarely cut down, since their roots help protect beaches from erosion."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=11609s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 226,
+  "debut": 11609.28,
+  "fin": 11663.28,
+  "duree_s": 54.0,
+  "temps_estime": false,
+  "titre": "Shark decline, fear and conservation",
+  "resume": "Sharks are unique and have filled a vital role in the ocean ecosystem for hundreds of millions of years, but many species are declining. Overfishing, anti-shark nets and culls after attacks all contribute. The narrator urges mindfulness, since far more shark blood is spilled than human blood.",
+  "mots_cles": [
+    "shark conservation",
+    "overfishing",
+    "anti-shark nets",
+    "shark decline",
+    "apex predator",
+    "ocean ecosystem",
+    "fear of sharks",
+    "shark culling"
+  ],
+  "texte": "working alone, gentle filter feeders or frenzy maneaters, whether they're ambush predators or roving assassins, sharks are some of the most unique and fascinating animals on the planet. Their incredible senses make them unparalleled when it comes to tracking their prey. And because of this, they filled a vital role in the ocean's ecosystem for hundreds of millions of years. No other predator is quite as good at what they do as the shark. But unfortunately, many species of shark are on the decline. Over fishing plays a part in this decline, but another part is simply fear and misunderstanding. Sharks can die getting tangled in anti-shark nets, and often if a shark attack occurs in an area, this leads to all the local sharks being killed out of overcautiousness. So, even though it's perfectly natural to be scared of these apex predators, keep in mind that they're just doing what they were made to do. And next time you go fishing or swimming or jet skiing, try to be mindful of the amazing creatures you're sharing the ocean with. Cuz the blood being spilled there is more often theirs than ours. Animals",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 108,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

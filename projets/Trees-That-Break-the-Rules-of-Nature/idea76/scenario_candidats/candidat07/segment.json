@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5408,
+  "idee_recherchee": {
+    "numero": 76,
+    "id": 76,
+    "texte": "Today many manchineels are marked with warning signs or red paint but are rarely cut down, since their roots help protect beaches from erosion."
+  },
+  "video_id": "Ou_ZjQLUPoo",
+  "titre_video": "Everything You Need to Know About the Coming US-China War",
+  "url_video": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo&t=10706s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ou-zjqlupoo-src",
+  "segment_id": 262,
+  "debut": 10706.91,
+  "fin": 10740.62,
+  "duree_s": 33.71,
+  "temps_estime": true,
+  "titre": "Blank-paper protests and the collapse of tourism and investment",
+  "resume": "The CCP faces the stiffest challenge to its rule it has seen, with mass numbers of young protesters waving blank papers to show they are being silenced and to avoid prosecution for seditious slogans. Lockdowns also caused a massive decrease in tourism and investment since outsiders fear being unable to leave, as in the Shanghai Disneyland quarantine camp example.",
+  "mots_cles": [
+    "blank paper protests",
+    "CCP challenge",
+    "young protesters",
+    "tourism decline",
+    "foreign investment",
+    "Shanghai Disneyland",
+    "lockdown",
+    "censorship"
+  ],
+  "texte": "Currently, the Chinese Communist Party faces the stiffest challenge to its rule it's ever seen, with mass numbers of young protesters showing up, waving blank [music] papers to represent the way the country is silencing them and to ensure they can't be prosecuted for seditious slogans. The lockdowns [music] have also caused a massive decrease in tourism and investment in China, as outsiders are hesitant to visit when they don't know when it can become impossible to leave for several months due to an outbreak. After all, staying in Shanghai Disneyland sounds like fun until you can't leave and you're shuffled onto the on-site quarantine camp. Be careful what you wish for, kids.",
+  "frames": {
+    "archive": null,
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "rang": 8,
+  "score": 0.5407,
+  "idee_recherchee": {
+    "numero": 76,
+    "id": 76,
+    "texte": "Today many manchineels are marked with warning signs or red paint but are rarely cut down, since their roots help protect beaches from erosion."
+  },
+  "video_id": "rV1uwPShgWQ",
+  "titre_video": "D-Day But From Nazi Perspective",
+  "url_video": "https://www.youtube.com/watch?v=rV1uwPShgWQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rV1uwPShgWQ&t=548s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rv1uwpshgwq-src",
+  "segment_id": 18,
+  "debut": 548.82,
+  "fin": 577.2,
+  "duree_s": 28.38,
+  "temps_estime": true,
+  "titre": "An unfinished Wall focused on Calais",
+  "resume": "Much of the German effort went to Calais, with over 2,000 bunkers, while many sections of the Atlantic Wall remained unfinished or poorly built. Normandy still had significant defences, especially at Omaha Beach held by the 352nd Infantry Division.",
+  "mots_cles": [
+    "Calais",
+    "Atlantic Wall weaknesses",
+    "unfinished defences",
+    "Omaha Beach",
+    "352nd Infantry Division",
+    "Normandy"
+  ],
+  "texte": "The narrowest point of the English Channel, Calais, was the focus of much of the German defensive effort, with over 2,000 bunkers and extensive artillery positions installed. Yet, despite these efforts, the Wall was never fully completed, with many sections left unfinished or poorly constructed. Normandy still featured significant defenses, particularly around Omaha Beach, where the experienced 352nd Infantry Division was stationed. And it was here that Reinhardt, Falk, and Bauer found themselves as the invasion unfolded.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

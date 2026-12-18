@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.54,
+  "idee_recherchee": {
+    "numero": 76,
+    "id": 76,
+    "texte": "Today many manchineels are marked with warning signs or red paint but are rarely cut down, since their roots help protect beaches from erosion."
+  },
+  "video_id": "rV1uwPShgWQ",
+  "titre_video": "D-Day But From Nazi Perspective",
+  "url_video": "https://www.youtube.com/watch?v=rV1uwPShgWQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rV1uwPShgWQ&t=501s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rv1uwpshgwq-src",
+  "segment_id": 17,
+  "debut": 501.76,
+  "fin": 548.82,
+  "duree_s": 47.06,
+  "temps_estime": true,
+  "titre": "Bunkers, obstacles, mines and coastal guns",
+  "resume": "More than 15,000 bunkers were built, backed by millions of obstacles such as stakes, steel hedgehogs and tetrahedrons, millions of mines and 155mm and 210mm batteries. The port of Cherbourg was ringed with coastal and anti-aircraft guns.",
+  "mots_cles": [
+    "bunkers",
+    "Czech hedgehogs",
+    "tetrahedrons",
+    "landmines",
+    "coastal artillery",
+    "Cherbourg",
+    "Atlantic Wall defences"
+  ],
+  "texte": "But despite the hardships, over 15,000 bunkers were constructed, housing machine guns, artillery, and observation posts. These bunkers were often built into cliffs or dunes to provide maximum cover. Rommel also ordered the installation of millions of defensive obstacles, including wooden stakes, steel “hedgehogs,” and concrete tetrahedrons, designed to impede landing craft and tanks. Millions of landmines were laid along the coastline and inland, creating deadly barriers for advancing troops. And to top all of that off, heavy coastal guns, such as the massive 155mm and 210mm batteries, were positioned strategically along the coast to target Allied ships and landing craft. In particular, the critical port city of Cherbourg was surrounded by a ring of fortifications, including coastal batteries and anti-aircraft guns.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 94,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.546,
+  "idee_recherchee": {
+    "numero": 76,
+    "id": 76,
+    "texte": "Today many manchineels are marked with warning signs or red paint but are rarely cut down, since their roots help protect beaches from erosion."
+  },
+  "video_id": "Ou_ZjQLUPoo",
+  "titre_video": "Everything You Need to Know About the Coming US-China War",
+  "url_video": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo&t=7113s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ou-zjqlupoo-src",
+  "segment_id": 175,
+  "debut": 7113.37,
+  "fin": 7138.37,
+  "duree_s": 25.0,
+  "temps_estime": false,
+  "titre": "The nine dashes implanted in Chinese minds",
+  "resume": "The islands meant less to China not long ago, but now the nine dashes are firmly in most Chinese people's minds and they are told there will not be another period of humiliation. Despite shaky historical evidence people are made to think it is solid, and they are concerned about protecting a standard of living that has improved a lot in 20 years.",
+  "mots_cles": [
+    "nine dashes",
+    "never again",
+    "period of humiliation",
+    "shaky evidence",
+    "Chinese public opinion",
+    "propaganda",
+    "living standards",
+    "Chinese nationalism"
+  ],
+  "texte": "these islands meant less to China not too long ago, but now the nine dashes are firmly implanted in most Chinese people's minds. They're told time and again that there will not be another period of humiliation, never again. Despite the shaky historical evidence that everything within the line is China's, the people are made to think the evidence is solid. They are also rightly concerned about their existence, which has improved a hell of a lot over the last 20 years. When Chinese",
+  "frames": {
+    "archive": null,
+    "nb": 50,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
