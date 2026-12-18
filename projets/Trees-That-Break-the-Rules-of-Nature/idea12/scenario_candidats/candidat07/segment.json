@@ -1,0 +1,38 @@
+{
+  "rang": 7,
+  "score": 0.5358,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "vntKopJeeuo",
+  "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+  "url_video": "https://www.youtube.com/watch?v=vntKopJeeuo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vntKopJeeuo&t=434s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vntkopjeeuo-src",
+  "segment_id": 14,
+  "debut": 434.74,
+  "fin": 450.19,
+  "duree_s": 15.45,
+  "temps_estime": false,
+  "titre": "A feat that likely saved millions of lives",
+  "resume": "According to the book's author, the three men likely prevented a bigger disaster that could have killed millions. They entered a pitch black, badly damaged basement beneath a molten reactor core that was slowly burning its way down toward them.",
+  "mots_cles": [
+    "saved millions",
+    "molten reactor core",
+    "pitch black basement",
+    "heroism",
+    "prevented disaster"
+  ],
+  "texte": "He did say though that those three guys likely prevented a bigger disaster happening that could have killed millions of people. In an interview he said, “They still went into a pitch black, badly damaged basement beneath a molten reactor core that was slowly burning its way down to them.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 31,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

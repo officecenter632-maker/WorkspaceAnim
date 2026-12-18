@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5302,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "jbNtXEPs7a4",
+  "titre_video": "How Nazi Regime Finally Collapsed",
+  "url_video": "https://www.youtube.com/watch?v=jbNtXEPs7a4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jbNtXEPs7a4&t=704s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jbntxeps7a4-src",
+  "segment_id": 17,
+  "debut": 704.16,
+  "fin": 740.24,
+  "duree_s": 36.08,
+  "temps_estime": false,
+  "titre": "The Panther's mechanical failures",
+  "resume": "The Panthers kept breaking down: engines overheated, bearings and transmissions failed, and leaks sometimes caused fires. When they worked they were devastating, but more were lost to mechanical failure than to Soviet fire, and fuel problems persisted.",
+  "mots_cles": [
+    "Panther",
+    "mechanical failure",
+    "engine overheating",
+    "transmission",
+    "fires",
+    "Kursk",
+    "breakdowns",
+    "fuel"
+  ],
+  "texte": "It didn’t work. They kept breaking down. The engines overheated. Bearings failed. Transmissions gave out. Fuel and oil leaks sometimes sparked fires in the engine compartment, turning the tank into a death trap for its crew. But when they did work, they were devastating. Some accounts credit the Panthers with destroying hundreds of Soviet tanks during the battle while suffering comparatively few losses in direct tank-versus-tank combat. But the Panthers greatest enemy was itself. More were lost to mechanical failure than to Soviet fire. They were recalled but the issues remained in one form or another. And again, there was an issue with fuel.",
+  "frames": {
+    "archive": null,
+    "nb": 72,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

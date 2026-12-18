@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5378,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "DKO-U2Cc_i0",
+  "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
+  "url_video": "https://www.youtube.com/watch?v=DKO-U2Cc_i0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DKO-U2Cc_i0&t=2136s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dko-u2cc-i0-src",
+  "segment_id": 30,
+  "debut": 2136.92,
+  "fin": 2206.58,
+  "duree_s": 69.66,
+  "temps_estime": true,
+  "titre": "Day 100: captured by the resistance and Jess",
+  "resume": "In a clearing a voice orders them not to move as resistance fighters with yellow armbands and machine guns emerge. Their leader Jess, scarred and confident, demands their numbers, goes pale when the narrator states his, and leads them to a camouflaged ravine camp full of life, fires and laughter.",
+  "mots_cles": [
+    "Jess",
+    "resistance leader",
+    "yellow armband",
+    "ravine camp",
+    "numbers asked",
+    "camouflage netting",
+    "day 100"
+  ],
+  "texte": "On day 100, the forest thinned. We cautiously approached a clearing and crouched down behind some trees. It was quiet, and that worried me, and that's when a twig snapped behind us. \"Don't move,\" a voice ordered. I raised my hands, indicating for Jose and Caleb to do the same. I pivoted on my feet and I saw figures emerging from the scrub. Four of them dressed in black with a yellow piece of fabric tied around one arm. Each one carried a machine gun. A woman stepped forward, thin but powerful, confident. A scar ran down the side of her face. What are you doing here? She snarled. We're looking for survivors. We heard the beacon. You found us. Her name was Jess, the leader of the resistance. I tried to stand, but a shake of Jess's gun convinced me otherwise. She cast an eye over us. Caleb, Jose, me, your numbers. Jose and Caleb rattled them off, their voices cracking. I stated mine like it was a badge of honor. The color drained from her face. Then she flicked her head. She led us through the trees and over a stream. We'd arrived at a ravine covered with camouflage netting. A resistance soldier pulled it aside and we walked into a camp. It was alive with life. Fires burned, people ate, laughed, and shared jokes. It was the first sign of humanity we had seen in weeks.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 140,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.537,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "vntKopJeeuo",
+  "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+  "url_video": "https://www.youtube.com/watch?v=vntKopJeeuo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vntKopJeeuo&t=124s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vntkopjeeuo-src",
+  "segment_id": 6,
+  "debut": 124.84,
+  "fin": 153.06,
+  "duree_s": 28.22,
+  "temps_estime": false,
+  "titre": "Chaos, firefighters and spreading radiation",
+  "resume": "After the explosions there was debris, fires, thick dust, a blackout and no working phone lines. Firefighters, workers and residents did not know the danger of the radiation, and although the blaze was put out after hours, radiation kept spreading far and wide.",
+  "mots_cles": [
+    "firefighters",
+    "fire",
+    "blackout",
+    "debris",
+    "radiation spread",
+    "unaware of danger",
+    "chaos"
+  ],
+  "texte": "Now there was debris flying around, fires breaking out, dust so thick it was hard to see, an electricity black out and no working phone lines. It was mayhem. Firefighters did arrive, though, but they weren’t aware of all that dangerous radiation in the air. Even after they did manage to contain the blaze, the workers, as well as the residents of the town, did not know what kind of danger they were in. It took hours to totally put that raging fire out, but nothing could stop the spread of radiation that was now travelling far and wide.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

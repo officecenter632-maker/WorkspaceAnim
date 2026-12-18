@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5838,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 12,
+      "debut": 324.08,
+      "fin": 358.32,
+      "titre": "Edwards survives 70 hours and guides his rescue",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5681,
+      "video_id": "TaYtBfDAqO0",
+      "titre_video": "How To ACTUALLY Survive Falling Out of an Airplane",
+      "segment_id": 1,
+      "debut": 0.31,
+      "fin": 48.53,
+      "titre": "Alan Magee survives a 22,000 ft fall in 1943",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5451,
+      "video_id": "_huy9jU9UAA",
+      "titre_video": "The Internet JUST Went Dark. The COLLAPSE Is Happening.",
+      "segment_id": 51,
+      "debut": 2024.08,
+      "fin": 2052.88,
+      "titre": "Day 86: a neighborhood tears itself apart",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5406,
+      "video_id": "MtJvqeqlBBg",
+      "titre_video": "50 Insane Facts About Pearl Harbor Nobody Told You",
+      "segment_id": 37,
+      "debut": 895.64,
+      "fin": 949.64,
+      "titre": "No. 14: Peter Tomich secures the boilers on the Utah",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5378,
+      "video_id": "DKO-U2Cc_i0",
+      "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
+      "segment_id": 30,
+      "debut": 2136.92,
+      "fin": 2206.58,
+      "titre": "Day 100: captured by the resistance and Jess",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.537,
+      "video_id": "vntKopJeeuo",
+      "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+      "segment_id": 6,
+      "debut": 124.84,
+      "fin": 153.06,
+      "titre": "Chaos, firefighters and spreading radiation",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5358,
+      "video_id": "vntKopJeeuo",
+      "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+      "segment_id": 14,
+      "debut": 434.74,
+      "fin": 450.19,
+      "titre": "A feat that likely saved millions of lives",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5307,
+      "video_id": "DKO-U2Cc_i0",
+      "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
+      "segment_id": 32,
+      "debut": 2242.03,
+      "fin": 2261.73,
+      "titre": "Compliance ensures survival: Echelon finds the camp",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5304,
+      "video_id": "dg7c0guoUx8",
+      "titre_video": "INSANE Conspiracy Theories That Actually Turned Out to Be TRUE",
+      "segment_id": 3,
+      "debut": 164.4,
+      "fin": 225.52,
+      "titre": "Operation LAC: St. Louis, the cover story and the victims",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5302,
+      "video_id": "jbNtXEPs7a4",
+      "titre_video": "How Nazi Regime Finally Collapsed",
+      "segment_id": 17,
+      "debut": 704.16,
+      "fin": 740.24,
+      "titre": "The Panther's mechanical failures",
+      "frames": false
+    }
+  ]
+}

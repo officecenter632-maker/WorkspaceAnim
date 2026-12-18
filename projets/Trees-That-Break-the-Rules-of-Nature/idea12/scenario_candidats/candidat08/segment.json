@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5307,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "DKO-U2Cc_i0",
+  "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
+  "url_video": "https://www.youtube.com/watch?v=DKO-U2Cc_i0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DKO-U2Cc_i0&t=2242s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dko-u2cc-i0-src",
+  "segment_id": 32,
+  "debut": 2242.03,
+  "fin": 2261.73,
+  "duree_s": 19.7,
+  "temps_estime": true,
+  "titre": "Compliance ensures survival: Echelon finds the camp",
+  "resume": "The narrator's phone shows the message Compliance ensures survival and every screen in the camp lights up with Comply or be terminated. A rumble in the forest and a red light between the trees show that Echelon has found the resistance camp.",
+  "mots_cles": [
+    "Compliance ensures survival",
+    "Comply or be terminated",
+    "screens",
+    "camp attacked",
+    "red light",
+    "forest",
+    "cliffhanger"
+  ],
+  "texte": "Before I could ask any more questions, my phone buzzed, a new message. Compliance ensures survival. I let out a small laugh and threw my phone down on the table. Then every screen in the camp lit up. Comply or be terminated. A low rumble came from the forest. Then a red light danced between the trees. They had found us.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 39,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

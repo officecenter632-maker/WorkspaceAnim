@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5451,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "_huy9jU9UAA",
+  "titre_video": "The Internet JUST Went Dark. The COLLAPSE Is Happening.",
+  "url_video": "https://www.youtube.com/watch?v=_huy9jU9UAA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=_huy9jU9UAA&t=2024s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-huy9ju9uaa-src",
+  "segment_id": 51,
+  "debut": 2024.08,
+  "fin": 2052.88,
+  "duree_s": 28.8,
+  "temps_estime": false,
+  "titre": "Day 86: a neighborhood tears itself apart",
+  "resume": "Nate watches from the roof as two men fight over a crate of MREs in the neighborhood across the street, and a retaliatory firebomb guts a wooden-framed building. One of the casualties trapped inside is Dale Brandt's brother-in-law.",
+  "mots_cles": [
+    "MRE fight",
+    "firebomb",
+    "building fire",
+    "neighborhood violence",
+    "Dale Brandt brother-in-law",
+    "Day 86",
+    "social collapse",
+    "roof"
+  ],
+  "texte": "Day 86 The neighborhood across the street has reached its limit. It begins tearing itself apart. Nate stands on his building roof and watches as two men come to blows over a crate of MREs. A punch is thrown. Moments later, a retaliatory firebomb ignites the wooden framed structure. The blaze completely guts the structure, lighting up the night until it's nothing but a charred, smoking ruin. One of the casualties trapped inside is the brother-in-law of Dale Brandt. Nate turns away and heads back down to his daughter.",
+  "frames": {
+    "archive": null,
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

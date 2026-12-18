@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.5838,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "1nkWxvUtYuA",
+  "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+  "url_video": "https://www.youtube.com/watch?v=1nkWxvUtYuA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=1nkWxvUtYuA&t=324s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-1nkwxvutyua-src",
+  "segment_id": 12,
+  "debut": 324.08,
+  "fin": 358.32,
+  "duree_s": 34.24,
+  "temps_estime": false,
+  "titre": "Edwards survives 70 hours and guides his rescue",
+  "resume": "Edwards lay under gunfire and artillery for nearly three days, smoking to stay awake, then told two infantrymen how to cut each wire. The tactic made medics approach wounded men with poles, ropes or dread.",
+  "mots_cles": [
+    "William H. Edwards",
+    "rescue",
+    "70 hours",
+    "cutting wires",
+    "compassion as weapon",
+    "medics",
+    "survival story"
+  ],
+  "texte": "Edwards lay trapped for nearly three days, bullets shredding the trees above him, artillery bursting nearby. He stayed awake by smoking the few cigarettes the Germans had missed, terrified that if he lost consciousness, some well-meaning rescuer would die trying to help. When two fellow infantrymen finally found him, Edwards warned them to keep clear and calmly directed how to cut each wire. After 70 hours of agony, Edwards was freed. The tactic was pure evil. It made compassion lethal, and mercy suspect. By the end of the war, medics approached the wounded with poles, ropes, or dread.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

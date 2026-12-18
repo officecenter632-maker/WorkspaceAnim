@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5304,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "dg7c0guoUx8",
+  "titre_video": "INSANE Conspiracy Theories That Actually Turned Out to Be TRUE",
+  "url_video": "https://www.youtube.com/watch?v=dg7c0guoUx8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dg7c0guoUx8&t=164s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dg7c0guoux8-src",
+  "segment_id": 3,
+  "debut": 164.4,
+  "fin": 225.52,
+  "duree_s": 61.12,
+  "temps_estime": false,
+  "titre": "Operation LAC: St. Louis, the cover story and the victims",
+  "resume": "The military also used ground blowers on rooftops, in schools and in station wagons. In St. Louis, low-income and predominantly black areas were targeted, and residents were told it was a smokescreen test. In 1994 it emerged that LAC was a biological weapons program, with test cities chosen to resemble Russian targets; resident Doris Spates lost relatives to cancer.",
+  "mots_cles": [
+    "Operation LAC",
+    "St. Louis",
+    "smokescreen",
+    "biological weapons",
+    "Doris Spates",
+    "cancer",
+    "racial targeting",
+    "1994 revelation"
+  ],
+  "texte": "However, it later turned out that the military used more than just planes in Operation LAC. Blowers on top of high-rise buildings, in schools, and even positioned in station wagons spread the dangerous chemicals closer to the ground. In St. Louis - which was one of the test areas- the government focused on low-income and predominantly black areas with these tests. At the time, local officials assured residents that the military was simply testing a smokescreen to protect cities in the event of a Russian attack. But in 1994, the truth came out- Operation LAC wasn’t about defense at all. It was a biological weapons program, and the cities chosen for testing weren’t random- they were selected because they resembled potential Russian targets. There’s anecdotal evidence that Operation LAC had deadly consequences. St. Louis resident Doris Spates lost four siblings to cancer. She also lost her father when she was just a baby in 1955, and battled cervical cancer herself. Could the U.S. government’s decision to spray its own citizens with dangerous chemicals be to blame? Perhaps we’ll never know.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 123,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

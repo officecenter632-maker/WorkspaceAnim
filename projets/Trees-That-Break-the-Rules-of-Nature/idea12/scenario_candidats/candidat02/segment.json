@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5681,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "TaYtBfDAqO0",
+  "titre_video": "How To ACTUALLY Survive Falling Out of an Airplane",
+  "url_video": "https://www.youtube.com/watch?v=TaYtBfDAqO0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=TaYtBfDAqO0&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-taytbfdaqo0-src",
+  "segment_id": 1,
+  "debut": 0.31,
+  "fin": 48.53,
+  "duree_s": 48.22,
+  "temps_estime": false,
+  "titre": "Alan Magee survives a 22,000 ft fall in 1943",
+  "resume": "On January 3, 1943, B-17 gunner Staff Sergeant Alan Magee has his parachute shredded by flak over Saint-Nazaire, France, as his bomber catches fire. He blacks out, is thrown clear, and falls about 4 miles (22,000 ft) through a train station's glass roof. German doctors save him and he spends the rest of WWII as a POW.",
+  "mots_cles": [
+    "Alan Magee",
+    "B-17 bomber",
+    "Saint-Nazaire",
+    "1943 air raid",
+    "flak",
+    "fall survival",
+    "train station glass roof",
+    "prisoner of war"
+  ],
+  "texte": "January 3, 1943 - During an air raid, B-17 bombers darken the skies over Nazi-occupied Saint Nazaire, France. An attack from German anti-aircraft artillery rips through a gun turret on one of the planes. Thankfully the gunner, U.S. Army Air Force Staff Sergeant Alan Magee is unharmed, but his parachute has been shredded. Suddenly more flak blows off part of the plane’s right wing, setting the bomber aflame and sending it into a deadly tail spin. What happens next is miraculous--Magee blacks out and is thrown clear of the plane. He falls over 4 miles, some 22,000 ft (6,706 m) and lives. He crashes through the glass roof of a train station, suffering severe injuries. However, German doctors nurse him back to health and Magee spends most of the rest of World War II as a POW.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

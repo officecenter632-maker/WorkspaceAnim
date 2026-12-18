@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.5406,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "When a fire approached General Sherman, firefighters wrapped its base in fire-resistant aluminum foil sheets, and it survived."
+  },
+  "video_id": "MtJvqeqlBBg",
+  "titre_video": "50 Insane Facts About Pearl Harbor Nobody Told You",
+  "url_video": "https://www.youtube.com/watch?v=MtJvqeqlBBg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MtJvqeqlBBg&t=895s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-mtjvqeqlbbg-src",
+  "segment_id": 37,
+  "debut": 895.64,
+  "fin": 949.64,
+  "duree_s": 54.0,
+  "temps_estime": false,
+  "titre": "No. 14: Peter Tomich secures the boilers on the Utah",
+  "resume": "About 30 officers and 431 men survived the sinking of the Utah, helped by heroes such as Chief Water Tender Peter Tomich, a Croatian immigrant. He ignored evacuation orders to go to the boiler room and stabilize the boilers, preventing explosions, and died with the ship; he was posthumously awarded the Medal of Honor.",
+  "mots_cles": [
+    "Peter Tomich",
+    "USS Utah",
+    "Chief Water Tender",
+    "boilers",
+    "Medal of Honor",
+    "Croatian immigrant",
+    "heroism",
+    "posthumous award",
+    "survivors"
+  ],
+  "texte": "Number 14. Most of the people on board, about 30 officers and 431 men, survived the sinking of the Utah, thanks in part to the heroic actions of a few service members. First among them was Chief Water Tender Peter Tomich, a Croatian immigrant and dedicated sailor who decided to ignore his evacuation order to secure the ship’s boilers, knowing that damage to the boilers would result in further explosions and a massive loss of life. With this mission in mind, he sprinted down to access the boiler room, running further into the belly of the ship instead of evacuating away from the incoming torpedoes. He quickly assessed the situation, resetting gauges, releasing steam, and stabilizing the boilers themselves to keep them in place. Miraculously, his quick actions worked and there were no explosions. Though Tomich unfortunately did not survive the attack and went down with the Utah, he was posthumously awarded the Congressional Medal of Honor for his brave feat.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 108,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
