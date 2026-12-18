@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.569,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "In 2006, two naturalists exploring a remote valley in Redwood National Park found the tallest of them all, Hyperion, named after a Titan of Greek mythology."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=2076s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 50,
+  "debut": 2076.4,
+  "fin": 2104.32,
+  "duree_s": 27.92,
+  "temps_estime": false,
+  "titre": "Corbett's later career, the Bachelor of Powalgarh and Jim Corbett National Park",
+  "resume": "Corbett kept hunting man-killers and ended his hunting career after killing the Bachelor of Powalgarh, one of the largest tigers recorded. He turned conservationist, helped found India's first national park and died in 1955, and the park is named after him.",
+  "mots_cles": [
+    "Jim Corbett",
+    "Bachelor of Powalgarh",
+    "conservationist",
+    "India's first national park",
+    "Jim Corbett National Park",
+    "1955",
+    "big tiger"
+  ],
+  "texte": "Corbett would go on to continue his career tracking down man-killing beasts, ending his career as a hunter after taking down the bachelor of Polagar, which is not a terrible reality show and was in fact one of the largest tigers ever recorded. Perhaps reflecting on the killing of such a magnificent animal, Corbett [music] turned conservationist and helped establish India's first national park. He would die in 1955 and the park that he founded would be named after him, the Jim Corbett [music] National Park. Today, tigers still like",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 56,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5349,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "In 2006, two naturalists exploring a remote valley in Redwood National Park found the tallest of them all, Hyperion, named after a Titan of Greek mythology."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=1990s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 48,
+  "debut": 1990.16,
+  "fin": 2055.12,
+  "duree_s": 64.96,
+  "temps_estime": false,
+  "titre": "Corbett's theory: why a tiger turns to people",
+  "resume": "Corbett reasoned that humans are not a normal tiger diet because we have no natural weapons, so the tigress must have been under stress, perhaps from an injury that stopped her hunting wild game. Humans are called the popcorn shrimp of the animal kingdom.",
+  "mots_cles": [
+    "Corbett theory",
+    "tiger injury",
+    "not normal prey",
+    "popcorn shrimp",
+    "natural weapons",
+    "stress",
+    "man-eater motives",
+    "wild prey"
+  ],
+  "texte": "the tigris, Corbett had a theory though on why this particular tiger had taken to [music] eating people. Believe it or not, people are not a regular diet item for tigers, which is kind of surprising because we are really just the worst at defending ourselves in the wild unless we have guns. While other animals have sharp claws, quills, spikes, fangs, or are really fast and agile, we pretty much got the short end of the stick when it comes to natural weapons. You'd think that at some point tigers would have figured out that we're basically the popcorn shrimp of the wild kingdom and make for a really easy prey. So, if we aren't a normal part of a tiger's diet, Corbett reasoned that the tigress was likely under a large amount of stress, which forced her to change her eating habits. Perhaps prey was in short supply, and so she turned to eating humans. If that were true, she would have resumed eating wild prey when forced across the border from Nepal. Thus, Corbett reasoned that the tigers probably suffered from some sort [music] of debilitating injury which left her unable to hunt wild game. That's right. Humans are such pathetic creatures that when a tiger is too injured to hunt real prey, they turn to us instead. Like we said, humans are basically [music] the popcorn shrimp of the animal kingdom.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 130,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

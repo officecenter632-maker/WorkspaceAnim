@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.5406,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "In 2006, two naturalists exploring a remote valley in Redwood National Park found the tallest of them all, Hyperion, named after a Titan of Greek mythology."
+  },
+  "video_id": "RxD7iYQHdqo",
+  "titre_video": "Earth vs Mars - How Do They Compare - Space / Planet Comparison 🌎",
+  "url_video": "https://www.youtube.com/watch?v=RxD7iYQHdqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=RxD7iYQHdqo&t=217s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rxd7iyqhdqo-src",
+  "segment_id": 15,
+  "debut": 217.94,
+  "fin": 240.28,
+  "duree_s": 22.34,
+  "temps_estime": false,
+  "titre": "Moons of Earth and Mars: Luna, Phobos and Deimos",
+  "resume": "Earth has one moon, named Luna by the Romans, while Mars has two, Phobos and Deimos, both discovered in 1877. Their names mean fear and dread, after the figures who accompany Ares into battle in Greek mythology.",
+  "mots_cles": [
+    "moons of Mars",
+    "Phobos",
+    "Deimos",
+    "Luna",
+    "1877 discovery",
+    "Greek mythology",
+    "Ares"
+  ],
+  "texte": "In terms of moons, Earth only has one, named Luna by the Romans, whereas Mars has two, named Phobos and Deimos. Both moons were discovered in 1877 and are named after the mythological figures of Phobos (or fear) and Deimos (or dread). In Greek mythology, Phobos and Deimos often accompany their father Ares, the god of war, into battle.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 45,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

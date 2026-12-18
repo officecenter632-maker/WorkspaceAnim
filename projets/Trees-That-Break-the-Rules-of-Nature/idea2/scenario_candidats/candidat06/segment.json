@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5438,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "In 2006, two naturalists exploring a remote valley in Redwood National Park found the tallest of them all, Hyperion, named after a Titan of Greek mythology."
+  },
+  "video_id": "rxLZeydasqo",
+  "titre_video": "13 Most Dangerous Animals in History",
+  "url_video": "https://www.youtube.com/watch?v=rxLZeydasqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rxLZeydasqo&t=603s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rxlzeydasqo-src",
+  "segment_id": 21,
+  "debut": 603.76,
+  "fin": 629.39,
+  "duree_s": 25.63,
+  "temps_estime": false,
+  "titre": "Pachycrocuta's patience and fossil evidence",
+  "resume": "Climbing a tree gave little safety from Pachycrocuta, which could knock it over or simply wait, as hyenas are resilient and resourceful. A recent fossil dig found a mound of human ancestor skulls in a likely Pachycrocuta waste pile.",
+  "mots_cles": [
+    "Pachycrocuta",
+    "tree",
+    "fossil dig",
+    "skulls",
+    "waste pile",
+    "resilient",
+    "human ancestors",
+    "prey"
+  ],
+  "texte": "The human could climb up a tree, but would have to hope that the giant hyena couldn’t knock it over. Even if the tree could hold up against Pachycrocuta, it would just wait. Hyenas are known to be incredibly resilient and resourceful. One way or the other, Pachycrocuta would get its human prey. A recent fossil dig uncovered a large mound of skulls from human ancestors in a waste pile that most likely belonged to Pachycrocuta. This means early humans were definitely on the menu for this monster.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

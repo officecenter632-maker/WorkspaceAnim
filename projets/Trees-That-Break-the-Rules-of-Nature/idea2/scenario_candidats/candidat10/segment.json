@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5342,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "In 2006, two naturalists exploring a remote valley in Redwood National Park found the tallest of them all, Hyperion, named after a Titan of Greek mythology."
+  },
+  "video_id": "o4YO_3-MIvA",
+  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+  "url_video": "https://www.youtube.com/watch?v=o4YO_3-MIvA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o4YO_3-MIvA&t=2966s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-o4yo-3-miva-src",
+  "segment_id": 70,
+  "debut": 2966.35,
+  "fin": 2997.72,
+  "duree_s": 31.37,
+  "temps_estime": true,
+  "titre": "Supervolcanoes and Yellowstone",
+  "resume": "The largest eruptions were 10,000 times more powerful than the Hiroshima bomb, and supervolcanoes like Toba are rare. Yellowstone sits on a supervolcano with three major eruptions, the first about 2.1 million years ago.",
+  "mots_cles": [
+    "volcano",
+    "supervolcano",
+    "Yellowstone",
+    "Toba",
+    "eruptions",
+    "magma",
+    "Hiroshima comparison"
+  ],
+  "texte": "Volcanoes are nature's nuclear bombs. The largest of these was 10,000 times more powerful than the Hiroshima bomb, a terrifying reminder of what could happen when the Earth blows up its top. And then there are supervolcanoes, which can erupt over 600 cubic miles of magma. Such eruptions are rare, the last of which occurred at Toba in Sumatra, Indonesia, 74,000 years ago. Yellowstone National Park is actually located above a supervolcano. It has experienced three powerful eruptions, the first of which occurred about 2.1 million years ago.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 63,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

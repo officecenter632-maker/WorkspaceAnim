@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.55,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "In 2006, two naturalists exploring a remote valley in Redwood National Park found the tallest of them all, Hyperion, named after a Titan of Greek mythology."
+  },
+  "video_id": "MD8PMpoYccE",
+  "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+  "url_video": "https://www.youtube.com/watch?v=MD8PMpoYccE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MD8PMpoYccE&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-md8pmpoycce-src",
+  "segment_id": 1,
+  "debut": 0.32,
+  "fin": 38.0,
+  "duree_s": 37.68,
+  "temps_estime": false,
+  "titre": "Hook: researchers caught by a pyroclastic flow at Mount Unzen",
+  "resume": "In June 1991 volcanologist Harry Glicken, other researchers and journalists stand on the slopes of Mount Unzen, which has been restless for weeks. About 12,000 residents have been evacuated when a pyroclastic flow suddenly tears down the hillside toward the group.",
+  "mots_cles": [
+    "Harry Glicken",
+    "Mount Unzen",
+    "June 1991",
+    "pyroclastic flow",
+    "volcanologists",
+    "evacuation",
+    "journalists",
+    "Japan"
+  ],
+  "texte": "In early June 1991, volcanologist Harry Glicken, his fellow researchers, and members of the media stood on the slopes of Mount Unzen. The volcano had been restless for weeks, spewing debris and threatening a full eruption. Authorities had already evacuated over 12,000 residents from nearby homes. But for Harry and his team, it was a rare opportunity to study the raw, unpredictable power of an active volcano up close. Then, without warning, a deafening blast rocked the slopes as an enormous pyroclastic flow tore down the hillside, straight toward them. In an instant, what began as a research mission had become a living nightmare.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 75,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

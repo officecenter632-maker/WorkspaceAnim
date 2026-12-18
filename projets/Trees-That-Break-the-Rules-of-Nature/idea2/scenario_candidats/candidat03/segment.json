@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5687,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "In 2006, two naturalists exploring a remote valley in Redwood National Park found the tallest of them all, Hyperion, named after a Titan of Greek mythology."
+  },
+  "video_id": "RxD7iYQHdqo",
+  "titre_video": "Earth vs Mars - How Do They Compare - Space / Planet Comparison 🌎",
+  "url_video": "https://www.youtube.com/watch?v=RxD7iYQHdqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=RxD7iYQHdqo&t=167s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rxd7iyqhdqo-src",
+  "segment_id": 13,
+  "debut": 167.32,
+  "fin": 188.89,
+  "duree_s": 21.57,
+  "temps_estime": false,
+  "titre": "Olympus Mons, a giant volcano on Mars",
+  "resume": "Olympus Mons is a shield volcano on Mars more than twice the height of Mount Everest, and recent lava evidence suggests it may still be active. It is described as the second highest mountain in the solar system, after the 14-mile Rheasilvia central peak on the asteroid Vesta.",
+  "mots_cles": [
+    "Olympus Mons",
+    "shield volcano",
+    "Mount Everest",
+    "tallest mountain on Mars",
+    "Rheasilvia",
+    "Vesta",
+    "volcanic lava",
+    "solar system"
+  ],
+  "texte": "The tallest mountain on Mars is a shield volcano called Olympus Mons, which is more than twice the height of Mount Everest. Scientists have found a lot of recent evidence of volcanic lava which suggests Olympus Mons may still be active. It is the second highest mountain in the entire solar system, topped only by the Rheasilvia central peak on the asteroid Vesta, which is 14 miles high.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 43,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

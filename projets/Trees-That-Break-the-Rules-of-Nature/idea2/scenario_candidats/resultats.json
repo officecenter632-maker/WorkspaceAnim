@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "In 2006, two naturalists exploring a remote valley in Redwood National Park found the tallest of them all, Hyperion, named after a Titan of Greek mythology."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5718,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 26,
+      "debut": 1193.54,
+      "fin": 1215.3,
+      "titre": "Âge du système solaire et Olympus Mons",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.569,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 50,
+      "debut": 2076.4,
+      "fin": 2104.32,
+      "titre": "Corbett's later career, the Bachelor of Powalgarh and Jim Corbett National Park",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5687,
+      "video_id": "RxD7iYQHdqo",
+      "titre_video": "Earth vs Mars - How Do They Compare - Space / Planet Comparison 🌎",
+      "segment_id": 13,
+      "debut": 167.32,
+      "fin": 188.89,
+      "titre": "Olympus Mons, a giant volcano on Mars",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5572,
+      "video_id": "Ua_Q5VY0tDo",
+      "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+      "segment_id": 38,
+      "debut": 1190.08,
+      "fin": 1228.64,
+      "titre": "Largest US national park: Wrangell-St. Elias",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.55,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 1,
+      "debut": 0.32,
+      "fin": 38.0,
+      "titre": "Hook: researchers caught by a pyroclastic flow at Mount Unzen",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5438,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5406,
+      "video_id": "RxD7iYQHdqo",
+      "titre_video": "Earth vs Mars - How Do They Compare - Space / Planet Comparison 🌎",
+      "segment_id": 15,
+      "debut": 217.94,
+      "fin": 240.28,
+      "titre": "Moons of Earth and Mars: Luna, Phobos and Deimos",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5378,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 139,
+      "debut": 8328.58,
+      "fin": 8365.18,
+      "titre": "High elevation refuges: the Bolivian Altiplano",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5349,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 48,
+      "debut": 1990.16,
+      "fin": 2055.12,
+      "titre": "Corbett's theory: why a tiger turns to people",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5342,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 70,
+      "debut": 2966.35,
+      "fin": 2997.72,
+      "titre": "Supervolcanoes and Yellowstone",
+      "frames": true
+    }
+  ]
+}
