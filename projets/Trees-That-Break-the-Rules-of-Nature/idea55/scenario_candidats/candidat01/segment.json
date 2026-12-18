@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.544,
+  "idee_recherchee": {
+    "numero": 55,
+    "id": 55,
+    "texte": "The strangest-looking tree on Earth, in the narrator's opinion, is the dragon's blood tree of Socotra, an island off Yemen, whose branches split again and again with all leaves packed at the top in a thick, flat umbrella, like a giant mushroom."
+  },
+  "video_id": "rNlXeaW6Eec",
+  "titre_video": "China's Secret UFO History Revealed",
+  "url_video": "https://www.youtube.com/watch?v=rNlXeaW6Eec",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rNlXeaW6Eec&t=280s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rnlxeaw6eec-src",
+  "segment_id": 10,
+  "debut": 280.56,
+  "fin": 306.18,
+  "duree_s": 25.62,
+  "temps_estime": false,
+  "titre": "Investigators find scorch marks at the landing site",
+  "resume": "Chinese UFO groups traveled to Meng's village and found scorched trees and rocks split into pieces where the ship supposedly landed. Wang Fangchen of the Beijing UFO Research Organization said it looked like an aircraft had landed and taken off, but nothing showed it was alien.",
+  "mots_cles": [
+    "Wang Fangchen",
+    "Beijing UFO Research Organization",
+    "scorch marks",
+    "split rocks",
+    "landing site",
+    "physical evidence",
+    "investigation"
+  ],
+  "texte": "What we do know is that the incident prompted many Chinese UFO groups to make the trip to Meng's remote village to investigate the story themselves. They discovered scorch marks on surrounding trees as well as rocks split into pieces where Meng claimed the ship had originally landed. Wang Fangchen, first chairman of the Beijing UFO Research Organization, suggested that it appeared as if an aircraft had landed and took off again, though there was no indication it was alien in nature.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

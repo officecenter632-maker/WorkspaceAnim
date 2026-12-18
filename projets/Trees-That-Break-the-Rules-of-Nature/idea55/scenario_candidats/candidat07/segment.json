@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5319,
+  "idee_recherchee": {
+    "numero": 55,
+    "id": 55,
+    "texte": "The strangest-looking tree on Earth, in the narrator's opinion, is the dragon's blood tree of Socotra, an island off Yemen, whose branches split again and again with all leaves packed at the top in a thick, flat umbrella, like a giant mushroom."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=11034s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 207,
+  "debut": 11034.81,
+  "fin": 11075.81,
+  "duree_s": 41.0,
+  "temps_estime": false,
+  "titre": "Haitian folklore: necromancers, voodoo zombies and witch doctors",
+  "resume": "Dans le folklore haïtien, un nécromancien ressuscite un cadavre par potions et rituels, mais le revenant n'est pas pleinement humain, privé de décision complexe et esclave idéal pour un sorcier. L'état peut durer toute la vie mais cesse si les substances ne sont plus données, et le réveillé ne se souvient de rien.",
+  "mots_cles": [
+    "Haitian folklore",
+    "necromancer",
+    "voodoo",
+    "witch doctor",
+    "slave zombie",
+    "potions and rituals",
+    "stasis",
+    "no memory"
+  ],
+  "texte": "back to Haitian folklore, where the dead are resurrected by dark magic. The necromancer uses potions and rituals to revive a corpse, but what comes back isn't entirely human. It might have full physical function, but something in its soul stays behind. This usually creates a zombie who is lacking the ability to make complex decisions, but can complete simple tasks when instructed, making it the perfect slave for a sinister witch doctor looking for some free labor. These zombies can often be kept in this unfortunate stasis for the length of their natural life, but the spell can be broken if they're not given the proper substances to keep them in their stupor. And when they're woken, they often don't remember anything of their time as a zombie, even if they've been missing for years. But is this only folklore? It was",
+  "frames": {
+    "archive": null,
+    "nb": 82,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

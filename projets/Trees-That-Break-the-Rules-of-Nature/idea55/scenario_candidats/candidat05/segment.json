@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5352,
+  "idee_recherchee": {
+    "numero": 55,
+    "id": 55,
+    "texte": "The strangest-looking tree on Earth, in the narrator's opinion, is the dragon's blood tree of Socotra, an island off Yemen, whose branches split again and again with all leaves packed at the top in a thick, flat umbrella, like a giant mushroom."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=2888s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 50,
+  "debut": 2888.92,
+  "fin": 2988.32,
+  "duree_s": 99.4,
+  "temps_estime": false,
+  "titre": "The first four trumpets",
+  "resume": "Seven angels receive trumpets, and the first four strike a third of the earth, trees, sea, rivers and heavenly bodies, with hail and fire, a burning sea and poisoned water called wormwood. The video suggests parallels such as tsunami, nuclear weapons and nuclear winter, and an eagle cries terror for the last three trumpets.",
+  "mots_cles": [
+    "seven trumpets",
+    "wormwood",
+    "third of the earth",
+    "hail and fire",
+    "poisoned rivers",
+    "nuclear winter interpretation",
+    "eagle terror"
+  ],
+  "texte": "receiving seven trumpets. [music] An angel fills an incense burner and from the altar throws it down on the earth causing crashing thunder, lightning, and a terrible earthquake. The angel mixes another burner with prayers of God and those people who pray descend to heaven. Lucky them cuz those trumpets are really bad news. John says the first angel blew his trumpet and hail and fire mixed with blood were thrown down on the earth. One third of the earth was set on fire. One third of the trees were burned and all of the green grass was burned. The second trumpet turns the sea into a great fire. A third of the water becomes blood. A third of what's inside of it dies and a third of all the ships are destroyed. Maybe this will be a tsunami or it could be a nuclear winter or a bit of both. The third trumpet means stars fall from the sky. A third of the rivers and other drinking water sources are poisoned and many people die. The star is called bitterness or wormwood. So wormwood falls from the sky. It will contaminate the earth and ruin vegetation. Could that star be a rocket carrying a nuclear weapon? Guess we'll find out. Then John says, then the fourth angel blew his trumpet and 1/3 of the sun was struck and 1/3 of the moon and 1/3 of the stars and they became dark and 1/3 of the day was dark and also 1/3 of the night. Really starting to sound like a nuclear winter. The planet is crumbling, the animals scream, humans are dying. Maybe it'll mean mothers hiding in basements as fathers fight in the streets over toilet paper and tinned tuna. John said an eagle flies overhead in the dark sky and screams terror, terror, terror to all who [music] belong to this world because of what will happen when the last three angels blow their trumpets. More?",
+  "frames": {
+    "archive": null,
+    "nb": 199,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "rang": 6,
+  "score": 0.5326,
+  "idee_recherchee": {
+    "numero": 55,
+    "id": 55,
+    "texte": "The strangest-looking tree on Earth, in the narrator's opinion, is the dragon's blood tree of Socotra, an island off Yemen, whose branches split again and again with all leaves packed at the top in a thick, flat umbrella, like a giant mushroom."
+  },
+  "video_id": "dRkupISgWaI",
+  "titre_video": "How The Devil Was Born?",
+  "url_video": "https://www.youtube.com/watch?v=dRkupISgWaI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dRkupISgWaI&t=86s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-drkupisgwai-src",
+  "segment_id": 4,
+  "debut": 86.55,
+  "fin": 176.45,
+  "duree_s": 89.9,
+  "temps_estime": false,
+  "titre": "Mara repents: Upagupta and the garland of corpses",
+  "resume": "Unlike the Abrahamic devil, Mara eventually repents. When the monk Upagupta preaches in Mathura, Mara attacks the Dharma and puts a jade necklace on the entranced monk; Upagupta returns a garland of corpses that rots around Mara's neck. Brahma tells Mara to beg forgiveness, and he converts to Buddhism.",
+  "mots_cles": [
+    "Mara",
+    "Upagupta",
+    "Mathura",
+    "samadhi",
+    "jade necklace",
+    "garland of corpses",
+    "Brahma",
+    "conversion",
+    "repentance",
+    "Dharma"
+  ],
+  "texte": "Unlike the traditional Abrahamic devil however, Mara does eventually repent of his sins and convert to Buddhism. This occurs when the Buddhist monk Upagupta journeys to the ancient Indian kingdom of Mathura to preach the path of enlightenment. Finding great success amongst the population, Mara's palace began to tremble, and he was quick to take his revenge, attacking the Dharma- or the Buddhist teachings directly. In order to seek out the source of the disturbance, Upagupta slipped into a meditative trance, known as samadhi. With the monk helpless before him, Mara slipped a fine jade necklace over his neck, an attempt to tempt the monk with vanity. Upagupta then gathered three corpses- that of a man, a dog, and a snake- and transformed them into a beautiful garland. Approaching Mara, the monk offered him the beautiful garland as a thank you token for the jade necklace. Reveling in his destruction of the monk's piety with his gift of precious jade, Mara proudly extended his neck and received the garland, only to have it instantly transform back into the three rotting corpses. Angered and disgusted, Mara fled to the heavens, seeking anyone who could help him remove the rotting corpses from around his neck. In desperation, he approached Brahma himself- one of the principal deities of Buddhism- and begged him to remove the necklace. Brahma suggested that Mara return to earth and beg for the forgiveness of the monk who had cursed him. Mara thus returned to Upagupta and threw himself at the monk's feet. Upagupta asked if he would turn from his evil ways and cease to attack the Dharma, to which Mara eagerly agreed, and then began to repent for his many sins. Thus, Mara was converted from his evil ways to the path of enlightenment.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 179,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5238,
+  "idee_recherchee": {
+    "numero": 55,
+    "id": 55,
+    "texte": "The strangest-looking tree on Earth, in the narrator's opinion, is the dragon's blood tree of Socotra, an island off Yemen, whose branches split again and again with all leaves packed at the top in a thick, flat umbrella, like a giant mushroom."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=11004s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 206,
+  "debut": 11004.41,
+  "fin": 11034.81,
+  "duree_s": 30.4,
+  "temps_estime": false,
+  "titre": "New topic: could a zombie apocalypse actually happen?",
+  "resume": "Une horde de créatures sauvages qui ne savent que consommer évoque une apocalypse zombie qui pourrait n'être pas entièrement fiction, comme l'épidémie de ruée sur le papier toilette. La vidéo passe en revue les épidémies de morts-vivants que surveillent les scientifiques, certains croyant que les zombies marchent parmi nous depuis des siècles, le concept venant du folklore haïtien.",
+  "mots_cles": [
+    "zombie apocalypse",
+    "feral creatures",
+    "toilet paper hoarding",
+    "undead outbreaks",
+    "scientists",
+    "Haitian folklore",
+    "origin of zombies"
+  ],
+  "texte": "through the street. They might look human, but they no longer have the brain capacity to do anything but consume. God help you if you find yourself in their path. No, it's not the latest toilet paper hoarding frenzy. It's the zombie apocalypse and it might not be entirely fiction. Could the zombie apocalypse actually happen? Possibly in more ways than one. These are the potential undead outbreaks scientists are keeping their eyes on. Surprisingly, some of the people believe zombies actually walk amongst us and have for hundreds of years. The origin of the concept dates",
+  "frames": {
+    "archive": null,
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 55,
+    "id": 55,
+    "texte": "The strangest-looking tree on Earth, in the narrator's opinion, is the dragon's blood tree of Socotra, an island off Yemen, whose branches split again and again with all leaves packed at the top in a thick, flat umbrella, like a giant mushroom."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.544,
+      "video_id": "rNlXeaW6Eec",
+      "titre_video": "China's Secret UFO History Revealed",
+      "segment_id": 10,
+      "debut": 280.56,
+      "fin": 306.18,
+      "titre": "Investigators find scorch marks at the landing site",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5439,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 3,
+      "debut": 59.68,
+      "fin": 82.74,
+      "titre": "Japanese jungle tripwires in the Pacific",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5431,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 208,
+      "debut": 11075.81,
+      "fin": 11120.31,
+      "titre": "Haiti's real zombie cases: a paralyzing neurotoxin and jimsonweed",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5388,
+      "video_id": "OVkXNZ6Gq5I",
+      "titre_video": "Do These Horrifying Internet Stories Scare You - TRY NOT TO BE SCARED CHALLENGE",
+      "segment_id": 3,
+      "debut": 94.55,
+      "fin": 151.35,
+      "titre": "The Cabin: dreamcatcher and noises outside",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5352,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 50,
+      "debut": 2888.92,
+      "fin": 2988.32,
+      "titre": "The first four trumpets",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5326,
+      "video_id": "dRkupISgWaI",
+      "titre_video": "How The Devil Was Born?",
+      "segment_id": 4,
+      "debut": 86.55,
+      "fin": 176.45,
+      "titre": "Mara repents: Upagupta and the garland of corpses",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5319,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 207,
+      "debut": 11034.81,
+      "fin": 11075.81,
+      "titre": "Haitian folklore: necromancers, voodoo zombies and witch doctors",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5301,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 211,
+      "debut": 11219.91,
+      "fin": 11268.02,
+      "titre": "Zombie ants: seizures, death grip on a leaf and the fungal garden",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5275,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 59,
+      "debut": 2547.52,
+      "fin": 2626.48,
+      "titre": "#7 Boomslang",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5238,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 206,
+      "debut": 11004.41,
+      "fin": 11034.81,
+      "titre": "New topic: could a zombie apocalypse actually happen?",
+      "frames": false
+    }
+  ]
+}

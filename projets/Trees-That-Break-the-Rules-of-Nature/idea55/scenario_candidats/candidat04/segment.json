@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5388,
+  "idee_recherchee": {
+    "numero": 55,
+    "id": 55,
+    "texte": "The strangest-looking tree on Earth, in the narrator's opinion, is the dragon's blood tree of Socotra, an island off Yemen, whose branches split again and again with all leaves packed at the top in a thick, flat umbrella, like a giant mushroom."
+  },
+  "video_id": "OVkXNZ6Gq5I",
+  "titre_video": "Do These Horrifying Internet Stories Scare You - TRY NOT TO BE SCARED CHALLENGE",
+  "url_video": "https://www.youtube.com/watch?v=OVkXNZ6Gq5I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=OVkXNZ6Gq5I&t=94s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ovkxnz6gq5i-src",
+  "segment_id": 3,
+  "debut": 94.55,
+  "fin": 151.35,
+  "duree_s": 56.8,
+  "temps_estime": false,
+  "titre": "The Cabin: dreamcatcher and noises outside",
+  "resume": "A twig dreamcatcher about three feet across appears hanging in a tree outside the cabin, and the couple leave it alone. Twig-snapping noises at night lead the man to search outside with a tactical flashlight, finding nothing, and later they hear voices around 1am that may be a man crying.",
+  "mots_cles": [
+    "dreamcatcher",
+    "twigs breaking",
+    "tactical flashlight",
+    "night noises",
+    "crying voice",
+    "Super Nintendo",
+    "Donkey Kong Country 2",
+    "cabin horror"
+  ],
+  "texte": "Then the weird stuff happens. After going for a hike the couple returned to find a Dreamcatcher hanging outside the cabin in a tree. Made from twigs it was about three feet across. They didn’t touch it, having watched enough horror movies to know that’s how you get cursed. That night they both heard a noise outside, like the sound of twigs breaking. They weren’t too worried, knowing how much wildlife is in the area. Nonetheless, he took a tactical flashlight outside. Nothing was there. He sounds lighthearted in the next paragraph. “We stayed in all day on Friday, and just cuddled/hung out/played some of the board games we brought and some of the Super Nintendo games they had in the cabin (Donkey Kong Country 2, I have considered stealing, because it's the greatest game ever made).” Then later that night they heard more noises. He didn’t go outside this time, but at around 1am his girlfriend said she could hear voices. The man listened carefully and thought he could hear the sound of a man crying, but he wasn’t sure as it could have just been the wind playing tricks. The couple snuggled up and were soon asleep again.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 113,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
