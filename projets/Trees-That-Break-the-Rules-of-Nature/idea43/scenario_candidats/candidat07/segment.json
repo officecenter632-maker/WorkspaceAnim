@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5488,
+  "idee_recherchee": {
+    "numero": 43,
+    "id": 43,
+    "texte": "In the mountains of Utah, a grove of ordinary-looking quaking aspens with thousands of white trunks is genetically identical and connected underground by a single root system: one living organism called Pando, Latin for I spread."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=5924s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 122,
+  "debut": 5924.96,
+  "fin": 6004.4,
+  "duree_s": 79.44,
+  "temps_estime": false,
+  "titre": "Iberian ribbed newt pushes its ribs through its skin",
+  "resume": "The Iberian ribbed newt bends and thrusts its ribs out through its skin, where skin glands coat them in poison so the spikes inject toxin into a predator's mouth. It seems unharmed, and the wounds heal and the ribs retract.",
+  "mots_cles": [
+    "Iberian ribbed newt",
+    "rib spikes",
+    "poisonous ribs",
+    "Spanish ribbed newt",
+    "self-puncture",
+    "defense mechanism",
+    "skin glands",
+    "amphibian"
+  ],
+  "texte": "next animal has a similar ability to the hairy frog, but its bones are poisonous and it's not the finger bones that get broken. The Iberian ribbed noot, also called the Spanish ribbed noot, [music] has a crazy way to defend itself from predators. The ribbed n will push its ribs through its skin to create poisonous spiked barbs while under threat. This is not only intimidating, [music] but can be deadly as well. The Iberian ribbed n pushes its ribs out of its body by bending at an angle and thrusting its rib cage up through its back. This sounds incredibly painful, [music] but it is highly effective for fending off predators. What makes this maneuver so deadly is that the pointy ribs can puncture the mouth of whatever creature [music] is trying to eat the noot. The ribs themselves are not poisonous, but as the n pushes them through their body, glands in the skin cover the bones in poison. Once the predator bites down on the newly formed spikes, the poison can be injected into the body. Researchers have found that it doesn't seem to hurt when the Iberian rib n uses this defensive strategy. [music] This seems unbelievable, but when scientists have observed the process in the wild, the N appears [music] to walk away from the altercation unharmed. It would appear that the N just needs to readjust its body to move the ribs back into the correct position, and the punctures in the skin will heal over time. This highly effective defense mechanism is not only deadly to the predator in some instances, but can also be done repeatedly if the n is attacked multiple times during its life. One",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 159,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

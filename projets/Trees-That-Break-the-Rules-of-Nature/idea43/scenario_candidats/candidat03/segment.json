@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5561,
+  "idee_recherchee": {
+    "numero": 43,
+    "id": 43,
+    "texte": "In the mountains of Utah, a grove of ordinary-looking quaking aspens with thousands of white trunks is genetically identical and connected underground by a single root system: one living organism called Pando, Latin for I spread."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=11877s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 225,
+  "debut": 11877.92,
+  "fin": 11943.72,
+  "duree_s": 65.8,
+  "temps_estime": false,
+  "titre": "Pithovirus: a giant virus revived from Siberian permafrost",
+  "resume": "En 2000, des scientifiques explorant la glace sibérienne ont vu des amibes mourir au contact d'un échantillon de berge, qui contenait le plus grand virus connu, Pithovirus, de 1 500 nanomètres, en nid d'abeilles, actif comme si le temps n'avait pas passé. Il a environ 500 gènes contre 12 pour le VIH et cible de petits organismes unicellulaires.",
+  "mots_cles": [
+    "pithovirus",
+    "Siberian permafrost",
+    "amoebas",
+    "giant virus",
+    "1,500 nanometers",
+    "500 genes",
+    "HIV 12 genes",
+    "30,000 years"
+  ],
+  "texte": "in the Arctic might be the start of a horror movie. The year was 2000 when scientists were exploring ancient ice in the Siberian [music] permafrost. Saria has not defrosted for tens of thousands of years and provides a rare time capsule into a world long gone. But when a sample taken from a river bank was exposed to some test amoebas, scientists noticed something disturbing. The amoebas were rapidly dying off. A series of tests revealed that the permafrost contained a virus, but not just any virus. It was the largest virus humans had ever discovered, a creature named pithovirus that measured a whopping 1,500 nanometers. Looking vaguely like a honeycomb when examined, it was unlike any other virus in the modern day. It was active and killing its target like no time had passed since it was frozen. Unlike most viruses, it could easily be seen under a microscope, and it [music] contained as many as 500 unique genes, each of those ripe for a possible mutation. Already deadly viruses like the ones that cause HIV only contain about 12 genes. While this virus doesn't affect humans, that's only for a lack of opportunity. It may have evolved in time before humans and developed to target small single-celled organisms.",
+  "frames": {
+    "archive": null,
+    "nb": 132,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

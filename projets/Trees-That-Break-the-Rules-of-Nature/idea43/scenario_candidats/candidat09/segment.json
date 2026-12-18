@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5435,
+  "idee_recherchee": {
+    "numero": 43,
+    "id": 43,
+    "texte": "In the mountains of Utah, a grove of ordinary-looking quaking aspens with thousands of white trunks is genetically identical and connected underground by a single root system: one living organism called Pando, Latin for I spread."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=12883s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 256,
+  "debut": 12883.12,
+  "fin": 12924.88,
+  "duree_s": 41.76,
+  "temps_estime": false,
+  "titre": "Crow neurons, the water displacement test and self-awareness",
+  "resume": "Crows have compact brains with about one and a half billion neurons. They were the first non-human animals to complete the task of raising floating food by dropping stones into a tube, which most kids can't do until about 7. They use tools in the wild, mourn the dead and, per a 2020 study, show signs of awareness of their own mental states.",
+  "mots_cles": [
+    "crows",
+    "neurons",
+    "water displacement",
+    "stones in tube",
+    "tool use",
+    "self-awareness",
+    "consciousness",
+    "2020 study"
+  ],
+  "texte": "might have tiny brains, but they are compact, having on average one and a half billion neurons. It's those neurons that have made the crows the best at certain [music] tests. They became the first animal outside of humans to complete a task to secure some food floating in water at the bottom [music] of a tube. To get it out, they started picking up stones to displace the water and bring the food to the top. Most kids can't do this until [music] they're about 7 years old. Crows use tools in the wild all the time. They mourn their dead and they also are self-aware, being able, according to a [music] 2020 study, to contemplate what's in their heads. In short, scientists measured their brain stimulus when [music] they're asked to complete a task. It was shown that the birds didn't just complete the task, but they were aware that they had done it. This relates [music] to what we call consciousness. Crows don't forget people",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

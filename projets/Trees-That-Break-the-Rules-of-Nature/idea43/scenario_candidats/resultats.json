@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 43,
+    "id": 43,
+    "texte": "In the mountains of Utah, a grove of ordinary-looking quaking aspens with thousands of white trunks is genetically identical and connected underground by a single root system: one living organism called Pando, Latin for I spread."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5941,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 217,
+      "debut": 11502.22,
+      "fin": 11542.62,
+      "titre": "How phytoplasma rewrites plants into puppets",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5677,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 33,
+      "debut": 1404.15,
+      "fin": 1443.59,
+      "titre": "La panspermie et la météorite martienne",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5561,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 225,
+      "debut": 11877.92,
+      "fin": 11943.72,
+      "titre": "Pithovirus: a giant virus revived from Siberian permafrost",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5538,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 211,
+      "debut": 11219.91,
+      "fin": 11268.02,
+      "titre": "Zombie ants: seizures, death grip on a leaf and the fungal garden",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5529,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 9,
+      "debut": 176.76,
+      "fin": 203.92,
+      "titre": "Relic population in the deep: Great White dives and giant squid",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5524,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 140,
+      "debut": 8365.18,
+      "fin": 8397.38,
+      "titre": "Lesotho and the Kingdom of the Sky",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5488,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 122,
+      "debut": 5924.96,
+      "fin": 6004.4,
+      "titre": "Iberian ribbed newt pushes its ribs through its skin",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.547,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 55,
+      "debut": 2262.73,
+      "fin": 2317.12,
+      "titre": "Le champignon Chorioactis geaster : Texas et Japon",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5435,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 256,
+      "debut": 12883.12,
+      "fin": 12924.88,
+      "titre": "Crow neurons, the water displacement test and self-awareness",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5429,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 208,
+      "debut": 11075.81,
+      "fin": 11120.31,
+      "titre": "Haiti's real zombie cases: a paralyzing neurotoxin and jimsonweed",
+      "frames": false
+    }
+  ]
+}

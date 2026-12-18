@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5529,
+  "idee_recherchee": {
+    "numero": 43,
+    "id": 43,
+    "texte": "In the mountains of Utah, a grove of ordinary-looking quaking aspens with thousands of white trunks is genetically identical and connected underground by a single root system: one living organism called Pando, Latin for I spread."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=176s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 9,
+  "debut": 176.76,
+  "fin": 203.92,
+  "duree_s": 27.16,
+  "temps_estime": false,
+  "titre": "Relic population in the deep: Great White dives and giant squid",
+  "resume": "The most common survival theory says a small relic Megalodon population retreated to deeper waters to find large prey. Proponents cite Great Whites diving to great depths and Giant Squid growing up to 43 feet as possible deep-sea prey.",
+  "mots_cles": [
+    "relic population",
+    "deep water",
+    "Megalodon theory",
+    "Great White dives",
+    "Giant Squid",
+    "43 feet",
+    "prey",
+    "deepest depths"
+  ],
+  "texte": "If cooling climate didn't cause the Megalodon to go extinct though, could a small, relic population have retreated to deeper waters in search of large enough prey to sustain it? This is the most commonly held theory on Megalodon's continued survival, with proponents pointing at recent discoveries in Great White behavior that show the sharks regularly dive to very deep depths in search of food. With Giant Squid thought to grow up to 43 feet (13 meters), Megalodon may have found a suitable prey in the deepest depths.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 54,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

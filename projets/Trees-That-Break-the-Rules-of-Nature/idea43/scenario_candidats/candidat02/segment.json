@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5677,
+  "idee_recherchee": {
+    "numero": 43,
+    "id": 43,
+    "texte": "In the mountains of Utah, a grove of ordinary-looking quaking aspens with thousands of white trunks is genetically identical and connected underground by a single root system: one living organism called Pando, Latin for I spread."
+  },
+  "video_id": "c8dlJJuqcOQ",
+  "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+  "url_video": "https://www.youtube.com/watch?v=c8dlJJuqcOQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=c8dlJJuqcOQ&t=1404s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-c8dljjuqcoq-src",
+  "segment_id": 33,
+  "debut": 1404.15,
+  "fin": 1443.59,
+  "duree_s": 39.44,
+  "temps_estime": false,
+  "titre": "La panspermie et la météorite martienne",
+  "resume": "Panspermia is the theory that life spreads between planets on asteroids and comets. A Martian meteorite found in Antarctica may hold fossilized microorganisms, and it was probably launched from Mars by an asteroid impact, so we might all be Martians.",
+  "mots_cles": [
+    "panspermia",
+    "Mars meteorite",
+    "Antarctica",
+    "fossilized microorganisms",
+    "asteroid impact",
+    "origin of life",
+    "Martians"
+  ],
+  "texte": "20, panspermia is the theory that life is transmitted like a virus from planet to planet by asteroid and comet impacts. 19, a meteorite discovered in Antarctica was found to originate from Mars and after careful examination, some scientists believe it shows fossilized evidence of microscopic organisms giving serious credibility to the panspermia theory. We might all actually be Martians. 18, it's thought that this meteorite was launched into space from Mars when a massive asteroid struck the planet sending debris hurtling out of the atmosphere. In time, its orbit intersected with the Earth and may have brought its Martian hitchhikers with it.",
+  "frames": {
+    "archive": null,
+    "nb": 79,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

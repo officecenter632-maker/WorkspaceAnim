@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.547,
+  "idee_recherchee": {
+    "numero": 43,
+    "id": 43,
+    "texte": "In the mountains of Utah, a grove of ordinary-looking quaking aspens with thousands of white trunks is genetically identical and connected underground by a single root system: one living organism called Pando, Latin for I spread."
+  },
+  "video_id": "c8dlJJuqcOQ",
+  "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+  "url_video": "https://www.youtube.com/watch?v=c8dlJJuqcOQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=c8dlJJuqcOQ&t=2262s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-c8dljjuqcoq-src",
+  "segment_id": 55,
+  "debut": 2262.73,
+  "fin": 2317.12,
+  "duree_s": 54.39,
+  "temps_estime": true,
+  "titre": "Le champignon Chorioactis geaster : Texas et Japon",
+  "resume": "The mushroom Chorioactis geaster grows only in Texas and Japan, two seemingly unrelated places at similar latitudes. DNA sequencing shows the populations were separated for nearly 19 million years, and mycologists cannot explain how they stayed so similar.",
+  "mots_cles": [
+    "Chorioactis geaster",
+    "mushroom",
+    "Texas",
+    "Japan",
+    "mycologists",
+    "DNA sequencing",
+    "19 million years",
+    "fungus mystery"
+  ],
+  "texte": "However, an actual fungus does something that scientists can't explain. [music] There's a mushroom called Chorioactis geaster that only grows in two places in the entire world. The crazy thing is, these two places couldn't be more different. Chorioactis [music] geaster only grows in Texas and Japan. That's right, the only two places in the world that this mushroom grows are [music] seemingly completely different and nowhere near each other. To be fair, both of these locations [music] are at similar latitudes, but scientists who study mushrooms, also known as mycologists, have no idea why Chorioactis [music] geaster only grows in these two areas. When scientists sequenced the DNA of the two populations of mushrooms, they found that they'd been separated for nearly 19 million years. So, how [music] could two populations of mushrooms be so similar, yet so far away from one another? Well, your guess is as good as any scientist's because scientists can't explain [music] it. This fungal conundrum might never be solved, but that won't stop scientists from playing around with different ideas to try to uncover the mysteries of the mushrooms.",
+  "frames": {
+    "archive": null,
+    "nb": 109,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
