@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.4631,
+  "idee_recherchee": {
+    "numero": 38,
+    "id": 38,
+    "texte": "Bristlecones grow incredibly slowly, making their wood dense and resinous so insects and rot barely get in."
+  },
+  "video_id": "dg6bbyhFjhc",
+  "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+  "url_video": "https://www.youtube.com/watch?v=dg6bbyhFjhc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dg6bbyhFjhc&t=157s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dg6bbyhfjhc-src",
+  "segment_id": 5,
+  "debut": 157.96,
+  "fin": 217.73,
+  "duree_s": 59.77,
+  "temps_estime": false,
+  "titre": "Praetorians and queen self-fertilization",
+  "resume": "Praetorians are the most terrifying xenomorphs after the queen and act as her guards. They are expelled by drones because of their different smell, return as adults and protect the queen until death. Once thought to be the only males, they are now seen as able to become queens, and queens can self-fertilize without males.",
+  "mots_cles": [
+    "Praetorians",
+    "queen",
+    "expelled from the nest",
+    "self-fertilization",
+    "males",
+    "hive guards",
+    "drones",
+    "caste"
+  ],
+  "texte": "Praetorians, appears only when the hive becomes large enough for them hold. These are the most terrifying of the xenomorphs. , except for the queen herself, and they act as her guards. However, in the process Praetorians begin to grow up to emit a smell that is different from others hive members, which causes drones to attack on them and drive them out of the nest. Having become adult, the Praetorian returns, again exposed to attack, and his or killed, or the queen reluctantly accepts him after great losses among his own drones. It is interesting that despite the hostility, The Praetorians will protect the queen until death. Previously it was believed that they were the only ones males, and perhaps this process of expulsion and the struggle for return proved that they are the strongest and able to fertilize queen to create a stronger hive . But after watching how Praetorian turns into queen after losing the previous one, this theory mostly rejected. Since it is generally accepted that, like many insects and invertebrates on Earth , queens are capable of self-fertilization and do not need males. Fighting against the whole",
+  "frames": {
+    "archive": null,
+    "nb": 120,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

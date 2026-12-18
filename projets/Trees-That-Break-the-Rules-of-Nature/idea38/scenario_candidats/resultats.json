@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 38,
+    "id": 38,
+    "texte": "Bristlecones grow incredibly slowly, making their wood dense and resinous so insects and rot barely get in."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5234,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 217,
+      "debut": 11502.22,
+      "fin": 11542.62,
+      "titre": "How phytoplasma rewrites plants into puppets",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.4915,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 211,
+      "debut": 11219.91,
+      "fin": 11268.02,
+      "titre": "Zombie ants: seizures, death grip on a leaf and the fungal garden",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.4846,
+      "video_id": "P4I_zTCFdiY",
+      "titre_video": "Black Widow Spider Bites - How Painful is it (What Actually Happens to Your Body)?",
+      "segment_id": 11,
+      "debut": 289.99,
+      "fin": 311.99,
+      "titre": "Brown recluse necrosis: blister, ulcer and slow healing",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.4831,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 92,
+      "debut": 4712.04,
+      "fin": 4776.92,
+      "titre": "Weeks two and three: agricultural collapse and bunker starvation",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.4796,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 35,
+      "debut": 1462.0,
+      "fin": 1484.4,
+      "titre": "#5 Leaf-cutter ants",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.4783,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 216,
+      "debut": 11457.72,
+      "fin": 11502.22,
+      "titre": "Plant parasites: phytoplasma bacteria and their spread by insects",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.4752,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.4665,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 14,
+      "debut": 243.26,
+      "fin": 261.38,
+      "titre": "Dust blocks the sun and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.4661,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 28,
+      "debut": 883.57,
+      "fin": 916.8,
+      "titre": "Fungi thriving inside the reactor",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.4631,
+      "video_id": "dg6bbyhFjhc",
+      "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+      "segment_id": 5,
+      "debut": 157.96,
+      "fin": 217.73,
+      "titre": "Praetorians and queen self-fertilization",
+      "frames": false
+    }
+  ]
+}

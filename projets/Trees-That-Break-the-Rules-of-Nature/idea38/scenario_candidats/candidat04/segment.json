@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.4831,
+  "idee_recherchee": {
+    "numero": 38,
+    "id": 38,
+    "texte": "Bristlecones grow incredibly slowly, making their wood dense and resinous so insects and rot barely get in."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=4712s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 92,
+  "debut": 4712.04,
+  "fin": 4776.92,
+  "duree_s": 64.88,
+  "temps_estime": true,
+  "titre": "Weeks two and three: agricultural collapse and bunker starvation",
+  "resume": "In week two crops die from darkness, soil microbes suffocate in the cold and plankton die off so fisheries vanish, with greenhouses running out of power. In week three canned goods bulge and explode in the cold, disease follows hunger, some survivors turn to cannibalism, and psychological collapse mirrors the ecological one.",
+  "mots_cles": [
+    "agricultural collapse",
+    "plankton die-off",
+    "food web collapse",
+    "canned goods spoil",
+    "cannibalism",
+    "psychological collapse",
+    "week two",
+    "week three"
+  ],
+  "texte": "Week two. >> [music] >> The agricultural collapse is total. Crops die from darkness, not drought or heat. Leaves yellow, then [music] blacken. Soil microbes suffocate in the cold. Cows starve, then freeze where they fall. Fisheries vanish as plankton dies off, the food web collapsing from the bottom up. The few remaining pockets of greenery, those under grow lamps or greenhouse glass, will soon run out of power. Week three. Inside bunkers, the starvation crisis accelerates. [music] The old survival manuals never mentioned that canned goods expire faster when you can see your breath indoors. The cans bulge or even explode, compromising the seal. Disease follows hunger hand in hand, and infection [music] spreads through weakened bodies. Some choose cannibalism, others choose not to wake up. Either way, the psychological collapse is as total as the ecological one. Humans are wired for sunrise, for cycles, for meaning. Now their radios are static, and time itself feels [music] broken. Some survivors walk into the snow and never come back. Others hold on out of reflex, whispering prayers to a sky that no longer hears them.",
+  "frames": {
+    "archive": null,
+    "nb": 129,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

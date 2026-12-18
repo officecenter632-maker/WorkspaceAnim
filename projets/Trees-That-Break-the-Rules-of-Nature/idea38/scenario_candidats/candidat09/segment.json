@@ -1,0 +1,39 @@
+{
+  "rang": 9,
+  "score": 0.4661,
+  "idee_recherchee": {
+    "numero": 38,
+    "id": 38,
+    "texte": "Bristlecones grow incredibly slowly, making their wood dense and resinous so insects and rot barely get in."
+  },
+  "video_id": "Eh3xXKar2uM",
+  "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+  "url_video": "https://www.youtube.com/watch?v=Eh3xXKar2uM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Eh3xXKar2uM&t=883s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-eh3xxkar2um-src",
+  "segment_id": 28,
+  "debut": 883.57,
+  "fin": 916.8,
+  "duree_s": 33.23,
+  "temps_estime": true,
+  "titre": "Fungi thriving inside the reactor",
+  "resume": "In the 1990s scientists exploring the ruined Chernobyl reactor found mostly dark fungi not just surviving but thriving in its highly radioactive interior.",
+  "mots_cles": [
+    "Chernobyl fungi",
+    "black fungus",
+    "1990s discovery",
+    "extremophiles",
+    "radioactive environment",
+    "reactor ruins"
+  ],
+  "texte": "Now, there’s something else causing concern at Chernobyl. And it’s something we might one day need to get a handle on. Fungi. OIt goes without saying that not much thrives in an environment capable of turning human organs to liquid and frying a robot's electronics in a matter of hours. But fungi are special. When scientists began exploring the ruined Chernobyl reactor in the 1990s, they discovered them growing across its highly radioactive interior. Not merely surviving, but thriving. Many were ugly, jet-black things but that ominous color turned out to be important.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

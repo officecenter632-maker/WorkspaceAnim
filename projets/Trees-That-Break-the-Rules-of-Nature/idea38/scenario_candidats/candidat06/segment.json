@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.4783,
+  "idee_recherchee": {
+    "numero": 38,
+    "id": 38,
+    "texte": "Bristlecones grow incredibly slowly, making their wood dense and resinous so insects and rot barely get in."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=11457s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 216,
+  "debut": 11457.72,
+  "fin": 11502.22,
+  "duree_s": 44.5,
+  "temps_estime": false,
+  "titre": "Plant parasites: phytoplasma bacteria and their spread by insects",
+  "resume": "Les plantes, base de l'écosystème, sont vulnérables aux parasites : les phytoplasmes, connus depuis les années 1600 et d'abord pris pour des virus, provoquent flétrissement et excroissances anormales. La bactérie passe de la plante aux insectes puis à d'autres plantes pollinisées, avec pour signes des feuilles jaunes et des excroissances attirant les insectes.",
+  "mots_cles": [
+    "plants",
+    "phytoplasma",
+    "blight",
+    "abnormal growths",
+    "insect vectors",
+    "yellow leaves",
+    "pollination",
+    "1600s"
+  ],
+  "texte": "far deadlier threat lurking under our noses? Plants. [music] They make our yard beautiful and they make for a lot of work pulling weeds. But these leafy organisms are the backbone of the global ecosystem, and that makes them uniquely vulnerable to parasites. [music] A bacteria known as phytoplasma has been affecting plants since it was discovered in the 1600s, but at first they were assumed to be plant viruses. They create fast-spreading blight, abnormal plant growth, and odd growths that seem to have one purpose, spread the bacteria further. The bacteria starts in plants, spreads through insects, and moves back to plants [music] once they've been pollinated by exposed insects. Some of the signs include yellow leaves and growths that attract insects, but otherwise the plants just seem to continue existing fine [music] regardless of the bacteria parasitizing them. But the truth goes deeper. These",
+  "frames": {
+    "archive": null,
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

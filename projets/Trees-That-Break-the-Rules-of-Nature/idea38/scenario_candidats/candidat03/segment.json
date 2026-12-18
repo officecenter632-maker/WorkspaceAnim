@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.4846,
+  "idee_recherchee": {
+    "numero": 38,
+    "id": 38,
+    "texte": "Bristlecones grow incredibly slowly, making their wood dense and resinous so insects and rot barely get in."
+  },
+  "video_id": "P4I_zTCFdiY",
+  "titre_video": "Black Widow Spider Bites - How Painful is it (What Actually Happens to Your Body)?",
+  "url_video": "https://www.youtube.com/watch?v=P4I_zTCFdiY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=P4I_zTCFdiY&t=289s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-p4i-ztcfdiy-src",
+  "segment_id": 11,
+  "debut": 289.99,
+  "fin": 311.99,
+  "duree_s": 22.0,
+  "temps_estime": false,
+  "titre": "Brown recluse necrosis: blister, ulcer and slow healing",
+  "resume": "In unlucky victims of a brown recluse bite, venom destroys surrounding tissue, producing a large blister and then an ulcer. The ulcer grows over one to two weeks and blackens, and full healing can take up to three months.",
+  "mots_cles": [
+    "brown recluse",
+    "necrosis",
+    "tissue death",
+    "blister",
+    "skin ulcer",
+    "healing time",
+    "necrotic bite"
+  ],
+  "texte": "For the unlucky victims, necrosis will set in around the affected area, as the venom destroys the surrounding tissues. Typically this begins with a very large blister, then an ulcer will start to develop. Over the course of one or two weeks, the ulcer grows by inches, and dead tissue begins to blacken and scab on the wound. Within three weeks the bite will finally begin to heal, but can take up to 3 months to fully heal.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 44,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
