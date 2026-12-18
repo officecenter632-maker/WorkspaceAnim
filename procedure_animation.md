@@ -14,7 +14,7 @@ Dépôt `officecenter632-maker/workspaceanim`, branche **`main`**. Pour chaque i
 
 ```
 ideaN/scenario_candidats/
-  idea.json            l'idée d'origine : {"numero", "id", "texte"} + éventuellement "duree_speech_secondes" (durée maximale du speech de l'étape 1, en secondes)
+  idea.json            l'idée d'origine : {"numero", "id", "texte"} + éventuellement "duree_speech_secondes" (durée cible du speech de l'étape 1, en secondes ; si le champ est absent, elle est calculée comme en 1.3)
   resultats.json       les 10 candidats classés (rang, score, vidéo, titre, debut, fin)
   candidat01 ... 10/
     segment.json       score, vidéo, debut/fin (secondes), titre, résumé, mots-clés, texte exact du speech, nombre et pas des frames
@@ -24,7 +24,7 @@ ideaN/scenario_candidats/
 ## Principe directeur (valable pour toutes les étapes)
 
 1. **L'idée d'origine fait foi.** Le speech parle de CETTE idée : mêmes affirmations, même angle, même conclusion. On ne dévie pas, même légèrement, vers le sujet d'un candidat.
-2. **Les scénarios candidats sont un guide, pas une source.** Ils servent à ne pas écrire le scénario de zéro : ils donnent un squelette (structure, rythme, style) et indiquent quelles images existent déjà.
+2. **Les scénarios candidats sont un guide, pas une source.** Ils servent à ne pas écrire le scénario de zéro : ils donnent un squelette (structure, rythme) et indiquent quelles images existent déjà. Le **style d'écriture** ne vient pas d'eux : il vient de la vidéo de référence du projet (1.6), pour que les 77 idées aient la même voix.
 3. **En cas de conflit, l'idée gagne.** Si un candidat aborde un point que l'idée ne contient pas, on n'en tient pas compte. Si l'idée contient un point que le candidat ne couvre pas, on l'écrit quand même.
 4. **On ne recopie pas** les phrases des candidats.
 5. **On peut enrichir l'idée par des recherches.** Un speech complet dit forcément des choses que l'idée ne contient pas directement (explications, exemples, chiffres). On les cherche, on les vérifie et on les cite, mais elles servent toujours l'idée : elles la précisent ou l'illustrent, elles ne la remplacent pas.
@@ -94,7 +94,7 @@ Un petit fichier que l'application lit pour afficher l'avancement, au lieu de le
 
 ## Étape 1 : planifier le scénario, puis écrire le speech de l'idée
 
-**But :** à partir d'un ou de plusieurs candidats, construire le plan du scénario de l'idée, puis écrire un speech fidèle à l'idée, dont la **durée est fixée (30 s maximum par défaut)** et dont la structure et le style s'inspirent des candidats, pour que leurs frames puissent illustrer le texte. Le speech n'est jamais écrit au hasard.
+**But :** à partir d'un ou de plusieurs candidats, construire le plan du scénario de l'idée, puis écrire un speech fidèle à l'idée, dont la **durée cible est celle de l'idée d'origine, à une marge près (1.3)**, dont la structure s'inspire des candidats (pour que leurs frames puissent illustrer le texte) et dont le style suit la vidéo de référence du projet (1.6). Le speech n'est jamais écrit au hasard.
 
 Deux temps : **A. planifier** (1.1 à 1.4), **B. écrire** (1.5 à 1.10).
 
@@ -110,18 +110,18 @@ Lire `idea.json` et la découper en **points** numérotés (chaque affirmation o
 2. Pour chaque candidat envisagé, lire le résumé, les mots-clés et le `texte` de `segment.json` : le candidat doit parler de la même chose que l'idée, pas seulement avoir un bon score.
 3. Comparer ensuite le score, la durée (`fin - debut`) et la présence de frames (`frames: true`).
 4. Écarter tout candidat qui ferait dériver le speech hors de l'idée, même s'il est bien classé.
-5. Retenir **1 à N candidats guides** (ils inspirent le plan : structure, ordre, style) et désigner parmi eux **un candidat de référence** (il fournit le débit pour calculer le nombre de mots, voir 1.3).
+5. Retenir **1 à N candidats guides** (ils inspirent le plan : structure, ordre) et désigner parmi eux **un candidat de référence** (il fournit le débit pour calculer le nombre de mots, voir 1.3).
 6. Noter pour chaque candidat retenu : son dossier (`candidatNN`), son score, les points de l'idée qu'il illustre, son rôle (guide ou référence) et la raison du choix.
 
-Le candidat de référence doit avoir une durée proche de la durée cible (voir 1.3) et ne pas faire dériver le sujet.
+Le candidat de référence ne doit pas faire dériver le sujet. Sa durée n'a pas à être proche de la durée cible : il ne fournit que le débit (voir 1.3).
 
 #### 1.3 Fixer la durée et le nombre de mots
 
-1. **Durée cible** : lire le champ **`duree_speech_secondes` de `idea.json`**, exprimé **en secondes** (exemple : `"duree_speech_secondes": 45`). C'est la durée maximale du speech de l'étape 1. **Si le champ est absent, la durée par défaut est de 30 secondes maximum.**
-2. **Candidat de référence** : on choisit, parmi les candidats retenus, celui dont la durée (`fin - debut`) est la plus proche de la durée cible, tout en parlant du même sujet que l'idée. Il fournit le débit.
+1. **Durée cible** : lire le champ **`duree_speech_secondes` de `idea.json`**, exprimé **en secondes** (exemple : `"duree_speech_secondes": 45`). C'est la durée cible du speech de l'étape 1. **Si le champ est absent, la durée cible est celle de l'idée d'origine** : nombre de mots du `texte` de l'idée ÷ débit de la vidéo de référence (mots de `projets/<projet>/reference/speech.json` ÷ durée de la vidéo, c'est-à-dire la `fin` de la dernière ligne), arrondie à la seconde. **La durée cible n'est pas à atteindre à la seconde près** : une marge de ± 15 % est tolérée (point 5).
+2. **Candidat de référence** : on choisit, parmi les candidats retenus, celui qui parle le mieux du même sujet que l'idée, quelle que soit sa durée. Il fournit seulement le débit.
 3. **Débit** : nombre de mots du `texte` du candidat de référence ÷ sa durée, en mots par seconde.
-4. **Mots maximum** : durée cible × débit. Le speech ne dépasse jamais ce plafond, et reste de préférence entre 90 % et 100 % de celui-ci.
-5. **Durée du speech** : mots obtenus ÷ débit. Elle doit être inférieure ou égale à la durée cible.
+4. **Mots visés, plafond et plancher** : mots visés = durée cible × débit. Le **plafond** est de 115 % des mots visés et le **plancher** de 85 %. Le speech reste entre les deux ; il ne cherche pas à tomber pile sur les mots visés.
+5. **Durée du speech** : mots obtenus ÷ débit. Elle doit être comprise entre 85 % et 115 % de la durée cible (± 15 %). Une durée qui n'est pas exactement la durée cible est normale et conforme.
 6. **Frames** : relever leur nombre et leur pas en secondes pour savoir quand l'image change.
 
 La durée remplace l'ancienne règle « 100 % à 130 % des mots du candidat ». Les autres candidats guides n'influencent pas le nombre de mots.
@@ -152,9 +152,9 @@ Résultat : un plan court (parties, points couverts, mots alloués, candidat qui
 
 Résultat : une courte liste de faits retenus, chacun rattaché à un point de l'idée et accompagné de sa source.
 
-#### 1.6 Relever le style des candidats
+#### 1.6 Relever le style de la vidéo de référence
 
-Lire le `texte` exact des candidats guides et relever leurs procédés : type d'ouverture, longueur des phrases, contractions, usage de chiffres, métaphores, chute. On reprend les procédés, jamais les phrases.
+Lire les sous-titres de la vidéo de référence du projet (`projets/<projet>/reference/speech.json`), surtout les passages proches de l'idée, et relever ses procédés : type d'ouverture, longueur des phrases, contractions, usage de chiffres, métaphores, chute. Le style est celui de cette vidéo, le même pour toutes les idées du projet : les candidats guides, qui viennent de chaînes différentes, ne donnent ni le ton ni les phrases (principe 4).
 
 #### 1.7 Écrire le speech
 
@@ -190,8 +190,8 @@ ideaN/
 # Idée N : speech adapté
 
 Idée d'origine : « … »
-Durée cible : XX s (champ `duree_speech_secondes` de idea.json ; 30 s max si absent) | Candidat de référence : candidatNN (score 0.xxx, vidéo « … », debut–fin, débit X.XX mots/s)
-Mots maximum : NNN | Mots obtenus : NNN | Durée du speech : XX s
+Durée cible : XX s (champ `duree_speech_secondes` de idea.json ; durée de l'idée d'origine si absent ; marge ± 15 %) | Candidat de référence : candidatNN (score 0.xxx, vidéo « … », debut–fin, débit X.XX mots/s)
+Mots maximum : NNN (115 %) | Mots minimum : NNN (85 %) | Mots obtenus : NNN | Durée du speech : XX s
 
 ## Points de l'idée
 1. …
@@ -223,7 +223,7 @@ Mots maximum : NNN | Mots obtenus : NNN | Durée du speech : XX s
 
 - [ ] Tous les points de l'idée sont présents et le sens n'a pas changé.
 - [ ] Le plan du scénario existe et le speech le suit.
-- [ ] Le nombre de mots est sous le plafond (durée cible × débit) et la durée du speech ne dépasse pas la durée cible (30 s par défaut).
+- [ ] Le nombre de mots est entre le plancher et le plafond (durée cible × débit, de 85 % à 115 %) et la durée du speech est à ± 15 % de la durée cible (durée de l'idée d'origine si le champ est absent).
 - [ ] Chaque information ajoutée vient de la recherche (1.5), sert un point de l'idée et figure dans « Informations ajoutées et sources ».
 - [ ] Aucune information ajoutée ne change l'angle de l'idée, le degré de certitude des sources est respecté, et rien de faux n'est affirmé.
 - [ ] Les candidats retenus parlent bien du même sujet que l'idée.
