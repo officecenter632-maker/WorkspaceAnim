@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5856,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "YHMkHCpDRXI",
+  "titre_video": "Do This If You Are Attacked By a Lion",
+  "url_video": "https://www.youtube.com/watch?v=YHMkHCpDRXI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YHMkHCpDRXI&t=188s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yhmkhcpdrxi-src",
+  "segment_id": 9,
+  "debut": 188.1,
+  "fin": 217.65,
+  "duree_s": 29.55,
+  "temps_estime": false,
+  "titre": "Elephant: mock charges, trees, and playing dead as a last resort",
+  "resume": "Like lions, elephants usually do one or two mock charges, so hold your ground and make noise because running triggers the chase instinct. Climbing a tree fails because elephants tear most trees down, though hiding in or behind a hollow tree may work; as a last option play dead while protecting your head.",
+  "mots_cles": [
+    "elephant",
+    "mock charge",
+    "do not run",
+    "tree",
+    "hollow tree",
+    "play dead",
+    "protect your head"
+  ],
+  "texte": "Much like a lion, elephants will typically do one or two mock charges; it's important then that you hold your ground and make lots of noise, as running will trigger the instinct to chase. Don't try to climb up a tree as elephants are very powerful and will tear most trees down, though sometimes hiding inside a hollow one or hiding behind it may be enough to discourage the elephant. As an absolute last option, play dead while protecting your head with a bag or other item, the elephant might lose interest, hopefully without stomping on you first.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 59,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

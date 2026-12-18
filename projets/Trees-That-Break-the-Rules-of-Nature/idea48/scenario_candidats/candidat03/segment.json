@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5983,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=7515s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 153,
+  "debut": 7515.84,
+  "fin": 7559.6,
+  "duree_s": 43.76,
+  "temps_estime": false,
+  "titre": "Callahan's raft becomes an ecosystem; a fish nearly sinks it",
+  "resume": "Barnacles grew under Callahan's raft, attracting fish he ate and sharks that circled it. A fish he hooked tore a hole in the raft, and he had to repair it with his arms in the water among the sharks.",
+  "mots_cles": [
+    "Steven Callahan",
+    "life raft",
+    "barnacles",
+    "sharks circling",
+    "raft hole",
+    "fishing",
+    "survival at sea",
+    "repair"
+  ],
+  "texte": "drift at sea, Callahan's raft became its own miniature [music] ecosystem. A colony of barnacles began to grow on the bottom of it, which attracted fish that he would then catch and eat. Unfortunately, these fish also attracted sharks that would continuously circle his raft. They served as a constant reminder of the dangerous situation he was in. One might presume that one of the sharks [music] would have grown impatient and taken a bite out of Callahan's raft to deflate it. But no, it was actually a fish that almost sank him. While he was fishing one day, his catch ripped [music] a hole through the bottom of his raft. Callahan had to perform rushed repairs with his arms under the [music] water and an encompassing circle of sharks surrounding him. Keeping his boat afloat while simultaneously [music] trying to repair it was a full-time job. It must have been exhausting. Throughout the",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 88,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5855,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "PngGVt0ZKoc",
+  "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+  "url_video": "https://www.youtube.com/watch?v=PngGVt0ZKoc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PngGVt0ZKoc&t=223s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pnggvt0zkoc-src",
+  "segment_id": 8,
+  "debut": 223.25,
+  "fin": 260.13,
+  "duree_s": 36.88,
+  "temps_estime": false,
+  "titre": "Photosynthesis stops and the food chain collapses",
+  "resume": "Without sunlight photosynthesis ceases and most plants die within weeks, although large trees might last decades using sugar stores and slow metabolism, if not burned for fuel. Plants are primary producers, so herbivores die next, then carnivores, with scavengers hanging on longest.",
+  "mots_cles": [
+    "photosynthesis",
+    "plant death",
+    "autotrophs",
+    "primary producers",
+    "food chain collapse",
+    "herbivores",
+    "carnivores",
+    "scavengers",
+    "trees survive decades"
+  ],
+  "texte": "Just as much of a problem as the cold, is that crops, in fact most plant life would rapidly die. Without the sun, photosynthesis would immediately cease. The majority of plants would be dead within a few weeks. Large healthy trees could possibly survive for several decades without photosynthesis, due to slow metabolism and substantial sugar stores. However that assumes that the trees wouldn’t be decimated for food or kindling Plants are autotrophs or primary producers in the food chain so as they die off, herbivores would quickly follow. Then they would be followed by carnivores. Scavengers, assuming they could survive within the cold would hang on a little longer.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 74,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

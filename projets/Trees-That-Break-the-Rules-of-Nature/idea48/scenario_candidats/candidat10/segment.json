@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5845,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "1yMG0yV0LLU",
+  "titre_video": "Could You Survive In An Emergency By Eating Your Family?",
+  "url_video": "https://www.youtube.com/watch?v=1yMG0yV0LLU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=1yMG0yV0LLU&t=191s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-1ymg0yv0llu-src",
+  "segment_id": 8,
+  "debut": 191.53,
+  "fin": 211.36,
+  "duree_s": 19.83,
+  "temps_estime": false,
+  "titre": "Eating a relative after death and preserving the meat",
+  "resume": "Considers eating someone who has already died, such as your skinny sister, as the Andes survivors did. Human meat rots quickly unless refrigerated, so freezing cold helps, and a fire lets you cook the meat and save it for later.",
+  "mots_cles": [
+    "eating the dead",
+    "meat spoilage",
+    "refrigeration",
+    "cold weather",
+    "cooking meat",
+    "fire",
+    "Andes survivors",
+    "what happens when you die"
+  ],
+  "texte": "So, let’s say like the guys in the Andes you are faced with eating someone else, after they died. Your skinny sister was first to go. If you’ve seen our show on what happens when you die, you’ll know that human meat will turn rank very soon if not refrigerated. If it’s freezing cold where you are, all the better. If you can start a fire, you can also cook the meat and save it for later. What should you do now?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 39,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

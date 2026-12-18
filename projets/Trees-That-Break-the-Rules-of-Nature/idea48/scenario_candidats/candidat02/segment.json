@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5998,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=9073s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 158,
+  "debut": 9073.29,
+  "fin": 9116.69,
+  "duree_s": 43.4,
+  "temps_estime": false,
+  "titre": "Island life after the apocalypse: farming, preserves and cow limits",
+  "resume": "The friendly locals take the refugees in and volcanic soil supports farming, while rules protecting the wildlife preserve and limiting households to two cows are relaxed to three cows each. Meat becomes rare but crops and fish are plentiful.",
+  "mots_cles": [
+    "volcanic soil",
+    "farming",
+    "wildlife preserve",
+    "cow limits",
+    "three cows per household",
+    "fish",
+    "friendly locals",
+    "post-apocalypse island life"
+  ],
+  "texte": "Thankfully, the locals are actually very friendly and can't turn a boat full of people in need away. The additional mouths to feed can be offset by available fish and other seafood, and the volcanic soil of the island makes for great farming. While normally about half the island is a dedicated wildlife preserve, given the circumstances, those rules are lifted. Bad news for the many of the native bird species, [music] but human life takes precedent. The normal rules allowing only two cows per household are lifted, though the limit can't be increased much more even with the addition of more grazing lands. So each household is now allowed a maximum of three cows. This will make meat rare, something you'll get to enjoy maybe once or twice a month, but you'll have plenty of farm-grown crops to enjoy and fish. Um did we mention fish yet? What's even",
+  "frames": {
+    "archive": null,
+    "nb": 87,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

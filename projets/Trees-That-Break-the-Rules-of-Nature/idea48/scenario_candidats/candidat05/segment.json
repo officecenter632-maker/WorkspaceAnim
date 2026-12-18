@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5899,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=292s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 8,
+  "debut": 292.32,
+  "fin": 336.88,
+  "duree_s": 44.56,
+  "temps_estime": false,
+  "titre": "A giant croc struggles to ambush prey",
+  "resume": "An animal Gustave's size needs a very high calorie diet and finds hunting hard, since it is difficult to ambush prey when you are the size of a small truck. Shallow water near the riverbank offers few hiding places and agile prey like fish and antelope is nearly impossible to catch.",
+  "mots_cles": [
+    "ambush predator",
+    "calorie diet",
+    "riverbank",
+    "shallows",
+    "hippos",
+    "wildebeest",
+    "antelope",
+    "crocodile size"
+  ],
+  "texte": "An animal as giant as Gustaf requires a very high calorie diet. And though crocodiles can go months without eating at times, for a croc the size of Gustaf, [music] hunting can be difficult. It is kind of hard, after all, to ambush prey when you're the size of a small truck. The sheer bulk of the animal could be giving it away to the big hippos and wilderbeasts it needs in order to survive. Crocodiles do most of their hunting on the shallows close to the riverbank, where animals come to drink. And if you're the size of Gustaf, there's just not many places where you can lie inconspicuously in shallow water. All that bulk also makes hunting agile prey such as analopee or fish, which make up a significant portion of a regular crocodile's diet, all but impossible. What this means is that",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

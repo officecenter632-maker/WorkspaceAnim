@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5852,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "DO_2lNje_bs",
+  "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+  "url_video": "https://www.youtube.com/watch?v=DO_2lNje_bs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DO_2lNje_bs&t=1832s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+  "segment_id": 44,
+  "debut": 1832.58,
+  "fin": 1881.02,
+  "duree_s": 48.44,
+  "temps_estime": true,
+  "titre": "Medieval England: hunting the king's deer meant blinding and castration",
+  "resume": "A time traveler to the Middle Ages must avoid breaking obscure laws. A law passed in 1198 outlawed hunting deer in the royal forest, with blinding and castration as punishment, and it was repealed in 1217.",
+  "mots_cles": [
+    "medieval England",
+    "1198",
+    "royal forest",
+    "deer hunting",
+    "venison",
+    "blinding",
+    "castration",
+    "repealed 1217"
+  ],
+  "texte": "Let's just get a bit more recent and time travel over to jolly old England for a spell. It's time to get medieval. So, you want to travel to England during the Middle Ages? Live out your own personal knight's tale. Nothing wrong with that, but there are a few things to keep in mind. Step out of your line in the wrong place at the wrong time, break the wrong obscure law, and it's off with your head. When you get to medieval England, you need to find food, of course, but be careful. Don't go hunting for game all willy-nilly. In 1198, a law was passed outlawing any hunting of deer in the royal forest. If you were caught hunting venison there, you faced quite a harsh punishment. Blinding and castration. Makes you lose your appetite, doesn't it? The law was repealed in 1217, thankfully, but it's still probably best to stay away from the royal deer.",
+  "frames": {
+    "archive": null,
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

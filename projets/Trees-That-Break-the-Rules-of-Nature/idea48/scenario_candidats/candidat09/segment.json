@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5848,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=6466s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 132,
+  "debut": 6466.8,
+  "fin": 6523.36,
+  "duree_s": 56.56,
+  "temps_estime": false,
+  "titre": "Wood frog makes its own antifreeze",
+  "resume": "The wood frog survives freezing by moving water out of its organs so it is covered in ice, while urea and glucose build up as natural antifreeze to protect cells. A predator eating many frogs could potentially take in harmful levels of urea.",
+  "mots_cles": [
+    "wood frog",
+    "antifreeze",
+    "freezing",
+    "urea",
+    "glucose",
+    "frozen frog",
+    "cold survival",
+    "amphibian"
+  ],
+  "texte": "sea enemy were unique, [music] there's another animal that has the ability to make its own antifreeze to protect itself from the cold. Obviously, ingesting antifreeze is not a good idea as it's a toxic substance. But the woodf frog actually creates its own antifreeze in its body. This keeps the frog from freezing to death in frigid temperatures. It does this by secretreting water out of its internal organs, which results in the frog being covered in ice. Then ura and glucose accumulate in the body which acts as a natural antifreeze to keep the cells alive while the outside world is freezing. Although this would not necessarily make the woodfrog poisonous like the antifreeze that we use in radiators of [music] cars, it would still be a nasty meal with all that builtup urine in the body. [screaming] Depending on how many antifreeze filled wood frogs a predator eats, they might consume enough ura to cause [music] a harmful buildup of the chemical in their body. Theoretically, if the animal didn't excrete the ura before it reached toxic levels, the natural antifreeze the frogs produced to stay alive could be deadly to whatever animal consumed it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 113,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

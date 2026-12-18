@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5958,
+  "idee_recherchee": {
+    "numero": 48,
+    "id": 48,
+    "texte": "Deer and elk eat the young shoots so old trunks aren't being replaced in many areas, but fences now protect parts of Pando and new trunks are growing back inside them; Pando survives by quietly rebuilding itself."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=10828s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 202,
+  "debut": 10828.51,
+  "fin": 10859.81,
+  "duree_s": 31.3,
+  "temps_estime": false,
+  "titre": "Why go far north: decay, predators and the fear of zombie animals",
+  "resume": "Il faut rester loin de tout climat tempéré pendant un à deux ans pour que les chairs réanimées se décomposent ou soient mangées par des prédateurs comme les ours, les couguars et les loups. Le narrateur s'inquiète alors que ces animaux deviennent eux-mêmes des zombies en mangeant de la chair infectée ou en étant mordus.",
+  "mots_cles": [
+    "decay",
+    "predators",
+    "bears cougars wolves",
+    "temperate climate",
+    "one or two years",
+    "zombie animals",
+    "reanimated flesh"
+  ],
+  "texte": "Bad weather is exactly why you're going as far north as you can. You need to stay far away from anywhere temperate for at least a year, maybe two, to be safe. By that time, any reanimated flesh will have fallen apart due to decay, or zombies will simply have been eaten up by wild predators. Humans kind of suck without guns, so predators like bears, [music] cougars, and wolves will be having a field day gorging themselves on walking corpses. Then a scary thought hits you. What if those animals become zombies too by [music] eating zombie flesh, or perhaps by getting bit while taking a zombie down? The thought of a",
+  "frames": {
+    "archive": null,
+    "nb": 62,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
