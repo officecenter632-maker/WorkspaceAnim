@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5488,
+  "idee_recherchee": {
+    "numero": 50,
+    "id": 50,
+    "texte": "By the following spring some burned and broken trees sprouted again, and around 160 of these survivors, called hibakujumoku (A-bombed trees), still grow in the city today."
+  },
+  "video_id": "MD8PMpoYccE",
+  "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+  "url_video": "https://www.youtube.com/watch?v=MD8PMpoYccE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MD8PMpoYccE&t=601s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-md8pmpoycce-src",
+  "segment_id": 14,
+  "debut": 601.6,
+  "fin": 669.44,
+  "duree_s": 67.84,
+  "temps_estime": false,
+  "titre": "Residents and firefighters still in the danger zone",
+  "resume": "Locals returned intermittently to recover belongings and work farms, and the Kamikoba fire brigade stayed nearby, using the Kita Kamikoba Agricultural Training Centre. After being moved to Shiratani Public Hall, firefighters were told on June 2nd to return to protect civilians, including Glicken and fellow experts, and to douse fires during a lull in rain.",
+  "mots_cles": [
+    "firefighters",
+    "Kamikoba fire brigade",
+    "Agricultural Training Centre",
+    "Shiratani Public Hall",
+    "residents",
+    "June 2nd",
+    "civilians",
+    "emergency evacuation"
+  ],
+  "texte": "It wasn’t just media crews and volcanologists who were too close for comfort. Local residents were returning to their homes intermittently to recover some of their personal belongings, or would enter Kamikoba to complete house work or work on nearby farms.The area wasn’t exactly a ghost town. Even after the evacuation advisory was issued, the Kamikoba district’s fire brigade remained stationed nearby - alongside crews from Minami Kamikoba. Some operated out of the Kita Kamikoba Agricultural Training Centre, which had initially been designated as an evacuation site for local residents. When the pyroclastic flows started to occur more frequently, these fire fighters were also evacuated, relocating to the Shiratani Public Hall on the lower side of the Mizunashi River. But on June 2nd, they were instructed to return to the Kita Kamikoba Agricultural Training Centre so that they could ensure the safety of the civilians still in the area, including Harry Glicken and his fellow volcano experts. The surrounding area had also seen a temporary lull in rain fall, making it more likely that fire crews would be needed to douse any flames caused by the flows. They’d also need to be on hand to guide any civilians out of the area if there came a need for an emergency evacuation.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 135,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

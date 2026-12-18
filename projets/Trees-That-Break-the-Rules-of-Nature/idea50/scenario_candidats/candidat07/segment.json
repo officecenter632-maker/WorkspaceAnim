@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5282,
+  "idee_recherchee": {
+    "numero": 50,
+    "id": 50,
+    "texte": "By the following spring some burned and broken trees sprouted again, and around 160 of these survivors, called hibakujumoku (A-bombed trees), still grow in the city today."
+  },
+  "video_id": "MD8PMpoYccE",
+  "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+  "url_video": "https://www.youtube.com/watch?v=MD8PMpoYccE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MD8PMpoYccE&t=893s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-md8pmpoycce-src",
+  "segment_id": 21,
+  "debut": 893.92,
+  "fin": 932.44,
+  "duree_s": 38.52,
+  "temps_estime": true,
+  "titre": "Casualties of the Unzen eruption",
+  "resume": "Sixteen media crew members, twelve firefighters, two police officers, four taxi drivers, two city council workers removing an election bulletin board and four local residents at the training centre were among those killed.",
+  "mots_cles": [
+    "death toll",
+    "media crew",
+    "firefighters",
+    "police officers",
+    "taxi drivers",
+    "city council workers",
+    "casualties",
+    "Kita Kamikoba"
+  ],
+  "texte": "in the clouds of ash that swept over them. Sixteen crew members, including a number of students working part time, from the various media outlets died as a result. Among the victims were twelve firefighters who had stayed behind, risking everything to safeguard evacuees. Two police officers also lost their lives trying to guide civilians to safety. Four taxi drivers, who had been standing by with engines running to evacuate news crews, perished as well. Two city council workers, tasked with the simple, everyday duty of removing an election bulletin board, were caught in the surge and killed. And at the Kita Kamikoba Agricultural Training Centre, four local residents also lost their lives.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 77,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

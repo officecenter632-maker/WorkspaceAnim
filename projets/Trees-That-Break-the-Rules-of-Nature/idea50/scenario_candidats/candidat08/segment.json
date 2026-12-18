@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5202,
+  "idee_recherchee": {
+    "numero": 50,
+    "id": 50,
+    "texte": "By the following spring some burned and broken trees sprouted again, and around 160 of these survivors, called hibakujumoku (A-bombed trees), still grow in the city today."
+  },
+  "video_id": "MD8PMpoYccE",
+  "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+  "url_video": "https://www.youtube.com/watch?v=MD8PMpoYccE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MD8PMpoYccE&t=983s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-md8pmpoycce-src",
+  "segment_id": 23,
+  "debut": 983.84,
+  "fin": 1013.28,
+  "duree_s": 29.44,
+  "temps_estime": false,
+  "titre": "Deaths of Glicken and the Kraffts, and the damage",
+  "resume": "Harry Glicken and Katia and Maurice Krafft were killed instantly when the large flow surged over their observation post, along with fellow scientists and journalists. In total 390 homes burned and the eruption reached two and a half miles from the summit, with most deaths near the fixed point inside the evacuation zone.",
+  "mots_cles": [
+    "Harry Glicken",
+    "Katia Krafft",
+    "Maurice Krafft",
+    "observation post",
+    "390 homes",
+    "killed instantly",
+    "evacuation zone",
+    "pyroclastic flow"
+  ],
+  "texte": "As for Harry Glicken, and Katia and Maurice Krafft - the volcanologists were killed instantly when the massive pyroclastic flow surged over their observation post. Their fellow scientists, along with members of the press who had been watching them work, also lost their lives in the blast. In total, 390 local homes were burned to the ground as the eruption extended its deadly reach two and a half miles from Mount Unzen’s summit. Most of the casualties occurred near the so-called ‘fixed point,’ and tragically, and many died within the evacuation zone.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 59,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

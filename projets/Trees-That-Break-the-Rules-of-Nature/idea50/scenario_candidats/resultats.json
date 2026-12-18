@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 50,
+    "id": 50,
+    "texte": "By the following spring some burned and broken trees sprouted again, and around 160 of these survivors, called hibakujumoku (A-bombed trees), still grow in the city today."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.557,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 4,
+      "debut": 182.49,
+      "fin": 242.69,
+      "titre": "The 1908 Tunguska event in Siberia",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5548,
+      "video_id": "wcZ7q219JS8",
+      "titre_video": "50 Horrifying Auschwitz Facts You Were Never Taught",
+      "segment_id": 21,
+      "debut": 647.52,
+      "fin": 690.0,
+      "titre": "Fact 33: Burning pits and the grinding of bones",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5496,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 44,
+      "debut": 2243.59,
+      "fin": 2310.49,
+      "titre": "Firestorms: a burning city consumes itself",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5488,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 14,
+      "debut": 601.6,
+      "fin": 669.44,
+      "titre": "Residents and firefighters still in the danger zone",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5416,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 11,
+      "debut": 266.08,
+      "fin": 308.48,
+      "titre": "WWII accounts: shoots growing daily and families forced to watch",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5283,
+      "video_id": "L-gAoGQrvp0",
+      "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+      "segment_id": 12,
+      "debut": 443.54,
+      "fin": 493.54,
+      "titre": "Paper Towns and the Southern California land frenzy",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5282,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 21,
+      "debut": 893.92,
+      "fin": 932.44,
+      "titre": "Casualties of the Unzen eruption",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5202,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 23,
+      "debut": 983.84,
+      "fin": 1013.28,
+      "titre": "Deaths of Glicken and the Kraffts, and the damage",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.519,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 27,
+      "debut": 1484.91,
+      "fin": 1556.51,
+      "titre": "Surviving submarines, the DF-41 silo strike and radioactive fallout",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5184,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 1,
+      "debut": 0.32,
+      "fin": 38.0,
+      "titre": "Hook: researchers caught by a pyroclastic flow at Mount Unzen",
+      "frames": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5496,
+  "idee_recherchee": {
+    "numero": 50,
+    "id": 50,
+    "texte": "By the following spring some burned and broken trees sprouted again, and around 160 of these survivors, called hibakujumoku (A-bombed trees), still grow in the city today."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=2243s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 44,
+  "debut": 2243.59,
+  "fin": 2310.49,
+  "duree_s": 66.9,
+  "temps_estime": true,
+  "titre": "Firestorms: a burning city consumes itself",
+  "resume": "Movies imply survivors crawl out into a post-apocalyptic city, but a nuclear blast starts a thousand fires at once as the thermal pulse ignites everything flammable for miles. The fires merge into firestorms with hurricane-force winds, as in Dresden and Tokyo in World War II, so there is no barren wasteland, only heat, smoke, collapsing buildings and walls of fire.",
+  "mots_cles": [
+    "firestorm",
+    "thermal pulse",
+    "Dresden",
+    "Tokyo",
+    "hurricane-force winds",
+    "burning city",
+    "post-apocalyptic myth",
+    "World War II"
+  ],
+  "texte": "So, if the blast itself doesn't [music] kill you, Hollywood usually implies you have made it. The explosion fades and the dust and debris settles, and survivors crawl out into a post-apocalyptic city. But that is just a scriptwriter's fantasy. The reality is a lot more destructive and terrifying. A nuclear explosion doesn't end with one blast. It starts a thousand fires all at once. The thermal pulse ignites anything flammable within miles. Cars, buildings, trees, they're all going up in flames. Everything will be burning all across the city, [music] and all at the same time. These blazes will eventually merge into massive firestorms that create their own hurricane force winds, pulling in oxygen, debris, and people. The city starts consuming itself. It happened in Dresden and Tokyo during World War II, and nuclear weapons are extremely effective at triggering it. This is the part the movies rarely show. Because surviving the blast doesn't mean safety, it often means being trapped in a burning city where the air itself becomes a weapon. There is no barren wasteland. The immediate aftermath is heat, smoke, collapsing buildings, and walls of fire. And this is only in the first few hours.",
+  "frames": {
+    "archive": null,
+    "nb": 133,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
