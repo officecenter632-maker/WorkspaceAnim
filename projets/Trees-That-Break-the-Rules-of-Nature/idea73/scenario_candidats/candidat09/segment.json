@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5941,
+  "idee_recherchee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "video_id": "MD8PMpoYccE",
+  "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+  "url_video": "https://www.youtube.com/watch?v=MD8PMpoYccE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MD8PMpoYccE&t=859s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-md8pmpoycce-src",
+  "segment_id": 20,
+  "debut": 859.36,
+  "fin": 893.92,
+  "duree_s": 34.56,
+  "temps_estime": false,
+  "titre": "A firefighter's mistake and the effects of the surge",
+  "resume": "A firefighter at the Kita Kamikoba Agricultural Training Centre mistook the roar for another debris flow and stepped outside, where he was engulfed by the surge. People fleeing on their own suffered severe burns and airway damage from the scorching gas and ash.",
+  "mots_cles": [
+    "firefighter",
+    "debris flow",
+    "pyroclastic surge",
+    "burns",
+    "airway damage",
+    "Agricultural Training Centre",
+    "roar",
+    "victims"
+  ],
+  "texte": "A short distance from the fixed point, one of the firefighters stationed at the Kita Kamikoba Agricultural Training Centre also made a critical error. He assumed that the deafening roar caused by the large pyroclastic flows was actually due to another debris flow. Stepping outside of the training centre to check on the state of the Mizunashi River, he was engulfed by the pyroclastic surge. Those who were fleeing from the evacuation advisory area on their own began to suffer the direct effects of the scorching pyroclastic flow. Many sustained severe burns from the intense heat of the volcanic gas, and contracted damage to their airways from breathing",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 69,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5979,
+  "idee_recherchee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "video_id": "PWzQXxpLmB0",
+  "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+  "url_video": "https://www.youtube.com/watch?v=PWzQXxpLmB0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PWzQXxpLmB0&t=596s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pwzqxxplmb0-src",
+  "segment_id": 14,
+  "debut": 596.93,
+  "fin": 633.83,
+  "duree_s": 36.9,
+  "temps_estime": false,
+  "titre": "Start fire with a magnifying glass",
+  "resume": "A magnifying glass from a science classroom, or a polished crystal that focuses light, can start fires using only sunlight. It works poorly on cloudy days, and fires must be controlled to avoid starting a forest fire.",
+  "mots_cles": [
+    "magnifying glass",
+    "fire starting",
+    "sunlight",
+    "polished crystal",
+    "solar ignition",
+    "forest fire",
+    "Smokey the Bear"
+  ],
+  "texte": "Instead, get your hands on a magnifying glass, which should be easy enough to find at any science classroom. You can also use a highly polished crystal, which you can find in any new agey mystical mumbo jumbo store. As long as the crystal can focus light the way a magnifying glass does, you'll be able to get fires started in no time with nothing more than the sun. While this won't work very well on cloudy days, even with just a little bit of sun you'll very quickly be setting fire to everything and anything you desire- just remember, forest fires are still a thing and this time there's no fire department coming to put it out. Be a shame to survive the walking dead only to roast yourself alive because you didn't listen to Smokey the Bear.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 74,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

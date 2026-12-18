@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.602,
+  "idee_recherchee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "video_id": "TBZ6xp1Ddl0",
+  "titre_video": "Burned Alive - Worst Ways to Die",
+  "url_video": "https://www.youtube.com/watch?v=TBZ6xp1Ddl0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=TBZ6xp1Ddl0&t=218s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tbz6xp1ddl0-src",
+  "segment_id": 9,
+  "debut": 218.86,
+  "fin": 236.35,
+  "duree_s": 17.49,
+  "temps_estime": false,
+  "titre": "Richard Snell's quick burning",
+  "resume": "Accused English heretic Richard Snell went up in flames fast after executioners added straw, gunpowder and tar to the pyre. Engulfed in smoke, he cried out to Christ, whimpered for a minute or two and then fell silent.",
+  "mots_cles": [
+    "Richard Snell",
+    "heretic",
+    "gunpowder",
+    "tar",
+    "straw",
+    "pyre",
+    "England execution"
+  ],
+  "texte": "Another accused English heretic, Richard Snell, went up in flames fast. His executioners piled straw around the pyre and added some gunpowder and tar. As the flames grew and he became engulfed in smoke, he shouted, “Christ help me!” A minute or two later he could still be heard whimpering, and then there was silence.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 35,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

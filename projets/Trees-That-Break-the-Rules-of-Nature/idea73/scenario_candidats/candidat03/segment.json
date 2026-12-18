@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.6346,
+  "idee_recherchee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=3515s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 68,
+  "debut": 3515.37,
+  "fin": 3565.66,
+  "duree_s": 50.29,
+  "temps_estime": true,
+  "titre": "Five miles out: scattered destruction and flash blindness",
+  "resume": "At 5 miles the threat shifts from structural collapse to mass casualties from secondary effects and the thermal pulse, with the shockwave rebounding off buildings and terrain into unpredictable pockets of destruction. The flash can cause temporary blindness to anyone outdoors by bleaching the retina's photoreceptors, even without looking at the blast, lasting seconds to minutes.",
+  "mots_cles": [
+    "5 miles from ground zero",
+    "flash blindness",
+    "retina photoreceptors",
+    "shockwave rebound",
+    "mass casualties",
+    "thermal pulse",
+    "temporary blindness",
+    "localized destruction"
+  ],
+  "texte": "If you were 5 mi away, the immediate threat shifts from total structural collapse to [music] mass casualties driven by secondary effects and thermal pulse. The destructive forces are more dispersed here. The shockwave rebounds off of buildings, terrain, and even the atmosphere, creating unpredictable pockets of localized destruction >> [music] >> that can strike with little warning. The first and fastest effect that reaches you is the overwhelming light caused by the explosion. >> [music] >> Even at 5 mi away, the brilliant flash of light could cause temporary blindness to anyone outdoors. The light is so intense that it momentarily bleaches the light-sensitive chemicals in the retina's photoreceptors. It is big enough to [music] temporarily overload the system, causing a complete washout of vision. Flash blindness can happen even if the victim is not looking in the direction of the detonation, as the light scatters and reflects off atmospheric particles [music] and cloud cover. This effect can last several seconds to minutes.",
+  "frames": {
+    "archive": null,
+    "nb": 101,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

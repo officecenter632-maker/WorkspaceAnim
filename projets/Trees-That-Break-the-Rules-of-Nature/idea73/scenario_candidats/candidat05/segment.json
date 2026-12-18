@@ -1,0 +1,39 @@
+{
+  "rang": 5,
+  "score": 0.606,
+  "idee_recherchee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "video_id": "Lj1oo7mjvkQ",
+  "titre_video": "50 Insane Facts About HITLER You Never Knew",
+  "url_video": "https://www.youtube.com/watch?v=Lj1oo7mjvkQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Lj1oo7mjvkQ&t=524s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-lj1oo7mjvkq-src",
+  "segment_id": 29,
+  "debut": 524.96,
+  "fin": 539.84,
+  "duree_s": 14.88,
+  "temps_estime": false,
+  "titre": "Mustard gas injury and temporary blindness",
+  "resume": "Serving in the German Army in World War I, Hitler was injured in a mustard gas attack and spent the rest of the war recovering from blindness. Doctors believed many symptoms came from his altered mental state.",
+  "mots_cles": [
+    "mustard gas",
+    "blindness",
+    "World War I",
+    "war injury",
+    "German Army",
+    "mental state"
+  ],
+  "texte": "Fact Twenty-Six! During his service in the German Army in World War I, Hitler was injured in a mustard gas attack and spent the rest of the war recovering from the resulting blindness. Doctors at the time believed many of his symptoms were caused by his altered mental state after the war.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 30,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

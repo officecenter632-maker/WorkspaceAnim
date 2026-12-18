@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.6034,
+  "idee_recherchee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "video_id": "TBZ6xp1Ddl0",
+  "titre_video": "Burned Alive - Worst Ways to Die",
+  "url_video": "https://www.youtube.com/watch?v=TBZ6xp1Ddl0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=TBZ6xp1Ddl0&t=79s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tbz6xp1ddl0-src",
+  "segment_id": 4,
+  "debut": 79.83,
+  "fin": 104.98,
+  "duree_s": 25.15,
+  "temps_estime": false,
+  "titre": "Smoke killed Joan of Arc; body burned three times",
+  "resume": "Joan of Arc did not die from being cooked but from smoke. The Cardinal of Winchester ordered her remains burned a second and a third time until he considered her purified, and her trial was a travesty of justice.",
+  "mots_cles": [
+    "Joan of Arc",
+    "smoke inhalation",
+    "Cardinal of Winchester",
+    "burned three times",
+    "organs",
+    "purification",
+    "unjust trial"
+  ],
+  "texte": "Ok, so first we should tell you that Joan of Arc didn’t die from being cooked to death. It was the smoke that killed her. The Cardinal of Winchester saw that parts of Joan still vaguely resembled her, so he ordered her to be burned again. After that he noticed some of her organs were stubbornly hanging around, so he ordered a third fire. Only then was he content she’d been purified. The whole trial was in fact a travesty of justice, but that’s another story.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 50,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

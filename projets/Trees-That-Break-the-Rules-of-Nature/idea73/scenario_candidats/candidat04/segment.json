@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.6244,
+  "idee_recherchee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "video_id": "XgbbAKqo9fk",
+  "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+  "url_video": "https://www.youtube.com/watch?v=XgbbAKqo9fk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XgbbAKqo9fk&t=469s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xgbbakqo9fk-src",
+  "segment_id": 17,
+  "debut": 469.38,
+  "fin": 494.59,
+  "duree_s": 25.21,
+  "temps_estime": false,
+  "titre": "Smoke and mirror signals get noticed",
+  "resume": "Seeing the plane, Klaben threw green pine on a fire to send up thick black smoke while Flores tried to flash sunlight with his mirror. Hamilton turned away from the smoke and then saw a man holding a mirror.",
+  "mots_cles": [
+    "smoke signal",
+    "green pine",
+    "signal fire",
+    "signal mirror",
+    "attracting a plane",
+    "rescue signal",
+    "Chuck Hamilton"
+  ],
+  "texte": "At the same time, Klaben had seen the plane in the sky. She made a fire and frantically threw green pine on it. Black smoked gushed into the sky. Surely someone would see that! She was now in tears, full of a desperate joy, ignoring the pain in her foot. Flores was out in the woods trying to use that mirror to flash sunlight back at the plane. Hamilton actually had to turn away from the black smoke since it was thick and heavy, but it was then he saw a man standing with a mirror in his hands.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

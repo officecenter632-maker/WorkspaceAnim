@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6546,
+      "video_id": "TBZ6xp1Ddl0",
+      "titre_video": "Burned Alive - Worst Ways to Die",
+      "segment_id": 13,
+      "debut": 305.26,
+      "fin": 346.95,
+      "titre": "Small fires and death by suffocation",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6532,
+      "video_id": "CxiNNLEJGs8",
+      "titre_video": "50 Most Painful Punishments in the History of Mankind",
+      "segment_id": 42,
+      "debut": 1463.32,
+      "fin": 1509.92,
+      "titre": "Number 10: Burning",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6346,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 68,
+      "debut": 3515.37,
+      "fin": 3565.66,
+      "titre": "Five miles out: scattered destruction and flash blindness",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6244,
+      "video_id": "XgbbAKqo9fk",
+      "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+      "segment_id": 17,
+      "debut": 469.38,
+      "fin": 494.59,
+      "titre": "Smoke and mirror signals get noticed",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.606,
+      "video_id": "Lj1oo7mjvkQ",
+      "titre_video": "50 Insane Facts About HITLER You Never Knew",
+      "segment_id": 29,
+      "debut": 524.96,
+      "fin": 539.84,
+      "titre": "Mustard gas injury and temporary blindness",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6034,
+      "video_id": "TBZ6xp1Ddl0",
+      "titre_video": "Burned Alive - Worst Ways to Die",
+      "segment_id": 4,
+      "debut": 79.83,
+      "fin": 104.98,
+      "titre": "Smoke killed Joan of Arc; body burned three times",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.602,
+      "video_id": "TBZ6xp1Ddl0",
+      "titre_video": "Burned Alive - Worst Ways to Die",
+      "segment_id": 9,
+      "debut": 218.86,
+      "fin": 236.35,
+      "titre": "Richard Snell's quick burning",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5979,
+      "video_id": "PWzQXxpLmB0",
+      "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+      "segment_id": 14,
+      "debut": 596.93,
+      "fin": 633.83,
+      "titre": "Start fire with a magnifying glass",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5941,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 20,
+      "debut": 859.36,
+      "fin": 893.92,
+      "titre": "A firefighter's mistake and the effects of the surge",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5879,
+      "video_id": "zeVq8Pt2JCc",
+      "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+      "segment_id": 153,
+      "debut": 5961.04,
+      "fin": 6010.4,
+      "titre": "Dying in a fire: smoke, nerves and burning at the stake",
+      "frames": false
+    }
+  ]
+}

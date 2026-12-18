@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5879,
+  "idee_recherchee": {
+    "numero": 73,
+    "id": 73,
+    "texte": "Burning its wood makes smoke that can damage the eyes, sometimes causing temporary blindness."
+  },
+  "video_id": "zeVq8Pt2JCc",
+  "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+  "url_video": "https://www.youtube.com/watch?v=zeVq8Pt2JCc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zeVq8Pt2JCc&t=5961s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zevq8pt2jcc-src",
+  "segment_id": 153,
+  "debut": 5961.04,
+  "fin": 6010.4,
+  "duree_s": 49.36,
+  "temps_estime": false,
+  "titre": "Dying in a fire: smoke, nerves and burning at the stake",
+  "resume": "Most people who die in fires suffocate on hot gases, but if flames reach the skin while a person is conscious the pain is excruciating until the nerves burn through. Katherine Hayes, burned at the stake in England in 1726 after the strangling failed, was heard crying out, and the World Health Organization reports around 180,000 burn deaths a year.",
+  "mots_cles": [
+    "death by fire",
+    "burning",
+    "suffocation",
+    "Katherine Hayes",
+    "burned at the stake",
+    "WHO",
+    "180,000 burn deaths",
+    "nerves"
+  ],
+  "texte": "When it comes to biting the dust in a fire, the best you could hope for is suffocating on the hot gases, which is something that happens to most people who are in fires. If the flames do touch the skin while the person is conscious, the pain is excruciating until they burn through the nerves. That's the painful part. Downright excruciatingly painful. That's when you might make a sound that's been described as unholy. For instance, when a woman named Katherine Hayes was burned at the stake in [music] England in 1726 for killing her husband, she was supposed to be strangled first. It didn't quite go right, and an [music] observer remarked that the air was filled with her cries and lamentations. So dying by burning not a great way to leave the planet. Also thankfully not a very common way to die. The World Health Organization wrote that throughout the globe around 180,000 people die each year as a result of burns. Burning in a",
+  "frames": {
+    "archive": null,
+    "nb": 98,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
