@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5452,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "Sequoias are built for fire: their bark can be over a foot thick, and flames even help open their cones to release seeds."
+  },
+  "video_id": "zEw3ItQFQbw",
+  "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=zEw3ItQFQbw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zEw3ItQFQbw&t=266s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zew3itqfqbw-src",
+  "segment_id": 11,
+  "debut": 266.08,
+  "fin": 308.48,
+  "duree_s": 42.4,
+  "temps_estime": false,
+  "titre": "WWII accounts: shoots growing daily and families forced to watch",
+  "resume": "A writer describes prisoners tied above young bamboo shoots that pierced them as they grew daily, alongside other abuses like burned feet and fingernails removed with pliers. Filipino prisoners' families were made to watch, and US officers and a BBC report describe mutilated bodies of lost comrades.",
+  "mots_cles": [
+    "Japanese torture",
+    "Filipino prisoners",
+    "families forced to watch",
+    "BBC",
+    "US officers",
+    "fingernails pliers",
+    "mutilated bodies"
+  ],
+  "texte": "It’s frightening reading, containing descriptions of people’s feet being burned and their fingernails being removed with pliers. The worst description is that of bamboo torture. The writer explains that “great pain was inflicted on prisoners by tying them with their anus on the top of young bamboo shoots which would pierce them as the shoots grew every day.” The worst thing was, if the prisoner was a local Filipino, the Japanese would make his family watch as the bamboo slowly made its way through his body. Some U.S. officers that managed to get out of the camps later explained how the stealthy plant caused unimaginable pain. The BBC wrote this, “Tales were told by surviving prisoners and soldiers who found the mutilated bodies of their lost comrades. How the Japanese placed Bamboo shoots under the tied down Allied Prisoner.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 84,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5599,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "Sequoias are built for fire: their bark can be over a foot thick, and flames even help open their cones to release seeds."
+  },
+  "video_id": "BYa9DBB71CM",
+  "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+  "url_video": "https://www.youtube.com/watch?v=BYa9DBB71CM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=BYa9DBB71CM&t=346s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-bya9dbb71cm-src",
+  "segment_id": 12,
+  "debut": 346.96,
+  "fin": 387.35,
+  "duree_s": 40.39,
+  "temps_estime": false,
+  "titre": "Wildfires: bigger, longer, more frequent",
+  "resume": "Between 1970 and 2015 large US wildfires over 1,000 acres increased 300%, with a sixfold rise in area burned, now over 6.5 million acres a year. The Forest Service has lengthened the fire season by 78 days since 1970, mainly due to dried vegetation, rising temperatures and less precipitation.",
+  "mots_cles": [
+    "wildfires",
+    "300% increase",
+    "6.5 million acres",
+    "fire season",
+    "78 days",
+    "U.S. Forest Service",
+    "rising temperatures",
+    "drought",
+    "climate change"
+  ],
+  "texte": "that the situation will only get worse, because as anyone born after 1995 knows, climate change is real and already here. Between 1970 and 2015, the number of large wildfires in the United States, those larger than 1,000 acres , increased by 300%. Not only have the fires become larger, but they are also covering much more land. With a six- fold increase in the area burned, now averaging more than 6.5 million acres per year, the U.S. Forest Service has increased the length of the fire season by 78 days since 1970. There are many factors influencing the global increase in the number of large fires. But chief among them is, of course, the drying out of vegetation due to rising temperatures and loss of precipitation.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

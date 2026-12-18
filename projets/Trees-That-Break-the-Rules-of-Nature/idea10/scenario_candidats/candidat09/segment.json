@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5438,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "Sequoias are built for fire: their bark can be over a foot thick, and flames even help open their cones to release seeds."
+  },
+  "video_id": "CxiNNLEJGs8",
+  "titre_video": "50 Most Painful Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=CxiNNLEJGs8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=CxiNNLEJGs8&t=1463s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-cxinnlejgs8-src",
+  "segment_id": 42,
+  "debut": 1463.32,
+  "fin": 1509.92,
+  "duree_s": 46.6,
+  "temps_estime": false,
+  "titre": "Number 10: Burning",
+  "resume": "Burning alive, tied to a stake or pyre, has existed since humans discovered fire and has often targeted women, as in witch-burning. The pain is said to be worst at the start before fire destroys skin nerves, and bride burning in Southeast Asia is a form of dowry murder.",
+  "mots_cles": [
+    "burning",
+    "burned at the stake",
+    "witch burning",
+    "pyre",
+    "bride burning",
+    "dowry murder",
+    "women",
+    "Southeast Asia"
+  ],
+  "texte": "Number 10: Burning! Humans have been doing this one basically since they discovered fire - Whether tied to a stake or bound to a pyre, it’s always been relatively easy to burn someone alive. However, this punishment has often taken on a strangely gendered quality, as the punishment of burning has often been turned against women in particular. In the most infamous historical example, there’s witch-burning - where women accused of witchcraft have been tied up and set on fire. The pain is said to be worst at the start of the process - because after a certain point, the fire destroys the sensory nerves in the skin. In Southeast Asia, there’s even the particularly grim topic of Bride Burning - a form of dowry murder where husbands will set their wives alight in order to punish her and her family for not paying a big enough marriage dowry. Yikes.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 93,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5488,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "Sequoias are built for fire: their bark can be over a foot thick, and flames even help open their cones to release seeds."
+  },
+  "video_id": "tNTaWbbvfcg",
+  "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+  "url_video": "https://www.youtube.com/watch?v=tNTaWbbvfcg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=tNTaWbbvfcg&t=361s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tntawbbvfcg-src",
+  "segment_id": 11,
+  "debut": 361.73,
+  "fin": 420.61,
+  "duree_s": 58.88,
+  "temps_estime": true,
+  "titre": "Fire Ants: An Invasive Species",
+  "resume": "Fire ants are an invasive species, probably brought to the US in shipping crates, now spread across the South and moving north as warming widens their range. They are among the most aggressive ants, kill birds and small mammals, cost the US millions yearly, and once threatened lizards, which have since evolved longer legs and new behaviors.",
+  "mots_cles": [
+    "invasive species",
+    "shipping crates",
+    "global warming",
+    "range expansion",
+    "lizards",
+    "evolution",
+    "aggressive",
+    "cost"
+  ],
+  "texte": "fire ants are an invasive species to the United States as well as many other nations and regions around the world believed to have been accidentally brought to the US and shipping crates fire ants quickly set up shop all across the American South and every year they push just a little bit further up north while they can't survive cold weather for long thanks to global warming the maximum range that they can inhabit has been steadily increasing year after year amongst ants they're known as one of the most aggressive species and regularly killed birds and small mammals they've even been known to bring down larger livestock when it couldn't flee after stung into a fire ant nest the u.s. spends millions of dollars every year in treatment for fire ant bites as well as measures to attempt to control the insects for a long time it was feared that the ants would even drive many species of native animals extinct most notably lizards which are unable to flee fast enough to save themselves over the last seven decades though American lizards have evolved longer legs and new behaviors to avoid fire ants",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 118,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

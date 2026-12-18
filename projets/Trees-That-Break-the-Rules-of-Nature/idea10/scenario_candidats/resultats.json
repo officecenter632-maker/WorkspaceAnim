@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "Sequoias are built for fire: their bark can be over a foot thick, and flames even help open their cones to release seeds."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5805,
+      "video_id": "PWzQXxpLmB0",
+      "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+      "segment_id": 14,
+      "debut": 596.93,
+      "fin": 633.83,
+      "titre": "Start fire with a magnifying glass",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5599,
+      "video_id": "BYa9DBB71CM",
+      "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+      "segment_id": 12,
+      "debut": 346.96,
+      "fin": 387.35,
+      "titre": "Wildfires: bigger, longer, more frequent",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5514,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 3,
+      "debut": 59.68,
+      "fin": 82.74,
+      "titre": "Japanese jungle tripwires in the Pacific",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5506,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 9,
+      "debut": 188.1,
+      "fin": 217.65,
+      "titre": "Elephant: mock charges, trees, and playing dead as a last resort",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5488,
+      "video_id": "tNTaWbbvfcg",
+      "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+      "segment_id": 11,
+      "debut": 361.73,
+      "fin": 420.61,
+      "titre": "Fire Ants: An Invasive Species",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5482,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5474,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 82,
+      "debut": 3947.92,
+      "fin": 4003.2,
+      "titre": "#7 Megaladapis (koala lemur)",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5452,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 11,
+      "debut": 266.08,
+      "fin": 308.48,
+      "titre": "WWII accounts: shoots growing daily and families forced to watch",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5438,
+      "video_id": "CxiNNLEJGs8",
+      "titre_video": "50 Most Painful Punishments in the History of Mankind",
+      "segment_id": 42,
+      "debut": 1463.32,
+      "fin": 1509.92,
+      "titre": "Number 10: Burning",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.537,
+      "video_id": "PWzQXxpLmB0",
+      "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+      "segment_id": 19,
+      "debut": 806.18,
+      "fin": 877.64,
+      "titre": "Build a waterproof stick hut",
+      "frames": true
+    }
+  ]
+}
