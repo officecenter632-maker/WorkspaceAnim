@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5809,
+  "idee_recherchee": {
+    "numero": 71,
+    "id": 71,
+    "texte": "On beaches across the Caribbean, Central America and southern Florida grows the manchineel, which looks innocent with glossy green leaves, nice shade and small green apple-like fruit, yet Guinness World Records lists it as the most dangerous tree in the world."
+  },
+  "video_id": "zeVq8Pt2JCc",
+  "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+  "url_video": "https://www.youtube.com/watch?v=zeVq8Pt2JCc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zeVq8Pt2JCc&t=3269s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zevq8pt2jcc-src",
+  "segment_id": 98,
+  "debut": 3269.84,
+  "fin": 3314.08,
+  "duree_s": 44.24,
+  "temps_estime": false,
+  "titre": "A stonefish sting victim in Barbados",
+  "resume": "An Australian woman stung in Barbados describes convulsions, slipping in and out of consciousness, feeling her heartbeat push the poison around her body and thrashing for hours; she survived thanks to quick help.",
+  "mots_cles": [
+    "stonefish victim",
+    "Barbados",
+    "convulsions",
+    "toxin",
+    "antivenom",
+    "survivor account"
+  ],
+  "texte": "believe that a stonefish [music] sting can cause someone to have a pretty bad day, this is how one Australian described the feeling just after the sting. My body was convulsing, my mind slipping in and out of consciousness with each contraction. I could hear my heart thump thump thump thump. Each [music] beat was pushing the poison further around my body. I imagined my blood mixing with the toxin. She said it was very hard to breathe and she thought she was going to die. She explained I thrashed around dramatically for literal hours, [music] teeth rattling, ugly crying. But thanks to some fast-thinking people around her, she survived the ordeal. [music] This happened on a trip to Barbados. But back in her native Australia, she'd heard that if you don't get antivenenom within 15 minutes of being stung, you're a goner. That's not strictly true, but without help, people",
+  "frames": {
+    "archive": null,
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

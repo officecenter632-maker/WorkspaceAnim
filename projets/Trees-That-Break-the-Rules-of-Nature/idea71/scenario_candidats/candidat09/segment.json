@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5753,
+  "idee_recherchee": {
+    "numero": 71,
+    "id": 71,
+    "texte": "On beaches across the Caribbean, Central America and southern Florida grows the manchineel, which looks innocent with glossy green leaves, nice shade and small green apple-like fruit, yet Guinness World Records lists it as the most dangerous tree in the world."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=8173s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 166,
+  "debut": 8173.04,
+  "fin": 8215.44,
+  "duree_s": 42.4,
+  "temps_estime": false,
+  "titre": "#7 Eagles",
+  "resume": "Eagles were dangerous to early human children, as skulls found in South Africa show talon punctures in the eye sockets near eagle nests. In parts of Africa primates make up about 90% of eagle diets.",
+  "mots_cles": [
+    "eagles",
+    "Taung child",
+    "South Africa",
+    "talon marks",
+    "eye sockets",
+    "child predation",
+    "primates as prey",
+    "early humans"
+  ],
+  "texte": "can fly. The seventh most dangerous animal in history is the eagle. The same type of bird that's the emblem of freedom for the United States may have been one of the most dangerous animals [music] in human history. Eagles are particularly dangerous to human children because of their smaller size. Early human skulls have been uncovered in South Africa that were clearly associated with an [music] eagle killing. Such skulls have been found near eagle nests with holes punched into the eye sockets [music] by the bird's talons. Early humans didn't just need to keep a close watch on the ground and horizon, but in the skies as well. Even today, we see that in some parts of Africa, primates make up around 90% of eagle diets. It wasn't that long ago in human history where we'd not have had the ability to protect our young [music] from hungry eagles swooping down from",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 84,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

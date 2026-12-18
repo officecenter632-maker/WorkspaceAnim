@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5772,
+  "idee_recherchee": {
+    "numero": 71,
+    "id": 71,
+    "texte": "On beaches across the Caribbean, Central America and southern Florida grows the manchineel, which looks innocent with glossy green leaves, nice shade and small green apple-like fruit, yet Guinness World Records lists it as the most dangerous tree in the world."
+  },
+  "video_id": "DO_2lNje_bs",
+  "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+  "url_video": "https://www.youtube.com/watch?v=DO_2lNje_bs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DO_2lNje_bs&t=3268s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+  "segment_id": 81,
+  "debut": 3268.19,
+  "fin": 3311.61,
+  "duree_s": 43.42,
+  "temps_estime": true,
+  "titre": "Number 4: absinthe",
+  "resume": "Absinthe is a bright green spirit with an anise flavor whose wormwood contains the compound thujone, toxic in large amounts. Legends that it drove people to insanity were probably exaggerated, but it was banned in the US until 2007, when import was allowed if thujone stayed below a certain level.",
+  "mots_cles": [
+    "absinthe",
+    "wormwood",
+    "thujone",
+    "green spirit",
+    "anise",
+    "banned until 2007",
+    "psychoactive legend",
+    "number 4"
+  ],
+  "texte": "But food or drink being poisonous hasn't always stopped its fans. Number four, absinthe. There are plenty of potent spirits out there, but few deliver [music] the kick that this bright green alcohol can. A green potion should be a giveaway that danger lies ahead, as any fairy tale fans will tell you. But absinthe has a [music] pleasant, if intense, flavor of anise. The danger, and for some appeal, comes from the wormwood used to make [music] it. This wood contains the chemical compound thujone, which can be toxic in large amounts. While the legends of absinthe being a powerful psychoactive spirit that drove people [music] to insanity might have been exaggerated, it was still banned in the US until 2007 when its import was allowed as long as the thujone was below a certain level.",
+  "frames": {
+    "archive": null,
+    "nb": 87,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

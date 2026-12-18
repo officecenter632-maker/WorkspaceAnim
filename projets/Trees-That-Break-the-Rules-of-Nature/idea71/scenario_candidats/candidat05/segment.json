@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.583,
+  "idee_recherchee": {
+    "numero": 71,
+    "id": 71,
+    "texte": "On beaches across the Caribbean, Central America and southern Florida grows the manchineel, which looks innocent with glossy green leaves, nice shade and small green apple-like fruit, yet Guinness World Records lists it as the most dangerous tree in the world."
+  },
+  "video_id": "rxLZeydasqo",
+  "titre_video": "13 Most Dangerous Animals in History",
+  "url_video": "https://www.youtube.com/watch?v=rxLZeydasqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rxLZeydasqo&t=461s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rxlzeydasqo-src",
+  "segment_id": 18,
+  "debut": 461.61,
+  "fin": 509.31,
+  "duree_s": 47.7,
+  "temps_estime": false,
+  "titre": "Number 7 eagle: threat to children from the sky",
+  "resume": "The eagle, emblem of the United States, is the 7th most dangerous animal, especially to small human children. Early human skulls found in South Africa near eagle nests have talon holes in the eye sockets, and primates make up about 90% of some eagles' diets.",
+  "mots_cles": [
+    "eagle",
+    "number 7",
+    "children",
+    "South Africa",
+    "skulls",
+    "talons",
+    "primate diet",
+    "90%",
+    "predator from above"
+  ],
+  "texte": "Unfortunately for early humans, running would not help them escape from our next animal, because it can fly. The 7th most dangerous animal in history is the eagle. The same type of bird that is the emblem of freedom for the United States, may have been one of the most dangerous animals in human history. Eagles are particularly dangerous to human children because of their smaller size. Early human skulls have been uncovered in South Africa that were clearly associated with an eagle killing. Such skulls have been found near eagle nests with holes punched into their eye sockets by the bird’s talons. Early humans didn’t just need to keep a close watch on the ground and horizon, but in the skies as well. Even today we see that in some parts of Africa primates make up around 90% of eagles’ diets. It wasn’t that long ago in human history where we would not have had the ability to protect our young from hungry eagles swooping down from overhead.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 95,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

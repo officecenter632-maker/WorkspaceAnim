@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 71,
+    "id": 71,
+    "texte": "On beaches across the Caribbean, Central America and southern Florida grows the manchineel, which looks innocent with glossy green leaves, nice shade and small green apple-like fruit, yet Guinness World Records lists it as the most dangerous tree in the world."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5982,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 208,
+      "debut": 11075.81,
+      "fin": 11120.31,
+      "titre": "Haiti's real zombie cases: a paralyzing neurotoxin and jimsonweed",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5975,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 3,
+      "debut": 59.68,
+      "fin": 82.74,
+      "titre": "Japanese jungle tripwires in the Pacific",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5945,
+      "video_id": "v6dzHolHZpA",
+      "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+      "segment_id": 9,
+      "debut": 387.53,
+      "fin": 439.67,
+      "titre": "3. Cone snail",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5862,
+      "video_id": "v6dzHolHZpA",
+      "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+      "segment_id": 3,
+      "debut": 105.47,
+      "fin": 166.82,
+      "titre": "9. Poison dart frog",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.583,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 18,
+      "debut": 461.61,
+      "fin": 509.31,
+      "titre": "Number 7 eagle: threat to children from the sky",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5809,
+      "video_id": "zeVq8Pt2JCc",
+      "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+      "segment_id": 98,
+      "debut": 3269.84,
+      "fin": 3314.08,
+      "titre": "A stonefish sting victim in Barbados",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5779,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 10,
+      "debut": 217.65,
+      "fin": 238.0,
+      "titre": "Hippopotamus: the most dangerous animal in Africa",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5772,
+      "video_id": "DO_2lNje_bs",
+      "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "segment_id": 81,
+      "debut": 3268.19,
+      "fin": 3311.61,
+      "titre": "Number 4: absinthe",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5753,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 166,
+      "debut": 8173.04,
+      "fin": 8215.44,
+      "titre": "#7 Eagles",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5747,
+      "video_id": "Cv96qNHQet8",
+      "titre_video": "20 US Foods You Never Knew Were Illegal To Eat",
+      "segment_id": 18,
+      "debut": 673.38,
+      "fin": 716.75,
+      "titre": "#4 Absinthe",
+      "frames": true
+    }
+  ]
+}

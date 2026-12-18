@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.5779,
+  "idee_recherchee": {
+    "numero": 71,
+    "id": 71,
+    "texte": "On beaches across the Caribbean, Central America and southern Florida grows the manchineel, which looks innocent with glossy green leaves, nice shade and small green apple-like fruit, yet Guinness World Records lists it as the most dangerous tree in the world."
+  },
+  "video_id": "YHMkHCpDRXI",
+  "titre_video": "Do This If You Are Attacked By a Lion",
+  "url_video": "https://www.youtube.com/watch?v=YHMkHCpDRXI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YHMkHCpDRXI&t=217s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yhmkhcpdrxi-src",
+  "segment_id": 10,
+  "debut": 217.65,
+  "fin": 238.0,
+  "duree_s": 20.35,
+  "temps_estime": false,
+  "titre": "Hippopotamus: the most dangerous animal in Africa",
+  "resume": "The hippopotamus is called the most dangerous animal in Africa, killing more park rangers, hunters and tour guides than lions or elephants combined. Though herbivores, hippos are extremely aggressive and territorial, with six-inch tusks able to crush bone and rip flesh.",
+  "mots_cles": [
+    "hippopotamus",
+    "most dangerous in Africa",
+    "park rangers",
+    "territorial",
+    "tusks",
+    "herbivore",
+    "aggressive"
+  ],
+  "texte": "The next animal on our list is bar-none the most dangerous in all of Africa: the hippopotamus. Surprised? Don't be! Hippos kill more park rangers, hunters, and tour guides in Africa than lions or elephants combined. Extremely aggressive and territorial, they may be herbivores but their six-inch long tusks are able to crush bone and rip flesh apart.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 40,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

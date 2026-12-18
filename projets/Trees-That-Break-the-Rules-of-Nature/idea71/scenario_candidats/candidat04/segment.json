@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5862,
+  "idee_recherchee": {
+    "numero": 71,
+    "id": 71,
+    "texte": "On beaches across the Caribbean, Central America and southern Florida grows the manchineel, which looks innocent with glossy green leaves, nice shade and small green apple-like fruit, yet Guinness World Records lists it as the most dangerous tree in the world."
+  },
+  "video_id": "v6dzHolHZpA",
+  "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+  "url_video": "https://www.youtube.com/watch?v=v6dzHolHZpA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=v6dzHolHZpA&t=105s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-v6dzholhzpa-src",
+  "segment_id": 3,
+  "debut": 105.47,
+  "fin": 166.82,
+  "duree_s": 61.35,
+  "temps_estime": false,
+  "titre": "9. Poison dart frog",
+  "resume": "Poison dart frogs have vivid colors that warn predators, and live from Costa Rica to Brazil. The 2-inch golden poison dart frog carries enough venom to kill 10 adult humans, and 2 micrograms can kill a large mammal. Indigenous peoples of Central and South America use the toxin on hunting darts, but human contact and deaths are rare.",
+  "mots_cles": [
+    "poison dart frog",
+    "golden poison dart frog",
+    "skin toxin",
+    "warning colors",
+    "hunting darts",
+    "Costa Rica",
+    "Brazil",
+    "amphibian"
+  ],
+  "texte": "9. Poison Dart Frog Poison dart frogs have some of the most vibrant skin colors on Earth. Depending on individual habitats, which extend from the tropical forests of Costa Rica to Brazil, their coloring can be red, green, blue, yellow, gold, copper, or black. But their colors are deliberately striking to warn potential predators of their nasty taste, and this Frog is one of the most poisonous animals on earth. The 2-inch (5 cm) long golden poison dart frog has enough venom to kill 10 adult humans or 20,000 mice. As little as 2 micrograms of this lethal toxin, which is the amount that fits on the head of a pin, is capable of killing a human or other large mammal. They are called dart frogs because Central and South American Indians use the venom on the darts they use for hunting animals. Poison dart frogs keep their poison in their skins and will sicken or kill anybody who touches or eats them. Luckily it lives off the beaten track, so human contact and known deaths are rare.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 123,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
