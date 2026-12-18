@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5212,
+  "idee_recherchee": {
+    "numero": 44,
+    "id": 44,
+    "texte": "Pando has around 47,000 trunks over 106 acres, roughly 80 football fields and more than 25 times bigger than the Great Banyan."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=5436s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 106,
+  "debut": 5436.58,
+  "fin": 5492.04,
+  "duree_s": 55.46,
+  "temps_estime": true,
+  "titre": "Nationwide consequences of losing Pacific ports and bases",
+  "resume": "Even people far from the coast would suffer if Pacific ports were destroyed: overseas supply chains would choke and prices of food, fuel and medicine would soar, and losing West Coast bases would cripple US power projection in the Pacific. Strikes on Southern California farmland would remove fruit and vegetable supply, and California grows 45.8 million oranges against Florida's 20.5 million.",
+  "mots_cles": [
+    "supply chain disruption",
+    "price increases",
+    "Pacific naval power",
+    "California farmland",
+    "oranges California Florida",
+    "US imports",
+    "military power projection",
+    "food shortage"
+  ],
+  "texte": "You may live nowhere near the West Coast, but with so many critical targets, you're going to feel the devastation if America's Pacific ports are permanently destroyed. Overseas [music] supply chains would be choked up and prices would skyrocket on everything from food and fuel to medications. And even if you're on the East Coast, odds are that the car you drive or the clothes you wear made its way to you via the West Coast. From a military standpoint, losing West Coast air bases and naval stations would be a crippling blow to US military power. If America's Pacific naval air bases are destroyed, its ability to project power into the Pacific is crippled. Countervalue attacks against the rich farmlands of Southern California means that parts of the fruits and vegetables supply chain will disappear forever, causing scarcity and prices to soar. If you like oranges, bad news. California produces more than double the amount of second place Florida, 45.8 million oranges versus Florida's 20 and a half million.",
+  "frames": {
+    "archive": null,
+    "nb": 111,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

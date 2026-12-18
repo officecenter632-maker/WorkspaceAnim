@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5228,
+  "idee_recherchee": {
+    "numero": 44,
+    "id": 44,
+    "texte": "Pando has around 47,000 trunks over 106 acres, roughly 80 football fields and more than 25 times bigger than the Great Banyan."
+  },
+  "video_id": "Qi5iRWzsQdc",
+  "titre_video": "CHINA IS OVER",
+  "url_video": "https://www.youtube.com/watch?v=Qi5iRWzsQdc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Qi5iRWzsQdc&t=361s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-qi5irwzsqdc-src",
+  "segment_id": 9,
+  "debut": 361.36,
+  "fin": 415.16,
+  "duree_s": 53.8,
+  "temps_estime": false,
+  "titre": "Marriage markets in Shanghai and Beijing parks",
+  "resume": "Parents set up umbrellas with ads for their children at People's Park in Shanghai, a market running since about 2004 and organized by birth decade. An analysis of 874 ads found looks, job and property dominate, with personality in 38% and hobbies in 11%, and Beijing parents ask where the house is.",
+  "mots_cles": [
+    "People's Park Shanghai",
+    "umbrella ads",
+    "marriage market",
+    "Zhongshan Park",
+    "Sixth Tone",
+    "property ownership",
+    "parents matchmaking",
+    "874 ads"
+  ],
+  "texte": "It’s devastating for families, and it doesn’t need statistics to prove it. On weekends in Shanghai, parents go to People’s Park and set up umbrellas. Clipped to those umbrellas are advertisements. Not for products, but for their children. This human trading floor has been running since around 2004. It's divided into zones sorted by the decade the child was born. Sixth Tone and The Paper analyzed 874 of those ads. The priorities are obvious: looks, job, and property ownership. Personality appeared in 38% of them. Hobbies in just 11%. In Beijing, at Zhongshan Park, the requirements are even more ruthless. Housing there isn’t a yes-or-no question. The parents demand to know “Where is your house?” To get married in modern China, you need a massive cash dowry and prime real estate in the country’s most expensive neighborhoods. It’s not the only requirement.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 108,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

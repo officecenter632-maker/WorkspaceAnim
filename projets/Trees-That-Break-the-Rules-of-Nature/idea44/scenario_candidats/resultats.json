@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 44,
+    "id": 44,
+    "texte": "Pando has around 47,000 trunks over 106 acres, roughly 80 football fields and more than 25 times bigger than the Great Banyan."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5779,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 5,
+      "debut": 230.22,
+      "fin": 279.14,
+      "titre": "Number 12: Department of Defense land holdings",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5482,
+      "video_id": "Ua_Q5VY0tDo",
+      "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+      "segment_id": 38,
+      "debut": 1190.08,
+      "fin": 1228.64,
+      "titre": "Largest US national park: Wrangell-St. Elias",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5341,
+      "video_id": "Qi5iRWzsQdc",
+      "titre_video": "CHINA IS OVER",
+      "segment_id": 4,
+      "debut": 115.36,
+      "fin": 176.44,
+      "titre": "Excess males and the shortage of brides",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5318,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 46,
+      "debut": 2078.91,
+      "fin": 2115.71,
+      "titre": "Number 31: Nebraska",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5278,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 65,
+      "debut": 2652.22,
+      "fin": 2692.82,
+      "titre": "Number 12: Georgia",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.526,
+      "video_id": "L-gAoGQrvp0",
+      "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+      "segment_id": 13,
+      "debut": 493.54,
+      "fin": 525.98,
+      "titre": "San Diego land bubble and the barren scam",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5243,
+      "video_id": "BYa9DBB71CM",
+      "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+      "segment_id": 12,
+      "debut": 346.96,
+      "fin": 387.35,
+      "titre": "Wildfires: bigger, longer, more frequent",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5232,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 56,
+      "debut": 2394.92,
+      "fin": 2420.82,
+      "titre": "Number 21: Delaware",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5228,
+      "video_id": "Qi5iRWzsQdc",
+      "titre_video": "CHINA IS OVER",
+      "segment_id": 9,
+      "debut": 361.36,
+      "fin": 415.16,
+      "titre": "Marriage markets in Shanghai and Beijing parks",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5212,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 106,
+      "debut": 5436.58,
+      "fin": 5492.04,
+      "titre": "Nationwide consequences of losing Pacific ports and bases",
+      "frames": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5232,
+  "idee_recherchee": {
+    "numero": 44,
+    "id": 44,
+    "texte": "Pando has around 47,000 trunks over 106 acres, roughly 80 football fields and more than 25 times bigger than the Great Banyan."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=2394s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 56,
+  "debut": 2394.92,
+  "fin": 2420.82,
+  "duree_s": 25.9,
+  "temps_estime": false,
+  "titre": "Number 21: Delaware",
+  "resume": "Delaware is small but mighty: each Delawarean generates about $80,446 for a GDP of $81 billion with fewer than a million people. It produces its own food including soybeans and has Atlantic access, but neighbors could bully it, though it could use wealth to buy powerful friends.",
+  "mots_cles": [
+    "Delaware",
+    "GDP $81 billion",
+    "GDP per capita $80,446",
+    "Atlantic Ocean",
+    "soybeans",
+    "small nation",
+    "bullying neighbors",
+    "ranking 21"
+  ],
+  "texte": "microbreweries. [music] Number 21, Delaware is small but mighty. Each Delawarean generates around 80,446 dollars to create a GDP of 81 billion annually. For such a small [music] state with less than a million people, that's pretty good. They can produce a lot of their own food, including soybeans, and have direct access to [music] the Atlantic Ocean. The only downside is that being such a small nation means that their neighbors can bully them around. But Delaware might be able to use its wealth to [music] buy powerful",
+  "frames": {
+    "archive": null,
+    "nb": 52,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

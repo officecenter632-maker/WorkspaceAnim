@@ -1,0 +1,43 @@
+{
+  "rang": 3,
+  "score": 0.5341,
+  "idee_recherchee": {
+    "numero": 44,
+    "id": 44,
+    "texte": "Pando has around 47,000 trunks over 106 acres, roughly 80 football fields and more than 25 times bigger than the Great Banyan."
+  },
+  "video_id": "Qi5iRWzsQdc",
+  "titre_video": "CHINA IS OVER",
+  "url_video": "https://www.youtube.com/watch?v=Qi5iRWzsQdc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Qi5iRWzsQdc&t=115s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-qi5irwzsqdc-src",
+  "segment_id": 4,
+  "debut": 115.36,
+  "fin": 176.44,
+  "duree_s": 61.08,
+  "temps_estime": false,
+  "titre": "Excess males and the shortage of brides",
+  "resume": "Demographers estimate about 30 million excess men aged 20 to 45, a figure projected to reach 41 million by the early 2040s, and the 2020 census counted 17.52 million more men than women aged 20 to 40. The one-child policy and son preference discouraged female births, and the shortage hits poor rural provinces like Jiangxi and Gansu hardest.",
+  "mots_cles": [
+    "excess males",
+    "gender imbalance",
+    "one-child policy",
+    "son preference",
+    "2020 census",
+    "30 million",
+    "41 million",
+    "rural provinces",
+    "Jiangxi",
+    "Gansu"
+  ],
+  "texte": "Demographers estimate that there are around 30 million excess males aged between 20 and 45 in China. It’s the product of decades of more boys being born than girls. Some projections estimate that the peak hasn’t been hit yet. The number is expected to hit 41 million by the early 2040s. The 2020 census counted 17.52 million more men than women in the prime 20 to 40 age bracket. But whatever the number is today, the scale is enormous. And the problem is escalating. For more than 3 decades, China’s famous one-child policy, combined with a deep cultural preference for sons, discouraged the births of girls. The result can be seen on the streets today. There are fewer women. To make matters worse, the shortage of potential brides isn’t evenly distributed. It hits hardest in the poorer provinces, and punishes the men with the least to offer a prospective family. In the richest cities, a shortage of women exists on paper. But in a rural county in Jiangxi or Gansu, you can see it with your eyes on the street.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 122,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

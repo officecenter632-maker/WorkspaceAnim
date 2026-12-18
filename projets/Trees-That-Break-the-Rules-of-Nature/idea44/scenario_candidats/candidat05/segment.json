@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.5278,
+  "idee_recherchee": {
+    "numero": 44,
+    "id": 44,
+    "texte": "Pando has around 47,000 trunks over 106 acres, roughly 80 football fields and more than 25 times bigger than the Great Banyan."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=2652s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 65,
+  "debut": 2652.22,
+  "fin": 2692.82,
+  "duree_s": 40.6,
+  "temps_estime": false,
+  "titre": "Number 12: Georgia",
+  "resume": "Georgia has millions of peaches and five military bases to handle rowdy southern neighbors, and has tried to leave the US once before. It exports transportation equipment, metal and nuts, has fertile land, 110 miles of coastline and a GDP of about $683 billion, the eighth largest.",
+  "mots_cles": [
+    "Georgia",
+    "peaches",
+    "military bases",
+    "secession history",
+    "coastline",
+    "GDP $683 billion",
+    "transportation equipment",
+    "ranking 12"
+  ],
+  "texte": "them. Number 12. Georgia has a lot of peaches, [music] millions of peaches, but they might need to rely on their five military bases to deal with their rowdy neighbors from the south. Georgia, like several [music] other states, has already tried to leave the US, but it didn't really go great the first time. It might go better this time around. Besides peaches, [music] the main exports of Georgia are transportation equipment, metal, and nuts. The land is fertile and abundant, which allows for the growth [music] of crops to feed all the Georgians within the country's borders. Georgia also controls 110 miles of coastline that can be used to transport goods [music] to the nations along the eastern coast. All in all, the GDP of Georgia is around $683 billion, which makes it the eighth largest economy in the newly formed countries that were once a part of the US. [music]",
+  "frames": {
+    "archive": null,
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

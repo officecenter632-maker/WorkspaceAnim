@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5482,
+  "idee_recherchee": {
+    "numero": 44,
+    "id": 44,
+    "texte": "Pando has around 47,000 trunks over 106 acres, roughly 80 football fields and more than 25 times bigger than the Great Banyan."
+  },
+  "video_id": "Ua_Q5VY0tDo",
+  "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+  "url_video": "https://www.youtube.com/watch?v=Ua_Q5VY0tDo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ua_Q5VY0tDo&t=1190s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ua-q5vy0tdo-src",
+  "segment_id": 38,
+  "debut": 1190.08,
+  "fin": 1228.64,
+  "duree_s": 38.56,
+  "temps_estime": false,
+  "titre": "Largest US national park: Wrangell-St. Elias",
+  "resume": "Fact 16: Yellowstone is named the biggest US national park, but Death Valley (3.4 million acres) beats it (2.2 million) in the lower 48. The largest is Alaska's Wrangell-St. Elias at 13.2 million acres, almost twice the size of Hawaii.",
+  "mots_cles": [
+    "largest national park",
+    "Yellowstone",
+    "Death Valley",
+    "Wrangell-St. Elias",
+    "Alaska",
+    "acres",
+    "national parks"
+  ],
+  "texte": "16. People often name Yellowstone the biggest National Park in the U.S. While it might definitely be one of the most famous parks, it’s not even the biggest in the lower 48 states. That title would go to Death Valley National Park; 3.4 million acres (1.3 million hectares) to Yellowstone’s 2.2 million acres (890,308 hectares). More than one a half times its size. But both these parks pale in comparison to the U.S. true largest National Park: Wrangell-St. Elias. Never heard of it? Truth is, most people, even Americans, haven’t. Because it’s up in the Alaskan wilderness, clocking in at a massive 13.2 million acres. That’s almost twice the size of Hawaii. Moving on to the British Isles…",
+  "frames": {
+    "archive": null,
+    "nb": 77,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

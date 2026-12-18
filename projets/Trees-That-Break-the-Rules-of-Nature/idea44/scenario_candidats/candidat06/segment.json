@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.526,
+  "idee_recherchee": {
+    "numero": 44,
+    "id": 44,
+    "texte": "Pando has around 47,000 trunks over 106 acres, roughly 80 football fields and more than 25 times bigger than the Great Banyan."
+  },
+  "video_id": "L-gAoGQrvp0",
+  "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+  "url_video": "https://www.youtube.com/watch?v=L-gAoGQrvp0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=L-gAoGQrvp0&t=493s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-l-gaogqrvp0-src",
+  "segment_id": 13,
+  "debut": 493.54,
+  "fin": 525.98,
+  "duree_s": 32.44,
+  "temps_estime": false,
+  "titre": "San Diego land bubble and the barren scam",
+  "resume": "In San Diego County land values explode from $600,000 in 1868 to $40 million twenty years later, and over $100 million of Southern California real estate is sold in two years. Newcomers discover the promised paradise is a barren scam, the railroad barons and developers get rich off families' desperation, and the bubble bursts.",
+  "mots_cles": [
+    "San Diego County",
+    "land speculation",
+    "bubble",
+    "$40 million",
+    "real estate boom",
+    "scam",
+    "railroad barons",
+    "American dream"
+  ],
+  "texte": "In San Diego county, the land speculation bubble exploded. In 1868, the country’s total land value sat at $600,000. 20 years later, it has skyrocketed to $40 million. In just two years, over $100 million of Southern California real estate was sold to newcomers. And they quickly realized their promised paradise was nothing more than a barren scam. The railroad barons and developers got rich off the desperation of families looking for a piece of the American dream. Eventually, the bubble burst and the real estate boom stopped. But it wouldn’t be long",
+  "frames": {
+    "archive": null,
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
