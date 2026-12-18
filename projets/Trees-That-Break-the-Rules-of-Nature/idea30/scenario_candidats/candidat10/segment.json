@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5623,
+  "idee_recherchee": {
+    "numero": 30,
+    "id": 30,
+    "texte": "In the Ténéré region of the Sahara in Niger, there is nothing but sand in every direction; thousands of years ago, when the area was wetter, trees grew there, but as the desert dried they died off until a single acacia remained, the Tree of Ténéré."
+  },
+  "video_id": "YAtrJK4yliM",
+  "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+  "url_video": "https://www.youtube.com/watch?v=YAtrJK4yliM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YAtrJK4yliM&t=1064s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yatrjk4ylim-src",
+  "segment_id": 23,
+  "debut": 1064.52,
+  "fin": 1122.4,
+  "duree_s": 57.88,
+  "temps_estime": true,
+  "titre": "1. Mega drought and civilization collapse",
+  "resume": "A 300-year-long mega drought choked civilizations including the Ancient Greeks and is believed to have driven the Sea Peoples to raid for food and water. It caused crop failure, famine and mass migrations in search of clean water and food, which led to more conflict.",
+  "mots_cles": [
+    "mega drought",
+    "300-year drought",
+    "civilization collapse",
+    "famine",
+    "crop failure",
+    "mass migration",
+    "Sea Peoples",
+    "water scarcity"
+  ],
+  "texte": "And in this entry, if you thought you had any chances of survival left: you don’t! 1. Drought Even if you somehow dodged war, mystery plagues, pirates, and the ever-so-reliable 'chisel-to-the-head' headache cure, you still wouldn’t make it in Ancient Greece. Why? Because, like everything else, civilizations eventually collapse. While the Sea Peoples were busy reducing cities to rubble, something even deadlier was at work. A 300-year-long mega drought slowly choked the life out of entire civilizations, including the Ancient Greeks. It’s believed that this devastating drought is what set the Sea Peoples on their murderous rampage to begin with. Desperate to survive, they pillaged any civilization they could, seizing whatever food and water they could find. The mega drought caused widespread crop failure, and famine caused a number of people to starve to death. Mass migrations took place, with thousands leaving their homes in order to search for safer places to live with more access to clean water and fresh food – a move that only led to conflicts.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 115,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.565,
+  "idee_recherchee": {
+    "numero": 30,
+    "id": 30,
+    "texte": "In the Ténéré region of the Sahara in Niger, there is nothing but sand in every direction; thousands of years ago, when the area was wetter, trees grew there, but as the desert dried they died off until a single acacia remained, the Tree of Ténéré."
+  },
+  "video_id": "YAtrJK4yliM",
+  "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+  "url_video": "https://www.youtube.com/watch?v=YAtrJK4yliM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YAtrJK4yliM&t=1122s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yatrjk4ylim-src",
+  "segment_id": 24,
+  "debut": 1122.4,
+  "fin": 1161.52,
+  "duree_s": 39.12,
+  "temps_estime": false,
+  "titre": "Agriculture, climate shifts and ordinary people",
+  "resume": "Greek agriculture depended on environmental stability, so climate shifts made farming unsustainable and food supplies dwindled. Nobody understood the generational change, and ordinary everyday people bore the brunt of the drought, famine and starvation that brought down Ancient Greece.",
+  "mots_cles": [
+    "agriculture",
+    "climate shifts",
+    "food supplies",
+    "famine",
+    "starvation",
+    "ordinary people",
+    "Ancient Greece collapse",
+    "drought"
+  ],
+  "texte": "Ancient Greece relied heavily on agriculture, a livelihood deeply tied to environmental stability. But when climate shifts- though not as extreme as today- began to take hold, farming became increasingly unsustainable. Crops struggled under prolonged changes in weather, and food supplies dwindled. Worse yet, no one at the time truly understood what was happening. Kings may have recorded the effects they saw firsthand, but with these shifts unfolding over generations, there was no way to predict just how devastating the consequences would be. And who do you think bore the brunt of the drought, famine and starvation that eventually tore down Ancient Greece? Yup, you guessed it, it was the ordinary, every day people – just like you.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 79,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

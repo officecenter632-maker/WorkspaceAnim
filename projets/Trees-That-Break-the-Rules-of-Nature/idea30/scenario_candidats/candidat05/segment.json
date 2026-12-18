@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.5679,
+  "idee_recherchee": {
+    "numero": 30,
+    "id": 30,
+    "texte": "In the Ténéré region of the Sahara in Niger, there is nothing but sand in every direction; thousands of years ago, when the area was wetter, trees grew there, but as the desert dried they died off until a single acacia remained, the Tree of Ténéré."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=4595s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 90,
+  "debut": 4595.78,
+  "fin": 4636.65,
+  "duree_s": 40.87,
+  "temps_estime": true,
+  "titre": "Days four to seven: wildfires, animal die-offs and no nations left",
+  "resume": "By day four wildfires rage uncontrollably, large animals die within days while insects survive, oceans die with oil and radioactive runoff, coral bleaches and seabirds fall from the sky. By day seven the world is no longer divided into nations, only the living and the soon-to-be dead beneath endless fallout.",
+  "mots_cles": [
+    "day four",
+    "wildfires",
+    "animal extinction",
+    "ocean die-off",
+    "coral bleaching",
+    "day seven",
+    "fallout snow",
+    "insects survive"
+  ],
+  "texte": "Day four. Wildfires are now raging uncontrollably across the Earth. Deer, cattle, elephants, and any animal too big to hide and too slow to adapt [music] are all dead in days. Only insects thrive, their hardened DNA resisting the gamma rays. Across the coasts, oceans die quietly, slicked with oil and radioactive runoff. Coral reefs bleach white and fish wash ashore in vast drifts, [music] while seabirds fall from the sky mid-flight. Day seven. By the end of the first week, the world is no longer divided into nations or allies. There's only inside and outside, the living and the soon-to-be dead. And outside, the fallout falls endlessly, a snow that never melts.",
+  "frames": {
+    "archive": null,
+    "nb": 82,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

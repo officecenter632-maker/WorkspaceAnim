@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.5775,
+  "idee_recherchee": {
+    "numero": 30,
+    "id": 30,
+    "texte": "In the Ténéré region of the Sahara in Niger, there is nothing but sand in every direction; thousands of years ago, when the area was wetter, trees grew there, but as the desert dried they died off until a single acacia remained, the Tree of Ténéré."
+  },
+  "video_id": "H7buemdxULY",
+  "titre_video": "120° Heat - Wear Black Robes!",
+  "url_video": "https://www.youtube.com/watch?v=H7buemdxULY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=H7buemdxULY&t=820s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-h7buemdxuly-src",
+  "segment_id": 26,
+  "debut": 820.56,
+  "fin": 846.8,
+  "duree_s": 26.24,
+  "temps_estime": false,
+  "titre": "The Bedouins solved the desert, not heat itself",
+  "resume": "The Bedouins did not solve heat but did solve the desert, using textile craft that has worked near-perfectly for thousands of years. As the desert grows hotter they are unperturbed, while everyone else hopes the air conditioner holds out.",
+  "mots_cles": [
+    "Bedouin solution",
+    "desert adaptation",
+    "air conditioner",
+    "hotter desert",
+    "conclusion",
+    "traditional craft"
+  ],
+  "texte": "The Bedouins didn’t solve the problem of heat, but they did solve the desert. Thousands of years ago, traveling people found themselves in a hostile, dangerous climate that suited their needs in every other way. They used a new craft to solve the problem, and that solution has worked near-perfectly ever since. As the desert grows and the heat becomes more intense, the Bedouins seem completely unperturbed. As for the rest of us, we’ll just keep hoping the air conditioner holds out.",
+  "frames": {
+    "archive": null,
+    "nb": 52,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

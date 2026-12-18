@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5653,
+  "idee_recherchee": {
+    "numero": 30,
+    "id": 30,
+    "texte": "In the Ténéré region of the Sahara in Niger, there is nothing but sand in every direction; thousands of years ago, when the area was wetter, trees grew there, but as the desert dried they died off until a single acacia remained, the Tree of Ténéré."
+  },
+  "video_id": "yWTnhL-VV8g",
+  "titre_video": "3,000 Year Old 'Lost Golden City' JUST FOUND in Egypt",
+  "url_video": "https://www.youtube.com/watch?v=yWTnhL-VV8g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=yWTnhL-VV8g&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ywtnhl-vv8g-src",
+  "segment_id": 1,
+  "debut": 0.31,
+  "fin": 11.13,
+  "duree_s": 10.82,
+  "temps_estime": false,
+  "titre": "Hook: desert dig and discovery of a lifetime",
+  "resume": "Opening hook set in the Egyptian desert, with temperatures above 112 degrees and venomous scorpions in the sand. Egyptian archaeologists make the discovery of a lifetime with a single shovelful of dirt.",
+  "mots_cles": [
+    "Egypt",
+    "archaeologists",
+    "desert",
+    "heat",
+    "scorpions",
+    "discovery of a lifetime",
+    "excavation"
+  ],
+  "texte": "The temperature is over 112 degrees. The desert sands crawl with venomous scorpions Yet with one, single shovelful of dirt, Egyptian archaeologists make the discovery of a lifetime.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 22,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6468,
+  "idee_recherchee": {
+    "numero": 30,
+    "id": 30,
+    "texte": "In the Ténéré region of the Sahara in Niger, there is nothing but sand in every direction; thousands of years ago, when the area was wetter, trees grew there, but as the desert dried they died off until a single acacia remained, the Tree of Ténéré."
+  },
+  "video_id": "Ua_Q5VY0tDo",
+  "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+  "url_video": "https://www.youtube.com/watch?v=Ua_Q5VY0tDo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ua_Q5VY0tDo&t=973s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ua-q5vy0tdo-src",
+  "segment_id": 32,
+  "debut": 973.36,
+  "fin": 1008.56,
+  "duree_s": 35.2,
+  "temps_estime": false,
+  "titre": "The Namib is older than the Sahara",
+  "resume": "Fact 22: the Sahara is the most famous and the largest hot desert, but only 2-3 million years old at most, while the Namib has existed for at least 55 million years. Namib means an area where there is nothing; summers exceed 115 F (46.1 C) and nights drop below freezing.",
+  "mots_cles": [
+    "Namib Desert",
+    "Sahara",
+    "oldest desert",
+    "55 million years",
+    "largest hot desert",
+    "inhospitable",
+    "desert temperatures"
+  ],
+  "texte": "22. The Sahara is arguably the most famous desert in the world, and the largest hot desert. But it hasn’t been around as long as some others. The Namib Desert has been around for at least 55 million years. Meanwhile, the Sahara has only been in existence for 2-3 million years at most. In the local language, Namib name means “an area where there is nothing”. It’s one of the most picturesque - yet also inhospitable - deserts out there. Summer temperatures often shoot about 115 degrees Fahrenheit (46.1 Celsius) while nights plunge below freezing. But a harsh climate and land doesn’t always mean no one lives there…",
+  "frames": {
+    "archive": null,
+    "nb": 71,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

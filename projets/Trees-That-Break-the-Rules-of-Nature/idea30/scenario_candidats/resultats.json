@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 30,
+    "id": 30,
+    "texte": "In the Ténéré region of the Sahara in Niger, there is nothing but sand in every direction; thousands of years ago, when the area was wetter, trees grew there, but as the desert dried they died off until a single acacia remained, the Tree of Ténéré."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6468,
+      "video_id": "Ua_Q5VY0tDo",
+      "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+      "segment_id": 32,
+      "debut": 973.36,
+      "fin": 1008.56,
+      "titre": "The Namib is older than the Sahara",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5775,
+      "video_id": "H7buemdxULY",
+      "titre_video": "120° Heat - Wear Black Robes!",
+      "segment_id": 26,
+      "debut": 820.56,
+      "fin": 846.8,
+      "titre": "The Bedouins solved the desert, not heat itself",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5758,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 159,
+      "debut": 9116.69,
+      "fin": 9165.19,
+      "titre": "Low-tech farming, fuel, electricity and the lack of firewood",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.568,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 140,
+      "debut": 8365.18,
+      "fin": 8397.38,
+      "titre": "Lesotho and the Kingdom of the Sky",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5679,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 90,
+      "debut": 4595.78,
+      "fin": 4636.65,
+      "titre": "Days four to seven: wildfires, animal die-offs and no nations left",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5678,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 12,
+      "debut": 298.27,
+      "fin": 318.69,
+      "titre": "Forest burning and the giant lemur collapse",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5676,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 165,
+      "debut": 9329.9,
+      "fin": 9360.39,
+      "titre": "Tristan da Cunha problem three: an aging population and few women",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5653,
+      "video_id": "yWTnhL-VV8g",
+      "titre_video": "3,000 Year Old 'Lost Golden City' JUST FOUND in Egypt",
+      "segment_id": 1,
+      "debut": 0.31,
+      "fin": 11.13,
+      "titre": "Hook: desert dig and discovery of a lifetime",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.565,
+      "video_id": "YAtrJK4yliM",
+      "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+      "segment_id": 24,
+      "debut": 1122.4,
+      "fin": 1161.52,
+      "titre": "Agriculture, climate shifts and ordinary people",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5623,
+      "video_id": "YAtrJK4yliM",
+      "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+      "segment_id": 23,
+      "debut": 1064.52,
+      "fin": 1122.4,
+      "titre": "1. Mega drought and civilization collapse",
+      "frames": true
+    }
+  ]
+}
