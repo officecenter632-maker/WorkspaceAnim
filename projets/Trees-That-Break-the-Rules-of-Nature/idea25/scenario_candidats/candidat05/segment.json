@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5663,
+  "idee_recherchee": {
+    "numero": 25,
+    "id": 25,
+    "texte": "Most trees keep the bulk of their roots shallow, usually in the top few feet of soil where water and oxygen are easiest to reach."
+  },
+  "video_id": "UmBn9wmu1vk",
+  "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+  "url_video": "https://www.youtube.com/watch?v=UmBn9wmu1vk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UmBn9wmu1vk&t=947s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umbn9wmu1vk-src",
+  "segment_id": 24,
+  "debut": 947.45,
+  "fin": 990.85,
+  "duree_s": 43.4,
+  "temps_estime": true,
+  "titre": "How pumping water compacts the ground",
+  "resume": "Groundwater acts as a support for the soil, so removing it leaves empty spaces and soil particles pack together. The compaction, compared to squeezing a sponge or deflating a beach ball, makes the surface sink.",
+  "mots_cles": [
+    "compaction",
+    "aquifer",
+    "soil support",
+    "sponge analogy",
+    "beach ball",
+    "subsidence mechanism",
+    "pore space"
+  ],
+  "texte": "All that water acts like a natural underground support system for the soil above. When we take it out, the soil gets compacted, like a deflated beach ball, and the ground starts to sink. Let’s simplify it a bit more. Do you know about that giant sponge analogy? When we extract large amounts of groundwater, it's like squeezing the water out of that sponge. The spaces the water once occupied becomes empty, causing the ground above to lose its support structure. This is similar to what happens to a beach ball when you let the air out – it shrinks and collapses. In the case of the Earth's crust, the empty spaces in the ground cause the soil particles to pack together more tightly, leading to compaction. This compaction, in turn, results in subsidence, which is the fancy term for the ground sinking!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 87,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

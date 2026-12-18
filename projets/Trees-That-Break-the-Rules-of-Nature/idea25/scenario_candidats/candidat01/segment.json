@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.6026,
+  "idee_recherchee": {
+    "numero": 25,
+    "id": 25,
+    "texte": "Most trees keep the bulk of their roots shallow, usually in the top few feet of soil where water and oxygen are easiest to reach."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=9116s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 159,
+  "debut": 9116.69,
+  "fin": 9165.19,
+  "duree_s": 48.5,
+  "temps_estime": false,
+  "titre": "Low-tech farming, fuel, electricity and the lack of firewood",
+  "resume": "Few gasoline vehicles exist because fuel must be imported from Africa, so the locals preserved ancient farming methods that do not need fuel, which becomes a lifesaver. The power plant will not run much longer and the island has few trees, so no firewood and little means to keep warm.",
+  "mots_cles": [
+    "ancient farming methods",
+    "fuel imports",
+    "gasoline-powered vehicles",
+    "power plant",
+    "no firewood",
+    "few trees",
+    "mild weather",
+    "Tristan da Cunha"
+  ],
+  "texte": "better is that the farming is done by hand or with the assistance of animals, and you realize there's actually very few gasoline-powered vehicles on the island. The lack of modern farming equipment is something the locals have had to make do without of necessity before. Fuel would have to be imported all the way from the mainland Africa, making it extremely expensive. Now though, that lack of modern farming equipment is a lifesaver as it means the locals have learned and preserved more ancient methods of farming that don't require a resource you'll never see again. This does unfortunately mean that the local power plant won't be putting out the electricity much longer and you'll have to learn to make do. Despite being so close to the Antarctic, the weather rarely ever dips below 50 degrees, which is good [music] news because there's very little plant life on the island and few trees. That means no firewood, which means no roaring fires to keep warm at. You'll just have to learn to bundle up [music] when it",
+  "frames": {
+    "archive": null,
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

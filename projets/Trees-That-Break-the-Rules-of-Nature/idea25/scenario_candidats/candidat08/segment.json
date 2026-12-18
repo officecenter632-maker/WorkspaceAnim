@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5632,
+  "idee_recherchee": {
+    "numero": 25,
+    "id": 25,
+    "texte": "Most trees keep the bulk of their roots shallow, usually in the top few feet of soil where water and oxygen are easiest to reach."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=11371s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 243,
+  "debut": 11371.38,
+  "fin": 11395.34,
+  "duree_s": 23.96,
+  "temps_estime": false,
+  "titre": "High ground, leeward slopes and drinking water sources",
+  "resume": "Once out of the city, head to high ground, ideally the leeward side of a mountain where wind has not dropped radioactive dust. Fallout settles in low areas and rain and streams wash it down into valleys and plains, so the best drinking water sources are those on high ground.",
+  "mots_cles": [
+    "high ground",
+    "leeward side",
+    "mountain",
+    "fallout settles low areas",
+    "rain and streams",
+    "valleys",
+    "drinking water sources",
+    "wind"
+  ],
+  "texte": "radioactive waste. Once you're out of the city your best bet is to head toward high ground. You're safer on the leeward side of a mountain where the wind hasn't [music] blown radioactive dust and debris onto the soil. Radioactive fallout will settle in low areas >> [music] >> and rains and streams will wash it down the mountains and into the valleys and plains below. It would be wise to learn what major drinking water sources are around your city and then head to those that are on high ground. If you can",
+  "frames": {
+    "archive": null,
+    "nb": 48,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

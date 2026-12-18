@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5644,
+  "idee_recherchee": {
+    "numero": 25,
+    "id": 25,
+    "texte": "Most trees keep the bulk of their roots shallow, usually in the top few feet of soil where water and oxygen are easiest to reach."
+  },
+  "video_id": "ZjozDAryWs0",
+  "titre_video": "Inside America's First Permanent Moon Base",
+  "url_video": "https://www.youtube.com/watch?v=ZjozDAryWs0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZjozDAryWs0&t=1161s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zjozdaryws0-src",
+  "segment_id": 34,
+  "debut": 1161.36,
+  "fin": 1205.68,
+  "duree_s": 44.32,
+  "temps_estime": false,
+  "titre": "Autonomous rovers mining cold regolith",
+  "resume": "As with construction, the solution is autonomous rovers that go into permanently shadowed regions 1.6 to 3.2 km from the base instead of humans. They drill or scoop in zones where orbital sensors suggest 5 to 30 percent water by weight, more like cosmic permafrost than a frozen lake, so you mine very cold dirt rather than ice.",
+  "mots_cles": [
+    "autonomous rovers",
+    "drills",
+    "permafrost",
+    "orbital sensors",
+    "water concentration",
+    "PSR mining",
+    "bonded water",
+    "very cold dirt"
+  ],
+  "texte": "The solution utilizes the same approach as the problem of laser-concrete. Autonomous rovers. Why send a human into those permanently shadow regions within 1 to 2 miles (1.6 - 3.2 km) of the base when you can send a robot to do the work for you? The rovers carry drills or scopes, depending on the terrain. They dig down, targeting the zones where orbital sensors suggest water ice concentrations between 5 and 30% by weight. Again, this isn’t some frozen lake caught in a pitch-black crater. It’s more like cosmic permafrost - tiny fragments of ice, maybe a few inches across, scattered through the dust. And some of that water isn’t even ice at all. It’s chemically bonded to minerals at the molecular level. Meaning… You don’t mine the ice. You mine dirt. Very, very cold dirt.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
