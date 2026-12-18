@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.6211,
+  "idee_recherchee": {
+    "numero": 52,
+    "id": 52,
+    "texte": "Surviving the bomb wasn't the ginkgo's first apocalypse: it is a living fossil whose family goes back more than 200 million years, and it made it through the asteroid that wiped out the dinosaurs."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=8005s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 132,
+  "debut": 8005.38,
+  "fin": 8044.08,
+  "duree_s": 38.7,
+  "temps_estime": false,
+  "titre": "Permian-Triassic extinction and the effects of a supervolcano eruption",
+  "resume": "A Siberian supervolcano about 251.9 million years ago caused the Permian-Triassic extinction that wiped out 95% of life, so a slightly larger eruption could finish the job. An eruption blocks the sun, rains acid, tears the ozone layer and bombards the planet with radiation.",
+  "mots_cles": [
+    "Permian-Triassic extinction",
+    "Siberian supervolcano",
+    "95% of life",
+    "acid rain",
+    "ozone layer",
+    "blocked sunlight",
+    "251.9 million years ago",
+    "volcanic side effects"
+  ],
+  "texte": "Something to keep in mind is that around 251.9 million years ago, a super volcano erupted in Siberia. It caused what's known [music] as the Permian-Triassic extinction. At this point in earth's history, 95% of all life was wiped out. So it isn't hard to imagine that a slightly larger super volcano might be able to finish the job of wiping out all life on earth. When a super volcano erupts, it spews debris into the atmosphere [music] blocking the sun. Sulfurous gas is released causing acid rains to fall across the planet. The ozone layer is torn apart and harmful radiation bombards the planet. Basically, whatever isn't destroyed by the initial eruption will be devastated by the side effects of the super volcano. [music]",
+  "frames": {
+    "archive": null,
+    "nb": 78,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.648,
+  "idee_recherchee": {
+    "numero": 52,
+    "id": 52,
+    "texte": "Surviving the bomb wasn't the ginkgo's first apocalypse: it is a living fossil whose family goes back more than 200 million years, and it made it through the asteroid that wiped out the dinosaurs."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=7993s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 164,
+  "debut": 7993.7,
+  "fin": 8025.78,
+  "duree_s": 32.08,
+  "temps_estime": false,
+  "titre": "Long-term poison: survivors inherit a ruined Earth",
+  "resume": "The radiation storms will not reach everywhere, but survivors still face years of global cooling and crop collapse, plus radiation that takes decades to fall to tolerable levels. Small groups may survive doomsday but inherit a world that will take thousands of years to become livable again, and viewers are asked what they think would happen.",
+  "mots_cles": [
+    "radiation storms",
+    "global cooling",
+    "crop collapse",
+    "survivors",
+    "thousands of years",
+    "nuclear arsenal",
+    "doomsday",
+    "humanity doomed"
+  ],
+  "texte": "The radiation storms ultimately won't reach everywhere, but survivors will still face a lengthy [music] period of global cooling lasting a few years leading to global crop collapse. Radiation that will take decades to reach [music] tolerable levels poisons humanity's survivors. In the end, small groups may survive doomsday, but they will inherit a world so poisoned [music] it'll take thousands of years to make it livable again. What do you think would happen if every country unleashed its nuclear arsenal? Would [music] any part of the world survive or would humanity be doomed? Let us know in the comments.",
+  "frames": {
+    "archive": null,
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.6278,
+  "idee_recherchee": {
+    "numero": 52,
+    "id": 52,
+    "texte": "Surviving the bomb wasn't the ginkgo's first apocalypse: it is a living fossil whose family goes back more than 200 million years, and it made it through the asteroid that wiped out the dinosaurs."
+  },
+  "video_id": "HDMAQqoMzfI",
+  "titre_video": "How Did the Dinosaurs Die?",
+  "url_video": "https://www.youtube.com/watch?v=HDMAQqoMzfI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=HDMAQqoMzfI&t=270s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-hdmaqqomzfi-src",
+  "segment_id": 16,
+  "debut": 270.55,
+  "fin": 289.64,
+  "duree_s": 19.09,
+  "temps_estime": false,
+  "titre": "Survivors: small scavengers became modern reptiles and birds",
+  "resume": "Only small scavenging animals that adapted quickly survived, living on insects and seeds and burrowing underground to escape the cold. They evolved into modern reptiles and birds, so technically dinosaurs never fully went extinct and became canaries and chickens.",
+  "mots_cles": [
+    "survivors",
+    "small scavengers",
+    "burrowing",
+    "insects and seeds",
+    "modern reptiles",
+    "birds",
+    "chickens",
+    "canaries",
+    "dinosaurs not extinct"
+  ],
+  "texte": "Only small, scavenging animals that were quickly able to adapt survived. These animals, which most likely subsisted on insects and seeds, burrowed into the ground to escape the cold. Over time these creatures evolved into modern reptiles and birds. So technically dinosaurs never fully went extinct, they just became canaries and chickens.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 38,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.6272,
+  "idee_recherchee": {
+    "numero": 52,
+    "id": 52,
+    "texte": "Surviving the bomb wasn't the ginkgo's first apocalypse: it is a living fossil whose family goes back more than 200 million years, and it made it through the asteroid that wiped out the dinosaurs."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=1054s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 19,
+  "debut": 1054.1,
+  "fin": 1086.6,
+  "duree_s": 32.5,
+  "temps_estime": false,
+  "titre": "Scientists push back: hyperbole and the Campanian eruption",
+  "resume": "Many scientists call the Times piece hyperbole, since a Yellowstone eruption would be a disaster but not kill all Americans. One eruption would not end the human race, as the Campanian Ignimbrite eruption 39,000 years ago may have helped wipe out the Neanderthals while life went on.",
+  "mots_cles": [
+    "supervolcano skeptics",
+    "Campanian Ignimbrite",
+    "Neanderthals",
+    "Mount Rainier",
+    "hyperbole",
+    "survivability"
+  ],
+  "texte": "Still, many scientists [music] would say whoever wrote that article was guilty of hyperbole. They'd say that even though it would be a terrible disaster, not even all Americans would die. There are also bigger [music] supervolcanoes in the world such as Mount Rainier in the US. For sure, a volcanic eruption [music] with its ash clouds could cause many humans to suffer over a long period of time, but one eruption wouldn't end the human race. As an example, there's the theory that the Campanian [music] Ignimbrite eruption 39,000 years ago could have helped wipe out the Neanderthals, but life went on in the long run.",
+  "frames": {
+    "archive": null,
+    "nb": 65,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

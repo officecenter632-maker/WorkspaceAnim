@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.629,
+  "idee_recherchee": {
+    "numero": 52,
+    "id": 52,
+    "texte": "Surviving the bomb wasn't the ginkgo's first apocalypse: it is a living fossil whose family goes back more than 200 million years, and it made it through the asteroid that wiped out the dinosaurs."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=4927s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 96,
+  "debut": 4927.97,
+  "fin": 4969.31,
+  "duree_s": 41.34,
+  "temps_estime": true,
+  "titre": "The aftermath: Stone Age and a chain reaction of destruction",
+  "resume": "The earth is technically recovering like a corpse cooling nicely: infrastructure is irreparably damaged, the species count is halved in a year, the human genome is bottlenecked and the Stone Age is back. 12,500 warheads erased supply chains, ecosystems and people, as fires breed soot, soot breeds ice, ice breeds famine and civilization dies in a violent chain reaction.",
+  "mots_cles": [
+    "species count halved",
+    "genome bottleneck",
+    "Stone Age",
+    "12,500 warheads",
+    "chain reaction",
+    "soot and famine",
+    "irreparable damage",
+    "end of civilization"
+  ],
+  "texte": "The earth is technically recovering, but like saying a corpse is cooling nicely. Everything once viewed as permanent is gone. The global infrastructure is irreparably damaged. [music] The species count has been halved in the span of a single year. The human genome [music] is bottlenecked to a handful of fragile survivors. And the Stone Age, it's back. 12,500 warheads were launched, [music] a number so large it feels abstract. Each bomb erased away far more than cities. Supply chains, ecosystems, [music] and people that once made the world work went with them. The destruction multiplies exponentially with each blast. [music] Fires breed soot. Soot breeds ice. Ice breeds famine. And civilization dies in a violent chain reaction.",
+  "frames": {
+    "archive": null,
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

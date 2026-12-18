@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 52,
+    "id": 52,
+    "texte": "Surviving the bomb wasn't the ginkgo's first apocalypse: it is a living fossil whose family goes back more than 200 million years, and it made it through the asteroid that wiped out the dinosaurs."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6746,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 4,
+      "debut": 55.53,
+      "fin": 80.88,
+      "titre": "The K-T extinction 66 million years ago",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6738,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 2,
+      "debut": 22.7,
+      "fin": 124.69,
+      "titre": "Number eight: the Chicxulub asteroid and the dinosaur extinction",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.648,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 164,
+      "debut": 7993.7,
+      "fin": 8025.78,
+      "titre": "Long-term poison: survivors inherit a ruined Earth",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6318,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 2,
+      "debut": 19.11,
+      "fin": 41.37,
+      "titre": "Dinosaurs lived about 200 million years across three periods",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.629,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 96,
+      "debut": 4927.97,
+      "fin": 4969.31,
+      "titre": "The aftermath: Stone Age and a chain reaction of destruction",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6278,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 16,
+      "debut": 270.55,
+      "fin": 289.64,
+      "titre": "Survivors: small scavengers became modern reptiles and birds",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6272,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 19,
+      "debut": 1054.1,
+      "fin": 1086.6,
+      "titre": "Scientists push back: hyperbole and the Campanian eruption",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6246,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 3,
+      "debut": 124.69,
+      "fin": 182.49,
+      "titre": "Past impacts: Barringer Crater and the Qingyang event",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.622,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 20,
+      "debut": 1086.6,
+      "fin": 1154.8,
+      "titre": "The Toba eruption and the genetic bottleneck debate",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.6211,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 132,
+      "debut": 8005.38,
+      "fin": 8044.08,
+      "titre": "Permian-Triassic extinction and the effects of a supervolcano eruption",
+      "frames": false
+    }
+  ]
+}

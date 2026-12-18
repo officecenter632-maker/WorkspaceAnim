@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.6318,
+  "idee_recherchee": {
+    "numero": 52,
+    "id": 52,
+    "texte": "Surviving the bomb wasn't the ginkgo's first apocalypse: it is a living fossil whose family goes back more than 200 million years, and it made it through the asteroid that wiped out the dinosaurs."
+  },
+  "video_id": "HDMAQqoMzfI",
+  "titre_video": "How Did the Dinosaurs Die?",
+  "url_video": "https://www.youtube.com/watch?v=HDMAQqoMzfI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=HDMAQqoMzfI&t=19s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-hdmaqqomzfi-src",
+  "segment_id": 2,
+  "debut": 19.11,
+  "fin": 41.37,
+  "duree_s": 22.26,
+  "temps_estime": false,
+  "titre": "Dinosaurs lived about 200 million years across three periods",
+  "resume": "Dinosaurs are thought to have roamed the earth for about 200 million years, and many types likely died out long before the final extinction. They lived during three consecutive geologic periods of the Mesozoic Era: the Triassic, Jurassic and Cretaceous, each with different species.",
+  "mots_cles": [
+    "200 million years",
+    "Mesozoic Era",
+    "Triassic",
+    "Jurassic",
+    "Cretaceous",
+    "geologic time periods",
+    "dinosaur species"
+  ],
+  "texte": "First, it’s thought that dinosaurs roamed the earth for about 200 million years. It’s likely that many types of dinosaurs lived and died out long before extinction ended them for good. There are three consecutive geologic time periods within the Mesozoic Era during which the dinosaurs lived; the Triassic, Jurassic, and Cretaceous Periods. Different dinosaur species lived during each of these three periods.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 44,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

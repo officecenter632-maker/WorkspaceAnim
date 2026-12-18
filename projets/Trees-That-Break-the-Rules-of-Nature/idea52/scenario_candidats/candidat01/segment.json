@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6746,
+  "idee_recherchee": {
+    "numero": 52,
+    "id": 52,
+    "texte": "Surviving the bomb wasn't the ginkgo's first apocalypse: it is a living fossil whose family goes back more than 200 million years, and it made it through the asteroid that wiped out the dinosaurs."
+  },
+  "video_id": "HDMAQqoMzfI",
+  "titre_video": "How Did the Dinosaurs Die?",
+  "url_video": "https://www.youtube.com/watch?v=HDMAQqoMzfI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=HDMAQqoMzfI&t=55s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-hdmaqqomzfi-src",
+  "segment_id": 4,
+  "debut": 55.53,
+  "fin": 80.88,
+  "duree_s": 25.35,
+  "temps_estime": false,
+  "titre": "The K-T extinction 66 million years ago",
+  "resume": "At the end of the Cretaceous about 75% of life on earth, from fish to trees to T-rexes, was suddenly wiped out. This event is called the Cretaceous-Tertiary or K-T extinction, dated 66 million years ago, and no dinosaur remains are found in rocks younger than that.",
+  "mots_cles": [
+    "K-T extinction",
+    "mass extinction",
+    "75% of life",
+    "66 million years ago",
+    "end of Cretaceous",
+    "geological record",
+    "dinosaur remains",
+    "fossils"
+  ],
+  "texte": "At the end of the Cretaceous period there was a mass extinction where around 75% of life on earth was suddenly wiped out. This included everything from fish, to trees to T-rexs. This event is called the Cretaceous–Tertiary or K–T extinction which occurred 66 million years ago. The extinction is apparent in the geological record; no dinosaur remains have been found in rocks younger than 66 million years.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 50,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
