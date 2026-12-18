@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.6116,
+  "idee_recherchee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "video_id": "zeVq8Pt2JCc",
+  "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+  "url_video": "https://www.youtube.com/watch?v=zeVq8Pt2JCc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zeVq8Pt2JCc&t=6928s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zevq8pt2jcc-src",
+  "segment_id": 177,
+  "debut": 6928.8,
+  "fin": 6984.24,
+  "duree_s": 55.44,
+  "temps_estime": false,
+  "titre": "Starvation: the body eats itself",
+  "resume": "Starving to death is horrific enough that during great famines some people turned to cannibalism, and the body first consumes its fat, then muscles, then vital organs. A British Medical Journal article mentions hunger strikers stopped between 21 and 40 days because they were close to death, with disease often the cause of death as the immune system fails; the pain may not be acute but the slow process is very hard, and a survivor called it a very painful, terrible way to go.",
+  "mots_cles": [
+    "starvation",
+    "hunger strikers",
+    "British Medical Journal",
+    "famine cannibalism",
+    "body eating itself",
+    "immune system failure",
+    "slow death",
+    "multiple organ failure"
+  ],
+  "texte": "Both of which at the end lead to multiple organ failure. We can't imagine that something like starving [music] to death could be anything but horrific. This is why during great famines, some people have turned to cannibalism out of sheer desperation. With starvation, your body literally starts eating itself. Once the fat's gone, it starts taking [music] the muscles. And after that, the vital organs are affected in a bad way. It's hard to say just how long it takes because everyone is different. But an article in the British Medical Journal mentioned a bunch of hunger strikers who were stopped somewhere between 21 and 40 days because the people who were starving were on death's door. The cause of death is often disease since [music] without food the body's immune system can't function properly. This is a very slow death and while the pain might not be acute, the long process must be extremely difficult. Just to give you a real world example, one person said this about his lucky escape from starvation. Very painful, very terrible way to go. I wouldn't wish it on anybody. [music] The",
+  "frames": {
+    "archive": null,
+    "nb": 111,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

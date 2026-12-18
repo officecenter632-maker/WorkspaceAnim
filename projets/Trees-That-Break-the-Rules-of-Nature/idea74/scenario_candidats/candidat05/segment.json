@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.609,
+  "idee_recherchee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "video_id": "_uvJCjS3_Ao",
+  "titre_video": "Forced to Eat Molten Gold - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=_uvJCjS3_Ao",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=_uvJCjS3_Ao&t=95s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-uvjcjs3-ao-src",
+  "segment_id": 3,
+  "debut": 95.44,
+  "fin": 144.0,
+  "duree_s": 48.56,
+  "temps_estime": false,
+  "titre": "Legends of Valdivia's death and the molten gold version",
+  "resume": "Presents several competing tales of Valdivia's death: arms cut off and eaten, torture for three days, heart eaten by Mapuche leaders. The narrator prefers the story told by Pedro Mariño de Lobera, in which Valdivia was killed by having molten gold, the thing the Spanish craved, poured down his throat. The segment then introduces other cases of this punishment.",
+  "mots_cles": [
+    "Valdivia death",
+    "Pedro Mariño de Lobera",
+    "molten gold execution",
+    "Mapuche",
+    "legend",
+    "torture",
+    "Spanish conquistador",
+    "gold down the throat"
+  ],
+  "texte": "There are some different tales as to what actually happened, but as a man once famously said, “When the legend becomes fact, print the legend.” Did Valdivia offer the Indians a bunch of animals and promise to leave their land only to get his arms lopped off? Maybe. Were those arms roasted and eaten in front of him? Perhaps. Was he tortured for three days which ended with him getting his heart pulled out and eaten by the Mapuche leaders? Possibly. But we’d like to believe a story told by another conquistador at the time, Pedro Mariño de Lobera, a story that was very popular in Chile in those days. It goes that since the Spanish were so desperate to have all that Chilean gold, they could bloody well have it. Well, at least some. It was melted down and given to Valdivia via his throat. Before we tell how this would have gone down and how it might have felt, let’s see if there are other instances in history of a person getting a bucket of molten gold thrown down their neck. You’re in luck viewers because we found another story.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

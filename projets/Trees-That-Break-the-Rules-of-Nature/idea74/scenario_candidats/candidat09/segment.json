@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5995,
+  "idee_recherchee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "video_id": "rLJ4zv1f3d8",
+  "titre_video": "Did This Cannibal Couple Eat 30 People?",
+  "url_video": "https://www.youtube.com/watch?v=rLJ4zv1f3d8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rLJ4zv1f3d8&t=180s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rlj4zv1f3d8-src",
+  "segment_id": 8,
+  "debut": 180.46,
+  "fin": 204.71,
+  "duree_s": 24.25,
+  "temps_estime": false,
+  "titre": "Two decades of killing, head on a platter and Corvalol",
+  "resume": "The couple are thought to have killed for around two decades; a photo dated 28 December 1999 appears to show a human head on a serving plate with fruit, reportedly served for Christmas dinner. They allegedly sedated victims with the tranquilizer Corvalol before killing them and processing the bodies, though the story is unclear.",
+  "mots_cles": [
+    "two decades",
+    "head on a plate",
+    "1999 photo",
+    "Christmas dinner",
+    "Corvalol",
+    "tranquilizer",
+    "sedate victims",
+    "dismember"
+  ],
+  "texte": "It’s thought they had been killing for around two decades. The BBC writes, “One photograph is dated 28 December 1999 and appears to show a human head on a serving plate with fruit.” Apparently, that was served for Christmas dinner. The couple, it’s reported, used the tranquilizer Corvalol to sedate their victims. Then the victims would be killed, and the couple would go to work on their body parts. This at least is what investigators believed they did, the story is not all that clear.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 49,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

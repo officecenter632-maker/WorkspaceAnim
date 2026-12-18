@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5989,
+  "idee_recherchee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "video_id": "Cv96qNHQet8",
+  "titre_video": "20 US Foods You Never Knew Were Illegal To Eat",
+  "url_video": "https://www.youtube.com/watch?v=Cv96qNHQet8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Cv96qNHQet8&t=205s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-cv96qnhqet8-src",
+  "segment_id": 6,
+  "debut": 205.42,
+  "fin": 244.42,
+  "duree_s": 39.0,
+  "temps_estime": false,
+  "titre": "#16 Ackee",
+  "resume": "Ackee, Jamaica's national fruit, has a nutty flavor and scrambled-egg texture and is used in ackee and saltfish. Unripe ackee contains hypoglycin A, a toxin that causes hypoglycemia and dehydration. The raw fruit has been banned by the FDA since 1973, though regulated canned and frozen ackee is available.",
+  "mots_cles": [
+    "ackee",
+    "Jamaica",
+    "ackee and saltfish",
+    "hypoglycin A",
+    "hypoglycemia",
+    "FDA ban 1973",
+    "unripe fruit",
+    "canned ackee",
+    "toxin"
+  ],
+  "texte": "#16. Ackee The national fruit of Jamaica, Ackee has been described as being a nutty fruit with the texture of scrambled eggs. That’s made it a common component in the breakfast dish Ackee and Saltfish. But while it’s a staple on the island nation, it poses a danger if not handled carefully. When the fruit is unripe, it’s loaded with hypoglycin A, a toxin that can cause hypoglycemia and dehydration by impeding the body’s ability to lower blood sugar. The raw fruit has been banned since 1973 by the FDA, but not all hope is lost for fans of the Jamaican treat - canned and frozen fruits are available, although carefully regulated. But none of these foods can easily kill you. That’s not true for this next one.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 78,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6243,
+      "video_id": "CxiNNLEJGs8",
+      "titre_video": "50 Most Painful Punishments in the History of Mankind",
+      "segment_id": 50,
+      "debut": 1755.76,
+      "fin": 1781.04,
+      "titre": "Number 2: The Pear of Anguish",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6173,
+      "video_id": "DO_2lNje_bs",
+      "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "segment_id": 69,
+      "debut": 2799.76,
+      "fin": 2838.94,
+      "titre": "Number 16: ackee",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6118,
+      "video_id": "mCKFk9tzCfk",
+      "titre_video": "ER Doctors Reveals Insane Sex Injuries",
+      "segment_id": 6,
+      "debut": 192.28,
+      "fin": 237.6,
+      "titre": "#10 Love Sucks: fatal hickey and blood clots",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6116,
+      "video_id": "zeVq8Pt2JCc",
+      "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+      "segment_id": 177,
+      "debut": 6928.8,
+      "fin": 6984.24,
+      "titre": "Starvation: the body eats itself",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.609,
+      "video_id": "_uvJCjS3_Ao",
+      "titre_video": "Forced to Eat Molten Gold - Worst Punishments in the History of Mankind",
+      "segment_id": 3,
+      "debut": 95.44,
+      "fin": 144.0,
+      "titre": "Legends of Valdivia's death and the molten gold version",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6076,
+      "video_id": "TBZ6xp1Ddl0",
+      "titre_video": "Burned Alive - Worst Ways to Die",
+      "segment_id": 13,
+      "debut": 305.26,
+      "fin": 346.95,
+      "titre": "Small fires and death by suffocation",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6033,
+      "video_id": "kUEkTYd9Bv0",
+      "titre_video": "What Happens When You Overdose",
+      "segment_id": 5,
+      "debut": 139.24,
+      "fin": 196.4,
+      "titre": "Cocaine toxicity stages two and three, and cutting agents",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6022,
+      "video_id": "_uvJCjS3_Ao",
+      "titre_video": "Forced to Eat Molten Gold - Worst Punishments in the History of Mankind",
+      "segment_id": 8,
+      "debut": 289.76,
+      "fin": 326.0,
+      "titre": "Dutch scientists investigate the 1599 Ecuador governor case",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5995,
+      "video_id": "rLJ4zv1f3d8",
+      "titre_video": "Did This Cannibal Couple Eat 30 People?",
+      "segment_id": 8,
+      "debut": 180.46,
+      "fin": 204.71,
+      "titre": "Two decades of killing, head on a platter and Corvalol",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5989,
+      "video_id": "Cv96qNHQet8",
+      "titre_video": "20 US Foods You Never Knew Were Illegal To Eat",
+      "segment_id": 6,
+      "debut": 205.42,
+      "fin": 244.42,
+      "titre": "#16 Ackee",
+      "frames": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.6173,
+  "idee_recherchee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "video_id": "DO_2lNje_bs",
+  "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+  "url_video": "https://www.youtube.com/watch?v=DO_2lNje_bs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DO_2lNje_bs&t=2799s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+  "segment_id": 69,
+  "debut": 2799.76,
+  "fin": 2838.94,
+  "duree_s": 39.18,
+  "temps_estime": true,
+  "titre": "Number 16: ackee",
+  "resume": "Ackee is Jamaica's national fruit, with a nutty taste and scrambled-egg texture, used in the breakfast dish ackee and saltfish. Unripe ackee contains the toxin hypoglycin A, which can cause hypoglycemia and dehydration, so the FDA banned the raw fruit in 1973 while canned and frozen ackee are available under strict regulation.",
+  "mots_cles": [
+    "ackee",
+    "Jamaica",
+    "ackee and saltfish",
+    "hypoglycin A",
+    "hypoglycemia",
+    "FDA ban 1973",
+    "canned ackee",
+    "number 16"
+  ],
+  "texte": "This next food might be banned in America, but it's iconic in Jamaica. Number 16, ackee. The national fruit of Jamaica, ackee has been described [music] as being a nutty fruit with a texture of scrambled eggs. That's made it a common component in the breakfast dish ackee and saltfish. But, while it's a staple in the island nation, it poses a danger if not handled correctly. When the fruit is unripe, it's loaded with hypoglycin A, a toxin that can cause hypoglycemia and dehydration by impeding the body's ability to lower blood sugar. The [music] raw fruit has been banned since 1973 by the FDA, but not all hope is lost for fans of the Jamaican treat. Canned and frozen fruits are available, although carefully regulated.",
+  "frames": {
+    "archive": null,
+    "nb": 78,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

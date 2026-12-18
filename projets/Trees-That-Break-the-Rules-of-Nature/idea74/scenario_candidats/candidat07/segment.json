@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.6033,
+  "idee_recherchee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "video_id": "kUEkTYd9Bv0",
+  "titre_video": "What Happens When You Overdose",
+  "url_video": "https://www.youtube.com/watch?v=kUEkTYd9Bv0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=kUEkTYd9Bv0&t=139s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-kuektyd9bv0-src",
+  "segment_id": 5,
+  "debut": 139.24,
+  "fin": 196.4,
+  "duree_s": 57.16,
+  "temps_estime": false,
+  "titre": "Cocaine toxicity stages two and three, and cutting agents",
+  "resume": "Stage two brings encephalopathy (brain damage), seizures, hypertension, higher body temperature and arrhythmia; stage three can involve loss of reflexes, hypotension, cardiac arrest, respiratory failure, coma and death. The host urges catching it in stage one, and notes that cocaine cut with other chemicals is far more dangerous.",
+  "mots_cles": [
+    "stage two",
+    "stage three",
+    "encephalopathy",
+    "seizures",
+    "cardiac arrest",
+    "respiratory failure",
+    "coma",
+    "cocaine cut with chemicals"
+  ],
+  "texte": "But if medical attention isn’t sought, things will progress to stage two of acute cocaine toxicity. This means an increased risk of Encephalopathy - in layman’s terms, brain damage - seizures, hypertension, even further increases in body temperature, and heart arrhythmia. This is the real danger zone - as anyone who suffers from epilepsy can tell you, seizures are nothing to mess with. But in truly severe cases of cocaine toxicity, it can get worse. Stage three, for many, is a point of no return. You may see a loss of reflexes, hypotension, cardiac arrest, a loss of vital functions, and respiratory failure. If you don’t get medical attention in time, you may slip into a coma and die. This is why, if you believe you or someone else is suffering from acute cocaine toxicity, you need to be vigilant and catch it while you’re still in stage one - Or you may not get another chance. Cocaine also becomes an order of magnitude more dangerous when cut with other chemicals, but stay tuned; we’ll get more into that later.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 114,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

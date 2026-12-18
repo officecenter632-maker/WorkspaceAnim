@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.6118,
+  "idee_recherchee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "video_id": "mCKFk9tzCfk",
+  "titre_video": "ER Doctors Reveals Insane Sex Injuries",
+  "url_video": "https://www.youtube.com/watch?v=mCKFk9tzCfk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=mCKFk9tzCfk&t=192s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-mckfk9tzcfk-src",
+  "segment_id": 6,
+  "debut": 192.28,
+  "fin": 237.6,
+  "duree_s": 45.32,
+  "temps_estime": false,
+  "titre": "#10 Love Sucks: fatal hickey and blood clots",
+  "resume": "Julio Macias Gonzalez, a 17-year-old from Mexico City, died after a hickey from his 24-year-old girlfriend caused a blood clot in a neck artery that traveled to his brain, causing seizures. A 44-year-old woman also suffered a stroke and arm paralysis likely from a love bite clot.",
+  "mots_cles": [
+    "hickey",
+    "love bite",
+    "blood clot",
+    "stroke",
+    "Julio Macias Gonzalez",
+    "Mexico City",
+    "artery",
+    "paralysis"
+  ],
+  "texte": "#10. Love Sucks No one likes a bad kisser, but if your girlfriend’s rocking vampire powers, a bite and a suck could be deadly. Sounds wild, but it really happened to Julio Macias Gonzalez, a seventeen year old boy from Mexico City. Julio’s 24-year-old girlfriend - which is already a pretty sus age gap- gave him a hickey on his neck, causing a blood clot to form in a major artery. The clot traveled up to his brain later that night, causing seizures and then death. This isn’t unprecedented, either. A 44 year old woman suffered a stroke that left one of her arms paralyzed, with doctors believing it was very likely a result of another love bite-induced blood clot. So be careful who you let near your neck! But sometimes the pain comes in a little lower.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 91,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6243,
+  "idee_recherchee": {
+    "numero": 74,
+    "id": 74,
+    "texte": "Its fruit is even worse, called in Spanish the manzanilla de la muerte, the little apple of death: in 2000 a radiologist on vacation in Tobago wrote of biting into one, which tasted sweet, then turned peppery, then burning pain and a throat so tight she could barely swallow."
+  },
+  "video_id": "CxiNNLEJGs8",
+  "titre_video": "50 Most Painful Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=CxiNNLEJGs8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=CxiNNLEJGs8&t=1755s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-cxinnlejgs8-src",
+  "segment_id": 50,
+  "debut": 1755.76,
+  "fin": 1781.04,
+  "duree_s": 25.28,
+  "temps_estime": false,
+  "titre": "Number 2: The Pear of Anguish",
+  "resume": "The Pear of Anguish, or choke pear, was a device that expanded like a flower when a crank was turned, used in the throat to leave traumatic memories rather than kill. The segment hints it was also used on other orifices.",
+  "mots_cles": [
+    "pear of anguish",
+    "choke pear",
+    "expanding device",
+    "crank",
+    "throat",
+    "torture instrument",
+    "medieval",
+    "trauma"
+  ],
+  "texte": "Number 2: The Pear of Anguish! This elegant but horrifying little device, also known as the choke pear, was designed to expand out like a flower as the crank on the back is twisted. It wouldn’t kill the victims, but this singularly unpleasant device expanding in your throat was sure to leave you with traumatic memories for the rest of your life. Though sadly, the mouth was not the only orifice that the pear of anguish was used to torment… And of course…",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
