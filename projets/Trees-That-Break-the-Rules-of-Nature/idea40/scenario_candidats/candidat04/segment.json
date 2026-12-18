@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5357,
+  "idee_recherchee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "video_id": "pldc60WUHLw",
+  "titre_video": "DUMBEST Mistakes That Got Serial Killers Caught",
+  "url_video": "https://www.youtube.com/watch?v=pldc60WUHLw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=pldc60WUHLw&t=63s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pldc60wuhlw-src",
+  "segment_id": 3,
+  "debut": 63.28,
+  "fin": 108.16,
+  "duree_s": 44.88,
+  "temps_estime": false,
+  "titre": "Nelson caught after visiting the barber",
+  "resume": "Nelson's last victim, Emily Patterson, scratched his scalp and pulled out hair before he killed her with a hammer. Vain, he went to barber Nicholas Tabor for a shave and haircut; the barber noticed blood and scratches, became a key witness, and Nelson was hanged.",
+  "mots_cles": [
+    "Emily Patterson",
+    "barber",
+    "Nicholas Tabor",
+    "haircut",
+    "scratches",
+    "witness",
+    "hanged",
+    "hammer"
+  ],
+  "texte": "Earle’s last victim, Emily Patterson, put up a real fight before Earle bludgeoned her to death with a hammer. She scratched at his head as he overpowered her, even pulling out some tufts of hair. Earle, being weirdly vain for someone they called Gorilla Man, went to a local barber for a shave and a haircut afterwards. The barber, Nicholas Tabor, noticed the blood in Earle’s hair and the vicious scratches on his scalp. When he brought it up, Earle got agitated, demanded he not touch the wounds, and left. The humble barber would soon be one of the key witnesses pointing the police in Earle’s direction, which put him on a direct collision course with the hangman’s noose. But, at least he died with a fresh new cut. Earle’s defeat is definitely humiliating. Not quite as humiliating as getting absolutely clapped by one of your own victims, though…",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 90,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

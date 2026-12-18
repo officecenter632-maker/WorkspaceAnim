@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5538,
+  "idee_recherchee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "video_id": "DO_2lNje_bs",
+  "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+  "url_video": "https://www.youtube.com/watch?v=DO_2lNje_bs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DO_2lNje_bs&t=5827s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+  "segment_id": 148,
+  "debut": 5827.34,
+  "fin": 5871.47,
+  "duree_s": 44.13,
+  "temps_estime": true,
+  "titre": "Number 7: switchblades - the 1958 ban",
+  "resume": "After a 1950s scare about a switchblade crime wave, with little real evidence of young delinquents using them, Congress banned the sale, manufacture and importation of switchblades in 1958. Most states banned possession, dozens of countries followed, but places like Poland and Mexico remain havens.",
+  "mots_cles": [
+    "switchblade ban",
+    "1958",
+    "Congress",
+    "crime wave",
+    "juvenile delinquents",
+    "Poland",
+    "Mexico",
+    "personal possession"
+  ],
+  "texte": "And after a wave of switchblade-related crime, [music] the government sprung into action. During the 1950s, there was a lot of alarm over a switchblade crime wave. While there was no real evidence that an army of young delinquents was cutting people with switchblades, it didn't stop Congress. In 1958, the US Congress passed a law prohibiting the sale, manufacture, or importation of switchblades across the United States. Most states soon introduced their own laws banning the personal possession of switchblades and harshly punishing anyone who used them in a crime. Most of the rest of the world soon followed with dozens of nations declaring themselves switchblade-free zones. But if you're a fan of this old-timey weapon, places like Poland and Mexico are [music] still havens. It's not hard to see why this next item is highly illegal.",
+  "frames": {
+    "archive": null,
+    "nb": 88,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

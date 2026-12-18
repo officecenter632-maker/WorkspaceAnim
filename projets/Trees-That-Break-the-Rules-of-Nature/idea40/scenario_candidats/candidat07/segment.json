@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5295,
+  "idee_recherchee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "video_id": "SsDoIBqtmr8",
+  "titre_video": "INSANE Conspiracy Theories That Turned Out to be TRUE",
+  "url_video": "https://www.youtube.com/watch?v=SsDoIBqtmr8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=SsDoIBqtmr8&t=714s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ssdoibqtmr8-src",
+  "segment_id": 12,
+  "debut": 714.55,
+  "fin": 751.21,
+  "duree_s": 36.66,
+  "temps_estime": false,
+  "titre": "Tuskegee aftermath: 40 years, apology and distrust",
+  "resume": "The Tuskegee study caused lasting damage, including distrust of government healthcare in many African-American communities. It continued for 40 years until 1972. President Bill Clinton formally apologized in 1997 and agreed to fund a bioethics center at Tuskegee University.",
+  "mots_cles": [
+    "Tuskegee",
+    "Bill Clinton apology",
+    "1997",
+    "1972",
+    "medical distrust",
+    "African-American communities",
+    "bioethics center",
+    "Tuskegee University",
+    "informed consent"
+  ],
+  "texte": "Hundreds of innocent black lives were destroyed just to learn more about a disease. This has led to a lack of trust in government healthcare in many African-American communities to this day . Another sad thing is that this experiment officially lasted until 1972. Yes, that's true . They continued that study for 40 years . It was some relief when then-President Bill Clinton formally apologized for the experiment in 1997. He also agreed to invest in establishing the National Center for Bioethics and Research and Healthcare at Tuskegee University to prevent something like this from happening again.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 73,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

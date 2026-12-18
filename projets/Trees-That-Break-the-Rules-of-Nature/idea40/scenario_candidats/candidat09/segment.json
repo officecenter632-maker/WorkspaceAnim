@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5267,
+  "idee_recherchee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "video_id": "tehBa2ZjG-I",
+  "titre_video": "Why You Don't Want to Earn $150,000 to $250,000",
+  "url_video": "https://www.youtube.com/watch?v=tehBa2ZjG-I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=tehBa2ZjG-I&t=131s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tehba2zjg-i-src",
+  "segment_id": 6,
+  "debut": 131.33,
+  "fin": 148.01,
+  "duree_s": 16.68,
+  "temps_estime": false,
+  "titre": "The classic path to success looks precarious",
+  "resume": "Young professionals were told to go to college, get a degree and climb the corporate ladder, advice passed from parents to the latest generation. That advice now looks more precarious than ever.",
+  "mots_cles": [
+    "college degree",
+    "corporate ladder",
+    "path to success",
+    "young professionals",
+    "career advice",
+    "generational advice"
+  ],
+  "texte": "From the time they were young, young professionals were told there was a classic path to success. Go to college, get a degree and work their way up the corporate ladder. That advice was passed down from their parents and now, it’s being told to the latest generation. But that advice is looking more precarious than ever.",
+  "frames": {
+    "archive": null,
+    "nb": 34,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5276,
+  "idee_recherchee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "video_id": "r8mu868qqBA",
+  "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+  "url_video": "https://www.youtube.com/watch?v=r8mu868qqBA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=r8mu868qqBA&t=807s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-r8mu868qqba-src",
+  "segment_id": 24,
+  "debut": 807.12,
+  "fin": 850.08,
+  "duree_s": 42.96,
+  "temps_estime": false,
+  "titre": "Burned with incense and spread along the Silk Road",
+  "resume": "Cannabis was probably burned with incense in a small closed space and the vapors inhaled, not smoked as today. Because the region lay on the Silk Road, the find marks both the start of purposeful use and its spread, as archaeobotanist Robert Spengler notes.",
+  "mots_cles": [
+    "incense",
+    "inhaling vapors",
+    "Silk Road",
+    "trade routes",
+    "Robert Spengler",
+    "archaeobotanist",
+    "spread of cannabis",
+    "smoking"
+  ],
+  "texte": "Back then, it would not have been ingested the same way it was today. Instead of being smoked, it would have been burned alongside incense in a small, closed space. People who wanted to get high would gather and inhale the vapors. Why does that matter so much? Because we may be looking at the first use of weed by ancient people to get high; but also because, while the area is remote today, it used to be around the Silk Road. One of the biggest and most important trade routes in the ancient world. This find not only marks the start of people purposely high, but the spread of it as well. As archaeobotanist Robert Spengler says, “...that knowledge of cannabis smoking and specific… varieties of the cannabis plant were among the cultural traditions that spread along these exchange routes.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 86,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

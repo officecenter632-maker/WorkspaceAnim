@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5569,
+      "video_id": "DO_2lNje_bs",
+      "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "segment_id": 19,
+      "debut": 687.53,
+      "fin": 720.66,
+      "titre": "The real case: Johns Hopkins student in 2009",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5538,
+      "video_id": "DO_2lNje_bs",
+      "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "segment_id": 148,
+      "debut": 5827.34,
+      "fin": 5871.47,
+      "titre": "Number 7: switchblades - the 1958 ban",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5508,
+      "video_id": "DO_2lNje_bs",
+      "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "segment_id": 6,
+      "debut": 228.2,
+      "fin": 280.04,
+      "titre": "Why Boulder banned outdoor couches: couch burning",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5357,
+      "video_id": "pldc60WUHLw",
+      "titre_video": "DUMBEST Mistakes That Got Serial Killers Caught",
+      "segment_id": 3,
+      "debut": 63.28,
+      "fin": 108.16,
+      "titre": "Nelson caught after visiting the barber",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5344,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 3,
+      "debut": 83.59,
+      "fin": 162.64,
+      "titre": "Number 14: Operation Paul Bunyan, the tree-cutting show of force",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5308,
+      "video_id": "AfOZ-MXe4uQ",
+      "titre_video": "50 Insane Declassified MI6 Secrets You Didn’t Know",
+      "segment_id": 24,
+      "debut": 697.32,
+      "fin": 716.64,
+      "titre": "Myth of Cumming cutting off his own leg",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5295,
+      "video_id": "SsDoIBqtmr8",
+      "titre_video": "INSANE Conspiracy Theories That Turned Out to be TRUE",
+      "segment_id": 12,
+      "debut": 714.55,
+      "fin": 751.21,
+      "titre": "Tuskegee aftermath: 40 years, apology and distrust",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5276,
+      "video_id": "r8mu868qqBA",
+      "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "segment_id": 24,
+      "debut": 807.12,
+      "fin": 850.08,
+      "titre": "Burned with incense and spread along the Silk Road",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5267,
+      "video_id": "tehBa2ZjG-I",
+      "titre_video": "Why You Don't Want to Earn $150,000 to $250,000",
+      "segment_id": 6,
+      "debut": 131.33,
+      "fin": 148.01,
+      "titre": "The classic path to success looks precarious",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5246,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 1,
+      "debut": 0.32,
+      "fin": 38.0,
+      "titre": "Hook: researchers caught by a pyroclastic flow at Mount Unzen",
+      "frames": true
+    }
+  ]
+}

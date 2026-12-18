@@ -1,0 +1,39 @@
+{
+  "rang": 6,
+  "score": 0.5308,
+  "idee_recherchee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "video_id": "AfOZ-MXe4uQ",
+  "titre_video": "50 Insane Declassified MI6 Secrets You Didn’t Know",
+  "url_video": "https://www.youtube.com/watch?v=AfOZ-MXe4uQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AfOZ-MXe4uQ&t=697s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-afoz-mxe4uq-src",
+  "segment_id": 24,
+  "debut": 697.32,
+  "fin": 716.64,
+  "duree_s": 19.32,
+  "temps_estime": true,
+  "titre": "Myth of Cumming cutting off his own leg",
+  "resume": "Storytellers claim Mansfield Cumming cut off his leg with a penknife after being trapped in a car crash that killed his son. Records report that the leg was amputated.",
+  "mots_cles": [
+    "Mansfield Cumming",
+    "leg amputation",
+    "penknife",
+    "car crash",
+    "myth",
+    "son"
+  ],
+  "texte": "But that's not the only myth about the British Secret Intelligence Service, though. Some storytellers have perpetrated the tale that the chief of the MI6, Mansfield-Cumming, used a pen knife to hack off his leg when he was trapped in a car crash that killed his son. Records report, however, that the leg was amputated.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 39,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

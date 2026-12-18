@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5508,
+  "idee_recherchee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "video_id": "DO_2lNje_bs",
+  "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+  "url_video": "https://www.youtube.com/watch?v=DO_2lNje_bs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DO_2lNje_bs&t=228s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+  "segment_id": 6,
+  "debut": 228.2,
+  "fin": 280.04,
+  "duree_s": 51.84,
+  "temps_estime": false,
+  "titre": "Why Boulder banned outdoor couches: couch burning",
+  "resume": "Drunk students near the University of Colorado stole couches off porches and burned them after sporting victories, and the New York Times reported the ordinance in 2002. About 100 couches were burned before the law, and officials feared much more serious fires.",
+  "mots_cles": [
+    "couch burning",
+    "University of Colorado",
+    "drunk students",
+    "New York Times 2002",
+    "arson",
+    "sporting victories",
+    "ordinance"
+  ],
+  "texte": "on your couch. We found the reason for why this piece of crazy [music] legislation was made and it seems young drunk people are to blame. It turns out that some of those folks started a craze of outdoor couch [music] burning. The New York Times wrote this in 2002. \"Appalled by several small but [music] destructive disturbances near the University of Colorado in the last few years, events in which inebriated students invariably stole couches off of porches >> [music] >> and burned them, Boulder officials last week approved an ordinance that forbids keeping upholstered furniture outside.\" The article explained that after certain sporting victories, [music] young guys would celebrate by prowling the streets looking for couches and comfortable chairs to set on fire. [music] They'd notched up around 100 victims before the law came into effect, effectively spoiling porch comfort [music] for a lot of innocent Boulder residents. The mob of drunk arsonists, said local authorities, could have caused much more serious fires, and something had to be done. Dirty tires. It seems you can be a",
+  "frames": {
+    "archive": null,
+    "nb": 104,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.5569,
+  "idee_recherchee": {
+    "numero": 40,
+    "id": 40,
+    "texte": "Studying such old trees hasn't always gone well: in 1964 a graduate student in Nevada, whose tool got stuck in a bristlecone, was reportedly given permission to cut it down."
+  },
+  "video_id": "DO_2lNje_bs",
+  "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+  "url_video": "https://www.youtube.com/watch?v=DO_2lNje_bs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DO_2lNje_bs&t=687s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+  "segment_id": 19,
+  "debut": 687.53,
+  "fin": 720.66,
+  "duree_s": 33.13,
+  "temps_estime": true,
+  "titre": "The real case: Johns Hopkins student in 2009",
+  "resume": "The scene was a real 2009 incident in which a Johns Hopkins University student killed an intruder who lunged at him after trying to steal from his garage. The sword was legally owned, the court found he reasonably feared death or serious injury, and he was not charged.",
+  "mots_cles": [
+    "Johns Hopkins",
+    "2009",
+    "intruder",
+    "sword",
+    "self-defense",
+    "not charged",
+    "defend property"
+  ],
+  "texte": "It's not so easy to answer, is it? As you'll see many times today, sometimes you can lawfully kill someone, but it's usually a matter of intense controversy. The scene we just talked about actually happened. In 2009, a student at Johns Hopkins University took his sword and slashed an intruder who lunged at him after trying to steal from his garage. The sword was legally owned and the cops later said anyone has the right to defend their property. The court found that the student reasonably believed he was in danger of death or serious bodily injury, and so he wasn't charged for killing the man. Would the same have happened elsewhere?",
+  "frames": {
+    "archive": null,
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
