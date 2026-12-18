@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5745,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "DF7CnmTrGfA",
+  "titre_video": "Dumb Reason The US Lost A $1.4 Billion Aircraft",
+  "url_video": "https://www.youtube.com/watch?v=DF7CnmTrGfA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DF7CnmTrGfA&t=374s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-df7cnmtrgfa-src",
+  "segment_id": 15,
+  "debut": 374.5,
+  "fin": 393.38,
+  "duree_s": 18.88,
+  "temps_estime": false,
+  "titre": "Guam rain, condensation and miscalibration",
+  "resume": "Heavy rain storms in Guam caused condensation to build up inside the Spirit of Kansas's air data sensors in the days before its return home. The condensation led maintenance crews to calibrate the flight computer incorrectly.",
+  "mots_cles": [
+    "condensation",
+    "moisture in sensors",
+    "calibration error",
+    "heavy rain",
+    "Guam",
+    "air data sensors",
+    "root cause"
+  ],
+  "texte": "In the days leading up to the Spirit of Kansas's return home, Guam had suffered from massive rain storms, and all that rain had led to accumulation of condensation inside of the plane's air-data sensors. The condensation had led to maintenance crews improperly calibrating the B-2's computer for flight operations, and now the big plane would suffer for it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 38,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

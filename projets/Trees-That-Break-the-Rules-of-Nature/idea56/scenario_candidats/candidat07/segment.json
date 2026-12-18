@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5724,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "PWzQXxpLmB0",
+  "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+  "url_video": "https://www.youtube.com/watch?v=PWzQXxpLmB0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PWzQXxpLmB0&t=806s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pwzqxxplmb0-src",
+  "segment_id": 19,
+  "debut": 806.18,
+  "fin": 877.64,
+  "duree_s": 71.46,
+  "temps_estime": false,
+  "titre": "Build a waterproof stick hut",
+  "resume": "In warmer months, lean large branches into a dome, cover it with several layers of leafy branches and hold them down with heavy branches to block wind and rain. A layer of wet river mud under the outer branches waterproofs the hut once it dries.",
+  "mots_cles": [
+    "stick hut",
+    "debris shelter",
+    "branches",
+    "dome",
+    "waterproofing",
+    "river mud",
+    "summer shelter",
+    "rain protection"
+  ],
+  "texte": "In the warmer months, building a mound-type stick hut is easy and quick, plus surprisingly sturdy and good at keeping out rain and wind if built correctly. Start by finding large, sturdy branches to act as the foundation, and lay them against each other so they form a large dome. The weight of the branches leaning against each other should be sufficient to keep them propped up, so your initial foundation is probably going to require a lot of large, thick branches. After this layer though you'll want to find smaller, leafy branches to cover up the first layer thoroughly. Then simply repeat for at least three more layers to create multiple layers of leafy branches over your foundation of thick, strong branches. Once that's done, add a final layer of thick, strong branches to make sure that a strong wind doesn't blow your thinner, leafy branches away. In essence what you've done is created a multi-layer structure that will be very effective at keeping wind and even rain out, though you may have a few small leaks in places. If you want to take your shelter-building game to a whole new level though, fill buckets with fresh, wet river mud and smear a layer of mud in between the leafy layers and the final layer of thick branches. Once the mud dries and hardens you'll have waterproofed your makeshift house, and you'll be riding out the apocalypse in true hobo fashion.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 143,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

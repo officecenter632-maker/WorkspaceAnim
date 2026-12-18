@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5805,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "H7buemdxULY",
+  "titre_video": "120° Heat - Wear Black Robes!",
+  "url_video": "https://www.youtube.com/watch?v=H7buemdxULY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=H7buemdxULY&t=780s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-h7buemdxuly-src",
+  "segment_id": 25,
+  "debut": 780.8,
+  "fin": 820.56,
+  "duree_s": 39.76,
+  "temps_estime": false,
+  "titre": "Is the thawb the key to fighting climate change?",
+  "resume": "As the world heats up, it is tempting to think the Middle East solved the problem and that designer thawbs could be worn in Paris and New York. But the thawb solves only extreme dry desert heat, not humid jungle and rainforest heat or dense cityscapes that trap heat.",
+  "mots_cles": [
+    "climate change",
+    "thawb limits",
+    "humid heat",
+    "rainforest",
+    "cityscape heat",
+    "dry heat solution",
+    "fashion"
+  ],
+  "texte": "So is this the key to fending off climate change? The world is getting hotter. For many people, it’s less a question of getting comfortable in the summer than surviving it. It’s tempting to look to the Middle East and think they’ve solved the problem. No doubt fashion houses will be very happy to start dropping designer thawbs for people to wear on extremely hot days in Paris and New York. But unfortunately, life isn’t that easy. The thawb is designed to solve exactly one problem: extreme, dry heat in a desert climate. For many people around the world, the heat is paired with extreme humidity in jungle and rainforest climates, or they’re dealing with high heat in densely-packed cityscapes where the landscape itself traps the heat all around them.",
+  "frames": {
+    "archive": null,
+    "nb": 80,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5572,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "PngGVt0ZKoc",
+  "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+  "url_video": "https://www.youtube.com/watch?v=PngGVt0ZKoc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PngGVt0ZKoc&t=349s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pnggvt0zkoc-src",
+  "segment_id": 12,
+  "debut": 349.46,
+  "fin": 386.55,
+  "duree_s": 37.09,
+  "temps_estime": false,
+  "titre": "Atmospheric collapse: winds, blizzards and gas separation",
+  "resume": "As the poles cool, the atmosphere's height drops and strong winds blow toward the equator, disrupting the jet stream. Water vapor condenses into snow and blizzards, and the atmosphere begins separating into gases by density, with denser gases sinking and reducing breathable air.",
+  "mots_cles": [
+    "atmosphere",
+    "winds toward equator",
+    "jet stream",
+    "blizzards",
+    "water vapor condensation",
+    "gas separation by density",
+    "breathable air",
+    "atmospheric height"
+  ],
+  "texte": "As the poles of the earth cooled, the overall atmospheric height would begin to drop as density grew. As the atmosphere drops, strong winds would begin to blow towards the equator worldwide. These winds would increasingly grow colder and disrupt the jet stream, most likely creating strong currents at ground level. The water vapor in our atmosphere would condense and it would snow in most regions of the world. Many places would be hit with blizzards. In addition to cold, wild weather, our atmosphere would begin to separate into its component gasses by density. The higher density elements would drift to ground level and the lower density gases would rise, thus disrupting the amount of breathable air available.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 75,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

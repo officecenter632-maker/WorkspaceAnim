@@ -1,0 +1,39 @@
+{
+  "rang": 2,
+  "score": 0.5942,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "Eh3xXKar2uM",
+  "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+  "url_video": "https://www.youtube.com/watch?v=Eh3xXKar2uM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Eh3xXKar2uM&t=455s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-eh3xxkar2um-src",
+  "segment_id": 17,
+  "debut": 455.74,
+  "fin": 474.64,
+  "duree_s": 18.9,
+  "temps_estime": true,
+  "titre": "The NSC keeps rain out",
+  "resume": "With the NSC keeping rain out, scientists believed worrying reactions were over and neutron-killing sprinklers were no longer needed. As the ruins dried, neutron counts stayed stable or declined.",
+  "mots_cles": [
+    "NSC",
+    "drying ruins",
+    "no rain",
+    "neutron counts",
+    "stable readings",
+    "problem solved"
+  ],
+  "texte": "But then came the NSC and for a moment, everyone believed the problem was over. Rain couldn’t get in. There was no need for neutron killing sprinklers and scientists were quite sure that the days of worrying reactions were a thing of the past. No rain. No problem. As the ruins dried, sensors recorded neutron counts that were stable or even declining.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 38,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

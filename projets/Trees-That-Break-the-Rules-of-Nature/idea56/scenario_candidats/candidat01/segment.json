@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.5988,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "H7buemdxULY",
+  "titre_video": "120° Heat - Wear Black Robes!",
+  "url_video": "https://www.youtube.com/watch?v=H7buemdxULY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=H7buemdxULY&t=502s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-h7buemdxuly-src",
+  "segment_id": 17,
+  "debut": 502.24,
+  "fin": 541.76,
+  "duree_s": 39.52,
+  "temps_estime": false,
+  "titre": "The thawb as an engineering marvel and chimney",
+  "resume": "The one-piece thawb is designed to alleviate heat and also protect on chilly nights. The desert feels brutal because the sun hits from every direction, including heat radiating from the sand, and tight or minimal clothing either traps heat or exposes skin, while the thawb acts like a chimney.",
+  "mots_cles": [
+    "thawb engineering",
+    "sun radiation",
+    "reflected heat from sand",
+    "chimney effect",
+    "loose clothing",
+    "one-piece garment"
+  ],
+  "texte": "But the Bedouins figured out the counter intuitive trick long ago. The thawb isn’t just an attractive ceremonial outfit, it’s an engineering marvel. The one-piece garb is designed to not just tolerate heat, but to alleviate it. It also provides protection during the chilly nights. During the day, the reason it feels so unbearably hot in the desert is because you’re being attacked by the sun’s rays from all possible directions. The sun bakes into the sand below, radiating up into you even as the sun’s rays directly bake you from above. If you’re wearing tight clothing, it gets trapped. If you’re wearing little clothing, your skin gets pummeled with the rays directly. The thawb isn’t just a covering, it’s a chimney.",
+  "frames": {
+    "archive": null,
+    "nb": 79,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

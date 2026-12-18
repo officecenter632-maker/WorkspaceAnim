@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5988,
+      "video_id": "H7buemdxULY",
+      "titre_video": "120° Heat - Wear Black Robes!",
+      "segment_id": 17,
+      "debut": 502.24,
+      "fin": 541.76,
+      "titre": "The thawb as an engineering marvel and chimney",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5942,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 17,
+      "debut": 455.74,
+      "fin": 474.64,
+      "titre": "The NSC keeps rain out",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5867,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 18,
+      "debut": 742.8,
+      "fin": 821.92,
+      "titre": "The second flow, ash, rain and a change of wind",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5805,
+      "video_id": "H7buemdxULY",
+      "titre_video": "120° Heat - Wear Black Robes!",
+      "segment_id": 25,
+      "debut": 780.8,
+      "fin": 820.56,
+      "titre": "Is the thawb the key to fighting climate change?",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5783,
+      "video_id": "4uEKLhRc_4I",
+      "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+      "segment_id": 13,
+      "debut": 569.93,
+      "fin": 618.06,
+      "titre": "Molten glass rain on HD 189733 b",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5745,
+      "video_id": "DF7CnmTrGfA",
+      "titre_video": "Dumb Reason The US Lost A $1.4 Billion Aircraft",
+      "segment_id": 15,
+      "debut": 374.5,
+      "fin": 393.38,
+      "titre": "Guam rain, condensation and miscalibration",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5724,
+      "video_id": "PWzQXxpLmB0",
+      "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+      "segment_id": 19,
+      "debut": 806.18,
+      "fin": 877.64,
+      "titre": "Build a waterproof stick hut",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5572,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 12,
+      "debut": 349.46,
+      "fin": 386.55,
+      "titre": "Atmospheric collapse: winds, blizzards and gas separation",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5561,
+      "video_id": "4uEKLhRc_4I",
+      "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+      "segment_id": 25,
+      "debut": 1043.69,
+      "fin": 1102.78,
+      "titre": "Venus: sulfuric acid clouds and lightning",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5556,
+      "video_id": "Ua_Q5VY0tDo",
+      "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+      "segment_id": 17,
+      "debut": 491.36,
+      "fin": 518.72,
+      "titre": "Rivers that flow backwards",
+      "frames": false
+    }
+  ]
+}

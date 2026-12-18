@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5561,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "4uEKLhRc_4I",
+  "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+  "url_video": "https://www.youtube.com/watch?v=4uEKLhRc_4I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=4uEKLhRc_4I&t=1043s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-4ueklhrc-4i-src",
+  "segment_id": 25,
+  "debut": 1043.69,
+  "fin": 1102.78,
+  "duree_s": 59.09,
+  "temps_estime": false,
+  "titre": "Venus: sulfuric acid clouds and lightning",
+  "resume": "Venus's clouds are made of sulfuric acid, likely fed by sulfur from volcanic eruptions. Acid rain evaporates about 15 miles above the surface, but the highly reactive clouds would dissolve a spacecraft's metal hull, and charged droplets can create lightning.",
+  "mots_cles": [
+    "sulfuric acid",
+    "acid rain",
+    "Venus clouds",
+    "lightning",
+    "sulfur dioxide",
+    "volcanic eruptions",
+    "corrosion",
+    "spacecraft hull",
+    "15 miles above the surface"
+  ],
+  "texte": "But volcanoes and high temperatures aren’t the only threat. Above the dense layers of CO2, the atmosphere of Venus is full of clouds. These clouds don’t consist of water vapor but are instead composed of… sulfuric acid. Much of the sulfur released into its atmosphere might come from the eruptions of the volcanoes on the planet’s surface. And when sulfuric acid gathers, aided by the extreme heat, it can form large enough drops that it begins to fall – as sulfuric acid rain. Now, fortunately, this doesn’t reach the Venusian surface. Instead, it falls into the upper atmosphere, but evaporates around 15 miles (25 kilometres) above the surface, into water vapor, sulfur dioxide, and oxygen. However, the extreme acidity of the clouds over Venus would likely dissolve its way through the metal exterior of an approaching spacecraft, given that sulfuric acid is highly reactive. To make matters worse, sulfuric acid droplets can also carry an electrical charge, meaning they can create lightning as well. Venus is nothing short of a hellish planet.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 118,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5783,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "4uEKLhRc_4I",
+  "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+  "url_video": "https://www.youtube.com/watch?v=4uEKLhRc_4I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=4uEKLhRc_4I&t=569s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-4ueklhrc-4i-src",
+  "segment_id": 13,
+  "debut": 569.93,
+  "fin": 618.06,
+  "duree_s": 48.13,
+  "temps_estime": false,
+  "titre": "Molten glass rain on HD 189733 b",
+  "resume": "Clouds rich in silicate particles, whose closest Earth equivalent is glass, are heated to a molten state and blown sideways at over 5,000 miles per hour. On the dayside facing its star it rains molten glass, sideways.",
+  "mots_cles": [
+    "molten glass rain",
+    "silicate clouds",
+    "5000 miles per hour",
+    "dayside",
+    "silicon oxygen",
+    "sideways rain",
+    "glass",
+    "HD 189733 b"
+  ],
+  "texte": "Well, here, it might just cut you to pieces, as it’s not just high temperatures that make HD 189733 B dangerous. Its atmosphere is also home to clouds that are rich in particles of silicate. These are naturally occurring particles thar contain silicon and oxygen. On Earth, the closest compound we have to this is glass. Thanks to the heat from the nearby star, the silicate particles in HD 189733 B’s atmosphere are heated to the point where they become molten, and are then blown horizontally by howling winds travelling at well over 5,000 miles per hour (+8,000 kilometres per hour ). In short, on HD 189733 B it rains molten glass - sideways. Much like Proxima B, one side of HD 189733 B is constantly facing its nearest star, and it’s thanks to the thousand-degree heat that this hemisphere is subjected to molten glass rain.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

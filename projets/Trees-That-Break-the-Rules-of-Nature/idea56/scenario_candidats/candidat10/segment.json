@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5556,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "Ua_Q5VY0tDo",
+  "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+  "url_video": "https://www.youtube.com/watch?v=Ua_Q5VY0tDo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ua_Q5VY0tDo&t=491s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ua-q5vy0tdo-src",
+  "segment_id": 17,
+  "debut": 491.36,
+  "fin": 518.72,
+  "duree_s": 27.36,
+  "temps_estime": false,
+  "titre": "Rivers that flow backwards",
+  "resume": "Fact 36: rivers do not always flow in one direction. Storm surges can make the Mississippi back up, ocean tides push seawater up the Hudson, and Cambodia's Tonle Sap reverses twice a year with the monsoon season.",
+  "mots_cles": [
+    "river flow direction",
+    "Mississippi River",
+    "Hudson River",
+    "Tonle Sap",
+    "Cambodia",
+    "storm surge",
+    "tides",
+    "monsoon"
+  ],
+  "texte": "36. Rivers flow in one direction… or do they? It’s not always the case. Changes in direction can be caused by anything from temporary storm surges in the Mississippi River causing the water to back up. Or it can be ocean tides pushing seawater up the Hudson and causing it to reverse. The Tonle Sap in Cambodia changes its direction seasonally. Twice a year, it completely reverses flow, mostly based on the monsoon season. And that’s not it for unexpected directions…",
+  "frames": {
+    "archive": null,
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

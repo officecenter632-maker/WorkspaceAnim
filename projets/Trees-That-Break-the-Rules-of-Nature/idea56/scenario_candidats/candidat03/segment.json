@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5867,
+  "idee_recherchee": {
+    "numero": 56,
+    "id": 56,
+    "texte": "The umbrella shape isn't random: on extremely dry Socotra it shades the ground so less water evaporates, while its stiff leaves catch moisture from mist drifting over the mountains."
+  },
+  "video_id": "MD8PMpoYccE",
+  "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+  "url_video": "https://www.youtube.com/watch?v=MD8PMpoYccE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MD8PMpoYccE&t=742s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-md8pmpoycce-src",
+  "segment_id": 18,
+  "debut": 742.8,
+  "fin": 821.92,
+  "duree_s": 79.12,
+  "temps_estime": false,
+  "titre": "The second flow, ash, rain and a change of wind",
+  "resume": "Gas, debris and ash cut visibility while heavy rain soaked the ground. A second large flow descended the Mizunashi River Valley, reaching just over 2 miles, then spread in a fan shape toward the volcanologists' post and along the Akamatsu Dani River before a gust of wind redirected it, letting residents, firefighters and some news crews escape.",
+  "mots_cles": [
+    "second pyroclastic flow",
+    "pyroclastic surge",
+    "Akamatsu Dani River",
+    "wind change",
+    "ash cloud",
+    "heavy rain",
+    "escape",
+    "Mizunashi River"
+  ],
+  "texte": "A surge of volcanic gas and debris blanketed the slopes, and visibility around Mount Unzen quickly deteriorated - a dense cloud of ash began to spread through the area. To make matters worse, the weather had taken a turn. After a brief lull in rainfall, the skies had opened. Since earlier that morning, it had been pouring - soaking the ground and thickening the ash. A few minutes later, another large pyroclastic flow would occur, with the surge descending towards the Mizunashi River Valley. The resultant spew of debris and volcanic gas would reach just over 2 miles (3.2 km) out east of the lava dome, traveling down into the nearby valley. While most of the pyroclastic flow followed the familiar path of the Mizunashi River, something far more dangerous was happening. The pyroclastic surge began to spread outward in a fan shape The flow from Mount Unzen wasn’t just threatening to head towards the town where the fire fighters were stationed and evacuees had taken refuge. The hottest part was also heading straight for the volcanologists’ post. It began to flow downwards, along the nearby Akamatsu Dani River, but a sudden gust of wind from the south caused it to change directions. Seemingly thanks to an act of god, this change in direction was enough to allow local residents and the firefighters, as well as some of the news crews to escape the intense eruption. Some of those sent to shoot the volcano ended up leaving their cameras behind, inadvertently capturing the eruption as",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 158,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
