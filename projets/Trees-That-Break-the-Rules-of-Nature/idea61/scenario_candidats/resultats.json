@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 61,
+    "id": 61,
+    "texte": "The strangler fig begins life on top of another tree in tropical rainforests: a bird or bat drops its seed high in a host's branches, where it sprouts in the sunlight and sends long roots down to the ground."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6199,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 217,
+      "debut": 11502.22,
+      "fin": 11542.62,
+      "titre": "How phytoplasma rewrites plants into puppets",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5844,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 43,
+      "debut": 1722.88,
+      "fin": 1770.24,
+      "titre": "The Champawat tigress begins hunting people in Nepal",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5813,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5791,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 211,
+      "debut": 11219.91,
+      "fin": 11268.02,
+      "titre": "Zombie ants: seizures, death grip on a leaf and the fungal garden",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5783,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 202,
+      "debut": 10828.51,
+      "fin": 10859.81,
+      "titre": "Why go far north: decay, predators and the fear of zombie animals",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5771,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 1,
+      "debut": 0.16,
+      "fin": 80.96,
+      "titre": "Gustave kills a fisherman at dusk",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5733,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 35,
+      "debut": 1462.0,
+      "fin": 1484.4,
+      "titre": "#5 Leaf-cutter ants",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5704,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 2,
+      "debut": 15.9,
+      "fin": 36.0,
+      "titre": "Cape Buffalo: it will not run, so climb a tree",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.569,
+      "video_id": "v6dzHolHZpA",
+      "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+      "segment_id": 9,
+      "debut": 387.53,
+      "fin": 439.67,
+      "titre": "3. Cone snail",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5685,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 270,
+      "debut": 13350.64,
+      "fin": 13388.08,
+      "titre": "Zoo chimp stockpiles rocks at night; chimps build ladders",
+      "frames": true
+    }
+  ]
+}

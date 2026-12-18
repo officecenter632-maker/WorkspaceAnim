@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.5844,
+  "idee_recherchee": {
+    "numero": 61,
+    "id": 61,
+    "texte": "The strangler fig begins life on top of another tree in tropical rainforests: a bird or bat drops its seed high in a host's branches, where it sprouts in the sunlight and sends long roots down to the ground."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=1722s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 43,
+  "debut": 1722.88,
+  "fin": 1770.24,
+  "duree_s": 47.36,
+  "temps_estime": false,
+  "titre": "The Champawat tigress begins hunting people in Nepal",
+  "resume": "In 1903 a tigress called the Champawat tiger began preying on villagers in Nepal, eating men, women and children. Locals refused to enter the jungle alone and she learned to snatch people who strayed from groups.",
+  "mots_cles": [
+    "Champawat tiger",
+    "Nepal",
+    "1903",
+    "man-eating tigress",
+    "villagers",
+    "jungle",
+    "tiger attacks"
+  ],
+  "texte": "tigers are nothing compared to the tigers of yestery year. And in at least one case, your granddad might have been right. Things really were tougher in his time. That would be thanks to one particular tiger who stocked in Nepal in 1903. Named the Champawat tiger, which we assume is ancient Nepalese for destroyer of man. This tiger got a taste for man flesh in 1903 and decided that we made for better hunting and eating than swift agile deer. This tigress began making a regular meal out of local villagers, eating men, women, and children. Locals became so terrified that many refused to enter the jungle unless in larger groups. And even this tactic wasn't always successful [music] as she learned to strike when individuals would wander away from the group, then drag her victims silently back to the jungle to feast. Villagers",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 95,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

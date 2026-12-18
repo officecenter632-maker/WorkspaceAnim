@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.569,
+  "idee_recherchee": {
+    "numero": 61,
+    "id": 61,
+    "texte": "The strangler fig begins life on top of another tree in tropical rainforests: a bird or bat drops its seed high in a host's branches, where it sprouts in the sunlight and sends long roots down to the ground."
+  },
+  "video_id": "v6dzHolHZpA",
+  "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+  "url_video": "https://www.youtube.com/watch?v=v6dzHolHZpA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=v6dzHolHZpA&t=387s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-v6dzholhzpa-src",
+  "segment_id": 9,
+  "debut": 387.53,
+  "fin": 439.67,
+  "duree_s": 52.14,
+  "temps_estime": false,
+  "titre": "3. Cone snail",
+  "resume": "The innocent-looking cone snail has venom that is strong enough that one drop can kill more than 20 humans, and all of its roughly 600 species are venomous. It lives buried in sand, rocks or coral in shallow tropical reefs and stings if stepped on or picked up. Symptoms include pain, swelling, numbness, paralysis and breathing failure, possibly delayed for days, with about 30 known deaths and no antivenom.",
+  "mots_cles": [
+    "cone snail",
+    "venomous snail",
+    "shallow reefs",
+    "no antivenom",
+    "sting symptoms",
+    "paralysis",
+    "tropical waters",
+    "mollusk"
+  ],
+  "texte": "3. Cone snail Who would ever think an innocent looking snail could be deadly? Well this cute looking Cone snail is just that. One drop of its venom is powerful enough to kill more than 20 humans. There are about 600 different species, all of which are poisonous. Cone snails live in shallow reefs buried under sandy sediments, rocks, or corals in tropical and subtropical waters. Its venom is used to catch prey, but if you accidentally step on one or pick it up, the consequences can be nasty. Symptoms of a cone snail sting can start immediately, but can also be delayed for days. If you are victim of a cone snail, you’ll feel intense pain, swelling, and numbness. Severe cases involve muscle paralysis, vision changes, and breathing failure. There have been roughly 30 known human deaths from Cone snails and there is no antivenom.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 104,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

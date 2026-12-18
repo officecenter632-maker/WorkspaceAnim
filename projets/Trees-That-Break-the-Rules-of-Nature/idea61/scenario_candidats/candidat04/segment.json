@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.5791,
+  "idee_recherchee": {
+    "numero": 61,
+    "id": 61,
+    "texte": "The strangler fig begins life on top of another tree in tropical rainforests: a bird or bat drops its seed high in a host's branches, where it sprouts in the sunlight and sends long roots down to the ground."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=11219s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 211,
+  "debut": 11219.91,
+  "fin": 11268.02,
+  "duree_s": 48.11,
+  "temps_estime": false,
+  "titre": "Zombie ants: seizures, death grip on a leaf and the fungal garden",
+  "resume": "Le champignon produit des composés qui provoquent des convulsions faisant tomber la fourmi au sol, où elle n'a plus qu'une fonction : propager le champignon. Avant de mourir elle s'accroche à une feuille avec ses mandibules, et en 4 à 10 jours elle devient un organisme dédié à la survie d'une autre espèce, d'où le surnom de fourmis zombies.",
+  "mots_cles": [
+    "zombie ants",
+    "seizure-like convulsions",
+    "mandibles",
+    "leaf",
+    "fungal spores",
+    "4 to 10 days",
+    "dead ants garden",
+    "mind control"
+  ],
+  "texte": "yeast spreads through the ant's body and starts generating compounds that affect the ant's behavior, starting with causing it to have seizure-like convulsions that knock [music] it from its usual perch down to the forest floor. And there it stays because it now has one function, to spread the fungus growing off of its body. When the ant is about to reach the end of its life cycle, it will attach itself to a leaf with its mandibles and die there, spreading the fungal spores from the massive growth on its head. This creates a morbid garden of dead ants to infect the entire [music] population of ants in the area. And as the ant dies, the fungus continues to grow until the ant is covered in a large growth of fungus. In between 4 to [music] 10 days, the ant transforms from a creature with its own mind to one solely devoted to propagating another species survival. [music] This has led scientists to give these creatures a disturbing nickname, zombie ants. But could they jump species",
+  "frames": {
+    "archive": null,
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

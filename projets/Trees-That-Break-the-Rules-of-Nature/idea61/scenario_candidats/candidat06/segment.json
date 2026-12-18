@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5771,
+  "idee_recherchee": {
+    "numero": 61,
+    "id": 61,
+    "texte": "The strangler fig begins life on top of another tree in tropical rainforests: a bird or bat drops its seed high in a host's branches, where it sprouts in the sunlight and sends long roots down to the ground."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 1,
+  "debut": 0.16,
+  "fin": 80.96,
+  "duree_s": 80.8,
+  "temps_estime": false,
+  "titre": "Gustave kills a fisherman at dusk",
+  "resume": "Two men fishing for catfish at dusk on the Rusizi River in Burundi are ambushed by a giant crocodile that drags one of them under. The passage sets up hippos, nighttime feeding and the crocodile as an ancient predator that outlived the dinosaurs.",
+  "mots_cles": [
+    "Gustave",
+    "Gustaf",
+    "Rusizi River",
+    "Burundi",
+    "crocodile attack",
+    "fisherman",
+    "catfish",
+    "giant crocodile"
+  ],
+  "texte": "Two men are fishing in the waters of the Rosizi River in Burundi, a small nation that lies between Tanzania and the Democratic Republic of the Congo. The sun is hanging low in the sky, and the men are keeping a wary eye out for hippopotamuses. Nighttime is when the hippos leave the water to feed so the sun doesn't scorch their sensitive skin. And of all the animals in Africa, they are the most feared. As the [music] sun sets above them, the men haul in catfish after catfish. Dusk is always the best time to fish, [music] but the commotion has drawn the attention of something large and coldblooded. Something with hunting instincts honed by millions of years of evolution, an ancient predator that once prayed on dinosaurs and then outlived them. Distracted as the men are by their great success, they don't notice the brief shadows of a large dark mass moving through the murky waters. One of the men leads down to pick up a large catfish still struggling on the end of the hook. when suddenly the water erupts [music] with two tons of reptilian fury. Giant jaws seizing the fisherman by his midsection [music] and dragging him under. With one flick of its mighty tail, the gigantic crocodile has already pushed itself deep [music] into the waters of the Rusei River. And the only sign of the horrific attack are rapidly diminishing ripples. Just days",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 161,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

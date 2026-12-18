@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5685,
+  "idee_recherchee": {
+    "numero": 61,
+    "id": 61,
+    "texte": "The strangler fig begins life on top of another tree in tropical rainforests: a bird or bat drops its seed high in a host's branches, where it sprouts in the sunlight and sends long roots down to the ground."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=13350s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 270,
+  "debut": 13350.64,
+  "fin": 13388.08,
+  "duree_s": 37.44,
+  "temps_estime": false,
+  "titre": "Zoo chimp stockpiles rocks at night; chimps build ladders",
+  "resume": "At Furuvik Zoo in Sweden, a chimp collected rocks at night and made secret ammunition piles to throw at visitors when they returned, showing he planned attacks ahead. Chimps have also built makeshift ladders to escape their enclosures, building them first and taking them down at night. They are the closest animals to humans, for better and worse.",
+  "mots_cles": [
+    "chimpanzees",
+    "Furuvik Zoo",
+    "Sweden",
+    "rock throwing",
+    "ammunition piles",
+    "planning ahead",
+    "makeshift ladders",
+    "zoo escape"
+  ],
+  "texte": "Ferufic Zoo in Sweden, one chimp didn't much like the crowds upsetting his peace, so he started throwing rocks at people. The zookeepers had no idea where the chimp had gotten so many [music] rocks, so they filmed him during the night. Turned out he collected rocks and made secret ammunition piles, which he' used when he knew visitors were coming back. It's not that unusual for chimps to throw things at people. It's just part of them [music] wanting to look dominant. But what's amazing here is how this chimp planned his attacks the night before or days before. [music] They've also been known to construct makeshift ladders to get out of their enclosures, building them first and taking them down at night. We could add more, but [music] you get the picture. These animals are the closest we have to ourselves, the good, the bad, and the ugly. As for",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 75,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

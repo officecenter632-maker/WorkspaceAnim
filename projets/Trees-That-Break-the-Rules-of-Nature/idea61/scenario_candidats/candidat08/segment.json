@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5704,
+  "idee_recherchee": {
+    "numero": 61,
+    "id": 61,
+    "texte": "The strangler fig begins life on top of another tree in tropical rainforests: a bird or bat drops its seed high in a host's branches, where it sprouts in the sunlight and sends long roots down to the ground."
+  },
+  "video_id": "YHMkHCpDRXI",
+  "titre_video": "Do This If You Are Attacked By a Lion",
+  "url_video": "https://www.youtube.com/watch?v=YHMkHCpDRXI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YHMkHCpDRXI&t=15s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yhmkhcpdrxi-src",
+  "segment_id": 2,
+  "debut": 15.9,
+  "fin": 36.0,
+  "duree_s": 20.1,
+  "temps_estime": false,
+  "titre": "Cape Buffalo: it will not run, so climb a tree",
+  "resume": "The African Cape Buffalo is terrifying even without big teeth or claws, because unlike most prey animals it turns and faces a threat head-on with its horns. If a buffalo charges, the best option is to find the nearest tree and climb it.",
+  "mots_cles": [
+    "Cape Buffalo",
+    "African buffalo",
+    "charging buffalo",
+    "horns",
+    "climb a tree",
+    "prey animal",
+    "Africa"
+  ],
+  "texte": "It might not have huge teeth or slashing claws, but the African Cape Buffalo is terrifying all the same. Unlike most prey animals, a Cape Buffalo will not run from a fight, choosing instead to turn and face a threat head-on... or horns-on more accurately. If faced with a charging buffalo, your best bet is to find the nearest tree and climb it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 40,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

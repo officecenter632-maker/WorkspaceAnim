@@ -1,0 +1,39 @@
+{
+  "rang": 7,
+  "score": 0.5733,
+  "idee_recherchee": {
+    "numero": 61,
+    "id": 61,
+    "texte": "The strangler fig begins life on top of another tree in tropical rainforests: a bird or bat drops its seed high in a host's branches, where it sprouts in the sunlight and sends long roots down to the ground."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=1462s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 35,
+  "debut": 1462.0,
+  "fin": 1484.4,
+  "duree_s": 22.4,
+  "temps_estime": false,
+  "titre": "#5 Leaf-cutter ants",
+  "resume": "Leaf-cutter ants, about 7 mm long, cut leaves to grow the fungus they feed on and can carry leaves 50 times their body weight, equivalent to a human lifting two and a half tons.",
+  "mots_cles": [
+    "leaf-cutter ants",
+    "fungus farming",
+    "50 times body weight",
+    "carrying leaves",
+    "Oakland Zoo",
+    "ants"
+  ],
+  "texte": "five, leaf cutter ants. According to the Oakland Zoo, these dark red ants are approximately 7 in in length. They survive by cutting leaves that are crushed and processed to help grow the only fungus they feed on, which is called lucco prne. The Telegraph states that they can carry leaves that weigh 50 times their meager body weight, which is the equivalent of a human lifting two and a half tons. Number four, Asian",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 45,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
