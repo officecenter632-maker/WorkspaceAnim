@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 36,
+    "id": 36,
+    "texte": "At around 10,000 feet in the White Mountains of California, with freezing winds, rocky soil and barely any rain, live the oldest trees on Earth, the Great Basin bristlecone pines."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5618,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 8,
+      "debut": 284.8,
+      "fin": 348.0,
+      "titre": "The Toba supereruption bottleneck",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5518,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 80,
+      "debut": 3818.64,
+      "fin": 3876.48,
+      "titre": "#9 Golden toad",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.543,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 31,
+      "debut": 1341.8,
+      "fin": 1369.43,
+      "titre": "Bételgeuse et la zone habitable de la galaxie",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5373,
+      "video_id": "tNTaWbbvfcg",
+      "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+      "segment_id": 1,
+      "debut": 0.0,
+      "fin": 31.0,
+      "titre": "The Run Through the Southern Woods",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5354,
+      "video_id": "OVkXNZ6Gq5I",
+      "titre_video": "Do These Horrifying Internet Stories Scare You - TRY NOT TO BE SCARED CHALLENGE",
+      "segment_id": 2,
+      "debut": 48.03,
+      "fin": 94.55,
+      "titre": "The Cabin in the Woods: stuck at Pikes Peak",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5293,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 149,
+      "debut": 8717.89,
+      "fin": 8764.09,
+      "titre": "Svalbard Global Seed Vault",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5286,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 95,
+      "debut": 4869.04,
+      "fin": 4927.97,
+      "titre": "Year one: fewer than 50 million humans and a slow clearing",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5285,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 109,
+      "debut": 5195.04,
+      "fin": 5247.84,
+      "titre": "#4 Megalodon",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5253,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 20,
+      "debut": 1086.6,
+      "fin": 1154.8,
+      "titre": "The Toba eruption and the genetic bottleneck debate",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5236,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    }
+  ]
+}

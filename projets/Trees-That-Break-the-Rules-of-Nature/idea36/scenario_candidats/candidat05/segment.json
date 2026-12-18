@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5354,
+  "idee_recherchee": {
+    "numero": 36,
+    "id": 36,
+    "texte": "At around 10,000 feet in the White Mountains of California, with freezing winds, rocky soil and barely any rain, live the oldest trees on Earth, the Great Basin bristlecone pines."
+  },
+  "video_id": "OVkXNZ6Gq5I",
+  "titre_video": "Do These Horrifying Internet Stories Scare You - TRY NOT TO BE SCARED CHALLENGE",
+  "url_video": "https://www.youtube.com/watch?v=OVkXNZ6Gq5I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=OVkXNZ6Gq5I&t=48s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ovkxnz6gq5i-src",
+  "segment_id": 2,
+  "debut": 48.03,
+  "fin": 94.55,
+  "duree_s": 46.52,
+  "temps_estime": false,
+  "titre": "The Cabin in the Woods: stuck at Pikes Peak",
+  "resume": "A young couple from California visits the woman's family cabin at Pikes Peak, Colorado, for hiking and a break from the city. On day four a massive snowstorm traps them, his old Toyota Corolla is frozen in ice, and they have only patchy internet to post updates online.",
+  "mots_cles": [
+    "cabin in the woods",
+    "Pikes Peak",
+    "Colorado",
+    "snowstorm",
+    "stranded couple",
+    "Toyota Corolla",
+    "internet story",
+    "isolation"
+  ],
+  "texte": "The Cabin in the Woods This is likely not the first time you’ve heard a cabin in the woods story, but we found this one to be a compelling tale. The story is of a young man and woman living in California who decide to visit the woman’s family cabin in a place called Pikes Peak in Colorado. They planned on hiking and just taking some time away from the city. It was Day four of their visit when they decided to leave, but then things turned bad for them. He writes that he believes he isn’t going anywhere and could be stuck there for the winter, although they have food sources, wood to burn and patchy internet. “We feel isolated. I will try to respond to comments but the internet dips out for hours at a time up here,” he writes, saying that a massive snow storm prevented them from leaving and his old Toyota Corolla is basically now a block of ice.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 93,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5286,
+  "idee_recherchee": {
+    "numero": 36,
+    "id": 36,
+    "texte": "At around 10,000 feet in the White Mountains of California, with freezing winds, rocky soil and barely any rain, live the oldest trees on Earth, the Great Basin bristlecone pines."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=4869s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 95,
+  "debut": 4869.04,
+  "fin": 4927.97,
+  "duree_s": 58.93,
+  "temps_estime": true,
+  "titre": "Year one: fewer than 50 million humans and a slow clearing",
+  "resume": "A year in fewer than 50 million humans remain, mostly sick and mutated, living in shelters or on remote islands. The Southern Hemisphere including Patagonia, Tasmania and New Zealand fares slightly better, the soot slowly settles and sunlight returns to half strength, but the ozone layer stays shredded and crops may grow again only in 5 to 10 years.",
+  "mots_cles": [
+    "year one",
+    "50 million survivors",
+    "Southern Hemisphere",
+    "Patagonia Tasmania New Zealand",
+    "sunlight returns",
+    "ozone layer",
+    "remote islands",
+    "recovery timeline"
+  ],
+  "texte": "Year one, a year in and the nuclear strikes are ancient history. Fewer than 50 million humans remain, most sick, mutated, [music] and spiritually bankrupt. Underground shelters creak under their own recycled air. Remote islands host [music] small tribes that live off fish who glow at night, either divine providence or radiation, no one's sure anymore. The Southern [music] Hemisphere fares slightly better. Patagonia, Tasmania, New Zealand are all basically still breathing. [music] So, better is measured in inches, not miles. Slowly, however, the atmosphere begins to clear [music] marginally. The soot settles and sunlight begins to limp back to half strength, leaving the first patches of blue sky to reappear like some forbidden miracle. [music] It's a welcome sight to the remnant of humanity. Temperatures inch upward, but the ozone layer is so shredded [music] that exposure to daylight remains lethal within minutes. Crops might grow again in 5 or 10 years, assuming anyone who's left remembers how farming once worked. The air smells of rust and iodine. >> [music] >>",
+  "frames": {
+    "archive": null,
+    "nb": 117,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.5293,
+  "idee_recherchee": {
+    "numero": 36,
+    "id": 36,
+    "texte": "At around 10,000 feet in the White Mountains of California, with freezing winds, rocky soil and barely any rain, live the oldest trees on Earth, the Great Basin bristlecone pines."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=8717s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 149,
+  "debut": 8717.89,
+  "fin": 8764.09,
+  "duree_s": 46.2,
+  "temps_estime": false,
+  "titre": "Svalbard Global Seed Vault",
+  "resume": "The Svalbard Global Seed Vault in the Norwegian Arctic preserves viable seeds from as many plants as possible to reseed the Earth after a global catastrophe. Opened in 2008 with just under a million seed samples, it is climate controlled, built to handle water overflow and has no permanent staff.",
+  "mots_cles": [
+    "Svalbard Global Seed Vault",
+    "Norway",
+    "Arctic",
+    "seed bank",
+    "biodiversity",
+    "reseed the Earth",
+    "opened 2008",
+    "million seed samples"
+  ],
+  "texte": "crisis. This [music] next site is entrusted with the survival of some of Earth's most important organisms. No, not humans. The Svalbard Global Seed Vault is located in an isolated Norwegian archipelago in the Arctic Circle and has a very important role to preserve a stock of viable seeds from as many plants as possible to reseed the Earth in the event of a global catastrophe. While humanity might survive an apocalypse to heal the Earth, they'd have to restore its biodiversity so that humans can thrive on the surface again. Officially opened in 2008, it's stocked with seeds from around the world and contains just under a million seed samples. It's climate controlled and designed to withstand water overflow during warm seasons. It's probably one of the safest sites in the world, although humans aren't its top concern with no permanent staff on site. But if",
+  "frames": {
+    "archive": null,
+    "nb": 93,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

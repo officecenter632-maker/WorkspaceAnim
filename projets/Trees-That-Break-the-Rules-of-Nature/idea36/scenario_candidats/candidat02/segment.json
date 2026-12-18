@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5518,
+  "idee_recherchee": {
+    "numero": 36,
+    "id": 36,
+    "texte": "At around 10,000 feet in the White Mountains of California, with freezing winds, rocky soil and barely any rain, live the oldest trees on Earth, the Great Basin bristlecone pines."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=3818s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 80,
+  "debut": 3818.64,
+  "fin": 3876.48,
+  "duree_s": 57.84,
+  "temps_estime": false,
+  "titre": "#9 Golden toad",
+  "resume": "The golden toad lived in a 1.5-square-mile high-altitude area of Costa Rica, first discovered in 1964, with about 1,500 counted until 1987. A reserve was created but only 10 or 11 were seen in 1988 and the last sighting was on May 15, 1989; global warming is often blamed but that theory is disputed.",
+  "mots_cles": [
+    "golden toad",
+    "Costa Rica",
+    "amphibian decline",
+    "extinction 1989",
+    "reserve",
+    "global warming debate",
+    "last sighting",
+    "high altitude"
+  ],
+  "texte": "Another species vulnerable to extinction, the golden toad was a small toad that inhabited a small high alitude region of 1 and a half square miles in [music] Costa Rica. First discovered in 1964, the last sighting of a golden toad occurred on the 15th of May 1989. And since extinction [music] has become the poster child for the amphibian decline crisis from their first discovery in 1964, population [music] surveys of about 1500 members were recorded until 1987. Knowing how fragile the toad was and the limited amount of habitable space for this highly specialized species, a reserve [music] of four square km was established and eventually expanded to over 105 km. Conservation [music] efforts proved in vain, though, and in 1988 only 10 or 11 toads were observed. The last observed toad was on May 15th, [music] 1989, and the species is now extinct. Many blame global warming for its extinction, but the theory has since been [music] disputed and other alternates put forward. Eight.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 115,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

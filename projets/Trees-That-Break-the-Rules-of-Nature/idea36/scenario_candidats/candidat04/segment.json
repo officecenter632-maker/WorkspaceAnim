@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.5373,
+  "idee_recherchee": {
+    "numero": 36,
+    "id": 36,
+    "texte": "At around 10,000 feet in the White Mountains of California, with freezing winds, rocky soil and barely any rain, live the oldest trees on Earth, the Great Basin bristlecone pines."
+  },
+  "video_id": "tNTaWbbvfcg",
+  "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+  "url_video": "https://www.youtube.com/watch?v=tNTaWbbvfcg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=tNTaWbbvfcg&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tntawbbvfcg-src",
+  "segment_id": 1,
+  "debut": 0.0,
+  "fin": 31.0,
+  "duree_s": 31.0,
+  "temps_estime": true,
+  "titre": "The Run Through the Southern Woods",
+  "resume": "The narrator describes a boiling hot summer day, over a hundred degrees, as he and his partner push on after 18 hours on the run. They are in a military land navigation and survival training program in the deep woods of the southern United States, hiding from instructors.",
+  "mots_cles": [
+    "land navigation",
+    "survival training",
+    "military",
+    "hot summer",
+    "on the run",
+    "partner",
+    "southern United States"
+  ],
+  "texte": "it was a boiling hot summer day the temperature is easily over a hundred degrees the woods all around me are silent but I know they're out there looking for me and my partner we can't rest long we've been on the run for 18 hours straight since last night and we're both exhausted grudgingly we pick up our aching bodies and push on into the thick brush once more checking our compass to make sure we're on the right heading I'm somewhere in the deep woods of the southern United States in a military land navigation and survival training program",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 62,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
