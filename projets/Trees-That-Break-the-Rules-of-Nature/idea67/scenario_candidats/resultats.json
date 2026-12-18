@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6094,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 225,
+      "debut": 10593.53,
+      "fin": 10653.37,
+      "titre": "Just over two miles out: debris, deafness and the mushroom cloud",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5933,
+      "video_id": "UMryoM03Nec",
+      "titre_video": "How To Survive Nuclear Explosion",
+      "segment_id": 7,
+      "debut": 201.17,
+      "fin": 224.79,
+      "titre": "Dong Feng-5 fireball zone",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5904,
+      "video_id": "UPILEmDApc8",
+      "titre_video": "Crazy Story Of Woman Who Survives Live Grenade Lodged in Her Face",
+      "segment_id": 6,
+      "debut": 138.53,
+      "fin": 173.05,
+      "titre": "A walking time bomb and the danger to everyone nearby",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5849,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 73,
+      "debut": 3074.13,
+      "fin": 3103.19,
+      "titre": "Blast effects of a 1-megaton bomb",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5838,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 11,
+      "debut": 238.0,
+      "fin": 263.57,
+      "titre": "Hippopotamus: run, and why even crocodiles fear it",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5821,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 226,
+      "debut": 10653.37,
+      "fin": 10713.61,
+      "titre": "Fifteen minutes to live: how the fallout forms",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5785,
+      "video_id": "kBI6FThbUKo",
+      "titre_video": "Deadliest Weapons of World War 3",
+      "segment_id": 12,
+      "debut": 348.32,
+      "fin": 401.84,
+      "titre": "Stealth scramjet cruise missiles skim the Pacific",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5776,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 41,
+      "debut": 2131.13,
+      "fin": 2159.64,
+      "titre": "Hollywood vs reality: the detonation",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5752,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 3,
+      "debut": 36.0,
+      "fin": 64.99,
+      "titre": "Cape Buffalo: shooting it in the brain at 65 feet",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5735,
+      "video_id": "dnyZG3w8dkM",
+      "titre_video": "Common Myths That Are Still Believed to be Facts",
+      "segment_id": 7,
+      "debut": 145.95,
+      "fin": 168.66,
+      "titre": "The ballpoint pen that really is dangerous",
+      "frames": true
+    }
+  ]
+}

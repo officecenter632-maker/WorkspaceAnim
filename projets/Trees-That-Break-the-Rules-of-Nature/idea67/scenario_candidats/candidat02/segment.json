@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5933,
+  "idee_recherchee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "video_id": "UMryoM03Nec",
+  "titre_video": "How To Survive Nuclear Explosion",
+  "url_video": "https://www.youtube.com/watch?v=UMryoM03Nec",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UMryoM03Nec&t=201s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umryom03nec-src",
+  "segment_id": 7,
+  "debut": 201.17,
+  "fin": 224.79,
+  "duree_s": 23.62,
+  "temps_estime": false,
+  "titre": "Dong Feng-5 fireball zone",
+  "resume": "Survival depends on the type of detonation and where you are. A modern weapon such as China's Dong Feng-5 has a 5 megaton yield and a fireball radius of about 2.5 miles (3 to 4 km), where everything is vaporized and nothing survives unless deep underground.",
+  "mots_cles": [
+    "Dong Feng-5",
+    "5 megatons",
+    "fireball radius",
+    "2.5 miles",
+    "vaporized",
+    "zero chance of survival",
+    "deep underground",
+    "China nuclear weapon"
+  ],
+  "texte": "Your survival is thus going to depend on which type of detonation took place, and where you are when the attack happens. A modern weapon such as China's Dong Feng-5 will have a yield of 5 megatons, creating a fireball radius of about 2.5 miles or 3 to 4 kilometers. Anything in this area has zero chance of survival unless deep underground, as the blast is so intense here that it instantly vaporizes all material.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 47,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

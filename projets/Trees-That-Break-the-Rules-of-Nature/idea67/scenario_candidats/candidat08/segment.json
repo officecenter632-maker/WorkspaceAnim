@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5776,
+  "idee_recherchee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=2131s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 41,
+  "debut": 2131.13,
+  "fin": 2159.64,
+  "duree_s": 28.51,
+  "temps_estime": true,
+  "titre": "Hollywood vs reality: the detonation",
+  "resume": "Starting with the detonation as movies show it: a 100-million-degree Celsius fireball and a bright flash that can seriously damage eyes, then a shockwave of crushing air pressure and winds, and a surface burst that cuts a huge crater. The narrator says that is still not the worst part.",
+  "mots_cles": [
+    "nuclear detonation",
+    "thermal blast",
+    "100 million degrees",
+    "flash blindness",
+    "shockwave",
+    "crater",
+    "Hollywood myths",
+    "surface burst"
+  ],
+  "texte": "This is everything Hollywood gets wrong about the nuclear apocalypse. Let's start with the big [music] moment, the detonation. You've seen it in every movie that features a nuke going off. First comes the thermal blast, a 100 million degrees Celsius fireball that's accompanied by a bright flash of light. One that could seriously damage your eyes if you look at it without proper protection. Then there's the shockwave of crushing air pressure and winds along with the surface burst that cuts a huge crater into [music] the ground. And that is still not the worst part.",
+  "frames": {
+    "archive": null,
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

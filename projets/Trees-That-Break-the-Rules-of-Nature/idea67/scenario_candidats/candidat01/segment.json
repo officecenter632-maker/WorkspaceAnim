@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.6094,
+  "idee_recherchee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=10593s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 225,
+  "debut": 10593.53,
+  "fin": 10653.37,
+  "duree_s": 59.84,
+  "temps_estime": false,
+  "titre": "Just over two miles out: debris, deafness and the mushroom cloud",
+  "resume": "At just over 2 miles windows are blown out and some roofs and walls collapse, but buildings generally stay standing, and the narrator's car is tossed like a toy by a 300-mph wind. Hearing is temporarily lost, and five seconds after detonation a strange silence falls under the mushroom cloud before screaming starts from tens of thousands of injured.",
+  "mots_cles": [
+    "2 miles from detonation",
+    "300-mph wind",
+    "debris",
+    "hearing loss",
+    "mushroom cloud",
+    "car tossed",
+    "silence",
+    "injured"
+  ],
+  "texte": "You're just over 2 miles out from detonation, and here the damage falls off once again. [music] Windows are blown out and some roofs and walls collapse, but generally buildings remain standing. As the pressure wave catches up to you, your car is physically picked [music] up and tossed like an angry kid playing with their Hot Wheels cars. The pressure wave blows your car over and threatens to tip it, but you're too far away and your car comes crashing [music] back down onto all four wheels. Debris pelts the landscape around you, and you're mostly safe inside [music] your car. A few people standing out in the street get taken out by chunks of concrete hurled through the air by a 300-mph wind. The roar of a second sun coming [music] to life above your city has been so incredibly loud that you've temporarily lost all hearing. It'll probably return in time, but for those closer to detonation, [music] they could experience permanent or severe hearing loss. A strange silence falls over the city 5 seconds after detonation as a massive mushroom cloud slowly drifts up into the sky. Then the screaming starts. Tens of thousands of people seriously injured, tens [music]",
+  "frames": {
+    "archive": null,
+    "nb": 119,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5752,
+  "idee_recherchee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "video_id": "YHMkHCpDRXI",
+  "titre_video": "Do This If You Are Attacked By a Lion",
+  "url_video": "https://www.youtube.com/watch?v=YHMkHCpDRXI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YHMkHCpDRXI&t=36s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yhmkhcpdrxi-src",
+  "segment_id": 3,
+  "debut": 36.0,
+  "fin": 64.99,
+  "duree_s": 28.99,
+  "temps_estime": false,
+  "titre": "Cape Buffalo: shooting it in the brain at 65 feet",
+  "resume": "Without a tree, an armed person needs nerves of steel: a charging buffalo reaches 35 mph and only a shot to the 4.5 inch brain stops it mid-charge. Hold your ground until it is about 65 feet (20 meters) away and lowers its head to gore you, which gives a clear brain shot.",
+  "mots_cles": [
+    "Cape Buffalo",
+    "charge speed 35 mph",
+    "brain shot",
+    "65 feet",
+    "hold your ground",
+    "armed",
+    "gore"
+  ],
+  "texte": "If there are no trees around you, however, and you happen to be armed, you're going to need nerves of steel. That's because Cape Buffalo can reach speeds of 35 mph (56 kph) when charging and are so powerful that nothing short of a shot directly to the brain can stop one mid-charge. With a 4.5 inch wide brain (12 cm wide), you have to hold your ground and wait until it's about 65 feet away (20 meters), when a buffalo will typically drop his head in preparation of goring you with its horns. This will give you a clear shot straight to the brain, and your only hope of surviving the attack.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 58,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

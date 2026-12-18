@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.5821,
+  "idee_recherchee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=10653s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 226,
+  "debut": 10653.37,
+  "fin": 10713.61,
+  "duree_s": 60.24,
+  "temps_estime": false,
+  "titre": "Fifteen minutes to live: how the fallout forms",
+  "resume": "The survivor is on a ticking clock because radiation penetrated the city's building materials, which the thermal flash and pressure wave pulverized into fine dust. The fireball's heat creates convection currents that suck billions of tons of radioactive dust into the mushroom cloud, which begins falling back in about 15 minutes.",
+  "mots_cles": [
+    "fallout",
+    "15 minutes",
+    "radioactive dust",
+    "mushroom cloud",
+    "convection currents",
+    "ionizing radiation",
+    "building materials",
+    "ecological disaster"
+  ],
+  "texte": "of thousands less so. You're now on a ticking clock because you've survived the initial explosion through sheer luck, but surviving what comes next is going to take skills, knowledge, and quick thinking. Tick tock. Tick [music] tock. You've got 15 minutes before you're dead. What's currently happening and what will kill even more people than the initial explosion is that an ecological disaster is in the brew and about to break out all over you and every survivor in your city. The detonation of a nuclear weapon above your city has sent ionizing radiation all over the landscape penetrating into the very building materials of the city itself. [music] The thermal flash and pressure wave pulverized all of that irradiated material and turned it into a very fine dust. Then the incredible heat reaching as much as the surface of the sun for a few milliseconds creates [music] huge convection currents that suck up gargantuan quantities of air and sends it roaring upward into the sky, hence the [music] mushroom cloud. But all that air is impregnated with billions of tons of highly radioactive dust and in approximately 15 minutes that dust is going [music] to start falling all around you. You panic",
+  "frames": {
+    "archive": null,
+    "nb": 121,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

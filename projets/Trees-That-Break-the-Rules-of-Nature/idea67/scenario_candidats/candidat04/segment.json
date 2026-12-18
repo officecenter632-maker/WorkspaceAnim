@@ -1,0 +1,38 @@
+{
+  "rang": 4,
+  "score": 0.5849,
+  "idee_recherchee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "video_id": "o4YO_3-MIvA",
+  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+  "url_video": "https://www.youtube.com/watch?v=o4YO_3-MIvA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o4YO_3-MIvA&t=3074s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-o4yo-3-miva-src",
+  "segment_id": 73,
+  "debut": 3074.13,
+  "fin": 3103.19,
+  "duree_s": 29.06,
+  "temps_estime": true,
+  "titre": "Blast effects of a 1-megaton bomb",
+  "resume": "A 1-megaton explosion would topple trees and buildings, with a blast wave about 12 miles out after 50 seconds at around 784 mph. Survivors would receive severe thermal radiation burns.",
+  "mots_cles": [
+    "1 megaton",
+    "shock wave",
+    "blast radius",
+    "thermal radiation",
+    "burns"
+  ],
+  "texte": "And there will be an explosion of high- pressure air that will topple trees and concrete buildings. If a nuclear bomb had a yield of 1 megaton, the explosion radius would be 5,700 feet across, with a shock wave 3 miles beyond it. 50 seconds after the explosion, when the fireball is no longer visible, the blast wave would have traveled about 12 miles at a speed of about 784 mph. And anyone who survived the explosion would receive a lethal dose of thermal radiation, which would lead to skin burns.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 58,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

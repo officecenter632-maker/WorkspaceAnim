@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5838,
+  "idee_recherchee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "video_id": "YHMkHCpDRXI",
+  "titre_video": "Do This If You Are Attacked By a Lion",
+  "url_video": "https://www.youtube.com/watch?v=YHMkHCpDRXI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YHMkHCpDRXI&t=238s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yhmkhcpdrxi-src",
+  "segment_id": 11,
+  "debut": 238.0,
+  "fin": 263.57,
+  "duree_s": 25.57,
+  "temps_estime": false,
+  "titre": "Hippopotamus: run, and why even crocodiles fear it",
+  "resume": "With a top speed of 18 mph, running is the best response to a hippo attack, because once committed it will not be scared off by standing your ground or looking big and loud. Other apex predators fear hippos so much that hippo calves play among feeding crocodiles and nip at them without retaliation.",
+  "mots_cles": [
+    "hippopotamus",
+    "run away",
+    "18 mph",
+    "hippo calves",
+    "crocodiles",
+    "angry mother",
+    "apex predators"
+  ],
+  "texte": "With a top speed of 18 mph (30kph), your best bet if attacked by a hippopotamus is to run. Once committed to an attack, standing your ground or trying to make yourself seem big and loud won't scare one off. These are animals that other apex predators are so afraid of that hippo young are known to play amongst feeding crocodiles and even nip at them without retaliation; the crocodiles are fully aware of what an angry mother would do to them.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 52,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

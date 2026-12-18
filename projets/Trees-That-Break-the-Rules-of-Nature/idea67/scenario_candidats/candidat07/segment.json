@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5785,
+  "idee_recherchee": {
+    "numero": 67,
+    "id": 67,
+    "texte": "Its real danger is its pumpkin-like fruit: as it dries, tension builds until it bursts with a gunshot-like crack, shooting seeds out at up to 160 miles per hour, faster than the roughly 105 mph top MLB pitches."
+  },
+  "video_id": "kBI6FThbUKo",
+  "titre_video": "Deadliest Weapons of World War 3",
+  "url_video": "https://www.youtube.com/watch?v=kBI6FThbUKo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=kBI6FThbUKo&t=348s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-kbi6fthbuko-src",
+  "segment_id": 12,
+  "debut": 348.32,
+  "fin": 401.84,
+  "duree_s": 53.52,
+  "temps_estime": false,
+  "titre": "Stealth scramjet cruise missiles skim the Pacific",
+  "resume": "Six large missiles per bomber drop toward the Pacific, level off at just over fifty feet using terrain-following radar and stay under the Chinese radar horizon. After reaching twice the speed of sound with rocket engines, they jettison them and light a scramjet that compresses incoming air and ignites fuel, reaching thousands of miles per hour.",
+  "mots_cles": [
+    "scramjet",
+    "hypersonic missile",
+    "sea-skimming",
+    "terrain-following radar",
+    "stealth missile",
+    "rocket booster",
+    "supersonic",
+    "cruise missile"
+  ],
+  "texte": "From the belly of each plane half a dozen large missiles fall towards the Pacific ocean. Rocket engines come to life as the missiles fall to just a few hundred feet off the waves, and each missile levels off at just over fifty feet over the breaking waves. The missiles feature stealthy characteristics, making them very difficult to track and target with interceptors, and terrain-following radar allows them to skim just above the waves so as to remain under the horizon of Chinese radar. As the missiles accelerate to twice the speed of sound, the rocket engines suddenly cut off and are jettisoned, and the missile's main mode of propulsion- a scramjet- flares to life. The scramjet has no moving parts, and works by compressing incoming air from the nose of the missile and injecting fuel into the superheated air which instantly ignites. However, each missile has to be helped along to supersonic speed before the scramjets can engage, but once they do the missiles punch forward until they're moving at thousands of miles an hour.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 107,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
