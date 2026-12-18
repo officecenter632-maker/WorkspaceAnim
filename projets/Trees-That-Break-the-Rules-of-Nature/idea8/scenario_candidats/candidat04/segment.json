@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.5573,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "General Sherman is about 275 feet tall, with a trunk over 36 feet wide at its base holding around 52,500 cubic feet of wood, making it the largest single-stem tree on Earth by volume."
+  },
+  "video_id": "1latNcmPxPs",
+  "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+  "url_video": "https://www.youtube.com/watch?v=1latNcmPxPs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=1latNcmPxPs&t=230s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-1latncmpxps-src",
+  "segment_id": 5,
+  "debut": 230.22,
+  "fin": 279.14,
+  "duree_s": 48.92,
+  "temps_estime": true,
+  "titre": "Number 12: Department of Defense land holdings",
+  "resume": "The Department of Defense is one of the largest landowners in the US, with more than 750 bases worldwide and about 25 million acres. Beyond remote ranges in Alaska and southern California, it holds prime real estate in cities such as Washington DC, Honolulu and San Diego, worth hundreds of billions of dollars.",
+  "mots_cles": [
+    "DOD land",
+    "military bases",
+    "25 million acres",
+    "landowner",
+    "live fire ranges",
+    "real estate",
+    "Department of Defense"
+  ],
+  "texte": "Number Twelve: DOD Land Although the exact number of military bases in the US changes frequently due to base closures and realignments, the Department of Defense is one of the largest landowners in the United States. With more than 750 bases spread across the US and the world, the DoD owns about 25 million acres of land. However, this land is more than just desolate wilderness like Alaska or southern California, which host some of the military's biggest live fire ranges. Between Washington DC, Honolulu, San Diego, and countless other cities, the military owns some prime real estate throughout the country. While the value of this land is unknown, it is certainly worth hundreds of billions of dollars. However, this extremely large number is even bigger when considering just how few people actually serve in the US military.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 98,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

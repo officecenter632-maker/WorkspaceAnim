@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5485,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "General Sherman is about 275 feet tall, with a trunk over 36 feet wide at its base holding around 52,500 cubic feet of wood, making it the largest single-stem tree on Earth by volume."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=4766s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 99,
+  "debut": 4766.24,
+  "fin": 4824.16,
+  "duree_s": 57.92,
+  "temps_estime": false,
+  "titre": "#14 Titanoboa",
+  "resume": "Modern anacondas reach 28 ft and 500 lb, but the Titanoboa grew to 50 ft and 2,500 lb. A constrictor that could squeeze prey hard enough to cause a heart attack, it was most likely aquatic, living in marshes and swamps that supported its bulk.",
+  "mots_cles": [
+    "Titanoboa",
+    "giant snake",
+    "constrictor",
+    "anaconda",
+    "50 feet",
+    "prehistoric snake",
+    "swamp",
+    "largest animals ever"
+  ],
+  "texte": "Earth for just over half a billion years. And in all that time, the planet has seen some terrifying, weird, and incredible animals. The Earth has been blessed with millions of years of animal diversity. And some of those animals have been big. We mean really, really big. Coming in at number 14, Titanoboa. Modern anacondas can reach some pretty incredible lengths with the largest ever recorded reaching an astonishing 28 ft and weighing an estimated 500 lb. Yet, even that is only just barely half the size of the incredible Titanoboa, which true to its name reached a terrifying length of 50 feet and weighed in at 2500 lb. Titanoboa was a constrictor snake and would wrap its massive muscular coils around prey, [music] squeezing with so much force that it could potentially induce a heart attack. Because of its incredible size, Titanoboa was almost certainly a water dwelling snake, living in marshes and swamps full of water that could support its massive bulk. Number 13, Syrian",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 116,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "rang": 10,
+  "score": 0.544,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "General Sherman is about 275 feet tall, with a trunk over 36 feet wide at its base holding around 52,500 cubic feet of wood, making it the largest single-stem tree on Earth by volume."
+  },
+  "video_id": "zEw3ItQFQbw",
+  "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=zEw3ItQFQbw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zEw3ItQFQbw&t=27s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zew3itqfqbw-src",
+  "segment_id": 2,
+  "debut": 27.6,
+  "fin": 54.72,
+  "duree_s": 27.12,
+  "temps_estime": false,
+  "titre": "Bamboo: a very strong, fast-growing plant",
+  "resume": "Bamboo is presented as an indispensable plant in parts of Asia, very strong and extremely fast-growing. Some species can grow up to 36 inches (just over 91 cm) in 24 hours.",
+  "mots_cles": [
+    "bamboo",
+    "fast-growing plant",
+    "growth rate",
+    "36 inches in 24 hours",
+    "Asia",
+    "strong plant"
+  ],
+  "texte": "the star of today’s show, a plant called bamboo. Many of you won’t be too familiar with this plant, but in parts of Asia, the thing is absolutely indispensable – and not just to panda bears. You need to know that the stuff is very, very strong. What’s incredible about bamboo is that it grows very fast, and we mean really fast. You can almost watch it grow in front of your eyes. Over a period of 24 hours, some species of bamboo can grow up to 36 inches, just over 91 cm.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 54,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

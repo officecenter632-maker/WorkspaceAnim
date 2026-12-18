@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.547,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "General Sherman is about 275 feet tall, with a trunk over 36 feet wide at its base holding around 52,500 cubic feet of wood, making it the largest single-stem tree on Earth by volume."
+  },
+  "video_id": "Eh3xXKar2uM",
+  "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+  "url_video": "https://www.youtube.com/watch?v=Eh3xXKar2uM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Eh3xXKar2uM&t=131s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-eh3xxkar2um-src",
+  "segment_id": 6,
+  "debut": 131.14,
+  "fin": 164.24,
+  "duree_s": 33.1,
+  "temps_estime": true,
+  "titre": "45 countries fund the giant arch",
+  "resume": "45 countries raised billions of dollars to build a new tomb, with parts shipped from Italy to Ukraine in 18 ships and 2,500 trucks. The arch is 257 meters wide and 108 meters high, large enough to cover the Statue of Liberty.",
+  "mots_cles": [
+    "international funding",
+    "45 countries",
+    "giant arch",
+    "Italy",
+    "Ukraine",
+    "Statue of Liberty",
+    "engineering",
+    "dimensions"
+  ],
+  "texte": "Something had to be done before this radioactive nightmare became a reality. The world forgot its political differences. 45 countries together came up with billions of dollars in funding to build the giant tomb that exists today. The parts, from locations all around the world, were shipped from Italy and exported in 18 ships and 2,500 trucks to Ukraine. When it was finished, the giant arch stretched 843 feet (257 meters) across, and 354 feet (108 meters) into the sky. You could put the Statue of Liberty underneath it and there’d still be plenty of free space above.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

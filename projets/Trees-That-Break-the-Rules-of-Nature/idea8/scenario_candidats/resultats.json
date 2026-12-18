@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "General Sherman is about 275 feet tall, with a trunk over 36 feet wide at its base holding around 52,500 cubic feet of wood, making it the largest single-stem tree on Earth by volume."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5648,
+      "video_id": "LOL1Kwd9rnk",
+      "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+      "segment_id": 8,
+      "debut": 114.62,
+      "fin": 131.16,
+      "titre": "Size comparison: silverback vs. grizzly",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5641,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 12,
+      "debut": 449.84,
+      "fin": 482.0,
+      "titre": "Locating Gustave and estimating 25 feet",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5591,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 3,
+      "debut": 108.96,
+      "fin": 143.04,
+      "titre": "Gustave: size, legend and the mystery of his teeth",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5573,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 5,
+      "debut": 230.22,
+      "fin": 279.14,
+      "titre": "Number 12: Department of Defense land holdings",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5542,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 27,
+      "debut": 1027.92,
+      "fin": 1078.0,
+      "titre": "The secondary skylight and Earth overhead",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5542,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 104,
+      "debut": 5008.96,
+      "fin": 5049.04,
+      "titre": "#9 Paraceratherium",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5485,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 99,
+      "debut": 4766.24,
+      "fin": 4824.16,
+      "titre": "#14 Titanoboa",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.547,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 6,
+      "debut": 131.14,
+      "fin": 164.24,
+      "titre": "45 countries fund the giant arch",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5451,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 107,
+      "debut": 5117.28,
+      "fin": 5154.32,
+      "titre": "#6 Palaeoloxodon namadicus",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.544,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    }
+  ]
+}

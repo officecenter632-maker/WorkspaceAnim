@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5451,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "General Sherman is about 275 feet tall, with a trunk over 36 feet wide at its base holding around 52,500 cubic feet of wood, making it the largest single-stem tree on Earth by volume."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=5117s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 107,
+  "debut": 5117.28,
+  "fin": 5154.32,
+  "duree_s": 37.04,
+  "temps_estime": false,
+  "titre": "#6 Palaeoloxodon namadicus",
+  "resume": "Palaeoloxodon namadicus, the king of elephants, reached 16 ft at the shoulder and 48,000 lb. Because few fossils exist its true size is uncertain, and it may have outgrown Paraceratherium as the largest land mammal.",
+  "mots_cles": [
+    "Palaeoloxodon namadicus",
+    "giant elephant",
+    "16 ft",
+    "48,000 lb",
+    "largest land mammal",
+    "fossils",
+    "prehistoric elephant"
+  ],
+  "texte": "paleoloxidon nomaticus. Dinosaurs are renowned for producing some of the largest beasts to ever walk or swim the earth. But mammals were quick to show that they too had what it took to grow really, really big. The king of elephants, Paleolox, reached 16 ft at the shoulder and weighed in at 48,000 lb. Due to a lack of discovered fossils, scientists are actually unsure about Paleolox's true size. [music] And some think it might have actually grown bigger than paraserthetherreium, dethroning it as the largest land mammal to have ever lived. Whatever Paleolox's true size, it's clear that mammals have proven they too can throw their weight around. Number five, Shasttoasaurus.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 74,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
