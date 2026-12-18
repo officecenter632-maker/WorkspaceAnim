@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.5602,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "9_uwoyOBaWs",
+  "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=9_uwoyOBaWs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9_uwoyOBaWs&t=773s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-9-uwoyobaws-src",
+  "segment_id": 20,
+  "debut": 773.04,
+  "fin": 847.04,
+  "duree_s": 74.0,
+  "temps_estime": false,
+  "titre": "Lingchi: death by a thousand cuts",
+  "resume": "Lingchi, 'the slow process' or 'death by a thousand cuts', was used in China from about 900 BCE until outlawed in 1905. Reserved for crimes like high treason, mass murder or killing a parent, it used a knife to methodically remove portions of the body over a long time, with the prisoner tied to a frame in public. Death came from blood loss, shock or infection, with a merciful early killing for the lucky ones.",
+  "mots_cles": [
+    "lingchi",
+    "death by a thousand cuts",
+    "slow slicing",
+    "lingering death",
+    "outlawed in 1905",
+    "high treason",
+    "wooden frame",
+    "public execution",
+    "China"
+  ],
+  "texte": "beheading, or something known as lingchi… Roughly translated to mean ‘the slow process’, ‘slow slicing’ or ‘lingering death’ lingchi is perhaps most famously known as ‘death by a thousand cuts.’ This form of torture and execution was used in ancient China from around 900 BCE, all the way up until it was outlawed in 1905! That sounds like a long time ago, but in actuality, that was less than a hundred and twenty years ago. Reserved for particularly heinous crimes such as high treason, mass murder, or a person killing their mother or father, lingchi involved using a knife to methodically remove portions of the offender’s body. And this wasn’t done quickly either, there’s a reason it’s sometimes known as the lingering death. This would take place over an extended period of time, eventually resulting in a person’s death, either from blood loss, shock, or infection. The lucky ones died as a result of a direct knife wound to their heart or having their throat cut early by a merciful executioner. The process of lingchi involved having a prisoner tied down to a wooden frame, normally in public. While we don’t have accurate details of exactly how these executions were carried out, generally, cuts were made to the arms, legs, and chest. In some cases, lingchi even included the dismemberment of limbs, followed either by chopping off the offender’s head or stabbing them through the heart.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 148,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5616,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "zeVq8Pt2JCc",
+  "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+  "url_video": "https://www.youtube.com/watch?v=zeVq8Pt2JCc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zeVq8Pt2JCc&t=1509s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zevq8pt2jcc-src",
+  "segment_id": 54,
+  "debut": 1509.44,
+  "fin": 1541.44,
+  "duree_s": 32.0,
+  "temps_estime": false,
+  "titre": "Amputation history and Al-Zahrawi",
+  "resume": "Fact 15: Hollywood shows amputation with a stick and whiskey, but amputation goes back far; the Arab Andalusian surgeon Al-Zahrawi, father of modern surgery, wrote over a thousand years ago that gangrenous limbs must be cut off to save the patient.",
+  "mots_cles": [
+    "amputation",
+    "Al-Zahrawi",
+    "surgery history",
+    "gangrene",
+    "anesthetic",
+    "whiskey",
+    "Hollywood trope"
+  ],
+  "texte": "15. You've all seen those movies depicting old times when someone has a leg amputated. And of [music] course, there's no anesthetic. There's just the Hollywood trope of putting a stick in the mouth and a glug [music] of whiskey. How real is that? Amputation goes back a long way to the famous Arab and illusian surgeon and father of modern [music] surgery, Al Zarawi. When he was around over a thousand years ago, he wrote, \"Sometimes the extremities become gangrous. You must cut off that limb as far as the diseases spread [music] so that the patient may escape death or greater affliction greater than the loss of the limb.\" Number 14. [music] But",
+  "frames": {
+    "archive": null,
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "rang": 9,
+  "score": 0.5506,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "bmROtxlt1hM",
+  "titre_video": "Disembowelment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=bmROtxlt1hM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=bmROtxlt1hM&t=208s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-bmrotxlt1hm-src",
+  "segment_id": 5,
+  "debut": 208.4,
+  "fin": 264.84,
+  "duree_s": 56.44,
+  "temps_estime": false,
+  "titre": "The Vikings and the Blood Eagle",
+  "resume": "The Vikings are said to have used the Blood Eagle, in which the victim's back is cut open, the ribs are broken and the lungs are pulled out to hang like wings. Sources disagree on whether it was real or legend, and it has appeared in Hannibal and Midsommar. The segment ends with a plug for channel membership.",
+  "mots_cles": [
+    "Vikings",
+    "Blood Eagle",
+    "lungs",
+    "ribs",
+    "torture",
+    "legend",
+    "Hannibal",
+    "Midsommar",
+    "Norse",
+    "channel membership"
+  ],
+  "texte": "But let’s not dog pile on the Romans - the ancient world was chock full of cultures who were all too eager to rip each other’s organs. Take, for example, the Vikings, who refined war and overseas looting and pillaging into a savage art form. Should it surprise anyone that they had a punishment that involved ripping people’s lungs from their backs, too? While sources were split on whether the practice was widespread or more a fixture of legend, the Blood Eagle torture involved pushing the victim down onto their knees and slashing open the skin of their back. The torturer would then break the victim’s ribs from behind and pull out the lungs so they dangled against the back like a pair of bloody eagle’s wings. Fans of the TV show Hannibal and the horror movie Midsommar will have already seen this in horrific action, but now you get the pleasure of knowing real human beings may have experienced that! Okay, let’s move on before the trauma of that sets in and give you some fresh new trauma to replace it. Feel free to become a member of the channel to help pay for all our therapy bills!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 113,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

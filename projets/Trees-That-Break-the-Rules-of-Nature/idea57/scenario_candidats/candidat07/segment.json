@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.557,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "CxiNNLEJGs8",
+  "titre_video": "50 Most Painful Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=CxiNNLEJGs8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=CxiNNLEJGs8&t=1675s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-cxinnlejgs8-src",
+  "segment_id": 48,
+  "debut": 1675.04,
+  "fin": 1707.36,
+  "duree_s": 32.32,
+  "temps_estime": false,
+  "titre": "Number 4: The Blood Eagle",
+  "resume": "The Blood Eagle is a Viking torture from Norse legends, with thin evidence it ever existed. The victim is tied to a tree, the back cut open, ribs cracked, and the lungs pulled out to lie like wings.",
+  "mots_cles": [
+    "blood eagle",
+    "Vikings",
+    "Norse legends",
+    "lungs",
+    "ribs",
+    "tree",
+    "torture",
+    "myth"
+  ],
+  "texte": "Number 4: The Blood Eagle! While the evidence is pretty thin that this horrific nightmare ever existed outside of Norse legends, it’s existed in the nightmares of history fans for a long, long time. According to the legends, this Viking method of torture involves tying someone to a tree with their belly up against the trunk. The torturer would then slice into the victim’s back, cracking through the ribs and pulling the lungs out of the body cavity so they rest against the back like a pair of fleshy wings - a blood eagle. Yeah, we hope this just exists as a legend, too.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

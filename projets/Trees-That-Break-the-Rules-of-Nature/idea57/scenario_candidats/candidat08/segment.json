@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5512,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "CxiNNLEJGs8",
+  "titre_video": "50 Most Painful Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=CxiNNLEJGs8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=CxiNNLEJGs8&t=400s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-cxinnlejgs8-src",
+  "segment_id": 11,
+  "debut": 400.32,
+  "fin": 435.24,
+  "duree_s": 34.92,
+  "temps_estime": false,
+  "titre": "Number 41: Impalement",
+  "resume": "Impalement, most famously used by Vlad the Impaler of Wallachia, took two forms: a pointed stick through the abdomen causing death by blood loss, or a rounded pole forced into the body so that body weight pushed it deeper, displacing organs and causing fatal trauma. The segment jokes that it might make people think you were a vampire.",
+  "mots_cles": [
+    "impalement",
+    "Vlad the Impaler",
+    "Wallachia",
+    "pole",
+    "execution",
+    "blood loss",
+    "vampire",
+    "Dracula"
+  ],
+  "texte": "Number 41: Impalement! Because we’re not done terrorizing your chocolate starfish just yet! Perhaps most famously used by a certain Wallachian monarch, Vlad the Impaler, there were two ways an impalement could go down. If you were lucky, a pointed stick would be forced through your abdomen, killing you with blood loss. If you’re less lucky, a rounded pole would be shoved up your anus, and your own body weight would force the pole further in, slowly displacing your organs and killing you with massive physical trauma. Doing this is the kind of thing that might make people in the future think you’re a literal vampire!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 70,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

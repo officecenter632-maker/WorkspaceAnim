@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.5838,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "r8mu868qqBA",
+  "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+  "url_video": "https://www.youtube.com/watch?v=r8mu868qqBA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=r8mu868qqBA&t=694s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-r8mu868qqba-src",
+  "segment_id": 22,
+  "debut": 694.26,
+  "fin": 745.53,
+  "duree_s": 51.27,
+  "temps_estime": true,
+  "titre": "Ancient medicine: drugs for pain and surgery, sophisticated processes",
+  "resume": "Many ancient people got high to dull the pain of diseases that medicine could not cure, and doctors and priests created high-grade compounds. A study by Greek professors found hypnotic drugs used for surgery and cauterization, and drugs produced by drying, grinding, squeezing or boiling roots, often with wine added.",
+  "mots_cles": [
+    "pain relief",
+    "ancient medicine",
+    "surgery",
+    "cauterization",
+    "hypnotic effects",
+    "chronic pain",
+    "drug production",
+    "wine",
+    "extraction"
+  ],
+  "texte": "Another reason many ancient people may have gotten high is to dull the pain and symptoms of the diseases that the medicine of the time couldn’t cure. That’s why the doctors and priests of the time created high-grade chemical compounds: to help ancient people get high instead of suffering. One study by Greek professors found that doctors used some drugs’ hypnotic effects for surgical operations and cauterization. Others used drugs that affected the central nervous system for managing severe and chronic painful conditions. These weren’t crude creations. Ancient people weren’t just picking herbs from a field and chewing on them. They created scientific, exact processes, in which they would produce drugs via “dehumidifaction/dessication, grinding, squeezing or boiling of the plants' roots with a formation of a juice, oil or mush extract”. They would often add wine to the plants’ opus to enhance the effect.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 103,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

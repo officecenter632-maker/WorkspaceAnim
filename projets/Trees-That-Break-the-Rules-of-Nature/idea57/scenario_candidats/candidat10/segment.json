@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5466,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "zeVq8Pt2JCc",
+  "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+  "url_video": "https://www.youtube.com/watch?v=zeVq8Pt2JCc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zeVq8Pt2JCc&t=10234s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zevq8pt2jcc-src",
+  "segment_id": 236,
+  "debut": 10234.72,
+  "fin": 10297.28,
+  "duree_s": 62.56,
+  "temps_estime": false,
+  "titre": "The five punishments of ancient China",
+  "resume": "The five punishments changed over the centuries: tattooing the head, cutting off the nose, amputation of feet or kneecap, emasculation, and death. The death penalty could involve limbs ripped off by chariots, beheading, sawing in half or slow slicing.",
+  "mots_cles": [
+    "five punishments",
+    "ancient China",
+    "tattooing",
+    "nose cutting",
+    "amputation",
+    "emasculation",
+    "sawing in half",
+    "chariot tearing"
+  ],
+  "texte": "the five punishments. Slow slicing was part of the five punishments in China. [music] These changed over the centuries, but generally speaking, one of them, the lightest one, was like branding in the west. But in China, they tattooed your head. This was a mark of shame a person would bear until the day he died. The second one was worse. That was when they chopped off your nose. The mark of shame and possibly an infection you wouldn't easily recover from. Then things got really bleak. Number three was amputation, which could have been one of your feet or both or even the removal of the kneecap. Survival was possible, but losing your feet in centuries past was never a good thing. Number four was emasculation, meaning manhood being lpped off, which would usually end with a job as a unic in the imperial palace. But number five was certain death and usually a prolonged drawn out affair. Throughout Chinese history, it could have consisted of being tied to chariots by the limbs and having them ripped off. There was also beheading, sawing in half, and slow slicing. In the year 208, the Qin",
+  "frames": {
+    "archive": null,
+    "nb": 125,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

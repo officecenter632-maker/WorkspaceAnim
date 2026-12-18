@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5669,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "9_uwoyOBaWs",
+  "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=9_uwoyOBaWs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9_uwoyOBaWs&t=618s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-9-uwoyobaws-src",
+  "segment_id": 15,
+  "debut": 618.56,
+  "fin": 669.0,
+  "duree_s": 50.44,
+  "temps_estime": false,
+  "titre": "Yì: cutting off the nose (rhinotomy)",
+  "resume": "Yì, another of the Five Punishments, was an ancient rhinotomy in which the nose was cut off, a literal version of 'cutting off your nose to spite your face'. It permanently identified the victim as a criminal, but was performed without anesthetic with unhygienic blades, and many died from blood loss and infection.",
+  "mots_cles": [
+    "Yì",
+    "rhinotomy",
+    "nose removal",
+    "cutting off your nose to spite your face",
+    "no anesthetic",
+    "infection",
+    "blood loss",
+    "Qin dynasty"
+  ],
+  "texte": "But the rest of the pains were somehow far worse. You’ve heard the old saying of cutting off your nose to spite your face, right? It’s an adage meaning someone has put themselves at a disadvantage to either gain something or assert themselves, but in doing so, hasn’t realized the detriment they’ve caused themselves. Well, back during the Qin dynasty, there was a slightly more literal version: Yì, another of the Five Punishments, and this one definitely did involve dismemberment. This was an ancient version of a rhinotomy, wherein a person’s nose would be cut off and removed from their face. Much like the tattooing of Mò, Yì was intended to leave the victim permanently scarred to forever identify them as a criminal. However, given the amount of blood that many lost as a result of their crude rhinotomy – which was performed without anesthetic, by the way – as well as the general unhygienic nature of the blades used, many died as a result of infections caused by the procedure.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 100,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

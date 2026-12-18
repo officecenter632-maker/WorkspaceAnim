@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5912,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 238,
+      "debut": 9445.5,
+      "fin": 9502.5,
+      "titre": "Prohibition, the black market and the American drug trade",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5838,
+      "video_id": "r8mu868qqBA",
+      "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "segment_id": 22,
+      "debut": 694.26,
+      "fin": 745.53,
+      "titre": "Ancient medicine: drugs for pain and surgery, sophisticated processes",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5751,
+      "video_id": "YAtrJK4yliM",
+      "titre_video": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+      "segment_id": 12,
+      "debut": 518.67,
+      "fin": 587.46,
+      "titre": "Bleeding, purging and humour treatments",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5669,
+      "video_id": "9_uwoyOBaWs",
+      "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+      "segment_id": 15,
+      "debut": 618.56,
+      "fin": 669.0,
+      "titre": "Yì: cutting off the nose (rhinotomy)",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5616,
+      "video_id": "zeVq8Pt2JCc",
+      "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+      "segment_id": 54,
+      "debut": 1509.44,
+      "fin": 1541.44,
+      "titre": "Amputation history and Al-Zahrawi",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5602,
+      "video_id": "9_uwoyOBaWs",
+      "titre_video": "Dismemberment - Worst Punishments in the History of Mankind",
+      "segment_id": 20,
+      "debut": 773.04,
+      "fin": 847.04,
+      "titre": "Lingchi: death by a thousand cuts",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.557,
+      "video_id": "CxiNNLEJGs8",
+      "titre_video": "50 Most Painful Punishments in the History of Mankind",
+      "segment_id": 48,
+      "debut": 1675.04,
+      "fin": 1707.36,
+      "titre": "Number 4: The Blood Eagle",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5512,
+      "video_id": "CxiNNLEJGs8",
+      "titre_video": "50 Most Painful Punishments in the History of Mankind",
+      "segment_id": 11,
+      "debut": 400.32,
+      "fin": 435.24,
+      "titre": "Number 41: Impalement",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5506,
+      "video_id": "bmROtxlt1hM",
+      "titre_video": "Disembowelment - Worst Punishments in the History of Mankind",
+      "segment_id": 5,
+      "debut": 208.4,
+      "fin": 264.84,
+      "titre": "The Vikings and the Blood Eagle",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5466,
+      "video_id": "zeVq8Pt2JCc",
+      "titre_video": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+      "segment_id": 236,
+      "debut": 10234.72,
+      "fin": 10297.28,
+      "titre": "The five punishments of ancient China",
+      "frames": false
+    }
+  ]
+}

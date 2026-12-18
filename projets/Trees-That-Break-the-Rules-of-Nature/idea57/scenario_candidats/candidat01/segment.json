@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.5912,
+  "idee_recherchee": {
+    "numero": 57,
+    "id": 57,
+    "texte": "When cut, its bark oozes a dark red resin like blood, which people traded for centuries as medicine, dye, varnish and makeup."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=9445s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 238,
+  "debut": 9445.5,
+  "fin": 9502.5,
+  "duree_s": 57.0,
+  "temps_estime": false,
+  "titre": "Prohibition, the black market and the American drug trade",
+  "resume": "Prohibition from 1920 to 1933 intended to improve morality but created a vast black market, with moonshiners, immigrant gangs and mafia syndicates turning bootlegging into a multi-million dollar industry while narcotics spread through poorer communities. Opium addiction dated from Civil War veterans, morphine and heroin appeared, and later US foreign policy made it worse when intelligence agencies tolerated or enabled allied regimes whose trafficking flooded American cities with heroin and cocaine.",
+  "mots_cles": [
+    "Prohibition",
+    "bootlegging",
+    "mafia",
+    "black market",
+    "opium morphine heroin",
+    "war on drugs",
+    "intelligence agencies drug trafficking",
+    "cocaine"
+  ],
+  "texte": "Prohibition from 1920 to 1933 intended to improve morality and reduce violence, but it did [music] the exact opposite. Drinking initially dipped, but a vast black market emerged. Poor moonshiners, [music] Irish and Italian immigrant gangs and syndicates led by mafia figures turned bootlegging into a multi-million dollar industry. At the same time, narcotics [music] spread through poorer communities. Opium had been widespread ever since the hundreds of thousands [music] of injured and traumatized Civil War veterans became addicted. But now morphine and later heroin were making appearances. The war against drugs created a monster because the profits were [music] all too alluring and the demand too wide. In the decades that followed, US foreign policy only made the problem worse. Intelligence agencies at times [music] tolerated or directly enabled allied regimes whose trafficking networks flooded American cities with heroin and later cocaine. Drugs had become a major chapter in the American story, and it seemed on every page things just got worse. The glittering",
+  "frames": {
+    "archive": null,
+    "nb": 114,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
