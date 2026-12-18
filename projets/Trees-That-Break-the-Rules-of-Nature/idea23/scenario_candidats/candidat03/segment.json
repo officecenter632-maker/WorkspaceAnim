@@ -1,0 +1,39 @@
+{
+  "rang": 3,
+  "score": 0.478,
+  "idee_recherchee": {
+    "numero": 23,
+    "id": 23,
+    "texte": "The Great Banyan survived and now stands entirely on its prop roots, even slowly spreading eastward as if walking toward the sunlight."
+  },
+  "video_id": "ZjozDAryWs0",
+  "titre_video": "Inside America's First Permanent Moon Base",
+  "url_video": "https://www.youtube.com/watch?v=ZjozDAryWs0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZjozDAryWs0&t=1296s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zjozdaryws0-src",
+  "segment_id": 38,
+  "debut": 1296.16,
+  "fin": 1314.88,
+  "duree_s": 18.72,
+  "temps_estime": false,
+  "titre": "Keeping the habitat Earth-like against a hostile exterior",
+  "resume": "Habitats must keep stable pressure, balanced gases and microscopic leak tolerances while the outside is vacuum, radiation and lethal extremes. Compacted regolith shielding keeps space at bay, but everything outside remains an unforgiving system.",
+  "mots_cles": [
+    "habitat pressure",
+    "leak tolerance",
+    "vacuum",
+    "radiation",
+    "regolith shielding",
+    "Earth-like conditions"
+  ],
+  "texte": "Inside the habitat, conditions must remain relentlessly Earth-like: stable pressure, balanced gases, microscope leak tolerances. Outside is a vacuum. There’s radiation and lethal extremes. Shielding made from compacted regolith keeps space itself at bay. But everything outside is a system at its most unforgiving.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 37,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

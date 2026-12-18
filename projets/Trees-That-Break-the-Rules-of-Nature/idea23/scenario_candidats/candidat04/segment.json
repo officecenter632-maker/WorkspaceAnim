@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.4732,
+  "idee_recherchee": {
+    "numero": 23,
+    "id": 23,
+    "texte": "The Great Banyan survived and now stands entirely on its prop roots, even slowly spreading eastward as if walking toward the sunlight."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=161s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 8,
+  "debut": 161.63,
+  "fin": 176.76,
+  "duree_s": 15.13,
+  "temps_estime": false,
+  "titre": "Warm-water argument against survival undermined",
+  "resume": "The 2016 finding is groundbreaking for believers in Megalodon survival, because mainstream science held that a warm-water-only Megalodon could not survive the ice age like the cold-water Great White.",
+  "mots_cles": [
+    "Megalodon survival",
+    "warm waters",
+    "ice age",
+    "Great White",
+    "cold waters",
+    "believers",
+    "mainstream science"
+  ],
+  "texte": "This new discovery has been groundbreaking for believers in Megalodon's continued survival, as mainstream science has long held that because Megalodon lived exclusively in warm waters that it could not have survived through the ice age like the Great White did, which frequents cold waters.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 30,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

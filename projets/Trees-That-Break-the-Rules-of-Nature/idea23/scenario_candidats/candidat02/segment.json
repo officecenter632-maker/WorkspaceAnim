@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.478,
+  "idee_recherchee": {
+    "numero": 23,
+    "id": 23,
+    "texte": "The Great Banyan survived and now stands entirely on its prop roots, even slowly spreading eastward as if walking toward the sunlight."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=3947s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 82,
+  "debut": 3947.92,
+  "fin": 4003.2,
+  "duree_s": 55.28,
+  "temps_estime": false,
+  "titre": "#7 Megaladapis (koala lemur)",
+  "resume": "Megaladapis, the koala lemur, was a 4 to 5 ft, 110 lb Madagascar lemur adapted to grasping trees. After humans arrived 2,300 years ago, burning forests for farmland turned habitat into grassland, causing its extinction 500 to 600 years ago.",
+  "mots_cles": [
+    "Megaladapis",
+    "koala lemur",
+    "Madagascar",
+    "giant lemurs",
+    "habitat loss",
+    "controlled burns",
+    "grassland",
+    "extinction"
+  ],
+  "texte": "or the koala lemur. Megaladapus or the koala lemur was one of the three extinct species of [music] lemurs that inhabited Madagascar. About four to 5 feet in length and 110 lbs in weight. Koala lemurs would have been one of the biggest lemurs on the island. Perfectly evolved to live in [music] trees. Its body was squat and built more like a modern koala, hence the name. And it had long arms with fingers, [music] feet, and toes specialized for grasping trees. Unlike other lemurs, the koala lemur had curved hands and feet, [music] and its ankles and wrists lacked the stability needed to travel on the ground. Soon after the arrival of humans in Madagascar 2,300 years ago, the island's giant lemur populations went into steep decline. As humans cleared the jungle with controlled burns to make room [music] for farmland, the exposed land turned to grassland, which did not suit the lemurs. This led to a population crash, which [music] ended in extinction 500 to 600 years ago. Six. Stellar sea",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 111,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

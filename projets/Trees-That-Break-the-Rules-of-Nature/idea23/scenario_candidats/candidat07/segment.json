@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.4635,
+  "idee_recherchee": {
+    "numero": 23,
+    "id": 23,
+    "texte": "The Great Banyan survived and now stands entirely on its prop roots, even slowly spreading eastward as if walking toward the sunlight."
+  },
+  "video_id": "ZjozDAryWs0",
+  "titre_video": "Inside America's First Permanent Moon Base",
+  "url_video": "https://www.youtube.com/watch?v=ZjozDAryWs0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZjozDAryWs0&t=98s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zjozdaryws0-src",
+  "segment_id": 4,
+  "debut": 98.64,
+  "fin": 158.8,
+  "duree_s": 60.16,
+  "temps_estime": false,
+  "titre": "Peaks of Eternal Light and the Moon's tiny axial tilt",
+  "resume": "The lunar south pole holds mountain rims and crater edges bathed in near-constant sunlight, called the Peaks of Eternal Light. The Moon's axial tilt is only 1.54 degrees versus Earth's 23.5, so the Sun crawls along the horizon and places like the Shackleton rim and Malapert Mountain rarely see darkness.",
+  "mots_cles": [
+    "Peaks of Eternal Light",
+    "axial tilt",
+    "1.54 degrees",
+    "Midnight Sun",
+    "Malapert Mountain",
+    "Shackleton rim",
+    "sunlight",
+    "south pole"
+  ],
+  "texte": "To understand why, you need to grasp one of the most bizarre paradoxes in our solar system. The lunar south pole is a fascinating case study in celestial survivability. Within just a few miles of each other, you’ll find two opposite extremes that shouldn’t coexist. At least not logically. On one hand, you’ve got the Peaks of Eternal Light - mountain rims and crater edges that are bathed in sunlight. Not all day, but pretty close. It’s a lot like living near the parts of Earth’s poles that experience the “Midnight Sun.” Now, why does this happen? Earth’s poles get 6 months of darkness because our planet tilts at 23.5 degrees. The moon? Its axial tilt is just 1.54 degrees. So barely tilted at all. This means the sun never climbs high in the lunar polar sky. It just sort of crawls along the horizon, endlessly circling the same lateral plane. Some peaks catch that low-angle sunlight almost continuously - locations like the rim of Shackleton Crater and Malapert Mountain where the sun basically never sets - unlike the lunar equator.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 120,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

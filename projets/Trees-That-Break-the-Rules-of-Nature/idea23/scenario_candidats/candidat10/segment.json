@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.4586,
+  "idee_recherchee": {
+    "numero": 23,
+    "id": 23,
+    "texte": "The Great Banyan survived and now stands entirely on its prop roots, even slowly spreading eastward as if walking toward the sunlight."
+  },
+  "video_id": "dnmdZOEGXe8",
+  "titre_video": "Russia Closing 5 Hospital Due to PLAGUE OUTBREAK",
+  "url_video": "https://www.youtube.com/watch?v=dnmdZOEGXe8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dnmdZOEGXe8&t=288s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dnmdzoegxe8-src",
+  "segment_id": 7,
+  "debut": 288.0,
+  "fin": 356.16,
+  "duree_s": 68.16,
+  "temps_estime": false,
+  "titre": "The Irkutsk Anti-Plague Institute and its Soviet legacy",
+  "resume": "Darya worked at the Irkutsk Anti-Plague Research Institute, founded in 1934 in the USSR. Siberia, Central Asia and northern China are ground zero for Yersinia pestis, sustained by rodents like the tarbagan marmot, and the strain has killed for over 5,500 years. Soviet institutes keep live samples that are still handled in glass vials.",
+  "mots_cles": [
+    "Irkutsk Anti-Plague Institute",
+    "USSR",
+    "Cold War",
+    "tarbagan marmot",
+    "Siberia",
+    "ancient DNA",
+    "live cultures",
+    "safety protocols"
+  ],
+  "texte": "It was a risk she had accepted upon taking a job at the Irkutsk Anti Plague Research Institute of Siberia and the Far East. It was a relic of the Soviet era, founded in 1934 and tasked with combating some of the deadliest biological threats in existence. Siberia and neighboring regions across Central Asia and northern China are ground zero for Yersinia pestis. The pathogen thrives to thrive, thanks to the local rodent populations, like the tarbagan marmot. Ancient DNA found in Siberia revealed that this strain has been killing for over 5,500 years. During the cold war, the USSR was aware of the threat a modern-day outbreak could pose to the union’s population and member states. So, Soviet leaders set up a number of anti-plague institutes and tasked them to capture local rodents, isolate the lethal strains of bacteria, and keep the live samples in labs. As the years went by, these institutes explored other biological threats, but the plague was always one of their top priorities. While standards and safety protocols have improved over the years, places like this still have humans handling volatile live cultures in glass vials. Scientists are always one dropped tube away from a global catastrophe.",
+  "frames": {
+    "archive": null,
+    "nb": 137,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

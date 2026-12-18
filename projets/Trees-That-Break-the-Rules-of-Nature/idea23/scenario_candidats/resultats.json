@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 23,
+    "id": 23,
+    "texte": "The Great Banyan survived and now stands entirely on its prop roots, even slowly spreading eastward as if walking toward the sunlight."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.4827,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 95,
+      "debut": 4869.04,
+      "fin": 4927.97,
+      "titre": "Year one: fewer than 50 million humans and a slow clearing",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.478,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 82,
+      "debut": 3947.92,
+      "fin": 4003.2,
+      "titre": "#7 Megaladapis (koala lemur)",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.478,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 38,
+      "debut": 1296.16,
+      "fin": 1314.88,
+      "titre": "Keeping the habitat Earth-like against a hostile exterior",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.4732,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 8,
+      "debut": 161.63,
+      "fin": 176.76,
+      "titre": "Warm-water argument against survival undermined",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.4688,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 191,
+      "debut": 9499.2,
+      "fin": 9549.52,
+      "titre": "Glass builds a log raft and travels downriver",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.4684,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.4635,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 4,
+      "debut": 98.64,
+      "fin": 158.8,
+      "titre": "Peaks of Eternal Light and the Moon's tiny axial tilt",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.4631,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 4,
+      "debut": 143.04,
+      "fin": 182.32,
+      "titre": "Crocodiles never stop growing; teeth set lifespan",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.4616,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 109,
+      "debut": 5195.04,
+      "fin": 5247.84,
+      "titre": "#4 Megalodon",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.4586,
+      "video_id": "dnmdZOEGXe8",
+      "titre_video": "Russia Closing 5 Hospital Due to PLAGUE OUTBREAK",
+      "segment_id": 7,
+      "debut": 288.0,
+      "fin": 356.16,
+      "titre": "The Irkutsk Anti-Plague Institute and its Soviet legacy",
+      "frames": false
+    }
+  ]
+}

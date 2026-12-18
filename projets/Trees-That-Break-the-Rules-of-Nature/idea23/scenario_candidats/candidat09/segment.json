@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.4616,
+  "idee_recherchee": {
+    "numero": 23,
+    "id": 23,
+    "texte": "The Great Banyan survived and now stands entirely on its prop roots, even slowly spreading eastward as if walking toward the sunlight."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=5195s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 109,
+  "debut": 5195.04,
+  "fin": 5247.84,
+  "duree_s": 52.8,
+  "temps_estime": false,
+  "titre": "#4 Megalodon",
+  "resume": "Megalodon at 52 ft and up to 200,000 lb dwarfs the record 21 ft great white. It could fit a rhinoceros in its mouth, ate nearly anything smaller including other megalodons, and extinct about 1.6 million years ago, though some think a relic population survives.",
+  "mots_cles": [
+    "megalodon",
+    "52 feet",
+    "200,000 lb",
+    "great white comparison",
+    "7 inch teeth",
+    "relic population",
+    "largest sharks",
+    "prehistoric shark"
+  ],
+  "texte": "great white shark ever officially measured was found off the coast of Cuba and was 21 ft long and weighed in at 7,328 lb. Yet, this modern-day monster wouldn't have reached even half the size of Megalodon. At a length of 52 feet and weighing up to 200,000 lbs, Megalodon would have made a snack out of a great white. And if you thought you were afraid to go into the water before, imagine going for a dip in an ocean patrolled by a giant that could fit an entire rhinoceros into its mouth. Its teeth reached up to 7 in in length. And it's thought it prayed on literally anything smaller than itself, including other megalodons. Though it went extinct 1.6 6 million years ago. Some scientists believe there is a possibility of a remnant population surviving somewhere in the deepest depths, and eyewitness testimony of sharks in excess of 40 ft may give these theories some credence.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 105,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
