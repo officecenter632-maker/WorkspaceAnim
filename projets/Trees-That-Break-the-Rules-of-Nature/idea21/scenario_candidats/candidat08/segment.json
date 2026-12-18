@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5417,
+  "idee_recherchee": {
+    "numero": 21,
+    "id": 21,
+    "texte": "The Great Banyan near Kolkata covers roughly 4 acres, about three football fields; its prop roots grew from 89 when first counted in 1850 to more than 3,700 today, so from inside it looks like an entire forest."
+  },
+  "video_id": "xkfQSYvUzSw",
+  "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+  "url_video": "https://www.youtube.com/watch?v=xkfQSYvUzSw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xkfQSYvUzSw&t=5845s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xkfqsyvuzsw-src",
+  "segment_id": 100,
+  "debut": 5845.56,
+  "fin": 5879.92,
+  "duree_s": 34.36,
+  "temps_estime": false,
+  "titre": "Mukesh Ambani and Reliance Industries",
+  "resume": "Mukesh Ambani, the richest man in Asia, began in his father's spice and agriculture business that grew into Reliance Industries with holdings in refining, petrochemicals and media. He took over after his father died in 2002, launched a smartphone brand, bought a popular cricket team and has a net worth above 100 billion dollars.",
+  "mots_cles": [
+    "Mukesh Ambani",
+    "Reliance Industries",
+    "richest man in Asia",
+    "Indian billionaire",
+    "petrochemicals",
+    "refining",
+    "cricket team",
+    "smartphone"
+  ],
+  "texte": "going back to the other side of the globe we got to ask who is the richest man in Asia that would be Mukesh Ambani an Indian businessman who got his start working in his father's spice and agriculture business that business grew into a diversified Corporation Reliance Industries limited and gained Holdings in refining petrochemicals and media it only grew from there and Ambani took over following his father's death in 2002 he's built the fortune massively since introducing a smartphone brand and purchasing one of India's most popular cricket teams the end result a net worth that tops $100 billion sometimes it",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

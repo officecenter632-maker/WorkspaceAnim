@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.5474,
+  "idee_recherchee": {
+    "numero": 21,
+    "id": 21,
+    "texte": "The Great Banyan near Kolkata covers roughly 4 acres, about three football fields; its prop roots grew from 89 when first counted in 1850 to more than 3,700 today, so from inside it looks like an entire forest."
+  },
+  "video_id": "UmBn9wmu1vk",
+  "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+  "url_video": "https://www.youtube.com/watch?v=UmBn9wmu1vk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UmBn9wmu1vk&t=1095s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umbn9wmu1vk-src",
+  "segment_id": 29,
+  "debut": 1095.2,
+  "fin": 1144.1,
+  "duree_s": 48.9,
+  "temps_estime": true,
+  "titre": "Explosive urban population growth",
+  "resume": "The speech cites population rising from 172.5 million in 1978 to 1.43 billion in 2024 and urbanization from 17.9% to 65.2%. Beijing's suburban built-up area grew from 491 to 1,469 square kilometres between 2000 and 2020, and its population from 13.8 to 21.9 million.",
+  "mots_cles": [
+    "population growth",
+    "urbanization rate",
+    "Beijing expansion",
+    "built-up area",
+    "1978",
+    "2024",
+    "demographics"
+  ],
+  "texte": "This has all been fueled by the country’s ever growing urban population, skyrocketing from 172.5 million in 1978 to 1.43 billion by 2024—a stunning increase of 1.2 billion people! The urbanization rate has shot up, too, from a humble 17.9% in 1978 to 65.2% in 2024, climbing over 47 percentage points in just over 40 years. Beijing’s growth is a prime example of this urban explosion. Between 2000 and 2020, the built-up area of Beijing's urban suburbs ballooned from 491 square kilometers to 1,469 square kilometers. And the population soared from 13.8 million to 21.9 million. That’s a whole lot of people crammed into one city!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 98,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

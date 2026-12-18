@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5379,
+  "idee_recherchee": {
+    "numero": 21,
+    "id": 21,
+    "texte": "The Great Banyan near Kolkata covers roughly 4 acres, about three football fields; its prop roots grew from 89 when first counted in 1850 to more than 3,700 today, so from inside it looks like an entire forest."
+  },
+  "video_id": "SEGHymePxFw",
+  "titre_video": "Dumb Things Elon Musk Wastes His Billions On",
+  "url_video": "https://www.youtube.com/watch?v=SEGHymePxFw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=SEGHymePxFw&t=41s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-seghymepxfw-src",
+  "segment_id": 3,
+  "debut": 41.56,
+  "fin": 87.57,
+  "duree_s": 46.01,
+  "temps_estime": false,
+  "titre": "Gene Wilder's house used as a schoolhouse",
+  "resume": "In October 2013 Musk bought Gene Wilder's former 2,756 sq ft Bel Air home for $6.75 million and used it as a private schoolhouse for his children rather than living there. He listed it in 2020 for $9.5 million with a no-demolition condition, and it sold for $7 million to Elizabeth Hunter, married to Wilder's nephew, reportedly with a loan from Musk.",
+  "mots_cles": [
+    "Gene Wilder",
+    "Bel Air",
+    "schoolhouse",
+    "children",
+    "$6.75 million",
+    "Elizabeth Hunter",
+    "no demolition",
+    "2020 sale"
+  ],
+  "texte": "On the same street as his massive mansion, Musk also bought a more humble home for $6.75 million in October of 2013. Famed actor Gene Wilder lived in the 2,756 square foot home for over 30 years, until leaving it in 2007. Musk didn't actually live at the home though, instead using the three bedroom home as a private school house for his children, which he described as “like a little schoolhouse on the prairie, except in Bel Air on a golf course”. After pledging to get rid of his properties though, Musk put the home on the market for $9.5 million in May 2020, but any buyers had to promise not to tear the home down or make any major modifications- it would end up going for $7 million to Elizabeth Hunter, who is married to Gene Wilder's nephew, and it's rumored that Musk himself lent the couple most of the money to buy it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 92,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

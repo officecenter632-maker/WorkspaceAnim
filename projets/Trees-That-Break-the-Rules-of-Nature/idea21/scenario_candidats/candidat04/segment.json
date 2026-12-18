@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5462,
+  "idee_recherchee": {
+    "numero": 21,
+    "id": 21,
+    "texte": "The Great Banyan near Kolkata covers roughly 4 acres, about three football fields; its prop roots grew from 89 when first counted in 1850 to more than 3,700 today, so from inside it looks like an entire forest."
+  },
+  "video_id": "aav24pxczMs",
+  "titre_video": "Coldest Inhabited Place On Earth - Could You Survive Here?",
+  "url_video": "https://www.youtube.com/watch?v=aav24pxczMs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=aav24pxczMs&t=66s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-aav24pxczms-src",
+  "segment_id": 3,
+  "debut": 66.38,
+  "fin": 120.77,
+  "duree_s": 54.39,
+  "temps_estime": false,
+  "titre": "Siberia's size, population and indigenous peoples",
+  "resume": "Siberia covers 5,050,000 square miles, about 77 percent of Russia's land area, yet holds only 27 percent of its population (36 million people). Koryak Okrug has almost 19,000 people over 116,000 square miles, home to Koryaks, Evens, Itelmens and Chukchi.",
+  "mots_cles": [
+    "Siberia area",
+    "population density",
+    "Russia land area",
+    "36 million people",
+    "Koryak Okrug",
+    "Koryaks",
+    "Chukchi",
+    "indigenous peoples"
+  ],
+  "texte": "But the Soviets chose Siberia as the location where people deemed a threat to the regime were sent to die for a good reason. Parts of it are about as remote as you can get. Siberia itself is massive, with a total land area of 5,050,000 square miles [13,100,000 km2]. That’s about 77 percent of the land area in the whole of Russia. Despite that, only 27 percent of Russia’s population lives there. The harsh climate doesn’t exactly make life easy for the 36 million people that inhabit Siberia. The more remote you get, the more space people have. The almost-19,000 people that live in Koryak Okrug on the western tip of Siberia have 116,000 square miles [301,500 km2] to play with. The largest ethnic group there are the Koryaks, and we bet you’ve never even heard of them. They live alongside other indigenous people, such as the Evens, Itelmens and the Chukchi people.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 109,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

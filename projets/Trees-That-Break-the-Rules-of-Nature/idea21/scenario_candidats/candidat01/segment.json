@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.5545,
+  "idee_recherchee": {
+    "numero": 21,
+    "id": 21,
+    "texte": "The Great Banyan near Kolkata covers roughly 4 acres, about three football fields; its prop roots grew from 89 when first counted in 1850 to more than 3,700 today, so from inside it looks like an entire forest."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=2692s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 66,
+  "debut": 2692.82,
+  "fin": 2733.22,
+  "duree_s": 40.4,
+  "temps_estime": false,
+  "titre": "Number 11: Pennsylvania",
+  "resume": "Pennsylvania is a manufacturing giant with the sixth largest GDP at $839 billion, with eight Fortune 500 companies in Pittsburgh. It can feed itself, has Amish communities, exports chemicals and has strong dairy and crops, and an alliance with New York could make it unstoppable in the Northeast.",
+  "mots_cles": [
+    "Pennsylvania",
+    "GDP $839 billion",
+    "Pittsburgh",
+    "Philadelphia",
+    "Amish",
+    "chemicals",
+    "New York alliance",
+    "ranking 11"
+  ],
+  "texte": "Number 11. Pennsylvania is a manufacturing giant with the sixth GDP to come out of the broken up USA at 839 [music] billion. There are eight fortune 500 companies in Pittsburgh alone, and that's not [music] even the largest city with that title going to Philadelphia, which has over a million more people in Pittsburgh. As an independent nation, the Pennsylvanians [music] or Pennamites can grow more than enough food to sustain themselves, plus they have large [music] communities of Amish to fall back on if they need well-made furniture and delicious food. Their largest export is [music] chemicals, but they rival most other states in dairy production and crops as well. And if Pennsylvania could agree [music] on an alliance with New York, nothing in the Northeast could",
+  "frames": {
+    "archive": null,
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

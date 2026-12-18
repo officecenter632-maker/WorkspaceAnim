@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5461,
+  "idee_recherchee": {
+    "numero": 21,
+    "id": 21,
+    "texte": "The Great Banyan near Kolkata covers roughly 4 acres, about three football fields; its prop roots grew from 89 when first counted in 1850 to more than 3,700 today, so from inside it looks like an entire forest."
+  },
+  "video_id": "SEGHymePxFw",
+  "titre_video": "Dumb Things Elon Musk Wastes His Billions On",
+  "url_video": "https://www.youtube.com/watch?v=SEGHymePxFw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=SEGHymePxFw&t=9s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-seghymepxfw-src",
+  "segment_id": 2,
+  "debut": 9.52,
+  "fin": 41.56,
+  "duree_s": 32.04,
+  "temps_estime": false,
+  "titre": "Bel Air mansion bought for $17 million",
+  "resume": "Musk spent about $100 million on California residential property, at one point owning seven homes, mostly in the LA area. His first was a Bel Air home he rented for two years and bought for $17 million in 2012: 20,248 sq ft, seven bedrooms, a two-story library, pool, tennis court, gym and wine cellar. He sold it in 2020 for $29 million.",
+  "mots_cles": [
+    "Bel Air",
+    "mansion",
+    "$17 million",
+    "real estate",
+    "Los Angeles",
+    "2012",
+    "sold 2020",
+    "wine cellar"
+  ],
+  "texte": "One major expenditure for Musk was $100 million in residential property in California. Most of these homes were in the LA area, and at one time he owned seven separate homes. His first piece of property was a Bel Air home that he'd been renting for two years, which he ended up buying for $17 million in 2012. It's a modest 20,248 square feet and has seven bedrooms and a two-story library, with a pool and tennis court in the backyard. The property also includes an on-site gym and expansive wine cellar. The property ended up being sold off in 2020 for $29 million, earning Musk a small profit.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

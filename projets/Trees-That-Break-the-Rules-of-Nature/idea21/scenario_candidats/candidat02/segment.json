@@ -1,0 +1,43 @@
+{
+  "rang": 2,
+  "score": 0.5541,
+  "idee_recherchee": {
+    "numero": 21,
+    "id": 21,
+    "texte": "The Great Banyan near Kolkata covers roughly 4 acres, about three football fields; its prop roots grew from 89 when first counted in 1850 to more than 3,700 today, so from inside it looks like an entire forest."
+  },
+  "video_id": "L-gAoGQrvp0",
+  "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+  "url_video": "https://www.youtube.com/watch?v=L-gAoGQrvp0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=L-gAoGQrvp0&t=443s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-l-gaogqrvp0-src",
+  "segment_id": 12,
+  "debut": 443.54,
+  "fin": 493.54,
+  "duree_s": 50.0,
+  "temps_estime": false,
+  "titre": "Paper Towns and the Southern California land frenzy",
+  "resume": "From 1887 to 1889, 2 million people flood into Southern California and developers promise 60 new towns that do not exist. More than 2,000 real estate agents in Los Angeles sell lots in empty fields, riverbeds and desert; a few Paper Towns like Burbank, Inglewood and Glendale survive, while Kenilworth, Studebaker and Nadeau never leave the page.",
+  "mots_cles": [
+    "Paper Towns",
+    "real estate agents",
+    "Los Angeles",
+    "land boom",
+    "1887-1889",
+    "Burbank",
+    "Inglewood",
+    "Glendale",
+    "stolen land"
+  ],
+  "texte": "California had millions of acres of stolen land up for grabs and a fresh wave of Americans were ready to snap it up. From 1887 to 1889, 2 million people flooded into Southern California. To handle the massive surge, developers promised 60 new towns. But there was a catch… They didn’t exist. More than 2,000 real estate agents swarmed the streets of Los Angeles, cornering buyers and shouting aggressive sales pitches. It was a feeding frenzy. But that they were selling were promises. They became known as “Paper Towns”. They were nothing but theoretical blueprints. Sellers drove wooden stakes into empty fields, dried up river beds and barren desert mapping out lots and selling them for a premium. A few of those towns would survive, places like l Burbank, Inglewood, and Glendale. But others - like Kenilworth, Studebaker, and Nadeau never made it off the page.",
+  "frames": {
+    "archive": null,
+    "nb": 100,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

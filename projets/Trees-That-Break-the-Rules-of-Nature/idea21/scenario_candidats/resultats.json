@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 21,
+    "id": 21,
+    "texte": "The Great Banyan near Kolkata covers roughly 4 acres, about three football fields; its prop roots grew from 89 when first counted in 1850 to more than 3,700 today, so from inside it looks like an entire forest."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5545,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 66,
+      "debut": 2692.82,
+      "fin": 2733.22,
+      "titre": "Number 11: Pennsylvania",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5541,
+      "video_id": "L-gAoGQrvp0",
+      "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+      "segment_id": 12,
+      "debut": 443.54,
+      "fin": 493.54,
+      "titre": "Paper Towns and the Southern California land frenzy",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5474,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 29,
+      "debut": 1095.2,
+      "fin": 1144.1,
+      "titre": "Explosive urban population growth",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5462,
+      "video_id": "aav24pxczMs",
+      "titre_video": "Coldest Inhabited Place On Earth - Could You Survive Here?",
+      "segment_id": 3,
+      "debut": 66.38,
+      "fin": 120.77,
+      "titre": "Siberia's size, population and indigenous peoples",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5461,
+      "video_id": "SEGHymePxFw",
+      "titre_video": "Dumb Things Elon Musk Wastes His Billions On",
+      "segment_id": 2,
+      "debut": 9.52,
+      "fin": 41.56,
+      "titre": "Bel Air mansion bought for $17 million",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5439,
+      "video_id": "sLpYVTRVs_s",
+      "titre_video": "50 Insane World War 1 Facts That Will Shock You!",
+      "segment_id": 9,
+      "debut": 275.61,
+      "fin": 300.18,
+      "titre": "Trench warfare and No Man's Land",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5427,
+      "video_id": "BYa9DBB71CM",
+      "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+      "segment_id": 12,
+      "debut": 346.96,
+      "fin": 387.35,
+      "titre": "Wildfires: bigger, longer, more frequent",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5417,
+      "video_id": "xkfQSYvUzSw",
+      "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "segment_id": 100,
+      "debut": 5845.56,
+      "fin": 5879.92,
+      "titre": "Mukesh Ambani and Reliance Industries",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5382,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 5,
+      "debut": 230.22,
+      "fin": 279.14,
+      "titre": "Number 12: Department of Defense land holdings",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5379,
+      "video_id": "SEGHymePxFw",
+      "titre_video": "Dumb Things Elon Musk Wastes His Billions On",
+      "segment_id": 3,
+      "debut": 41.56,
+      "fin": 87.57,
+      "titre": "Gene Wilder's house used as a schoolhouse",
+      "frames": true
+    }
+  ]
+}
