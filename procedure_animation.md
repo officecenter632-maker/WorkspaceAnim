@@ -38,6 +38,7 @@ ideaN/scenario_candidats/
 13. **Le moteur d'animation n'est jamais réécrit : on copie `moteur_commun/`.** Une idée installe le moteur avec `python3 outils/installer_moteur.py ideaN`, qui le place dans `ideaN/animation/etape3_animation/moteur/`. Toute amélioration se fait **sur cette copie**, jamais dans `moteur_commun/`, et chaque modification est **notée dans `moteur/AMELIORATIONS.md`**, à côté de la copie (section « Moteur commun », étape 3).
 14. **Un asset généré avant une règle est revérifié avant d'être utilisé, et un prompt de personnage dit le sens et les proportions.** Quand une règle d'asset est ajoutée (articulations, torse sans manches, visage en pièces...), tous les assets déjà générés repassent le test d'acceptation (2.4 point 7) avant détourage ou montage : on ne suppose pas qu'un ancien asset convient. Et tout prompt de personnage ou de planche dit explicitement le sens du regard du personnage, la forme des bras (droits, coupés au coude, bouts arrondis) et les proportions entre le personnage et ses accessoires (2.4 point 9).
 15. **L'agent ne génère jamais une image : il écrit une requête JSON, l'utilisateur lance la génération.** Quand une image est à créer ou à refaire, l'agent écrit dans sa réponse une requête au format de 2.12 (bloc de code `json`, une commande par image, prompt de `assets.json` recopié tel quel). L'application affiche un bouton et c'est l'utilisateur qui le clique. L'agent attend ensuite le message « La génération d'images … est terminée », qui donne les liens exacts, puis regarde chaque image avant de l'accepter (2.12). Le jeton GitHub n'est jamais écrit dans une requête ni dans un fichier du dépôt.
+16. **Un asset qui sert dans plusieurs idées est identifié avant toute génération, et chaque idée le reprend comme image de référence.** Quand un projet compte plusieurs idées, une passe globale (2.11 bis) compare les listes d'assets de toutes les idées et repère les **assets précis** communs (le même arbre, le même personnage, le même objet). L'asset commun est généré une seule fois ; l'autre idée génère quand même son propre asset (cadrage, pose, contexte propres), mais avec l'image commune jointe comme référence. Les idées restent isolées : elles ne partagent pas de fichier, seulement une image de référence.
 
 ---
 
@@ -325,6 +326,7 @@ Un asset qui revient d'un beat à l'autre n'est listé qu'une fois, avec la mêm
 - **image de référence** : le candidat et la frame choisie (nom du fichier) ;
 - **zone utile** et **à ne pas reprendre** (logo, badge, texte) ;
 - **détourage** : oui ou non, et le **fond** (2.6).
+- **commun** (facultatif, ajouté par la passe globale de 2.11 bis dans la tâche de `assets.json`, jamais dans le tableau de `Liste_assets.md`) : voir 2.11 bis.
 
 ### 2.5 bis Mise en place par beat
 
@@ -587,11 +589,83 @@ Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du b
 43. **Utiliser un ancien asset sans le repasser au test d'acceptation** : le travailleur de bureau, généré avant la règle des bras en deux pièces, avait des bras d'une seule manche coudée (coupés au poignet), des jambes et une chaise tournées à gauche alors que la tête et l'ordinateur regardaient à droite, et une chaise deux fois trop petite. Il a fallu le regénérer. Revérifier tout asset antérieur à une règle (principe 14) et dire sens, bras et proportions dans le prompt (2.4 point 9).
 37. **Réparer au lieu de regénérer** (déplacer des formes, ajouter un recouvrement, reconstruire les bras en vectoriel, décaler le montage pour cacher un défaut de forme) : le défaut revient dans l'animation. Interdit.
 
+### 2.11 bis Passe globale : identifier les assets communs entre idées
+
+**But.** Repérer les **assets précis** qui reviennent dans plusieurs idées d'un même projet (le même arbre, la même silhouette d'échelle, le même objet), pour que chaque idée les génère avec la même image de référence. Cette passe ne définit ni style ni charte : elle identifie seulement ce qui est commun.
+
+**Quand.** Après l'étape 2 de **toutes** les idées du projet (listes d'assets finies, deux passes de 2.10 faites) et **avant** toute requête de génération (2.12). Un projet d'une seule idée n'a pas de passe globale.
+
+**Entrée, condensée.** L'agent ne lit pas les fichiers complets (prompts, pièces, mouvements). Pour chaque idée, il lit seulement :
+- le **scénario** en 3 ou 4 phrases (lieu, sujet, ce qui est à l'écran beat par beat), tiré de `speech_adapte.md` et du récapitulatif par beat de `Liste_assets.md` ;
+- la liste des assets : **id, description en une phrase, nature, beats**, tirés du tableau de `Liste_assets.md`.
+
+Le scénario est indispensable : deux assets aux noms différents (`sequoia_geant`, `tronc_brume`) peuvent montrer le même sujet, et seul le scénario le dit.
+
+**Méthode : cumulative, en séquence.**
+1. Découper les idées en **groupes de 10, dans l'ordre du script** (idées 1 à 10, 11 à 20, etc.). Les passes se font **l'une après l'autre**, jamais en parallèle : chaque passe a besoin du registre des précédentes.
+2. Chaque passe lit son groupe et le **registre** des assets déjà vus.
+3. Pour **chaque asset** du groupe, elle tranche :
+   - **nouveau** : il entre au registre ;
+   - **même asset précis que X** (X est dans le registre) : elle note la référence et la **variation** (« vu de dessous, brume plus dense »). X devient **commun** dès cette première reprise.
+4. La passe écrit le registre mis à jour et note le groupe terminé.
+
+**Critère « même asset ».** Même objet ou personnage précis, reconnaissable, même sous un autre nom ou un autre cadrage. Ne sont pas le même asset : un type générique (« un arbre », « un fond uni »), ou un sujet dont la variation serait si grande que l'image de référence n'aiderait pas. Dans le doute, **ne pas lier** : un faux lien impose une référence qui gêne l'idée.
+
+**Registre** : `projets/<projet>/assets_communs/registre.json`, mis à jour à chaque passe.
+
+```json
+{
+  "groupes_faits": [1, 2],
+  "assets": [
+    {"id": "redwood_cote", "idee": 1, "asset": "redwood_cote", "description": "séquoia côtier entier, vu de côté", "idees_reprises": [3, 7]},
+    {"id": "silhouette_echelle", "idee": 2, "asset": "humain_echelle", "description": "silhouette humaine pour l'échelle", "idees_reprises": []}
+  ]
+}
+```
+
+Pour garder le registre léger, un asset vu une seule fois (`idees_reprises` vide) est réduit à son id et à 5 mots de description ; la fiche complète est gardée pour les assets communs.
+
+**Sortie finale**, une fois tous les groupes faits : `projets/<projet>/assets_communs/assets_communs.json`, qui ne contient que les assets **communs** (présents dans au moins 2 idées) :
+
+```json
+{
+  "terminee": true,
+  "communs": [
+    {
+      "id": "redwood_cote",
+      "description": "séquoia côtier entier, vu de côté",
+      "proprietaire": {"idee": 1, "asset": "redwood_cote"},
+      "reprises": [
+        {"idee": 3, "asset": "tronc_brume", "variation": "vu de dessous, brume plus dense"},
+        {"idee": 7, "asset": "sequoia_geant", "variation": "plan large, avec la silhouette d'échelle"}
+      ]
+    }
+  ]
+}
+```
+
+Le **propriétaire** est la première idée où l'asset apparaît. Son image est la **référence commune** : on ne génère pas d'image supplémentaire pour la référence.
+
+**Report dans chaque idée.** Pour chaque asset concerné, la tâche de `assets.json` de l'idée reçoit un champ `commun` et une dépendance :
+
+```json
+{"id": "tronc_brume", "commun": {"asset": "redwood_cote", "proprietaire": "idea1", "variation": "vu de dessous, brume plus dense"}, "depend_de": ["idea1:redwood_cote"]}
+```
+
+- La tâche de l'asset **propriétaire** reçoit `"commun": {"role": "proprietaire", "id": "redwood_cote"}`.
+- L'asset reprend **sa propre ligne de génération** : on ne supprime et ne fusionne rien. Son prompt dit la variation et ajoute une phrase : « Même sujet que l'image de référence commune : mêmes proportions, mêmes détails reconnaissables ; seuls changent {variation} ».
+- Les références de la tâche sont : l'image commune (ajoutée en **première** référence quand elle existe) et la frame du candidat comme avant. Le prompt dit le rôle de chacune.
+- Rien n'est changé dans le tableau de `Liste_assets.md` (colonnes lues par l'application, voir plus haut). `Liste_assets.md` peut seulement mentionner la reprise dans les décisions fermées.
+
+**Ordre de génération.** D'abord les assets propriétaires des communs, ensuite toutes les idées, en parallèle si besoin, avec l'image commune jointe. Une idée ne dépend d'une autre que par ses images communes.
+
+**Ce que fait l'agent d'une idée.** Il ne refait pas cette passe. Il lit son `assets.json` : une tâche avec `commun` se génère après le propriétaire, avec la référence jointe (2.12). Une idée dont les assets n'ont aucun lien avec un asset commun s'écrit comme avant.
+
 ### 2.12 Générer les images : l'agent écrit une requête, l'utilisateur lance la génération
 
 **Principe.** L'agent ne génère jamais une image lui-même et ne lance aucun script de génération. Il fournit la **liste des images à créer** sous forme d'une **requête JSON**, dans un bloc de code `json` de sa réponse. L'application affiche un bouton : **c'est l'utilisateur qui lance la génération**. Les images arrivent directement dans le dépôt, sur `main`. Le projet IngXAi et `outils/projet_images.py` ne servent plus pour les images.
 
-**Quand.** Dès qu'une idée a fini ses étapes 1 et 2 (speech, `assets.json`, deux passes de 2.10 à `true`) et qu'il lui manque des images dans `ideaN/animation/etape2_assets/generes/`, ou qu'une image refusée doit être refaite (principe 8). L'agent n'attend pas que toutes les idées aient fini et ne demande rien : il écrit la requête.
+**Quand.** Dès qu'une idée a fini ses étapes 1 et 2 (speech, `assets.json`, deux passes de 2.10 à `true`) **et, dans un projet de plusieurs idées, que la passe globale de 2.11 bis est terminée** (`assets_communs.json` avec `"terminee": true`), et qu'il lui manque des images dans `ideaN/animation/etape2_assets/generes/`, ou qu'une image refusée doit être refaite (principe 8). Hors cette condition, l'agent n'attend pas que toutes les idées aient fini et ne demande rien : il écrit la requête.
 
 **Quelles images.** Les tâches de `assets.json` non désactivées dont l'`id` n'a **aucun fichier** dans `generes/` (quelle que soit l'extension). Une image déjà présente n'est jamais redemandée. Pour en refaire une, on retire d'abord son fichier de `generes/` (ainsi que son SVG et son détourage).
 
@@ -616,6 +690,7 @@ Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du b
 - **Une commande par image différente.** Plusieurs versions de la même image : augmenter `generations` (1 par défaut).
 - **`prompt`** : celui de `assets.json`, **recopié tel quel**, jamais réécrit ni raccourci. Chaque génération part d'une **conversation vierge** : le prompt doit se suffire à lui-même (sujet, style, cadrage, fond) et respecter 2.7.
 - **`refs`** (facultatif) : les références de la tâche, converties au format `github:officecenter632-maker/WorkspaceAnim/<chemin du dépôt>@main`. Elles doivent déjà être poussées sur `main`.
+- **Asset avec `commun`** : l'image du propriétaire (`projets/<projet>/<idee propriétaire>/animation/etape2_assets/generes/<id>.<ext>`) est la **première** référence. La requête d'un asset qui reprend un commun n'est écrite qu'**après** l'acceptation de l'image du propriétaire (étape 3 de « Après la génération »). Les propriétaires se demandent en premier.
 - **`destination`** : le dossier du dépôt où les images sont poussées, ici `officecenter632-maker/WorkspaceAnim/projets/<projet>/ideaN/animation/etape2_assets/generes@main`.
 - **`titre`** : « ideaN, beat B : nom précis de la demande ».
 - **Jamais le jeton** dans la requête, ni dans un fichier du dépôt.
