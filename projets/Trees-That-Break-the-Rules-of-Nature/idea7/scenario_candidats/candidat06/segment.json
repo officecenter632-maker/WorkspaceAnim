@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5027,
+  "idee_recherchee": {
+    "numero": 7,
+    "id": 7,
+    "texte": "High in the Sierra Nevada, giant sequoias are not quite as tall as redwoods but make up for it with sheer bulk, and the biggest is General Sherman."
+  },
+  "video_id": "LOL1Kwd9rnk",
+  "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+  "url_video": "https://www.youtube.com/watch?v=LOL1Kwd9rnk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LOL1Kwd9rnk&t=159s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-lol1kwd9rnk-src",
+  "segment_id": 11,
+  "debut": 159.59,
+  "fin": 200.85,
+  "duree_s": 41.26,
+  "temps_estime": false,
+  "titre": "Round one: strength",
+  "resume": "A gorilla is considered one of the strongest animals, lifting about 10 times its body weight (around 4,400 pounds). A Montana University study found grizzlies can flip a 700-pound dumpster, and the outcome depends on the bear's size, from a 440 pound inland grizzly to a 1,300 pound coastal giant.",
+  "mots_cles": [
+    "round one",
+    "strength",
+    "10 times body weight",
+    "4,400 pounds",
+    "Montana University study",
+    "700-pound dumpster",
+    "coastal grizzly",
+    "pulling down trees"
+  ],
+  "texte": "Ding ding, round one. The consensus is that the gorilla is one of the strongest animals on the planet, able to lift something close to 10 times its own body weight. That’s around 4,400 pounds, enough to easily get a grizzly out of its stance. Again, it all depends on the size of the bear. An inland 440 pound grizzly might get thrown around with ease, but not so much a 1,300 pound giant coastal grizzly that would look like a refrigerator to a medium-sized poodle. Grizzly bears are not as strong as gorillas, but when their strength was tested in a study at Montana University it was found that they were very able to flip around a 700-pound dumpster. That’s enough strength to throw its gorilla opponent from tree to tree. The important thing to note is that an equal-weight gorilla would be relying on its superior strength, which has been documented in videos showing the primates pulling down trees and dragging humans as if they were nothing but twigs.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 82,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

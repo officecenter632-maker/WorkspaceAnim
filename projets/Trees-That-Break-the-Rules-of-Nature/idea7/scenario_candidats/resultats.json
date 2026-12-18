@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 7,
+    "id": 7,
+    "texte": "High in the Sierra Nevada, giant sequoias are not quite as tall as redwoods but make up for it with sheer bulk, and the biggest is General Sherman."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5326,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 107,
+      "debut": 5117.28,
+      "fin": 5154.32,
+      "titre": "#6 Palaeoloxodon namadicus",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5324,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 104,
+      "debut": 5008.96,
+      "fin": 5049.04,
+      "titre": "#9 Paraceratherium",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5258,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 5,
+      "debut": 230.22,
+      "fin": 279.14,
+      "titre": "Number 12: Department of Defense land holdings",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.52,
+      "video_id": "LOL1Kwd9rnk",
+      "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+      "segment_id": 8,
+      "debut": 114.62,
+      "fin": 131.16,
+      "titre": "Size comparison: silverback vs. grizzly",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5161,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 70,
+      "debut": 2966.35,
+      "fin": 2997.72,
+      "titre": "Supervolcanoes and Yellowstone",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5027,
+      "video_id": "LOL1Kwd9rnk",
+      "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+      "segment_id": 11,
+      "debut": 159.59,
+      "fin": 200.85,
+      "titre": "Round one: strength",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.4992,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 99,
+      "debut": 4766.24,
+      "fin": 4824.16,
+      "titre": "#14 Titanoboa",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.494,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 3,
+      "debut": 42.7,
+      "fin": 66.28,
+      "titre": "Topolandia: the Costa Rican underground mansion",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.4938,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 3,
+      "debut": 59.68,
+      "fin": 82.74,
+      "titre": "Japanese jungle tripwires in the Pacific",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.4937,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 28,
+      "debut": 1253.03,
+      "fin": 1272.44,
+      "titre": "Le Soleil face à VY Canis Majoris",
+      "frames": false
+    }
+  ]
+}
