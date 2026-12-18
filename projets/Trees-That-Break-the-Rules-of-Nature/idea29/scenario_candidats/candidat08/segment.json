@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5748,
+  "idee_recherchee": {
+    "numero": 29,
+    "id": 29,
+    "texte": "Deep roots are an effective survival strategy, and the next tree used them to survive in one of the most hostile places on the planet."
+  },
+  "video_id": "gKF7NMxZ754",
+  "titre_video": "Why is War in Ukraine Still Happening?",
+  "url_video": "https://www.youtube.com/watch?v=gKF7NMxZ754",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=gKF7NMxZ754&t=589s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-gkf7nmxz754-src",
+  "segment_id": 17,
+  "debut": 589.84,
+  "fin": 620.48,
+  "duree_s": 30.64,
+  "temps_estime": false,
+  "titre": "Resource denial: why the war keeps going",
+  "resume": "The narrator argues the war is not a land grab but a form of resource denial: Russia holds the ground where a Western alternative supply chain would be built, and China keeps Russia's factories running. While the shooting continues no Western company will survey or mine Ukrainian lithium, so the West keeps buying magnets, battery materials and chip inputs from its main strategic rival.",
+  "mots_cles": [
+    "resource denial",
+    "Western supply chain",
+    "strategic rival",
+    "lithium mining",
+    "dependence on China",
+    "land grab",
+    "Russian-held ground"
+  ],
+  "texte": "The war isn’t about a land grab. The war has created a form of resource denial. Russia physically holds the ground where the West’s alternative supply chain would be built. China keeps Russia’s factories running. And as long as the shooting continues, no Western company will survey, finance, or dig out Ukrainian lithium. Meanwhile, the West is stuck buying its magnets, battery materials, and chip inputs from a country it calls its main strategic rival. Every year the war runs is another year that dependence goes unchallenged.",
+  "frames": {
+    "archive": null,
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

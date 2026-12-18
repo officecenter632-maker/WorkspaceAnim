@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5776,
+  "idee_recherchee": {
+    "numero": 29,
+    "id": 29,
+    "texte": "Deep roots are an effective survival strategy, and the next tree used them to survive in one of the most hostile places on the planet."
+  },
+  "video_id": "rxLZeydasqo",
+  "titre_video": "13 Most Dangerous Animals in History",
+  "url_video": "https://www.youtube.com/watch?v=rxLZeydasqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rxLZeydasqo&t=56s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rxlzeydasqo-src",
+  "segment_id": 4,
+  "debut": 56.12,
+  "fin": 91.85,
+  "duree_s": 35.73,
+  "temps_estime": false,
+  "titre": "Leopards climb trees to reach early humans",
+  "resume": "Leopards are dangerous because they climb trees, the refuge early humans used against predators. They are fast and can carry heavy prey in their jaws, so they could kill a human in a tree and carry the body down or eat it up there.",
+  "mots_cles": [
+    "leopard",
+    "tree climbing",
+    "stealth",
+    "speed",
+    "carrying prey",
+    "early humans",
+    "ambush predator",
+    "refuge"
+  ],
+  "texte": "What makes leopards so dangerous to humans is their abilities to climb trees. In early human history our ancestors climbed trees to get away from predators, unfortunately in the case of the leopard, the predator followed them right up said tree. For early humans there was no place to hide from these stealthy cats. Another advantage the leopard had over humans was its speed and ability to carry a lot of weight in its jaws. Hunting and eating humans was not a problem for leopards, even if we scurried up a tree it could follow us, kill us, and easily carry our body back down the tree to be eaten. Or if the leopard was feeling particularly lazy, it would just eat the human up in the tree.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 71,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

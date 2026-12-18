@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5625,
+  "idee_recherchee": {
+    "numero": 29,
+    "id": 29,
+    "texte": "Deep roots are an effective survival strategy, and the next tree used them to survive in one of the most hostile places on the planet."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=10859s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 203,
+  "debut": 10859.81,
+  "fin": 10906.51,
+  "duree_s": 46.7,
+  "temps_estime": false,
+  "titre": "Preparing for Alaska: gasoline, fuel stabilizer and spare tires",
+  "resume": "La peur d'un ours zombie renforce la décision d'aller en Alaska pour au moins deux ans, le temps que la nature élimine les zombies. Le narrateur siphonne plus d'essence que nécessaire, qui se conserve quelques années en milieu sec et frais grâce à l'oxydation lente, prend du stabilisant de carburant et des pneus de rechange contre le pourrissement, comme les Russes en Ukraine.",
+  "mots_cles": [
+    "Alaska",
+    "two years minimum",
+    "siphon gasoline",
+    "fuel stabilizer",
+    "gasoline oxidation",
+    "tire rot",
+    "spare tires",
+    "Russians in Ukraine"
+  ],
+  "texte": "zombie bear sends a chill down your spine and reinforces your decisions. You're going to Alaska for two years minimum. After that, nature [music] should have run its course and there shouldn't be many, if any, zombies left. You continue siphoning gas from vehicles you come across and take [music] more than you need for the trip. You don't know how many vehicles you'll encounter in rural Alaska, so you'll need plenty of gas for the future. [music] In a dry, cool environment, gasoline can last for a few years before going bad due to oxidation. So you should be fine storing it even over the winter. You do pick up plenty [music] of fuel stabilizer though from gas stations and mechanic shops you run across, as you'll need it for storing gasoline long-term. You also grab spare tires. There's a very real risk of tire rot while vehicles are kept in storage. Just ask the Russians inside Ukraine. Day 40. The journey's been a",
+  "frames": {
+    "archive": null,
+    "nb": 94,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5772,
+  "idee_recherchee": {
+    "numero": 29,
+    "id": 29,
+    "texte": "Deep roots are an effective survival strategy, and the next tree used them to survive in one of the most hostile places on the planet."
+  },
+  "video_id": "0oV87yfN59g",
+  "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+  "url_video": "https://www.youtube.com/watch?v=0oV87yfN59g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=0oV87yfN59g&t=10957s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+  "segment_id": 205,
+  "debut": 10957.11,
+  "fin": 11004.41,
+  "duree_s": 47.3,
+  "temps_estime": false,
+  "titre": "Surviving in Alaska: slowed zombies and the cold",
+  "resume": "L'humanité a prospéré dans tous les environnements sauf l'Antarctique, et avec fusils modernes et cannes à pêche le narrateur peut s'en sortir. Les zombies rencontrés ralentissent et se raidissent avec la baisse des températures et sont faciles à détruire ; ce qui risque de manger le narrateur en Alaska, ce sera un ours, des loups ou Bigfoot, mais pas un zombie.",
+  "mots_cles": [
+    "humanity survival",
+    "modern rifles",
+    "fishing poles",
+    "zombies slow down",
+    "stiffer in cold",
+    "bears wolves",
+    "Bigfoot",
+    "Alaska"
+  ],
+  "texte": "Humanity has thrived in every environment on Earth except Antarctica for thousands of years though. You come from one of the greatest survival success stories in history, [music] even if modern living has dulled your edge. If your ancestors could do it though, so can you, especially with the help of modern rifles and fishing poles. As far as the zombie threat, not only is your location remote, but as predicted when the temperature falls, the zombies you do come across in supply and scouting runs all start to slow down. Without warm blood coursing through their veins, the zombies [music] get gradually stiffer and stiffer as the temperature plummets and killing them is easy as smashing them into bits while they try to lunge at you in slow motion. It's going to be tough surviving up here in Alaska, but if anything ends up eating you here, it's going to be a bear, wolves, or Bigfoot, but definitely not a zombie. A horde of feral creatures tears",
+  "frames": {
+    "archive": null,
+    "nb": 94,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

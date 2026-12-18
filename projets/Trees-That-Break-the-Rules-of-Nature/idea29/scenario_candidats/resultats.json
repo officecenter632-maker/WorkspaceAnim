@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 29,
+    "id": 29,
+    "texte": "Deep roots are an effective survival strategy, and the next tree used them to survive in one of the most hostile places on the planet."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6121,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 13,
+      "debut": 324.58,
+      "fin": 338.27,
+      "titre": "Conclusion: it depends how deep you have to go",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6023,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 17,
+      "debut": 476.57,
+      "fin": 497.55,
+      "titre": "Day three: emerging and the need for an underground habitat",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5997,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5864,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 38,
+      "debut": 1296.16,
+      "fin": 1314.88,
+      "titre": "Keeping the habitat Earth-like against a hostile exterior",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5837,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 87,
+      "debut": 4366.38,
+      "fin": 4431.32,
+      "titre": "Next-wave strikes on infrastructure and space",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5776,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 4,
+      "debut": 56.12,
+      "fin": 91.85,
+      "titre": "Leopards climb trees to reach early humans",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5772,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 205,
+      "debut": 10957.11,
+      "fin": 11004.41,
+      "titre": "Surviving in Alaska: slowed zombies and the cold",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5748,
+      "video_id": "gKF7NMxZ754",
+      "titre_video": "Why is War in Ukraine Still Happening?",
+      "segment_id": 17,
+      "debut": 589.84,
+      "fin": 620.48,
+      "titre": "Resource denial: why the war keeps going",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5743,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 1,
+      "debut": 0.46,
+      "fin": 31.98,
+      "titre": "Rich survivalists preparing for the end of the world",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5625,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 203,
+      "debut": 10859.81,
+      "fin": 10906.51,
+      "titre": "Preparing for Alaska: gasoline, fuel stabilizer and spare tires",
+      "frames": false
+    }
+  ]
+}

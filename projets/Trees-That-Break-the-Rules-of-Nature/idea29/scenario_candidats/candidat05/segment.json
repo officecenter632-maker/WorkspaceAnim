@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.5837,
+  "idee_recherchee": {
+    "numero": 29,
+    "id": 29,
+    "texte": "Deep roots are an effective survival strategy, and the next tree used them to survive in one of the most hostile places on the planet."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=4366s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 87,
+  "debut": 4366.38,
+  "fin": 4431.32,
+  "duree_s": 64.94,
+  "temps_estime": true,
+  "titre": "Next-wave strikes on infrastructure and space",
+  "resume": "Later waves of nuclear strikes hit command centers, missile fields, ports, refineries, grain hubs, shipping canals, dams, substations, rail junctions and satellite farms, all designed to choke the arteries of civilization. Undersea cables snap, GPS, air traffic control and banking vanish, and anti-satellite weapons turn low Earth orbit into a lethal minefield.",
+  "mots_cles": [
+    "infrastructure strikes",
+    "undersea cables",
+    "GPS outage",
+    "anti-satellite weapons",
+    "space debris",
+    "ports and refineries",
+    "grain hubs",
+    "dams"
+  ],
+  "texte": "Soon, even more civilizational infrastructure will join in on this party of destruction. Undersea cables snap in molten trenches. Satellites [music] detonate in orbit, scattering space debris at 17,000 mph. GPS is gone. Air traffic control is gone. Banking is gone. As the next wave of nukes scream towards targets spread far beyond national capitals, they clear command centers and missile fields. These strikes [music] are expressly designed to choke the arteries of civilization. Ports, refineries, grain hubs, shipping canals, major dams, electric substations, railroad junctions, and satellite farms, all the things essential to sustain modern life have [music] been studied and integrated into contingency plans decades ago. Space will not be spared, either. Anti-satellite weapons and high-altitude detonations blind satellites and turn low Earth orbit into a lethal minefield. The result is absolute saturation. Firestorms from adjacent blasts merge into continent-spanning infernos. EMPs and blast damage [music] collapse grids simultaneously across hemispheres. The world's GPS and comms die in unison.",
+  "frames": {
+    "archive": null,
+    "nb": 130,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

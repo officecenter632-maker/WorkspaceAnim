@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5743,
+  "idee_recherchee": {
+    "numero": 29,
+    "id": 29,
+    "texte": "Deep roots are an effective survival strategy, and the next tree used them to survive in one of the most hostile places on the planet."
+  },
+  "video_id": "AmXb2s1_UWo",
+  "titre_video": "Could You Survive Living Underground Forever?",
+  "url_video": "https://www.youtube.com/watch?v=AmXb2s1_UWo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AmXb2s1_UWo&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-amxb2s1-uwo-src",
+  "segment_id": 1,
+  "debut": 0.46,
+  "fin": 31.98,
+  "duree_s": 31.52,
+  "temps_estime": false,
+  "titre": "Rich survivalists preparing for the end of the world",
+  "resume": "A New Yorker article describes how many super-rich people are preparing for societal collapse, including Reddit CEO Steve Huffman, who is building a secret house in the woods. These wealthy survivalists share gas mask tips on a Facebook page and fear a California earthquake or a US civil war.",
+  "mots_cles": [
+    "doomsday preppers",
+    "super-rich survivalists",
+    "New Yorker",
+    "Steve Huffman",
+    "Reddit CEO",
+    "secret house",
+    "gas masks",
+    "civil war",
+    "earthquake"
+  ],
+  "texte": "Earlier this year, an article appeared in the New Yorker that illustrated just how many super-rich folks are getting ready for the end of the world as we know it. In the article, Steve Huffman, the CEO of Reddit, explained why he was building a secret house out in the woods where he can stay when the government has collapsed and the city streets are full of chaos. There are more of these wealthy survivalists than you might think. They even have a facebook page where they share tips on what to do when the end comes and which gas masks you should buy. “We want to be ready,” said one rich venture capitalist, when the great earthquake hits California or when civil war tears apart the United States.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 63,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
