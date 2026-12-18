@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5858,
+  "idee_recherchee": {
+    "numero": 35,
+    "id": 35,
+    "texte": "The next tree has been alive for thousands of years, already growing when the Great Pyramid of Giza was being built."
+  },
+  "video_id": "ojBXZGw8XJM",
+  "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+  "url_video": "https://www.youtube.com/watch?v=ojBXZGw8XJM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ojBXZGw8XJM&t=129s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ojbxzgw8xjm-src",
+  "segment_id": 4,
+  "debut": 129.12,
+  "fin": 190.8,
+  "duree_s": 61.68,
+  "temps_estime": false,
+  "titre": "Pyramids as Noah's Ark",
+  "resume": "Describes the theory that the pyramids were Noah's Ark that settled in Egypt after the great flood. It rests on the Ark's enormous size, the Bible's mention of giants helping build it, and a Dead Sea Scrolls translation describing the Ark as pyramid-shaped.",
+  "mots_cles": [
+    "Noah's Ark",
+    "great flood",
+    "Dead Sea Scrolls",
+    "pyramid-shaped Ark",
+    "giants",
+    "Bible",
+    "pulleys",
+    "heavy stone"
+  ],
+  "texte": "But that’s nothing compared to this theory. The pyramids are extremely heavy and are believed to have been put together through painstaking work by skilled labourers using a complex and dangerous system of pulleys - and likely took many years to complete. They haven’t moved from their current location in a very long time and likely never will - at least as long as you don’t ask some creative individuals who believe they weren’t built in Egypt. Rather, they simply settled there - after cruising the seven seas as Noah’s Ark during the great flood! How did this strange theory get started? For one thing, Christian texts indicate that Noah’s ark must have been very large. After all, it essentially was the world’s largest zoo, and realistically no standard boat could have handled carrying two of every animal. The Bible claims that the Ark was built with the assistance of giants, which would explain how it could be as bizarrely large and heavy as it was. And if the ship was tossed around by the waves until the flood receded, it could have been built anywhere - and land anywhere, which would explain how it moved across several countries. The theory comes from a translation in the Dead Sea Scrolls, which refers to the Ark as pyramid-shaped - which might just refer to its roof, but has gotten many people’s creative minds working.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 123,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

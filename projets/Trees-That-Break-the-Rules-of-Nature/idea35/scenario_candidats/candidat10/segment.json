@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5425,
+  "idee_recherchee": {
+    "numero": 35,
+    "id": 35,
+    "texte": "The next tree has been alive for thousands of years, already growing when the Great Pyramid of Giza was being built."
+  },
+  "video_id": "vu_-NTR_Pr4",
+  "titre_video": "Anthropic Wants AI to Stop",
+  "url_video": "https://www.youtube.com/watch?v=vu_-NTR_Pr4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vu_-NTR_Pr4&t=866s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vu-ntr-pr4-src",
+  "segment_id": 22,
+  "debut": 866.33,
+  "fin": 925.97,
+  "duree_s": 59.64,
+  "temps_estime": true,
+  "titre": "AI is already building the next AI",
+  "resume": "Existing systems would keep writing code and helping build the next generation even under a training pause, and the company urging caution is also measuring the acceleration. The video closes by promoting another one about AI researchers quitting.",
+  "mots_cles": [
+    "AI building AI",
+    "recursive improvement",
+    "Anthropic paradox",
+    "training pause",
+    "acceleration",
+    "conclusion",
+    "AI researchers quitting"
+  ],
+  "texte": "Chapter 9: The New DNA There’s no denying that AI performance has exploded. AI systems are taking on longer and more complex tasks. At the same time, Anthropic is handing over its coding tasks to Claude, reducing the human element to a reviewer. Even if the largest labs agreed to stop training bigger models, the systems they already have would keep working. They would keep writing code and help build the next generation of tools. That's what makes the whole debate so strange. The company calling for caution is also showing how fast the technology is improving. The same research that sounds the alarm is measuring the acceleration. Maybe a global agreement arrives. Maybe it doesn't. Either way, AI is already building the next generation of AI. The future people are arguing about is not somewhere ahead of us. It's already here. The AI problem is getting bigger with each passing day. And it’s not just the public that are getting worried. The corridors of Silicon Valley are starting to feel the pressure. Find out what’s going on in ‘Why AI Researchers Are Quitting and Panicking on the Way Out’. Or watch this.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 119,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

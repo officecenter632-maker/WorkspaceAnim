@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.597,
+  "idee_recherchee": {
+    "numero": 35,
+    "id": 35,
+    "texte": "The next tree has been alive for thousands of years, already growing when the Great Pyramid of Giza was being built."
+  },
+  "video_id": "ojBXZGw8XJM",
+  "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+  "url_video": "https://www.youtube.com/watch?v=ojBXZGw8XJM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ojBXZGw8XJM&t=357s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ojbxzgw8xjm-src",
+  "segment_id": 8,
+  "debut": 357.52,
+  "fin": 391.6,
+  "duree_s": 34.08,
+  "temps_estime": false,
+  "titre": "Bauval's Orion Mystery debunked",
+  "resume": "Robert Bauval's 1990s book The Orion Mystery claimed the three main Giza pyramids mirror the three stars of Orion's belt. Astronomers showed the alignment would only work if the pyramids had been built about 8,000 years earlier than they actually were.",
+  "mots_cles": [
+    "Robert Bauval",
+    "The Orion Mystery",
+    "Orion's belt",
+    "Giza pyramids",
+    "star alignment debunked",
+    "8,000 years",
+    "astronomers"
+  ],
+  "texte": "Most of the strangest Egyptology theories date back hundreds of years - but Robert Bauval only wrote The Orion Mystery in the 1990s. It claimed that the three main constellations of the complex weren’t just pointing towards the stars - they were built to represent the exact location and pattern of the three stars of Orion’s belt, one of the most famous constellations. However, it didn’t take long for prominent astronomers to dig into the theory and find out that it would have been possible for the stars and the pyramids to align like Bauval theorized, but only if they were built about 8,000 years earlier than they were actually built.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

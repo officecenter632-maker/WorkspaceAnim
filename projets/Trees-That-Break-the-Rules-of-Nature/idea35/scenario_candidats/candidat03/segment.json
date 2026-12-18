@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.5721,
+  "idee_recherchee": {
+    "numero": 35,
+    "id": 35,
+    "texte": "The next tree has been alive for thousands of years, already growing when the Great Pyramid of Giza was being built."
+  },
+  "video_id": "ojBXZGw8XJM",
+  "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+  "url_video": "https://www.youtube.com/watch?v=ojBXZGw8XJM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ojBXZGw8XJM&t=391s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ojbxzgw8xjm-src",
+  "segment_id": 9,
+  "debut": 391.6,
+  "fin": 430.08,
+  "duree_s": 38.48,
+  "temps_estime": false,
+  "titre": "Aliens, Atlantis and why pyramids appear worldwide",
+  "resume": "Dismisses theories that aliens, Atlantis or Satan built the pyramids. Similar pyramids around the world are explained by the pyramid being an extremely stable shape that many cultures discovered independently. Claims that Egyptians were not advanced enough have been repeatedly disproved.",
+  "mots_cles": [
+    "aliens",
+    "Atlantis",
+    "Satan",
+    "pyramids around the world",
+    "stable structure",
+    "ancient Egyptians advanced",
+    "debunked theories"
+  ],
+  "texte": "But these are far from the strangest theories about the pyramids. Were the pyramids built by aliens? How about Atlantis? Or Satan himself? These popular theories keep making the rounds, but they’ve all been quickly debunked. Supporters point to the presence of other similar pyramids around the world, but that’s explained by the fact that the pyramid is one of the most stable structures an early civilization could build, and many different ancient cultures likely found this out at some point in their history. Most of the theories that claim some other secret force built the pyramids usually imply that the Ancient Egyptians weren’t advanced enough to build something so impressive – something that has been disproved time and time again. But what if they were even more advanced",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 77,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

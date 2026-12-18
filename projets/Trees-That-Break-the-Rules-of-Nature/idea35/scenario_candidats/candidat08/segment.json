@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5479,
+  "idee_recherchee": {
+    "numero": 35,
+    "id": 35,
+    "texte": "The next tree has been alive for thousands of years, already growing when the Great Pyramid of Giza was being built."
+  },
+  "video_id": "ojBXZGw8XJM",
+  "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+  "url_video": "https://www.youtube.com/watch?v=ojBXZGw8XJM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ojBXZGw8XJM&t=328s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ojbxzgw8xjm-src",
+  "segment_id": 7,
+  "debut": 328.72,
+  "fin": 357.52,
+  "duree_s": 28.8,
+  "temps_estime": false,
+  "titre": "Astronomical alignment of the Great Pyramid",
+  "resume": "States that early astronomy almost certainly shaped the pyramids' design: the Great Pyramid has four shafts aimed at specific points in the sky. They were probably meant to guide the dead Pharaoh's spirit to the stars, which Egyptians linked to their gods.",
+  "mots_cles": [
+    "pyramid astronomy",
+    "Great Pyramid shafts",
+    "star alignment",
+    "Pharaoh's spirit",
+    "Egyptian gods",
+    "star map",
+    "afterlife"
+  ],
+  "texte": "Were the pyramids an early attempt to map the stars? The answer is yes…and no. It’s all but certain that early astronomy played a key role in their design, as the Great Pyramid contains four shafts clearly aimed at specific points in the sky. It’s believed this was a way to guide the dead Pharaoh’s spirit towards their final destination in the stars - and the Egyptians, like many early cultures, associated the stars with specific Gods and may have believed these stars provided a connection with their deities. But one modern writer took it further.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 58,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5711,
+  "idee_recherchee": {
+    "numero": 35,
+    "id": 35,
+    "texte": "The next tree has been alive for thousands of years, already growing when the Great Pyramid of Giza was being built."
+  },
+  "video_id": "ojBXZGw8XJM",
+  "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+  "url_video": "https://www.youtube.com/watch?v=ojBXZGw8XJM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ojBXZGw8XJM&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ojbxzgw8xjm-src",
+  "segment_id": 1,
+  "debut": 0.32,
+  "fin": 43.28,
+  "duree_s": 42.96,
+  "temps_estime": false,
+  "titre": "Giza complex and the tomb theory",
+  "resume": "Introduces the Giza pyramid complex with its three famous pyramids, the Sphinx and smaller pyramids, and asks what the pyramids were really for. The dominant theory is that they were tombs and temples built as tributes to dead Pharaohs, notably Khafre and Khufu. Narrow passageways mean large parts remain unexplored.",
+  "mots_cles": [
+    "Giza pyramid complex",
+    "Sphinx",
+    "pyramid purpose",
+    "burial tombs",
+    "Khufu",
+    "Khafre",
+    "Pharaohs",
+    "unexplored chambers"
+  ],
+  "texte": "The Giza pyramid complex, home to three of the most famous pyramids, the Sphinx, and a collection of smaller pyramids. When we think of pyramids we think of the pyramids of Egypt. But what was their actual purpose? This is something archaeologists have been debating for centuries, with the most popular theory being that they were essentially massive tributes to deceased Pharaohs - burial tombs combined with temples. This theory is helped by the fact that the two largest pyramids are known to be built as tributes to two famous kings - Khafre and Khufu. Many of the other pyramids also have remnants of bygone monarchs stored somewhere inside them. But because many of the pyramids are dense buildings with only a few narrow passageways, they are not easy to explore - and many have large areas that we are yet to see. This",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 86,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

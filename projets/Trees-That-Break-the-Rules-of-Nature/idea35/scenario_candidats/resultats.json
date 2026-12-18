@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 35,
+    "id": 35,
+    "texte": "The next tree has been alive for thousands of years, already growing when the Great Pyramid of Giza was being built."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.597,
+      "video_id": "ojBXZGw8XJM",
+      "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+      "segment_id": 8,
+      "debut": 357.52,
+      "fin": 391.6,
+      "titre": "Bauval's Orion Mystery debunked",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5858,
+      "video_id": "ojBXZGw8XJM",
+      "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+      "segment_id": 4,
+      "debut": 129.12,
+      "fin": 190.8,
+      "titre": "Pyramids as Noah's Ark",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5721,
+      "video_id": "ojBXZGw8XJM",
+      "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+      "segment_id": 9,
+      "debut": 391.6,
+      "fin": 430.08,
+      "titre": "Aliens, Atlantis and why pyramids appear worldwide",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5711,
+      "video_id": "ojBXZGw8XJM",
+      "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+      "segment_id": 1,
+      "debut": 0.32,
+      "fin": 43.28,
+      "titre": "Giza complex and the tomb theory",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5581,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5567,
+      "video_id": "r8mu868qqBA",
+      "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "segment_id": 20,
+      "debut": 599.68,
+      "fin": 641.44,
+      "titre": "Scythians and cannabis: princess grave and soothsayers",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5534,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5479,
+      "video_id": "ojBXZGw8XJM",
+      "titre_video": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+      "segment_id": 7,
+      "debut": 328.72,
+      "fin": 357.52,
+      "titre": "Astronomical alignment of the Great Pyramid",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5457,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 20,
+      "debut": 1086.6,
+      "fin": 1154.8,
+      "titre": "The Toba eruption and the genetic bottleneck debate",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5425,
+      "video_id": "vu_-NTR_Pr4",
+      "titre_video": "Anthropic Wants AI to Stop",
+      "segment_id": 22,
+      "debut": 866.33,
+      "fin": 925.97,
+      "titre": "AI is already building the next AI",
+      "frames": true
+    }
+  ]
+}
