@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.6034,
+  "idee_recherchee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "video_id": "IejpU9fpX5s",
+  "titre_video": "Animals That No Longer Exist Because Humans Suck",
+  "url_video": "https://www.youtube.com/watch?v=IejpU9fpX5s",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=IejpU9fpX5s&t=546s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-iejpu9fpx5s-src",
+  "segment_id": 22,
+  "debut": 546.43,
+  "fin": 575.29,
+  "duree_s": 28.86,
+  "temps_estime": false,
+  "titre": "Hunting of the Caribbean monk seal",
+  "resume": "During Christopher Columbus's second voyage in August 1494, men killed eight seals on the island of Alta Velo. The docile seals were hunted for meat and oil through the colonial period, exhaustively in the 18th and 19th centuries, and declared extinct in 2008.",
+  "mots_cles": [
+    "monk seal",
+    "Christopher Columbus",
+    "1494",
+    "seal oil",
+    "colonial hunting",
+    "2008",
+    "extinction"
+  ],
+  "texte": "The first mention of the Caribbean monk seal comes from the second voyage of Christopher Columbus, when in August 1494 his ship laid anchor off the island of Alta Velo and a party of men went ashore and killed 8 seals they found on land. Records throughout the colonial period make many mention of the docile seals being hunted for meat, and ultimately in the 18th and 19th centuries the seals would be hunted exhaustedly for their meat and oil. After a 5 year search, the species was officially declared extinct in 2008.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 58,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.6204,
+  "idee_recherchee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "video_id": "QOhgW0b8T5w",
+  "titre_video": "50 Insane Declassified CIA Secrets You Aren't Supposed to Know",
+  "url_video": "https://www.youtube.com/watch?v=QOhgW0b8T5w",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=QOhgW0b8T5w&t=725s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-qohgw0b8t5w-src",
+  "segment_id": 22,
+  "debut": 725.88,
+  "fin": 758.32,
+  "duree_s": 32.44,
+  "temps_estime": false,
+  "titre": "Marita Lorenz's mission to poison Castro",
+  "resume": "Marita Lorenz, involved with Castro in 1959, says the CIA tried to make her a femme fatale who would slip poison pills into his drink. The pills were ruined in a cold cream jar, and Castro found out and held her at gunpoint.",
+  "mots_cles": [
+    "Marita Lorenz",
+    "Fidel Castro",
+    "femme fatale",
+    "poison pills",
+    "lover assassin",
+    "honeytrap",
+    "cold cream jar"
+  ],
+  "texte": "Fact Twenty-Two! The CIA also tried to get one of Castro’s lovers to kill him on their behalf! Marita Lorenz, who was involved with Castro in 1959, claims that the CIA tried to make her a professional femme fatale - giving her some poisoned pills to sneak into Castro’s drink. But the plan was another disaster - She stored the pills in a cold cream jar, rendering them unusable. Castro also figured out the plan and held Lorenz at gunpoint, saying, “You can’t kill me. Nobody can kill me.” They then apparently made love cause that’s just the kind of guy Castro was.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 65,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

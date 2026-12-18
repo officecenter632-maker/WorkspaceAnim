@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.6226,
+  "idee_recherchee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "video_id": "jlwRdRsVqkQ",
+  "titre_video": "Craziest Political Assassinations in History",
+  "url_video": "https://www.youtube.com/watch?v=jlwRdRsVqkQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jlwRdRsVqkQ&t=168s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jlwrdrsvqkq-src",
+  "segment_id": 6,
+  "debut": 168.68,
+  "fin": 220.4,
+  "duree_s": 51.72,
+  "temps_estime": false,
+  "titre": "Marita Lorenz and Castro's natural death",
+  "resume": "Marita Lorenz, Castro's lover in 1959 and a CIA contract agent, was given botulism-toxin pills but the pills dissolved in a cold-cream jar. Castro caught on, told her nobody could kill him, and he did die of natural causes at 90.",
+  "mots_cles": [
+    "Marita Lorenz",
+    "femme fatale",
+    "botulism pills",
+    "Castro",
+    "CIA",
+    "cold cream",
+    "natural death",
+    "age 90"
+  ],
+  "texte": "You can truly say they tried everything, including the standard femme fatale angle. Marita Lorenz was Castro’s lover in 1959, and she was recruited as a contract agent for the CIA. They gave her two botulism-toxin pills to put in Castro’s drink. She would get cold feet, though, as so many of his would-be assassins did. She’d also stored the poisoned pills in a cold-cream jar. This just made them gunky, and it wouldn’t be so easy to hide them in his drink anymore. She recounts a harrowing tale after Castro caught onto her. He pulled out his .45 and told her, “You can’t kill me. Nobody can kill me.” She felt deflated, but he simply grabbed her and made love to her once again. Castro was right when he said nobody could kill him. He was 90 years old when he kicked the bucket of natural causes. Nobody could kill him. The only thing he couldn’t defeat was the greatest assassin of all - time itself.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 103,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

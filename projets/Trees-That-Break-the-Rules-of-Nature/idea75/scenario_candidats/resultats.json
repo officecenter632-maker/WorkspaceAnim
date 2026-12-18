@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.642,
+      "video_id": "_uvJCjS3_Ao",
+      "titre_video": "Forced to Eat Molten Gold - Worst Punishments in the History of Mankind",
+      "segment_id": 8,
+      "debut": 289.76,
+      "fin": 326.0,
+      "titre": "Dutch scientists investigate the 1599 Ecuador governor case",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6376,
+      "video_id": "vhpmP2b2Z4o",
+      "titre_video": "CIA's Most Bizarre Assassination Attempts in History",
+      "segment_id": 17,
+      "debut": 830.8,
+      "fin": 905.12,
+      "titre": "Poisoned cigars and the exploding cigar legend",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6374,
+      "video_id": "jlwRdRsVqkQ",
+      "titre_video": "Craziest Political Assassinations in History",
+      "segment_id": 5,
+      "debut": 140.2,
+      "fin": 168.68,
+      "titre": "The poison pen and the day JFK was killed",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6329,
+      "video_id": "vhpmP2b2Z4o",
+      "titre_video": "CIA's Most Bizarre Assassination Attempts in History",
+      "segment_id": 20,
+      "debut": 1045.64,
+      "fin": 1118.46,
+      "titre": "The poison pen plot on the day Kennedy died",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6226,
+      "video_id": "jlwRdRsVqkQ",
+      "titre_video": "Craziest Political Assassinations in History",
+      "segment_id": 6,
+      "debut": 168.68,
+      "fin": 220.4,
+      "titre": "Marita Lorenz and Castro's natural death",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6204,
+      "video_id": "QOhgW0b8T5w",
+      "titre_video": "50 Insane Declassified CIA Secrets You Aren't Supposed to Know",
+      "segment_id": 22,
+      "debut": 725.88,
+      "fin": 758.32,
+      "titre": "Marita Lorenz's mission to poison Castro",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6152,
+      "video_id": "sLpYVTRVs_s",
+      "titre_video": "50 Insane World War 1 Facts That Will Shock You!",
+      "segment_id": 8,
+      "debut": 248.7,
+      "fin": 275.61,
+      "titre": "Princip's failed suicide and death",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6117,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 208,
+      "debut": 11075.81,
+      "fin": 11120.31,
+      "titre": "Haiti's real zombie cases: a paralyzing neurotoxin and jimsonweed",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6034,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 22,
+      "debut": 546.43,
+      "fin": 575.29,
+      "titre": "Hunting of the Caribbean monk seal",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.602,
+      "video_id": "Dnl3fyWktXI",
+      "titre_video": "Dumb Ways to Die - Stupid Criminals Edition",
+      "segment_id": 21,
+      "debut": 853.64,
+      "fin": 901.36,
+      "titre": "Why Thornton jumped and how he died",
+      "frames": true
+    }
+  ]
+}

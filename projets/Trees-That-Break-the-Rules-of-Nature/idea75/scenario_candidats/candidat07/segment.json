@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.6152,
+  "idee_recherchee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "video_id": "sLpYVTRVs_s",
+  "titre_video": "50 Insane World War 1 Facts That Will Shock You!",
+  "url_video": "https://www.youtube.com/watch?v=sLpYVTRVs_s",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=sLpYVTRVs_s&t=248s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-slpyvtrvs-s-src",
+  "segment_id": 8,
+  "debut": 248.7,
+  "fin": 275.61,
+  "duree_s": 26.91,
+  "temps_estime": false,
+  "titre": "Princip's failed suicide and death",
+  "resume": "After the assassination, 19-year-old Princip swallowed a cyanide pill that only made him sick, reportedly because it was out of date, and his gun was taken before he could shoot himself. He later fell ill in prison, lost a limb and died emaciated.",
+  "mots_cles": [
+    "Gavrilo Princip",
+    "cyanide pill",
+    "suicide attempt",
+    "prison",
+    "expired poison",
+    "assassin's death",
+    "arrest"
+  ],
+  "texte": "46. Always Read the ‘Use-by’ Date After the assassination, Mr. Princip didn’t fancy a life in jail, so he swallowed a cyanide pill. However, this only made him feel sick because it’s said the pill was out of date. The 19-year old also tried to shoot himself, but his gun was taken from him. Talk about an ill-starred life. He was then sent to prison where conditions were so awful he got very sick, lost a limb, and died looking not much different from a skeleton.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 54,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.6376,
+  "idee_recherchee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "video_id": "vhpmP2b2Z4o",
+  "titre_video": "CIA's Most Bizarre Assassination Attempts in History",
+  "url_video": "https://www.youtube.com/watch?v=vhpmP2b2Z4o",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vhpmP2b2Z4o&t=830s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vhpmp2b2z4o-src",
+  "segment_id": 17,
+  "debut": 830.8,
+  "fin": 905.12,
+  "duree_s": 74.32,
+  "temps_estime": true,
+  "titre": "Poisoned cigars and the exploding cigar legend",
+  "resume": "The exploding cigar aimed at Castro, a cigar lover who still lived to ninety, is an urban legend. The CIA did plan to poison him: in August 1960 an official was told to treat his favorite cigars with botulism toxin, and they were delivered to an unidentified person in 1961, with no proof they were ever offered to him.",
+  "mots_cles": [
+    "poisoned cigars",
+    "exploding cigar",
+    "botulism toxin",
+    "Fidel Castro",
+    "urban legend",
+    "1960",
+    "Langley"
+  ],
+  "texte": "It’s true what they say: smoking will kill you, especially if the CIA wants you out of the picture. Speaking of which, take a look at almost any picture of Fidel Castro, and you’ll notice one thing: he really loved to smoke cigars. Amazingly, despite all the attempts on his life by the CIA and being a regular smoker, the Cuban leader would live to the ripe old age of ninety. Not for lack of trying on the CIA’s part. In fact, one of their most famous plans to kill Castro seemed to come right out of the Bugs Bunny playbook – using an explosive cigar. Well, not quite. It’s widely believed that the CIA did try to pull a Looney Tunes on the guy and ‘give him a light,’ but that’s actually an urban legend. What we know for sure is that the CIA did have plans to eliminate Castro by means of a poisoned cigar. They sure do love their dangerous chemicals over at Langley. On the sixteenth of August, 1960, a CIA official was given a box of Fidel Castro’s favorite cigars and instructed to treat them with lethal botulism toxin, strong enough to kill the Cuban leader the moment he placed one of these tainted cigars in his mouth. These cigars were then delivered to an ‘unidentified person’ in 1961, but there’s no confirmation that anyone ever attempted to pass them on to El Comandante. Close, guys, but no cigar.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 149,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

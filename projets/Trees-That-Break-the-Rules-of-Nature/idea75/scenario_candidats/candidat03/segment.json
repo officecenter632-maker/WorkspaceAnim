@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.6374,
+  "idee_recherchee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "video_id": "jlwRdRsVqkQ",
+  "titre_video": "Craziest Political Assassinations in History",
+  "url_video": "https://www.youtube.com/watch?v=jlwRdRsVqkQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jlwRdRsVqkQ&t=140s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jlwrdrsvqkq-src",
+  "segment_id": 5,
+  "debut": 140.2,
+  "fin": 168.68,
+  "duree_s": 28.48,
+  "temps_estime": false,
+  "titre": "The poison pen and the day JFK was killed",
+  "resume": "The CIA tried to have a Cuban official inject Castro with a pen concealing a poisoned hypodermic needle. The official found it unimpressive, and the handoff happened on November 22, 1963, the day JFK was assassinated, so the pen never went to Cuba.",
+  "mots_cles": [
+    "poison pen",
+    "hypodermic needle",
+    "CIA",
+    "Castro",
+    "November 22 1963",
+    "JFK assassination",
+    "Cuban official"
+  ],
+  "texte": "At one point, they went after him with a pen that concealed a hypodermic needle laced with poison. It was to be injected by a Cuban official working with the CIA. The official was unimpressed with the puny pen, thinking they could come up with something more sophisticated. He must have missed out on all the other wacky ideas they had. It was also just a bad day to give him the pen. It exchanged hands on November 22, 1963, the same day JFK was assassinated. The official wouldn’t even take the pen to Cuba in the end.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

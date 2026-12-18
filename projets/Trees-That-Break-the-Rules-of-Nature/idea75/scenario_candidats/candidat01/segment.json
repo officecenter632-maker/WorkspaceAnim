@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.642,
+  "idee_recherchee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "video_id": "_uvJCjS3_Ao",
+  "titre_video": "Forced to Eat Molten Gold - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=_uvJCjS3_Ao",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=_uvJCjS3_Ao&t=289s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-uvjcjs3-ao-src",
+  "segment_id": 8,
+  "debut": 289.76,
+  "fin": 326.0,
+  "duree_s": 36.24,
+  "temps_estime": true,
+  "titre": "Dutch scientists investigate the 1599 Ecuador governor case",
+  "resume": "Turning to what molten metal would feel like, the narrator cites Dutch scientists who studied the 1599 case of a Spanish governor in Ecuador who reportedly died this way. The story says his internal organs burst soon after swallowing the gold, and the scientists asked whether this was true and what the cause of death would be.",
+  "mots_cles": [
+    "Dutch scientists",
+    "Ecuador",
+    "1599",
+    "Spanish governor",
+    "internal organs burst",
+    "symbolic execution",
+    "gold-hungry Spaniards",
+    "cause of death"
+  ],
+  "texte": "Ok, so there are umpteen historical texts that say this happened, so now we should ask what it would have felt like or at least how the person would have died. We are in luck here, because after a bunch of modern scientists from the Netherlands heard the story of the 1599 case of a Spanish governor in Ecuador dying this way, again because he upset the locals, they investigated the matter. They wrote what you’ve already heard, that the punishment was reserved for the gold-hungry Spaniards as a symbolic kind of execution. The story of the governor says that soon after he swallowed the gold his internal organs burst. The scientists wrote in a paper, “The question remains whether this is actually the case and, also, what the cause of death would be.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 72,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

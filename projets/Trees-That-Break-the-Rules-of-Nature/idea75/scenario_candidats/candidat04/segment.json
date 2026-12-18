@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.6329,
+  "idee_recherchee": {
+    "numero": 75,
+    "id": 75,
+    "texte": "In 1521 the Spanish explorer Juan Ponce de León was hit by an arrow in Florida and died shortly after, and many historians believe it was poisoned with manchineel sap."
+  },
+  "video_id": "vhpmP2b2Z4o",
+  "titre_video": "CIA's Most Bizarre Assassination Attempts in History",
+  "url_video": "https://www.youtube.com/watch?v=vhpmP2b2Z4o",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vhpmP2b2Z4o&t=1045s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vhpmp2b2z4o-src",
+  "segment_id": 20,
+  "debut": 1045.64,
+  "fin": 1118.46,
+  "duree_s": 72.82,
+  "temps_estime": true,
+  "titre": "The poison pen plot on the day Kennedy died",
+  "resume": "On 22 November 1963, a CIA operative in Paris met Cuban official Rolando Cubela and proposed stabbing Castro with a pen concealing a hypodermic needle, without the knowledge of the CIA director or the president. The plot was dropped amid the tensions that followed Kennedy's death.",
+  "mots_cles": [
+    "poison pen",
+    "Rolando Cubela",
+    "Paris 1963",
+    "hypodermic needle",
+    "Castro",
+    "rogue operative",
+    "JFK death",
+    "James Bond"
+  ],
+  "texte": "Hey, remember when we started this video talking about the Kennedy Assassination? Well, this wasn’t the only high-profile attempt on the life of a world leader to take place on the twenty-second of November, 1963. On the very day that JFK died, the CIA was putting yet another plan in place to kill Fidel Castro – this time, using a device pulled straight out of a James Bond-style spy thriller: a poisoned pen. Around the time President Kennedy was being hospitalized for what would be his fatal injuries, all the way around the world in Paris, an operative working for the CIA had traveled to the French capital to meet with a Cuban official by the name of Rolando Cubela. This operative claimed to have the perfect plan to kill Castro, but here’s the biggest twist: he was acting without the knowledge of the Director of the CIA or the President – who was admittedly a little busy being shot at that day. The plan put forward by the operative was for Cubela to stab Castro with a pen that had been modified to conceal a hypodermic needle inside – mightier than the sword, for sure. But even though the plan was close to being carried out, high political tensions swept the world soon after, brought on by the death of President Kennedy. Cubela and the unnamed CIA operative never went through with their assassination scheme against Castro.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 145,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
