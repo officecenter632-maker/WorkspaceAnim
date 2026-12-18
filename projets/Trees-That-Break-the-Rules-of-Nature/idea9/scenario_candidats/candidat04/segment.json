@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5423,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "General Sherman's trunk alone weighs nearly 1,400 tons, more than three fully loaded jumbo jets, and the tree is thought to be around 2,200 years old."
+  },
+  "video_id": "jbNtXEPs7a4",
+  "titre_video": "How Nazi Regime Finally Collapsed",
+  "url_video": "https://www.youtube.com/watch?v=jbNtXEPs7a4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jbNtXEPs7a4&t=1028s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jbntxeps7a4-src",
+  "segment_id": 26,
+  "debut": 1028.4,
+  "fin": 1061.76,
+  "duree_s": 33.36,
+  "temps_estime": false,
+  "titre": "Allies capture a complete V-2 in the Coesfeld forest",
+  "resume": "German technology was perhaps a decade ahead of Allied military science, and British and American officers tried hard to understand it. In 1944 they found a complete V-2 with a 2,000-pound warhead at a secret site in the Coesfeld forest, the first time they saw one intact.",
+  "mots_cles": [
+    "V-2",
+    "Coesfeld forest",
+    "captured rocket",
+    "Allied intelligence",
+    "German technology",
+    "warhead",
+    "1944"
+  ],
+  "texte": "the Nazis had technology that was maybe a decade or more ahead of Allied military science. British and American officers were desperately trying to understand German military technology. And in 1944, they found the Holy Grail at a secret site in the Coesfeld forest. A full V-2 rocket with a 2,000-pound warhead in all its terrifying glory. They’d already studied the weapon as much as possible. They’d captured components and had intelligence, but this was the first time they got to see one in its perfect form. It was like finding a miracle. They were virtually unstoppable.",
+  "frames": {
+    "archive": null,
+    "nb": 67,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

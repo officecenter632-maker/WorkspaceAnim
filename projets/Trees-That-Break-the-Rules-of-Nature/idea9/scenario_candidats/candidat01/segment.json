@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.5688,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "General Sherman's trunk alone weighs nearly 1,400 tons, more than three fully loaded jumbo jets, and the tree is thought to be around 2,200 years old."
+  },
+  "video_id": "jbNtXEPs7a4",
+  "titre_video": "How Nazi Regime Finally Collapsed",
+  "url_video": "https://www.youtube.com/watch?v=jbNtXEPs7a4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jbNtXEPs7a4&t=796s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jbntxeps7a4-src",
+  "segment_id": 20,
+  "debut": 796.48,
+  "fin": 828.8,
+  "duree_s": 32.32,
+  "temps_estime": false,
+  "titre": "The cost of Tigers and Panthers",
+  "resume": "The Tiger I may have taken 200,000 man-hours and cost about $100,000, nearly $2 million today, and the Tiger II almost three times as much. The Panther needed around 93,600 man-hours and cost less than half a Tiger, but tanks dumped in the mud wasted steel, labor and scarce resources Germany could not afford.",
+  "mots_cles": [
+    "Tiger I cost",
+    "Tiger II",
+    "Panther",
+    "man-hours",
+    "cost",
+    "steel",
+    "labor",
+    "waste of resources"
+  ],
+  "texte": "Modern reports say the Tiger I might have taken 200,000 man-hours to build and cost in the region of $100,000, maybe more. That’s almost $2 million today, and the Tiger II was almost 3 times as much. The Panther might have taken 93,600 man-hours to build and cost less than half of the Tiger I. That was good for the Germans, but all those dumped in the mud had taken an enormous investment of steel, labour and scarce resources. Germany wasn’t in a financial position to lose these machines. It needed every last penny it",
+  "frames": {
+    "archive": null,
+    "nb": 65,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

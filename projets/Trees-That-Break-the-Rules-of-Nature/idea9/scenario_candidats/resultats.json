@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "General Sherman's trunk alone weighs nearly 1,400 tons, more than three fully loaded jumbo jets, and the tree is thought to be around 2,200 years old."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5688,
+      "video_id": "jbNtXEPs7a4",
+      "titre_video": "How Nazi Regime Finally Collapsed",
+      "segment_id": 20,
+      "debut": 796.48,
+      "fin": 828.8,
+      "titre": "The cost of Tigers and Panthers",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5536,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 29,
+      "debut": 1255.52,
+      "fin": 1271.2,
+      "titre": "#9 Tigers",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5425,
+      "video_id": "jbNtXEPs7a4",
+      "titre_video": "How Nazi Regime Finally Collapsed",
+      "segment_id": 30,
+      "debut": 1159.12,
+      "fin": 1198.72,
+      "titre": "V-2 logistics and cost",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5423,
+      "video_id": "jbNtXEPs7a4",
+      "titre_video": "How Nazi Regime Finally Collapsed",
+      "segment_id": 26,
+      "debut": 1028.4,
+      "fin": 1061.76,
+      "titre": "Allies capture a complete V-2 in the Coesfeld forest",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5395,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 3,
+      "debut": 108.96,
+      "fin": 143.04,
+      "titre": "Gustave: size, legend and the mystery of his teeth",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5393,
+      "video_id": "3SttYTYYLuk",
+      "titre_video": "Incredible Way the CIA Stole a Russian Submarine",
+      "segment_id": 7,
+      "debut": 160.35,
+      "fin": 210.86,
+      "titre": "An enormous technological and secrecy challenge",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5291,
+      "video_id": "rV1uwPShgWQ",
+      "titre_video": "D-Day But From Nazi Perspective",
+      "segment_id": 45,
+      "debut": 1352.16,
+      "fin": 1392.32,
+      "titre": "Scale of the invasion force and special tanks",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5286,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 3,
+      "debut": 83.59,
+      "fin": 162.64,
+      "titre": "Number 14: Operation Paul Bunyan, the tree-cutting show of force",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5249,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 109,
+      "debut": 5195.04,
+      "fin": 5247.84,
+      "titre": "#4 Megalodon",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5238,
+      "video_id": "rVQJydXTla0",
+      "titre_video": "Billionaire Murder MYSTERY - Why Has The Killer Not Been Found?",
+      "segment_id": 6,
+      "debut": 172.04,
+      "fin": 199.08,
+      "titre": "The Shermans' fortune and philanthropy",
+      "frames": true
+    }
+  ]
+}

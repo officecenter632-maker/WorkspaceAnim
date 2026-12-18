@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5425,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "General Sherman's trunk alone weighs nearly 1,400 tons, more than three fully loaded jumbo jets, and the tree is thought to be around 2,200 years old."
+  },
+  "video_id": "jbNtXEPs7a4",
+  "titre_video": "How Nazi Regime Finally Collapsed",
+  "url_video": "https://www.youtube.com/watch?v=jbNtXEPs7a4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jbNtXEPs7a4&t=1159s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jbntxeps7a4-src",
+  "segment_id": 30,
+  "debut": 1159.12,
+  "fin": 1198.72,
+  "duree_s": 39.6,
+  "temps_estime": false,
+  "titre": "V-2 logistics and cost",
+  "resume": "Each V-2 needed enormous quantities of fuel, liquid oxygen, precision parts and skilled labor, at a time when Germany could barely keep tanks and aircraft moving. Germany spent about $2 billion on V-2s in 1944, comparable to the Manhattan Project, with each rocket costing about $4.4 million today, roughly 20 times a V-1.",
+  "mots_cles": [
+    "V-2 cost",
+    "logistics",
+    "liquid oxygen",
+    "Manhattan Project",
+    "$2 billion",
+    "V-1",
+    "fuel",
+    "industrial effort"
+  ],
+  "texte": "The V-2 was an engineering marvel but a logistical nightmare. Each rocket demanded enormous quantities of fuel, liquid oxygen, precision components and skilled labor. At a time when Germany could barely keep its tanks moving and aircraft in the air, producing enough V-2s to alter the course of the war was barely even conceivable. And on top of that, they were expensive. Very expensive. The Germans spent about $2 billion on them in 1944. That’s about $35 billion to $40 billion today, a similar cost to the Manhattan Project. Each one in today’s money might have cost $4.4 million, about 20 times more than the V-1 but not worth it considering the damage they caused.",
+  "frames": {
+    "archive": null,
+    "nb": 79,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5238,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "General Sherman's trunk alone weighs nearly 1,400 tons, more than three fully loaded jumbo jets, and the tree is thought to be around 2,200 years old."
+  },
+  "video_id": "rVQJydXTla0",
+  "titre_video": "Billionaire Murder MYSTERY - Why Has The Killer Not Been Found?",
+  "url_video": "https://www.youtube.com/watch?v=rVQJydXTla0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rVQJydXTla0&t=172s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rvqjydxtla0-src",
+  "segment_id": 6,
+  "debut": 172.04,
+  "fin": 199.08,
+  "duree_s": 27.04,
+  "temps_estime": false,
+  "titre": "The Shermans' fortune and philanthropy",
+  "resume": "News of the deaths spread quickly in Canada and abroad. Married for 40 years and worth $3.6 billion, the Shermans stood out for their generosity and support of many charities.",
+  "mots_cles": [
+    "philanthropy",
+    "charities",
+    "$3.6 billion",
+    "wealth",
+    "married 40 years",
+    "generosity",
+    "reaction"
+  ],
+  "texte": "Word of the couple’s death spread quickly in Canada and beyond. The Shermans had been married 40 years and had made a large impact not only in Canada but around the world during this time. Barry’s fortune amounted to $3.6 billion, but it was not their wealth that set the Sherman’s apart. It was their generosity with their money and their support for countless charities and other well-intentioned organizations. For these reasons and more, what took place next was an injustice for both the victims as well as their friends and family.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 54,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

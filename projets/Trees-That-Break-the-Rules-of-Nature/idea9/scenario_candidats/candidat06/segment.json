@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5393,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "General Sherman's trunk alone weighs nearly 1,400 tons, more than three fully loaded jumbo jets, and the tree is thought to be around 2,200 years old."
+  },
+  "video_id": "3SttYTYYLuk",
+  "titre_video": "Incredible Way the CIA Stole a Russian Submarine",
+  "url_video": "https://www.youtube.com/watch?v=3SttYTYYLuk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=3SttYTYYLuk&t=160s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-3sttytyyluk-src",
+  "segment_id": 7,
+  "debut": 160.35,
+  "fin": 210.86,
+  "duree_s": 50.51,
+  "temps_estime": false,
+  "titre": "An enormous technological and secrecy challenge",
+  "resume": "CIA officials see great intelligence value in the wreck, but it lies about 16,000 feet down under crushing pressure. The heaviest object previously lifted from such depth weighed 50 tons while the sub weighed 1,500 tons, and the lift had to stay secret or international law and Cold War escalation would stop it.",
+  "mots_cles": [
+    "CIA",
+    "16,000 feet",
+    "crushing pressure",
+    "1,500 tons",
+    "50 tons",
+    "secrecy",
+    "international law",
+    "technological challenge"
+  ],
+  "texte": "CIA officials realized that if the U.S. could access the Soviet submarine, the intelligence would be invaluable. But what they were suggesting was the single biggest technological challenge in their organization's history, and one of the most ambitious intelligence operations in history, period. The K-129 was resting at some 16,000 feet--nearly three miles--beneath the ocean surface. At such a depth, the pressure is crushing. Ordinary submarines would never dive anywhere near that. Moreover, the heaviest object ever lifted from a comparable depth weighed 50 tons. They were proposing the recovery of an object that weighed 1,500 tons. And they would have to perform the incredible lift with complete secrecy. If Soviet intelligence discovered the mission, international law would shut it down. And in the Cold War, a legal battle was hardly the biggest conflict that could develop between the two nations.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 101,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
