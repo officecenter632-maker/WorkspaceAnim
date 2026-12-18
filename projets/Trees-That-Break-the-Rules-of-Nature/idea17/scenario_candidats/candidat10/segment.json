@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5471,
+  "idee_recherchee": {
+    "numero": 17,
+    "id": 17,
+    "texte": "Its surface is covered in bulges, knots and folds in which locals see animal shapes, hence the nickname Tree of Life, and it is thought to be well over 1,000 years old."
+  },
+  "video_id": "c8dlJJuqcOQ",
+  "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+  "url_video": "https://www.youtube.com/watch?v=c8dlJJuqcOQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=c8dlJJuqcOQ&t=1341s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-c8dljjuqcoq-src",
+  "segment_id": 31,
+  "debut": 1341.8,
+  "fin": 1369.43,
+  "duree_s": 27.63,
+  "temps_estime": true,
+  "titre": "Bételgeuse et la zone habitable de la galaxie",
+  "resume": "The red giant Betelgeuse, 1,000 times larger than the Sun, is expected to go supernova within 1,000 years. Some scientists think life is only possible at the galaxy's outer edges where supernovas rarely sterilize worlds, and we sit between two Milky Way arms in a rural area.",
+  "mots_cles": [
+    "Betelgeuse",
+    "supernova",
+    "galactic habitable zone",
+    "Milky Way arms",
+    "sterilize worlds",
+    "red giant",
+    "outer edge of galaxy"
+  ],
+  "texte": "25, red giant Betelgeuse, 1,000 times larger than our sun is a cosmic neighbor and expected to go supernova in the next 1,000 years. 24, some scientists theorize that life is only possible in the outer edges of a galaxy where large stars are rare and thus supernovas don't routinely sterilize worlds of life. 23, we ourselves are between two arms of the Milky Way and in a relatively rural part of the galaxy.",
+  "frames": {
+    "archive": null,
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

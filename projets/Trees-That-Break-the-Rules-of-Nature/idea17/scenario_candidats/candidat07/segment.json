@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5534,
+  "idee_recherchee": {
+    "numero": 17,
+    "id": 17,
+    "texte": "Its surface is covered in bulges, knots and folds in which locals see animal shapes, hence the nickname Tree of Life, and it is thought to be well over 1,000 years old."
+  },
+  "video_id": "BxnQXhyF1-8",
+  "titre_video": "AI Just Decoded the 'Unreadable' Herculaneum Scrolls. The Buried Library",
+  "url_video": "https://www.youtube.com/watch?v=BxnQXhyF1-8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=BxnQXhyF1-8&t=175s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-bxnqxhyf1-8-src",
+  "segment_id": 5,
+  "debut": 175.12,
+  "fin": 205.44,
+  "duree_s": 30.32,
+  "temps_estime": false,
+  "titre": "Virtual unrolling and scrolls as fossils of information",
+  "resume": "Ultra-high-resolution X-rays and AI let researchers virtually unroll the charred scrolls and read text hidden for two millennia. The narrator frames the problem by asking why a lump of burnt charcoal resisted every attempt, and suggests treating the papyri as fossils of information, with ancient data trapped inside a carbon shell.",
+  "mots_cles": [
+    "virtual unrolling",
+    "ultra-high-resolution X-rays",
+    "AI",
+    "fossils of information",
+    "carbon shell",
+    "Herculaneum papyri",
+    "scientific nightmare",
+    "hidden text"
+  ],
+  "texte": "Using ultra-high-resolution X-rays and AI, researchers can now virtually unroll the charred scrolls and read text locked away for 2 millennia. Before we dive into how AI reads the scrolls, we first need to understand the scientific nightmare that made them unreadable. Why has something that looks like a lump of burnt charcoal resisted every attempt to read it? To understand that, we need to stop thinking of the Herculaneum papyri as books. Instead, we need to treat them as fossils of information, with ancient data trapped inside a carbon shell.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 60,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

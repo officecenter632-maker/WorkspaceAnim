@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5593,
+  "idee_recherchee": {
+    "numero": 17,
+    "id": 17,
+    "texte": "Its surface is covered in bulges, knots and folds in which locals see animal shapes, hence the nickname Tree of Life, and it is thought to be well over 1,000 years old."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=11016s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 216,
+  "debut": 11016.4,
+  "fin": 11094.72,
+  "duree_s": 78.32,
+  "temps_estime": false,
+  "titre": "Sharks: ancient predators and their reputation",
+  "resume": "Sharks are ancient vertebrates older than dinosaurs, around 420 million years old, with species from cookie cutter sharks to whale sharks. Movies like Jaws made them seem homicidal, but they have adaptations like smelling blood from miles away.",
+  "mots_cles": [
+    "sharks",
+    "420 million years",
+    "cookie cutter shark",
+    "whale shark",
+    "Jaws",
+    "shark reputation",
+    "sense of smell",
+    "ocean hunter"
+  ],
+  "texte": "beach one day going for a pleasant swim under the hot sun. It's a perfect day to spend floating lazily in the ocean. Aside from that cut in your hand you got from a nasty barnacle on an underwater rock. But you don't pay much attention to it. You're too busy relaxing out in the water. So relaxed, in fact, that you don't even notice the fin cresting out of the water toward you. Just because you haven't been paying attention to the cut on your hand doesn't mean nobody has. In fact, to some residents of the ocean, you smell downright delicious. Sharks. They're some of the oldest vertebrates on the planet, having lived even before the dinosaurs. From the tiny parasitic cookie cutter shark to the massive filterfeeding whale shark to the majestic but deadly great white, the shark family has dominated the ocean for the past 420 million years. They've been feared, respected, and even woripped by seafaring civilizations for thousands of years and in recent times have been unfairly targeted out of fear due to movies like Jaws and Deep Blue Sea portraying sharks as homicidal monsters. It's easy to see where that reputation comes from. Even though sharks only rarely target humans, they possess a number of adaptations that make them the ocean's perfect killers. Probably the most famous and feared of these adaptations is a shark's ability to smell blood in the water from miles away. But that's just one part of the amazing biology that makes the shark the greatest hunter in the ocean. Before we",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 157,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

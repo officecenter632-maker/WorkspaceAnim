@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5526,
+  "idee_recherchee": {
+    "numero": 17,
+    "id": 17,
+    "texte": "Its surface is covered in bulges, knots and folds in which locals see animal shapes, hence the nickname Tree of Life, and it is thought to be well over 1,000 years old."
+  },
+  "video_id": "z3DxkmZ6dDQ",
+  "titre_video": "Insane Conspiracy Theories That Turned Out to be FAKE",
+  "url_video": "https://www.youtube.com/watch?v=z3DxkmZ6dDQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=z3DxkmZ6dDQ&t=56s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-z3dxkmz6ddq-src",
+  "segment_id": 3,
+  "debut": 56.61,
+  "fin": 108.39,
+  "duree_s": 51.78,
+  "temps_estime": false,
+  "titre": "Ancient cultures and the flat Earth model",
+  "resume": "Ancient cultures imagined a flat Earth shaped as a square, disk or dome floating on an animal or god. Egyptians and Mesopotamians saw a disk on a vast ocean, the Greeks a flat Earth on the water of the titan Oceanus, and the Israelites a disk floating on water under a solid sky holding the sun, moon and stars.",
+  "mots_cles": [
+    "ancient cosmology",
+    "flat Earth",
+    "Egyptians",
+    "Mesopotamians",
+    "Greeks",
+    "Oceanus",
+    "Israelites",
+    "solid sky",
+    "disk floating on water"
+  ],
+  "texte": "Ancient cultures believed that the Earth was a flat place, sometimes square, sometimes disk-shaped, or a dome-like object floating on the back of some animal or god. The Egyptians and Mesopotamians believed that the Earth was a disk floating on a vast ocean. The ancient Greeks also believed that the Earth was flat and floated on a body of water, a primordial titan named Oceanus. However, it is from the Israelites that we get the more modern understanding that the Earth is flat . They believed that the Earth was a huge disk floating on water, with a solid sky above it separating the Earth from the heavenly realm. They thought that the sun, moon, planets, and other stars were all attached to this sky, moving above our heads, causing sunrises, sunsets, and changes from day to night.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 103,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

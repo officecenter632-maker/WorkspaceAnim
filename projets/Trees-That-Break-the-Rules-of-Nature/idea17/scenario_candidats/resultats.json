@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 17,
+    "id": 17,
+    "texte": "Its surface is covered in bulges, knots and folds in which locals see animal shapes, hence the nickname Tree of Life, and it is thought to be well over 1,000 years old."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5718,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 20,
+      "debut": 1086.6,
+      "fin": 1154.8,
+      "titre": "The Toba eruption and the genetic bottleneck debate",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.562,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 95,
+      "debut": 4601.68,
+      "fin": 4640.0,
+      "titre": "Evidence: HMS Challenger megalodon teeth",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5596,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 132,
+      "debut": 8005.38,
+      "fin": 8044.08,
+      "titre": "Permian-Triassic extinction and the effects of a supervolcano eruption",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5593,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 216,
+      "debut": 11016.4,
+      "fin": 11094.72,
+      "titre": "Sharks: ancient predators and their reputation",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5565,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 18,
+      "debut": 969.0,
+      "fin": 1054.1,
+      "titre": "Number four: the Yellowstone supervolcano",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5538,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 12,
+      "debut": 237.11,
+      "fin": 268.42,
+      "titre": "HMS Challenger Megalodon teeth dated 10,000 years old",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5534,
+      "video_id": "BxnQXhyF1-8",
+      "titre_video": "AI Just Decoded the 'Unreadable' Herculaneum Scrolls. The Buried Library",
+      "segment_id": 5,
+      "debut": 175.12,
+      "fin": 205.44,
+      "titre": "Virtual unrolling and scrolls as fossils of information",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5526,
+      "video_id": "z3DxkmZ6dDQ",
+      "titre_video": "Insane Conspiracy Theories That Turned Out to be FAKE",
+      "segment_id": 3,
+      "debut": 56.61,
+      "fin": 108.39,
+      "titre": "Ancient cultures and the flat Earth model",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5485,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5471,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 31,
+      "debut": 1341.8,
+      "fin": 1369.43,
+      "titre": "Bételgeuse et la zone habitable de la galaxie",
+      "frames": false
+    }
+  ]
+}
