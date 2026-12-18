@@ -1,0 +1,39 @@
+{
+  "rang": 1,
+  "score": 0.5833,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "o4YO_3-MIvA",
+  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+  "url_video": "https://www.youtube.com/watch?v=o4YO_3-MIvA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o4YO_3-MIvA&t=1497s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-o4yo-3-miva-src",
+  "segment_id": 34,
+  "debut": 1497.1,
+  "fin": 1538.75,
+  "duree_s": 41.65,
+  "temps_estime": true,
+  "titre": "The police stop that exposed the lab",
+  "resume": "On August 31, 1994, Clinton Township police stopped Hahn over alleged tire theft and found gray powder cubes, switches, clock faces, ores and chemicals in his trunk. The bomb squad and state health department were called.",
+  "mots_cles": [
+    "police",
+    "Clinton Township",
+    "car trunk",
+    "bomb squad",
+    "Department of Public Health",
+    "1994"
+  ],
+  "texte": "He said that on August 31, 1994, at 2:40 a.m., Clinton Township police responded to a call about a young man who had been observed in a residential area allegedly stealing tires from a vehicle. When they caught up with David, they found over 50 cubes of a mysterious gray powder wrapped in foil in the trunk of his car. Small discs and cylindrical metal objects, lampshades, mercury switches, clock faces, ores, fireworks, electronic tubes, and various chemicals and acids. The police were probably confused. They called in the Michigan State Police bomb squad to inspect David's car and the state Department of Public Health, or DPH, to provide radiological assistance.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

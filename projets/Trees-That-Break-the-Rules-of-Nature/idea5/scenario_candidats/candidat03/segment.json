@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.581,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "JzS0Jls3jcE",
+  "titre_video": "How a Rich Man Blew His Fortune in Two Days",
+  "url_video": "https://www.youtube.com/watch?v=JzS0Jls3jcE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=JzS0Jls3jcE&t=507s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jzs0jls3jce-src",
+  "segment_id": 17,
+  "debut": 507.66,
+  "fin": 526.72,
+  "duree_s": 19.06,
+  "temps_estime": false,
+  "titre": "Conclusion: nothing illegal, lack of transparency",
+  "resume": "Hwang lost tens of billions in two days because of questionable trading practices and panicking financial institutions. Technically nothing illegal happened, as lack of transparency by investors and banks is still allowed, raising the question of when the next meltdown will come.",
+  "mots_cles": [
+    "conclusion",
+    "transparency",
+    "legal",
+    "financial meltdown",
+    "Bill Hwang",
+    "two days",
+    "regulation",
+    "banks"
+  ],
+  "texte": "Bill Hwang, who was worth tens of billions of dollars, lost it all in two days because of questionable trading practices and the panicking of financial institutions. The crazy thing is that technically no one did anything illegal. The lack of transparency by investors and banks is still allowed, which begs the question: when will the next financial meltdown happen?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 38,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

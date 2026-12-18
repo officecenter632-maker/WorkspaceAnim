@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5765,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "y6CFEB49ClQ",
+  "titre_video": "All Crime Is Legal In This United States Area",
+  "url_video": "https://www.youtube.com/watch?v=y6CFEB49ClQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=y6CFEB49ClQ&t=0s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-y6cfeb49clq-src",
+  "segment_id": 1,
+  "debut": 0.1,
+  "fin": 10.0,
+  "duree_s": 9.9,
+  "temps_estime": false,
+  "titre": "Yellowstone's 50-square-mile \"Death Zone\" where all crimes are legal",
+  "resume": "Claims that a 50-square-mile area of America, called the Death Zone and located in Yellowstone National Park, is a place where all crimes, even murder, are legal. The narration labels it a real \"cleansing\" place.",
+  "mots_cles": [
+    "Death Zone",
+    "Yellowstone National Park",
+    "50 square miles",
+    "all crimes legal",
+    "murder legal",
+    "America",
+    "lawless area",
+    "cleansing place"
+  ],
+  "texte": "There is a 50-square- mile area in America where all crimes, even murder, are legal. This real \" cleansing\" place is called the Death Zone and is located in Yellowstone National Park.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 19,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

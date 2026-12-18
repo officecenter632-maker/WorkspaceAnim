@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5721,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "o1DY_-OGaUM",
+  "titre_video": "How Al Capone Was Brought Down By “Mysterious Mike”",
+  "url_video": "https://www.youtube.com/watch?v=o1DY_-OGaUM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o1DY_-OGaUM&t=525s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-o1dy-ogaum-src",
+  "segment_id": 18,
+  "debut": 525.9,
+  "fin": 565.63,
+  "duree_s": 39.73,
+  "temps_estime": false,
+  "titre": "Capone's conviction, sentence, illness and death",
+  "resume": "The jury finds Capone guilty on 22 counts and he receives 11 years in federal prison, a $50,000 fine, and $215,000 in back-tax interest. He serves about seven and a half years, repays the fines and taxes, suffers from untreated syphilis, has brain surgery in Baltimore, and dies of a stroke and pneumonia in Florida on January 25, 1947.",
+  "mots_cles": [
+    "Capone verdict",
+    "22 counts",
+    "11 years",
+    "$50,000 fine",
+    "back taxes",
+    "syphilis",
+    "Palm Island",
+    "death 1947",
+    "stroke and pneumonia"
+  ],
+  "texte": "The trial continued as planned and the jury found Capone guilty of 22 criminal counts. He was sentenced to 11 years in federal prison with a $50,000 fine. This was all on top of the $215,000 in interest due on back taxes he had never paid. Capone spent seven years, six months, and fifteen days in prison before he was released. He paid back all of the fines and taxes. The mobster was suffering from syphilis, and at the time there was no treatment. Once he was released from prison he was admitted to Baltimore hospital for brain surgery. After his stay at the hospital he went to his Florida home on Palm Island in Biscayne Bay near Miami where he eventually passed away from a stroke and pneumonia on January 25, 1947.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 80,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

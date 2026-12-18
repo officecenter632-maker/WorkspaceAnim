@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.5742,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "xkfQSYvUzSw",
+  "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+  "url_video": "https://www.youtube.com/watch?v=xkfQSYvUzSw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xkfQSYvUzSw&t=4817s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xkfqsyvuzsw-src",
+  "segment_id": 78,
+  "debut": 4817.98,
+  "fin": 4916.04,
+  "duree_s": 98.06,
+  "temps_estime": true,
+  "titre": "Wachovia laundered cartel billions",
+  "resume": "After a 2006 cocaine plane seizure, Wachovia was found to have failed to monitor $378 billion from Mexican exchange houses. It paid $160 million with no jail time, and whistleblower Martin Woods had been punished.",
+  "mots_cles": [
+    "Wachovia",
+    "Wells Fargo",
+    "Sinaloa cartel",
+    "casas de cambio",
+    "Martin Woods",
+    "bank fine",
+    "whistleblower"
+  ],
+  "texte": "but don't go thinking that just because Banks had been busted in the past other Banks didn't take huge amounts of cartel cash later in 2006 a dc9 jet landed down in Mexico where there was a bunch of soldiers waiting for it when they checked the contents of the plane they found around $100 million of cocaine that was hardly a big deal what was a big deal though was the evidence in the plane that showed the caloa cartel had been laundering billions of bucks through a US Bank that bank was the wacovia bank which would later become part of Wells farco no one at the bank ever went to prison for the crime although forfeiture and a fine in 2010 meant that the bank had to give the author ities a total of $160 million that wasn't much actually only 2% of the $ 12.3 billion the bank made in 2009 it's not as if the bank was friends with the cartels or at least we don't think that was the case but as the US media said it showed a blatant disregard for our banking loss the money was just too good here's what the guardian had to say about this more shocking and more importantly the bank was sanctioned for failing to apply the proper anti-laundering strictures to the transfer of $ 378.49 a sum equivalent to onethird of Mexico's gross national product into dollar accounts from so-called kasas diomo cdc's in Mexico currency exchange houses with which the bank did business in this case an English bloke working at the bank Martin Woods had spotted the suspicious accounts but when he told his superiors something sketchy was happening he got in trouble he later took the bank to court and won a settlement for the unfair dismissal he said of the banks dealings with cartels These Are the proceeds of murder and misery in Mexico and of drugs sold around the world but no one goes to jail",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 197,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

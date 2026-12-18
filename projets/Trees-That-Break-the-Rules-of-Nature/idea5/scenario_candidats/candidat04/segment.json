@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.5791,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "Dnl3fyWktXI",
+  "titre_video": "Dumb Ways to Die - Stupid Criminals Edition",
+  "url_video": "https://www.youtube.com/watch?v=Dnl3fyWktXI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Dnl3fyWktXI&t=112s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dnl3fywktxi-src",
+  "segment_id": 4,
+  "debut": 112.52,
+  "fin": 143.12,
+  "duree_s": 30.6,
+  "temps_estime": false,
+  "titre": "Rhino poacher trampled by elephant in Kruger Park",
+  "resume": "In April 2019 a two-day search in South Africa's Kruger National Park found only the pants and skull of a suspected rhino poacher. His accomplices said an elephant trampled him, and lions likely devoured the body. Around that time the biggest rhino horn haul in five years, worth $2.1 million, was seized at Hong Kong airport.",
+  "mots_cles": [
+    "rhino poacher",
+    "Kruger National Park",
+    "South Africa",
+    "elephant",
+    "lions",
+    "rhino horn",
+    "Hong Kong airport",
+    "poaching",
+    "2019"
+  ],
+  "texte": "In April 2019, there was a two-day search of South Africa’s Kruger National Park for the body of a suspected rhino poacher. They were only able to recover a pair of pants and a skull. The poacher, along with a group of other men, entered the park illegally to hunt rhinoceros. His accomplices would tell authorities that the poacher had been trampled by an elephant. It’s likely that, after being trampled, his body was devoured by a pride of lions. Around the time the poacher died, the biggest haul of rhino horns in five years was seized at the Hong Kong airport. It was valued at $2.1 million.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

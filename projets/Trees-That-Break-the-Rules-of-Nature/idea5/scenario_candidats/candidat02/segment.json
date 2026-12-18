@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5827,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "OOxp8bShXaQ",
+  "titre_video": "The Collapse of the Dollar (And Why You're Already Poorer)",
+  "url_video": "https://www.youtube.com/watch?v=OOxp8bShXaQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=OOxp8bShXaQ&t=3461s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ooxp8bshxaq-src",
+  "segment_id": 86,
+  "debut": 3461.44,
+  "fin": 3499.04,
+  "duree_s": 37.6,
+  "temps_estime": false,
+  "titre": "Aftermath: echoes of 2008 and no illegality",
+  "resume": "The tragedy resembles the 2008 housing crisis: Hwang lost tens of billions in two days due to questionable trading and panicking institutions. Nobody technically did anything illegal because lack of transparency is still allowed, raising the question of when the next financial meltdown will happen.",
+  "mots_cles": [
+    "Archegos collapse",
+    "2008 financial crisis",
+    "lack of transparency",
+    "two days",
+    "next financial meltdown",
+    "Bill Hwang",
+    "legal loopholes"
+  ],
+  "texte": "The smaller institutions were not able to unload their holdings quickly as the larger banks, and they [music] paid dearly for it. This financial tragedy could have been prevented if a bad series of investments and the panicking of banks could have been managed or prevented, [music] which when you think about it, is eerily similar to what happened during the housing market crisis in 2008. Bill Hong, who was worth tens of billions of dollars, lost it all in 2 days because of the questionable trading practices and the panicking of financial institutions. Crazy thing is that no one technically did anything illegal. The lack of transparency by investors and banks [music] is still allowed, which begs the question, when will the next financial meltdown happen?",
+  "frames": {
+    "archive": null,
+    "nb": 76,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

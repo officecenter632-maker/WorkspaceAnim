@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.5791,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "OOxp8bShXaQ",
+  "titre_video": "The Collapse of the Dollar (And Why You're Already Poorer)",
+  "url_video": "https://www.youtube.com/watch?v=OOxp8bShXaQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=OOxp8bShXaQ&t=11449s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ooxp8bshxaq-src",
+  "segment_id": 278,
+  "debut": 11449.76,
+  "fin": 11480.64,
+  "duree_s": 30.88,
+  "temps_estime": false,
+  "titre": "Fact 44: a Bitcoin fortune in a Welsh landfill",
+  "resume": "Welsh engineer James Howells accidentally gave a hard drive holding his Bitcoin wallet to his girlfriend, who threw it out. Worth about $751 million, it is buried in the Newport landfill and a local court ruled he had no hope of recovering it.",
+  "mots_cles": [
+    "James Howells",
+    "Bitcoin wallet",
+    "Newport landfill",
+    "Wales",
+    "hard drive thrown away",
+    "$751 million",
+    "high court ruling",
+    "money facts"
+  ],
+  "texte": "[music] Number 44. There's a fortune in Bitcoin hidden in a Welsh landfill. James Howells, a Welsh computer engineer, made one mistake [music] that probably haunts him daily. He accidentally handed his girlfriend a hard drive with his Bitcoin wallet, and she threw it out with the trash. The content of the wallet is currently around $751 million. It is [music] buried under tons of trash in the Newport landfill. After the local high court ruled that James had no hope of ever finding it again. So, if you've got a shovel and a life to waste, we hear that Wales is lovely this time of year.",
+  "frames": {
+    "archive": null,
+    "nb": 62,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

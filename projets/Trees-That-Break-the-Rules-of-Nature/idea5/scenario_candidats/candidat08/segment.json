@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5729,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "WtWmZUc6a1E",
+  "titre_video": "10 Companies That Secretly Control The World",
+  "url_video": "https://www.youtube.com/watch?v=WtWmZUc6a1E",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=WtWmZUc6a1E&t=808s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-wtwmzuc6a1e-src",
+  "segment_id": 24,
+  "debut": 808.37,
+  "fin": 846.88,
+  "duree_s": 38.51,
+  "temps_estime": true,
+  "titre": "State Street's fraud and $115 million fine",
+  "resume": "In 2021 the US Department of Justice found State Street had defrauded its customers of hundreds of millions of dollars over decades by adding hidden profit margins to routine expenses. After 17 years of overcharging it paid a $115 million fine, yet in 2024 it manages $4.7 trillion in assets.",
+  "mots_cles": [
+    "State Street",
+    "fraud",
+    "$115 million fine",
+    "Department of Justice",
+    "hidden margins",
+    "overcharging",
+    "$4.7 trillion",
+    "2021"
+  ],
+  "texte": "In 2021, the U.S. Department of Justice discovered that State Street defrauded its own customers of hundreds of millions of dollars over decades in the most vulgar way. They added hidden profit margins to routine out-of-pocket expenses. According to federal prosecutor Nathaniel Armandel, the good news is that, after 17 years of overcharging its own customers to pocket the difference, State Street was forced to pay a $115 million fine. The bad news is that, in 2024, State Street manages $4.7 trillion in assets, and the merging corporate empires they control are also doing everything they can to control the world on their own.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 77,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

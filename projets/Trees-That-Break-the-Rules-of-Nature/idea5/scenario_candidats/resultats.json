@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5833,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 34,
+      "debut": 1497.1,
+      "fin": 1538.75,
+      "titre": "The police stop that exposed the lab",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5827,
+      "video_id": "OOxp8bShXaQ",
+      "titre_video": "The Collapse of the Dollar (And Why You're Already Poorer)",
+      "segment_id": 86,
+      "debut": 3461.44,
+      "fin": 3499.04,
+      "titre": "Aftermath: echoes of 2008 and no illegality",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.581,
+      "video_id": "JzS0Jls3jcE",
+      "titre_video": "How a Rich Man Blew His Fortune in Two Days",
+      "segment_id": 17,
+      "debut": 507.66,
+      "fin": 526.72,
+      "titre": "Conclusion: nothing illegal, lack of transparency",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5791,
+      "video_id": "Dnl3fyWktXI",
+      "titre_video": "Dumb Ways to Die - Stupid Criminals Edition",
+      "segment_id": 4,
+      "debut": 112.52,
+      "fin": 143.12,
+      "titre": "Rhino poacher trampled by elephant in Kruger Park",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5791,
+      "video_id": "OOxp8bShXaQ",
+      "titre_video": "The Collapse of the Dollar (And Why You're Already Poorer)",
+      "segment_id": 278,
+      "debut": 11449.76,
+      "fin": 11480.64,
+      "titre": "Fact 44: a Bitcoin fortune in a Welsh landfill",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5765,
+      "video_id": "y6CFEB49ClQ",
+      "titre_video": "All Crime Is Legal In This United States Area",
+      "segment_id": 1,
+      "debut": 0.1,
+      "fin": 10.0,
+      "titre": "Yellowstone's 50-square-mile \"Death Zone\" where all crimes are legal",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5742,
+      "video_id": "xkfQSYvUzSw",
+      "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "segment_id": 78,
+      "debut": 4817.98,
+      "fin": 4916.04,
+      "titre": "Wachovia laundered cartel billions",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5729,
+      "video_id": "WtWmZUc6a1E",
+      "titre_video": "10 Companies That Secretly Control The World",
+      "segment_id": 24,
+      "debut": 808.37,
+      "fin": 846.88,
+      "titre": "State Street's fraud and $115 million fine",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5723,
+      "video_id": "LTu6JMvWBLQ",
+      "titre_video": "Dumbest Youtubers Who Filmed Their Own Crimes",
+      "segment_id": 11,
+      "debut": 562.68,
+      "fin": 592.28,
+      "titre": "Trevor Jacob admits the stunt and gets prison",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5721,
+      "video_id": "o1DY_-OGaUM",
+      "titre_video": "How Al Capone Was Brought Down By “Mysterious Mike”",
+      "segment_id": 18,
+      "debut": 525.9,
+      "fin": 565.63,
+      "titre": "Capone's conviction, sentence, illness and death",
+      "frames": true
+    }
+  ]
+}

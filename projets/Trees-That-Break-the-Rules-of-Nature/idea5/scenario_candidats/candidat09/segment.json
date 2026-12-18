@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5723,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "Hyperion's location was kept secret, but people found it anyway and trampled the soil around its base, so in 2022 the park closed the area completely; visiting can bring a fine of up to $5,000 and six months in jail."
+  },
+  "video_id": "LTu6JMvWBLQ",
+  "titre_video": "Dumbest Youtubers Who Filmed Their Own Crimes",
+  "url_video": "https://www.youtube.com/watch?v=LTu6JMvWBLQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LTu6JMvWBLQ&t=562s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ltu6jmvwblq-src",
+  "segment_id": 11,
+  "debut": 562.68,
+  "fin": 592.28,
+  "duree_s": 29.6,
+  "temps_estime": false,
+  "titre": "Trevor Jacob admits the stunt and gets prison",
+  "resume": "Jacob admitted staging the crash as part of a sponsored video for a wallet company, then hiked to the wreck to recover footage while telling the NTSB he did not know where it crashed. He received six months in prison, and the stunt could have started a wildfire or hurt people on the ground.",
+  "mots_cles": [
+    "Trevor Jacob",
+    "NTSB",
+    "wallet company sponsorship",
+    "six months prison",
+    "wildfire risk",
+    "admitted staged",
+    "brand deal",
+    "crash site",
+    "footage"
+  ],
+  "texte": "Jacob would admit to having staged the entire thing as part of a brand deal with a wallet company, who sponsored his video. After ejecting from the aircraft, he filmed the crash and then hiked to the crash site to recover the footage. This is despite him telling the National Transportation Safety Board that he had no idea where the plane had actually crashed. He would go on to earn six months in prison for his stunt, which would have had disastrous consequences like starting a major wild fire or even impacting people on the ground.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 59,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
