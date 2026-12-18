@@ -1,0 +1,42 @@
+{
+  "rang": 2,
+  "score": 0.512,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "video_id": "VI0bU4lgT9E",
+  "titre_video": "How Each US State Would React to a New Civil War",
+  "url_video": "https://www.youtube.com/watch?v=VI0bU4lgT9E",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=VI0bU4lgT9E&t=425s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vi0bu4lgt9e-src",
+  "segment_id": 11,
+  "debut": 425.84,
+  "fin": 490.32,
+  "duree_s": 64.48,
+  "temps_estime": false,
+  "titre": "California locks down and the Pacific Republic emerges",
+  "resume": "California closes I-5 at the Oregon border, turns back truckers and fires on a convoy near Redding, killing drivers. Oregon mobilizes 6,000 Guardsmen to Klamath Falls and imposes curfews, and California's declaration of control over supplies splits the coast, seeding the Pacific Republic.",
+  "mots_cles": [
+    "California",
+    "Oregon",
+    "Washington",
+    "I-5",
+    "Redding",
+    "Klamath Falls",
+    "embargo",
+    "Pacific Republic",
+    "West Coast"
+  ],
+  "texte": "On the West Coast, California locks itself down like a fortress. The governor orders the National Guard to secure I-5 north and south, establishing checkpoints at the Oregon border. Oregon protests, naturally. Truckers trying to deliver wheat from eastern Washington are turned back. When a convoy refuses an order to halt near Redding, California Guard units open fire, leaving 5 semis and their drivers a mass of twisted, burning metal. That night, Oregon mobilizes 6,000 Guardsmen and moves armored vehicles to Klamath Falls. Seattle and Portland go on curfew. Meanwhile California’s governor goes live on a statewide broadcast to declare that no supplies, water, or food will cross into the state without oversight. To the north, that sounds like an embargo. To Californians, it sounds like survival. Within 72-hours, the Pacific coast fractures into two realities. A zealous and heavily militarized California holds its border like a national frontier, and a wary Oregon-Washington alliance forming in self-defense. This is the embryo of what will become the Pacific Republic, a bloc borne not from ambition but sheer panic.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 129,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

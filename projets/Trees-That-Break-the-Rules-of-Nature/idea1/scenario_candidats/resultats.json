@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.521,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 104,
+      "debut": 5337.67,
+      "fin": 5409.36,
+      "titre": "Pacific Coast: California tech hubs, ports and Seattle",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.512,
+      "video_id": "VI0bU4lgT9E",
+      "titre_video": "How Each US State Would React to a New Civil War",
+      "segment_id": 11,
+      "debut": 425.84,
+      "fin": 490.32,
+      "titre": "California locks down and the Pacific Republic emerges",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5103,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 57,
+      "debut": 2420.82,
+      "fin": 2454.72,
+      "titre": "Number 20: Hawaii",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5044,
+      "video_id": "wZbQr84IMgg",
+      "titre_video": "How I Escaped From Uncle Sam's Devil's Island (The Alcatraz)",
+      "segment_id": 2,
+      "debut": 35.79,
+      "fin": 59.15,
+      "titre": "Alcatraz island location and climate",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.4961,
+      "video_id": "L-gAoGQrvp0",
+      "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+      "segment_id": 9,
+      "debut": 321.17,
+      "fin": 367.5,
+      "titre": "The California Dream as PR: Gum Saan and the utopian mirage",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.4946,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.4911,
+      "video_id": "L-gAoGQrvp0",
+      "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+      "segment_id": 27,
+      "debut": 1026.14,
+      "fin": 1056.58,
+      "titre": "Population projection collapse and the human fuel refusing to burn",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.4879,
+      "video_id": "NATQAFAFZ6I",
+      "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "segment_id": 64,
+      "debut": 2621.72,
+      "fin": 2652.22,
+      "titre": "Number 13: Oregon",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.4871,
+      "video_id": "BYa9DBB71CM",
+      "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+      "segment_id": 12,
+      "debut": 346.96,
+      "fin": 387.35,
+      "titre": "Wildfires: bigger, longer, more frequent",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.4849,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 3,
+      "debut": 59.68,
+      "fin": 82.74,
+      "titre": "Japanese jungle tripwires in the Pacific",
+      "frames": true
+    }
+  ]
+}

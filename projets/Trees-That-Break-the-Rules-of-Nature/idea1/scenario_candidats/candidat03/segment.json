@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5103,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=2420s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 57,
+  "debut": 2420.82,
+  "fin": 2454.72,
+  "duree_s": 33.9,
+  "temps_estime": false,
+  "titre": "Number 20: Hawaii",
+  "resume": "Hawaii lies about 2,500 miles across the Pacific from California, grows most of its own crops and livestock, and has a naval base on Oahu. Its remoteness makes attack unlikely, and its GDP of about 90 billion comes from seafood, agriculture, iron and steel scrap and airplane engines.",
+  "mots_cles": [
+    "Hawaii",
+    "Pacific Ocean",
+    "Oahu naval base",
+    "GDP $90 billion",
+    "seafood",
+    "agriculture",
+    "Aloha",
+    "ranking 20"
+  ],
+  "texte": "friends. And speaking of small countries, number 20, Hawaii is pretty much on its own already. The islands lay about 2,500 miles across the Pacific [music] Ocean from the coast of California. They grow most of their own crops and raise their own livestock. There's already a naval base set up [music] on the island of Oahu, which would serve as protection. Although its remote location likely means no one would want to attack it, Hawaii has a GDP of around 90 billion, which comes from seafood and agriculture [music] along with iron and steel scrap and airplane engines. When the United States broke up, Hawaii went being the Aloha state to the Aloha country. [music]",
+  "frames": {
+    "archive": null,
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

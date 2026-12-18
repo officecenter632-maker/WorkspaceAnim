@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5044,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "video_id": "wZbQr84IMgg",
+  "titre_video": "How I Escaped From Uncle Sam's Devil's Island (The Alcatraz)",
+  "url_video": "https://www.youtube.com/watch?v=wZbQr84IMgg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=wZbQr84IMgg&t=35s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-wzbqr84imgg-src",
+  "segment_id": 2,
+  "debut": 35.79,
+  "fin": 59.15,
+  "duree_s": 23.36,
+  "temps_estime": false,
+  "titre": "Alcatraz island location and climate",
+  "resume": "Describes Alcatraz as the most famous prison in the world, on 22 acres of rock in San Francisco Bay, a mile and a half from Fisherman's Wharf. The Golden Gate Bridge is visible three miles away in good weather. Even in June it is about 60 degrees Fahrenheit with constant wind.",
+  "mots_cles": [
+    "Alcatraz",
+    "San Francisco Bay",
+    "22 acres",
+    "Fisherman's Wharf",
+    "Golden Gate Bridge",
+    "cold water",
+    "wind",
+    "island prison"
+  ],
+  "texte": "most famous prison in the world. The fortress is located on top of 22 acres of rock . Here she stands in San Francisco Bay, a mile and a half across the rough waters from Fisherman's Wharf. Perhaps on a good day you can see the Golden Gate Bridge 3 miles away if the fog clears. And you don't hide in your mouth , because even in June it's 60° Fahrenheit here, and the wind is always blowing.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 47,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

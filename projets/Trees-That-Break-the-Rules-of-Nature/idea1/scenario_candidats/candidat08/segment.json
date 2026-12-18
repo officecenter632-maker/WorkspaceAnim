@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.4879,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "video_id": "NATQAFAFZ6I",
+  "titre_video": "United States Starts to Crack. Economy and Military Collapse Coming",
+  "url_video": "https://www.youtube.com/watch?v=NATQAFAFZ6I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NATQAFAFZ6I&t=2621s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-natqafafz6i-src",
+  "segment_id": 64,
+  "debut": 2621.72,
+  "fin": 2652.22,
+  "duree_s": 30.5,
+  "temps_estime": false,
+  "titre": "Number 13: Oregon",
+  "resume": "Oregon could be one of the hippiest countries, with food from Portland and wine from the Willamette Valley, and a GDP of about $267 billion. Citizens prefer enjoying forests and coastline to making money, and with computer and electronics exports and ample farmland it needs little from neighbors.",
+  "mots_cles": [
+    "Oregon",
+    "Portland",
+    "Willamette Valley",
+    "GDP $267 billion",
+    "forests",
+    "electronics exports",
+    "self-sufficient",
+    "ranking 13"
+  ],
+  "texte": "Number 13. Oregon could be [music] one of the hippiest countries to come out of the breaking up of the US. Between food from Portland and wine [music] from the Willamette Valley, Oregonians have a lot of good food and drink within their borders. The GDP of the country is around [music] $267 billion, but the citizens of the country would rather spend time outdoors enjoying the forests and coastline [music] instead of making money. Oregon also exports computer and electronic goods to support its cash flow. There is plenty of land to grow crops and raise livestock as well, which would mean [music] Oregon has little need for the countries that surround",
+  "frames": {
+    "archive": null,
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

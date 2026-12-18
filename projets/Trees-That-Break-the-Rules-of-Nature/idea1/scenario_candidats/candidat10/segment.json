@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.4849,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "video_id": "1nkWxvUtYuA",
+  "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+  "url_video": "https://www.youtube.com/watch?v=1nkWxvUtYuA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=1nkWxvUtYuA&t=59s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-1nkwxvutyua-src",
+  "segment_id": 3,
+  "debut": 59.68,
+  "fin": 82.74,
+  "duree_s": 23.06,
+  "temps_estime": true,
+  "titre": "Japanese jungle tripwires in the Pacific",
+  "resume": "Japanese forces rigged trees so that one wire dropped a massive log or released grenades hung in the canopy. Marines learned that unnaturally clear jungle paths were the most dangerous ones.",
+  "mots_cles": [
+    "Japanese",
+    "Pacific War",
+    "jungle trap",
+    "tripwire",
+    "falling log",
+    "suspended grenades",
+    "US Marines"
+  ],
+  "texte": "The Japanese took tripwires and mines to another level in the Pacific. They'd rig them to entire trees in the jungle, turning the forest itself into a weapon. One wire could bring down a massive log or release a bundle of grenades suspended in the canopy above. Marines learned quickly that if the jungle looked too clear, like, unnaturally clear, that was exactly where you didn't want to walk.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 46,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.4911,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "video_id": "L-gAoGQrvp0",
+  "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+  "url_video": "https://www.youtube.com/watch?v=L-gAoGQrvp0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=L-gAoGQrvp0&t=1026s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-l-gaogqrvp0-src",
+  "segment_id": 27,
+  "debut": 1026.14,
+  "fin": 1056.58,
+  "duree_s": 30.44,
+  "temps_estime": false,
+  "titre": "Population projection collapse and the human fuel refusing to burn",
+  "resume": "In 2007 demographers projected California would grow from 36.5 million to 60 million by 2050, but as of 2024 the projection was revised down to 40 million. The narrator asks what happens to a $300 trillion empire when its critical resource dries up, concluding that for the first time in 170 years the human fuel is refusing to be burned.",
+  "mots_cles": [
+    "population projection",
+    "2050",
+    "demographers",
+    "60 million to 40 million",
+    "economic slowdown",
+    "human fuel",
+    "170 years",
+    "Golden State"
+  ],
+  "texte": "In 2007, demographers confidently stated California’s population would grow from 36.5 to 60 million by 2050. As of 2024, that projection got revised downwards to just 40 million people. It’s an unprecedented and devastating economic slowdown So what happens to a $300 trillion empire when its most critical resource dries up? We’re about to find out. Because for the first time in 170 years, the human fuel that powered the Golden State is refusing to be burned.",
+  "frames": {
+    "archive": null,
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

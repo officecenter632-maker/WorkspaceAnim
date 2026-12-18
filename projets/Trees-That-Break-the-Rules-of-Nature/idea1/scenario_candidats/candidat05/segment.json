@@ -1,0 +1,43 @@
+{
+  "rang": 5,
+  "score": 0.4961,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "video_id": "L-gAoGQrvp0",
+  "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+  "url_video": "https://www.youtube.com/watch?v=L-gAoGQrvp0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=L-gAoGQrvp0&t=321s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-l-gaogqrvp0-src",
+  "segment_id": 9,
+  "debut": 321.17,
+  "fin": 367.5,
+  "duree_s": 46.33,
+  "temps_estime": false,
+  "titre": "The California Dream as PR: Gum Saan and the utopian mirage",
+  "resume": "Immigrants kept coming because California mastered PR: the sunny California dream is a calculated strategy, not a modern invention. The Chinese called it Gum Saan, the Gold Mountain, and never heard about the violence, lynchings or the Rich Gulch robbery where the killers walked free because Chinese people could not testify in court.",
+  "mots_cles": [
+    "PR",
+    "California dream",
+    "Gum Saan",
+    "Gold Mountain",
+    "Rich Gulch",
+    "lynchings",
+    "testify in court",
+    "utopian mirage",
+    "propaganda"
+  ],
+  "texte": "After all this, why did immigrants keep landing on the Golden State’s shores? Because from day one, California mastered an extremely powerful weapon… PR. tThe “California dream” of sunny coasts filled with opportunities and sunshine isn’t a modern invention. It’s a calculated strategy to lure the next wave of immigrants. The Chinese would call it “Gum Saan”: the “Gold Mountain”. Stories of the gold rush and grand opportunities flooded China via merchant vessels. But the truth never did. Immigrants never heard about the violence, the lynchings or the day 200 Chinese miners were robbed and 4 butchered at Rich Gulch. The killers walked free because the law banned Chinese people from testifying in court. It was a utopian mirage. And it was about to scale up.",
+  "frames": {
+    "archive": null,
+    "nb": 92,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

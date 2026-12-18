@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.521,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "Along the foggy coast of Northern California, coast redwoods regularly grow past 300 feet."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=5337s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 104,
+  "debut": 5337.67,
+  "fin": 5409.36,
+  "duree_s": 71.69,
+  "temps_estime": true,
+  "titre": "Pacific Coast: California tech hubs, ports and Seattle",
+  "resume": "The Pacific region from Mexico to Canada is vital militarily and economically. The Bay Area is a prime target for its tech companies, Los Angeles for its population, Hollywood and ports handling up to a third of US imports, San Diego for its naval base, and Oregon and Washington for ports, Seattle's tech and naval infrastructure, oil refineries and the Bonneville Dam.",
+  "mots_cles": [
+    "Pacific Coast",
+    "Bay Area tech",
+    "Los Angeles ports",
+    "San Diego naval base",
+    "Seattle",
+    "Bonneville Dam",
+    "West Coast targets",
+    "US imports"
+  ],
+  "texte": "First up is the Pacific, [music] stretching from Mexico all the way up to the Canadian border. America's western seaboard is of critical military and economic importance, which is why it'll face severe nuclear wrath in the case of an all-out war. In California, you have the all-important cultural and economic centers of Los Angeles, [music] San Diego, and San Francisco. The Bay Area is a prime target due to its high concentration of tech companies, which have become a strategic a target in the modern age >> [music] >> as traditional industry. Los Angeles is important for its population, its cultural significance due to Hollywood, [music] and the Los Angeles and Long Beach ports, which account for as much as a third of all US imports depending on [music] the year. San Diego, meanwhile, is both culturally and militarily significant due to the largest naval base on the West [music] Coast being located there. Oregon and Washington have less nuclear targets, but are still under the threat of nuclear attack due to large port facilities, >> [music] >> which would be crucial in shutting down US trade. Seattle especially is a high priority target due to being another major tech hub of US [music] industry, as well as the location of specialized naval warfare infrastructure. The Seattle and Tacoma area also has major oil refineries, while the Bonneville Dam on the Columbia River provides electricity across the region.",
+  "frames": {
+    "archive": null,
+    "nb": 143,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
