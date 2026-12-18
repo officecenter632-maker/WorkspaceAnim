@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 26,
+    "id": 26,
+    "texte": "Near the Echo Caves in northeastern South Africa, a wild fig tree went the opposite way: its roots reportedly pushed through cracks in the rock to a calculated depth of 393 feet, the deepest roots ever reported according to Guinness World Records."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6053,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 18,
+      "debut": 654.64,
+      "fin": 698.82,
+      "titre": "Hot water extraction and karst collapse",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6027,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 146,
+      "debut": 8581.89,
+      "fin": 8636.69,
+      "titre": "Underground refuge: Krubera Cave in Georgia",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5988,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 17,
+      "debut": 608.35,
+      "fin": 654.64,
+      "titre": "Country Garden buildings tilt in Tangshan",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5766,
+      "video_id": "vntKopJeeuo",
+      "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+      "segment_id": 11,
+      "debut": 315.71,
+      "fin": 348.8,
+      "titre": "Myth versus reality of the basement entry",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5742,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 9,
+      "debut": 176.76,
+      "fin": 203.92,
+      "titre": "Relic population in the deep: Great White dives and giant squid",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5717,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 3,
+      "debut": 42.7,
+      "fin": 66.28,
+      "titre": "Topolandia: the Costa Rican underground mansion",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5715,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5704,
+      "video_id": "dg6bbyhFjhc",
+      "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+      "segment_id": 97,
+      "debut": 4660.75,
+      "fin": 4717.83,
+      "titre": "Dismembering and dumping Chucky in the Litke Deep",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5677,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 11,
+      "debut": 418.0,
+      "fin": 451.36,
+      "titre": "Rockslide at 50 feet",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5674,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 8,
+      "debut": 284.8,
+      "fin": 348.0,
+      "titre": "The Toba supereruption bottleneck",
+      "frames": true
+    }
+  ]
+}

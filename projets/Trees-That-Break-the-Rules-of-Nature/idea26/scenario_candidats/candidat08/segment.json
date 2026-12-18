@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.5704,
+  "idee_recherchee": {
+    "numero": 26,
+    "id": 26,
+    "texte": "Near the Echo Caves in northeastern South Africa, a wild fig tree went the opposite way: its roots reportedly pushed through cracks in the rock to a calculated depth of 393 feet, the deepest roots ever reported according to Guinness World Records."
+  },
+  "video_id": "dg6bbyhFjhc",
+  "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+  "url_video": "https://www.youtube.com/watch?v=dg6bbyhFjhc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dg6bbyhFjhc&t=4660s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dg6bbyhfjhc-src",
+  "segment_id": 97,
+  "debut": 4660.75,
+  "fin": 4717.83,
+  "duree_s": 57.08,
+  "temps_estime": false,
+  "titre": "Dismembering and dumping Chucky in the Litke Deep",
+  "resume": "A frozen Chucky is fragile as glass, but breaking it would just let him return, so you remove his limbs and leave him a head on a torso so he cannot move or perform a voodoo ritual. Then you take him by boat to the Litke Deep in the Arctic Ocean, 5,450 meters deep, where trawling is unlikely.",
+  "mots_cles": [
+    "Litke Deep",
+    "Arctic Ocean",
+    "dismember",
+    "Chucky",
+    "5450 meters",
+    "trawling",
+    "voodoo ritual",
+    "imprison"
+  ],
+  "texte": "So, now that you have frozen killer doll, fragile as glass, you you just want to break the damn thing into pieces pieces. But again, remember that if the body is destroyed, Chucky just will return. Instead, it's time be creative about the final Chucky's fate. First you disconnect it limbs so that Chucky cannot escape or manipulate objects, leaving it just head on torso. Not being able to use your hands or feet, Chucky will not escape anywhere and will not be able to spend a voodoo ritual that allows him to inhabit a new medium. Then just hire a boat and take the tiny one out an armless and legless murderer in the deep a place in the ocean. We recommend a depression Litke in the Eurasian Basin of the North The Arctic Ocean. Unlike many other oceans, in the North Icefish are not so actively fished trawls—a method of lowering nets to the bottom, that could accidentally touch Chucky and somehow let him find a new one body. We want to make sure that Chucky no one will ever see again. Therefore, 5450 meters deep Litke depression—our the best option. You for months",
+  "frames": {
+    "archive": null,
+    "nb": 114,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

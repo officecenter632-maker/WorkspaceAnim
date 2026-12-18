@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5677,
+  "idee_recherchee": {
+    "numero": 26,
+    "id": 26,
+    "texte": "Near the Echo Caves in northeastern South Africa, a wild fig tree went the opposite way: its roots reportedly pushed through cracks in the rock to a calculated depth of 393 feet, the deepest roots ever reported according to Guinness World Records."
+  },
+  "video_id": "jC9SVUBk6Fw",
+  "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+  "url_video": "https://www.youtube.com/watch?v=jC9SVUBk6Fw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jC9SVUBk6Fw&t=418s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jc9svubk6fw-src",
+  "segment_id": 11,
+  "debut": 418.0,
+  "fin": 451.36,
+  "duree_s": 33.36,
+  "temps_estime": false,
+  "titre": "Rockslide at 50 feet",
+  "resume": "At 50 feet (15 m) a slab the size of a dining table shifts silently, since sound does not travel in a vacuum. The astronaut grabs a protruding rock and presses flat while about 440 pounds (200 kg) of basalt tumbles into the dark, then rests and keeps climbing.",
+  "mots_cles": [
+    "rockslide",
+    "50 feet",
+    "basalt slab",
+    "silent vacuum",
+    "440 pounds",
+    "handhold",
+    "close call",
+    "climbing"
+  ],
+  "texte": "At 50 feet (15 meters), a slab the size of a dining table decides to redistribute itself. You hear nothing. Sound doesn’t travel in a vacuum. It catches you by surprise. The massive rock shifts slowly. Then you notice it. You throw your weight left and grab a protruding rock that holds, pressing yourself flat against the pile. Below you, approximately 440 pounds (200 kg) of basalt tumbles into the darkness. You’ve still got a foothold, but there is a substantial drop to safety now. You rest for a few minutes, waiting for your pulse to settle. Then you keep climbing.",
+  "frames": {
+    "archive": null,
+    "nb": 67,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

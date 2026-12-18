@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5674,
+  "idee_recherchee": {
+    "numero": 26,
+    "id": 26,
+    "texte": "Near the Echo Caves in northeastern South Africa, a wild fig tree went the opposite way: its roots reportedly pushed through cracks in the rock to a calculated depth of 393 feet, the deepest roots ever reported according to Guinness World Records."
+  },
+  "video_id": "o4YO_3-MIvA",
+  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+  "url_video": "https://www.youtube.com/watch?v=o4YO_3-MIvA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o4YO_3-MIvA&t=284s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-o4yo-3-miva-src",
+  "segment_id": 8,
+  "debut": 284.8,
+  "fin": 348.0,
+  "duree_s": 63.2,
+  "temps_estime": true,
+  "titre": "The Toba supereruption bottleneck",
+  "resume": "About 75,000 years ago the Lake Toba supervolcano in Sumatra cooled the planet by 3-5°C for several years. It is widely linked to a genetic bottleneck that reduced humans to roughly 3,000-10,000 individuals, so our ancestors already survived a comparable winter.",
+  "mots_cles": [
+    "Toba supervolcano",
+    "Sumatra",
+    "volcanic winter",
+    "genetic bottleneck",
+    "human evolution",
+    "Tambora",
+    "year without a summer"
+  ],
+  "texte": "Nuclear winter would certainly be a nightmare scenario, but it can be survived. After all, your ancestors have already survived. This is true. We are the descendants of a very small group of people who survived an ancient nuclear winter. 75,000 years ago, a supervolcano at what is now Lake Toba in Sumatra erupted with the equivalent of thousands of nuclear bombs, and was 100 times more powerful than the 1815 eruption of Mount Tambora, which caused the year 1816 to be a yearless year, spewing 6 billion tons of sulfur dioxide into the atmosphere. The eruption lowered global temperatures by 3-5°C for 3 years and led to further cooling that lasted for decades. Although scientists disagree on the extent of the cooling, the Toba supereruption is widely attributed to creating a genetic bottleneck in human evolution, during which the human population suddenly shrank to an estimated 3,000-10,000 individuals. So while nuclear winter sounds bad, know that you were already genetically predisposed to survive it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 126,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

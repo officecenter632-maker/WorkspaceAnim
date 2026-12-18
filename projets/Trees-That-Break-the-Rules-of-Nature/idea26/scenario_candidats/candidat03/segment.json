@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.5988,
+  "idee_recherchee": {
+    "numero": 26,
+    "id": 26,
+    "texte": "Near the Echo Caves in northeastern South Africa, a wild fig tree went the opposite way: its roots reportedly pushed through cracks in the rock to a calculated depth of 393 feet, the deepest roots ever reported according to Guinness World Records."
+  },
+  "video_id": "UmBn9wmu1vk",
+  "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+  "url_video": "https://www.youtube.com/watch?v=UmBn9wmu1vk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UmBn9wmu1vk&t=608s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umbn9wmu1vk-src",
+  "segment_id": 17,
+  "debut": 608.35,
+  "fin": 654.64,
+  "duree_s": 46.29,
+  "temps_estime": true,
+  "titre": "Country Garden buildings tilt in Tangshan",
+  "resume": "On May 31st, 2023, high-rise buildings in a Country Garden neighbourhood in Tangshan sank, tilted and cracked, forcing over 3,800 residents to move. Subsidence exceeded 2 metres, blamed on long-term groundwater overuse and a 60 square kilometre depression funnel.",
+  "mots_cles": [
+    "Country Garden",
+    "Tangshan",
+    "tilting high-rises",
+    "relocation",
+    "groundwater depression funnel",
+    "Jing'an District",
+    "foundation cracks"
+  ],
+  "texte": "Fast forward to May 31st, 2023, and more trouble hit Tangshan. Several high-rise apartment buildings in the Country Garden neighborhood precinct suddenly started sinking, tilting, and experiencing foundation cracking. The situation was so dire that over 3,800 residents had to relocate urgently. The collapse and deformation of the ground in the community and its surroundings resulted in a maximum subsidence of over 2 meters. This was, once again, all due to long-term excessive groundwater extraction. This wasn’t unprecedented either, in Jing’an District, right where the Country Garden neighborhood sits, a huge groundwater depression funnel was discovered. It’s no small thing either—it formed around 2000, and by 2017, it covered 60 square kilometers. That’s a lot of damage",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 93,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
