@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.5666,
+  "idee_recherchee": {
+    "numero": 51,
+    "id": 51,
+    "texte": "Among the most famous are ginkgos; one at the temple Hosen-ji stood just 0.7 miles from the blast, the temple was destroyed, but the ginkgo's roots survived and it sprouted new buds the next spring and is still alive."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=4118s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 82,
+  "debut": 4118.22,
+  "fin": 4165.8,
+  "duree_s": 47.58,
+  "temps_estime": true,
+  "titre": "T plus 30 minutes: tens of millions dead and leadership crashes",
+  "resume": "Within 30 minutes tens of millions are dead and millions more stagger through ruins with fatal radiation exposure, with hospitals, fire stations and police gone and global leadership effectively crashed. New York, Los Angeles, Chicago, Houston, Moscow, Tokyo, Delhi, Seoul, Tehran, London, Paris and Berlin are craters and ash.",
+  "mots_cles": [
+    "T plus 30 minutes",
+    "tens of millions dead",
+    "radiation exposure",
+    "city destruction",
+    "global leadership crash",
+    "New York Los Angeles",
+    "Tokyo Delhi",
+    "no rescue"
+  ],
+  "texte": "T plus 30 minutes. In just 30 minutes, tens of millions are dead, vaporized, [music] crushed, or burned beyond recognition. Millions more stagger through ruins with fatal radiation [music] exposure, their skin glowing faintly from the fallout. Hospitals, fire stations, police networks are all gone, and there is no rescue helicopters, no emergency broadcasts, or governments left to respond. Global leadership effectively crashes. New York, Los Angeles, Chicago, Houston, gone. St. Petersburg and Moscow, erased. Tokyo, Delhi, Seoul, Tehran, London, Paris, and Berlin are craters, heat, and ash. [music] It's impossible to know how many millions have perished as the fires continue to spread. It's the first time in history that the skylines of these major capitals [music] have all glowed orange at once.",
+  "frames": {
+    "archive": null,
+    "nb": 95,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

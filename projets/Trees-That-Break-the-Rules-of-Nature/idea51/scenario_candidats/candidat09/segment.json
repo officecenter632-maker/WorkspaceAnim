@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5587,
+  "idee_recherchee": {
+    "numero": 51,
+    "id": 51,
+    "texte": "Among the most famous are ginkgos; one at the temple Hosen-ji stood just 0.7 miles from the blast, the temple was destroyed, but the ginkgo's roots survived and it sprouted new buds the next spring and is still alive."
+  },
+  "video_id": "r8mu868qqBA",
+  "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+  "url_video": "https://www.youtube.com/watch?v=r8mu868qqBA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=r8mu868qqBA&t=745s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-r8mu868qqba-src",
+  "segment_id": 23,
+  "debut": 745.53,
+  "fin": 807.12,
+  "duree_s": 61.59,
+  "temps_estime": true,
+  "titre": "Yanghai Tombs: 789 grams of high-THC cannabis",
+  "resume": "A 2,700 year old shaman's grave in the Yanghai Tombs, China held almost 2 pounds (789 grams) of cannabis, at first mistaken for coriander. Its THC concentration was higher than wild plants of the time, though below today's, suggesting the Gushi culture cultivated cannabis to get high.",
+  "mots_cles": [
+    "Yanghai Tombs",
+    "China",
+    "shaman",
+    "789 grams",
+    "cannabis",
+    "THC concentration",
+    "Gushi culture",
+    "cultivation"
+  ],
+  "texte": "So what was one of the first ever discovered uses of drugs that are still around and used today? Cannabis was found in a 2,700 year old grave in the Yanghai Tombs, China. Not just cannabis. Almost 2 pounds (789 grams) of weed. Found in a single grave, that of an ancient shaman. There was so much, archaeologists initially assumed it was coriander or something else that would be used for cooking or burning. The most shocking part of the discovery came after the cannabis had been analyzed. While cannabinoid plants had been found at other ancient sites, the concentration of tetrahydrocannabinol in those finds - more commonly known as THC - was equal to the low THC concentration of such plants that were growing wild at the time. The Yanghai Tombs discovery was different. The cannabis archaeologists found here had a much higher THC concentration than wild plants of the time. Though still not up to the high concentrations found today, it suggested that the Gushi culture the tombs belonged to was actively cultivating cannabis in order to get high.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 123,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

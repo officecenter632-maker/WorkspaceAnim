@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5584,
+  "idee_recherchee": {
+    "numero": 51,
+    "id": 51,
+    "texte": "Among the most famous are ginkgos; one at the temple Hosen-ji stood just 0.7 miles from the blast, the temple was destroyed, but the ginkgo's roots survived and it sprouted new buds the next spring and is still alive."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=1930s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 35,
+  "debut": 1930.32,
+  "fin": 1970.81,
+  "duree_s": 40.49,
+  "temps_estime": true,
+  "titre": "Infrastructure collapse: power grid, ports, rail and radioactive plumes",
+  "resume": "Warheads also target power generation: Three Gorges Dam is destroyed, Shanxi coal plants obliterated and nuclear plants shut down or hit, so China's grid goes dark within hours. Water treatment stops, food spoils, the four busiest ports become debris, high-speed rail is knocked out and ground bursts spread radioactive plumes across agricultural regions.",
+  "mots_cles": [
+    "Three Gorges Dam",
+    "power grid blackout",
+    "water treatment",
+    "food spoilage",
+    "ports",
+    "high-speed rail",
+    "radioactive plumes",
+    "agricultural regions"
+  ],
+  "texte": "But that is just [music] the immediate effect. Multiple warheads target power generation. The world's largest capacity hydroelectric power station at Three Gorges Dam is destroyed. Coal plants in Shanxi are obliterated. The nuclear plants shut down or hit directly. Within hours, the majority of China's power grid goes dark. That's when water treatment stops and food spoilage begins. The four busiest ports in China handling massive percentages of global trade are smoking debris-filled waterways. The high-speed rail network, which depends [music] entirely on electricity and centralized control, is knocked out. Ground bursts at military targets create radioactive plumes that [music] spread out across agricultural regions.",
+  "frames": {
+    "archive": null,
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

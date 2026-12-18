@@ -1,0 +1,39 @@
+{
+  "rang": 2,
+  "score": 0.569,
+  "idee_recherchee": {
+    "numero": 51,
+    "id": 51,
+    "texte": "Among the most famous are ginkgos; one at the temple Hosen-ji stood just 0.7 miles from the blast, the temple was destroyed, but the ginkgo's roots survived and it sprouted new buds the next spring and is still alive."
+  },
+  "video_id": "o4YO_3-MIvA",
+  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+  "url_video": "https://www.youtube.com/watch?v=o4YO_3-MIvA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o4YO_3-MIvA&t=731s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-o4yo-3-miva-src",
+  "segment_id": 18,
+  "debut": 731.09,
+  "fin": 773.53,
+  "duree_s": 42.44,
+  "temps_estime": true,
+  "titre": "Searching for a colleague amid the ruins",
+  "resume": "After the blast Yuchenko looked for the friend closest to the explosion and found he had died near the pumps. Through the destroyed roof he saw a shining beam of light that was in fact deadly radiation.",
+  "mots_cles": [
+    "aftermath",
+    "dead colleague",
+    "destroyed roof",
+    "beam of light",
+    "radiation",
+    "Chernobyl explosion"
+  ],
+  "texte": "We were all in the room shocked. The explosion was so strong that we thought a war had started. The walls closed. It all seemed so unstable. Trust me, I'm a huge person and I'm not afraid of much. But in that moment, I felt tiny, at the mercy of something terrible. Then I went to look for my friend, because he was probably the closest to the explosion. The corridors were dark. There was dust everywhere. I only heard a hiss. He was too close to the pumps. He was dead. I saw that the roof had blown away, and I could see stars in the night sky . And then I saw something amazing, ephemeral, as if God was shining down on us. It was a ray of light. This beam was something more sinister than I could have imagined. It was radiation, and this radiation would kill many people.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 85,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5684,
+  "idee_recherchee": {
+    "numero": 51,
+    "id": 51,
+    "texte": "Among the most famous are ginkgos; one at the temple Hosen-ji stood just 0.7 miles from the blast, the temple was destroyed, but the ginkgo's roots survived and it sprouted new buds the next spring and is still alive."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=1484s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 27,
+  "debut": 1484.91,
+  "fin": 1556.51,
+  "duree_s": 71.6,
+  "temps_estime": true,
+  "titre": "Surviving submarines, the DF-41 silo strike and radioactive fallout",
+  "resume": "Two Jin-class submarines at sea survive, so China's regional second strike capability remains intact. A second warhead hits a DF-41 silo complex in Gansu as a 100-ft-deep surface burst, leaving a 650 ft crater and destroying about 10 missiles, but China keeps over 300 land-based warheads. Contaminated earth spreads lethal fallout across hundreds of square miles within 48 hours.",
+  "mots_cles": [
+    "second strike capability",
+    "DF-41 silo",
+    "Gansu province",
+    "surface burst",
+    "650 ft crater",
+    "radioactive fallout",
+    "deterrent",
+    "hardened silos"
+  ],
+  "texte": "And that is [music] just the first strike. But, and this is a crucial but, there were still two Jin class submarines at sea when this happened, stalking somewhere safely along the depth of the Pacific. They survive and they still have their missiles. China's [music] regional second strike capability remains intact. A second warhead hits a DF-41 silo complex in Gansu province. This one's programmed as a surface burst designed to dig deep. It penetrates 100 ft into the earth before detonating, channeling maximum force [music] downward into the hardened silos. Chinese ICBM silos are spaced several miles apart specifically to try to prevent one warhead from taking out multiple [music] targets. This detonation creates a 650 ft crater and the shockwave damages seven or eight additional silos. China loses about 10 DF-41 missiles, but they've still got over 300 warheads assigned to land-based ICBMs across multiple fields. Losing 10 hurts, but it doesn't eliminate the deterrent. The real nightmare is the radioactive fallout. Vaporized earth in the blast is contaminated with radioactive isotopes [music] that drift northeast and deposit lethal doses of radiation across hundreds [music] of square miles over the next 48 hours.",
+  "frames": {
+    "archive": null,
+    "nb": 144,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

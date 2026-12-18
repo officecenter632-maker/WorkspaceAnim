@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5622,
+  "idee_recherchee": {
+    "numero": 51,
+    "id": 51,
+    "texte": "Among the most famous are ginkgos; one at the temple Hosen-ji stood just 0.7 miles from the blast, the temple was destroyed, but the ginkgo's roots survived and it sprouted new buds the next spring and is still alive."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=10540s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 224,
+  "debut": 10540.38,
+  "fin": 10593.53,
+  "duree_s": 53.15,
+  "temps_estime": false,
+  "titre": "Blast damage by distance from ground zero",
+  "resume": "Within a mile of the detonation destruction is complete: buildings are flattened, skyscrapers reduced to skeletal cores and sewers and subway tunnels collapse, trapping or killing hundreds. Beyond a mile, multi-story buildings are badly damaged and small buildings lose windows and roofs, and almost nobody caught in the open up to 2 miles out survives.",
+  "mots_cles": [
+    "blast damage zones",
+    "one mile",
+    "skyscrapers",
+    "tunnels collapse",
+    "windows blown out",
+    "roofs collapse",
+    "2 miles",
+    "survival in the open"
+  ],
+  "texte": "dramatically. Directly below and up [music] to a mile away from the detonation point, the destruction is complete. Buildings are flattened and tall [music] skyscrapers are annihilated, leaving behind only the very core of each building jetting up a few hundred feet like [music] a shattered skeletal figure. Plenty of sewers and service tunnels crisscross a modern city, not to mention transportation tunnels in the sub. All of these are collapsed, [music] killing hundreds stuck below or trapping them with no hope of rescue. Outside of a mile, the damage falls [music] off, but is still severe. Multiple story buildings are seriously damaged, leading to many simply collapsing in on themselves or against [music] their neighbors. Buildings with only a few stories are less severely affected, but have every single window blown out and many of their roofs collapse, killing anyone below. At least the tunnels and sewers that crisscross the city here are safe from collapse. [music] Only a few are seriously damaged. Almost no human beings up to 2 miles out survive if caught out in the open.",
+  "frames": {
+    "archive": null,
+    "nb": 107,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

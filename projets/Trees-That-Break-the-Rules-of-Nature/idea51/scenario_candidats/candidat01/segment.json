@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.5779,
+  "idee_recherchee": {
+    "numero": 51,
+    "id": 51,
+    "texte": "Among the most famous are ginkgos; one at the temple Hosen-ji stood just 0.7 miles from the blast, the temple was destroyed, but the ginkgo's roots survived and it sprouted new buds the next spring and is still alive."
+  },
+  "video_id": "MD8PMpoYccE",
+  "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+  "url_video": "https://www.youtube.com/watch?v=MD8PMpoYccE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=MD8PMpoYccE&t=38s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-md8pmpoycce-src",
+  "segment_id": 2,
+  "debut": 38.0,
+  "fin": 73.12,
+  "duree_s": 35.12,
+  "temps_estime": false,
+  "titre": "Mount Unzen and its deadly reputation",
+  "resume": "Mount Unzen, near Shimabara in Nagasaki Prefecture on Kyushu, is a cluster of composite volcanoes including Mount Fugen and Heisei Shinzan, the latter formed after 1989. The volcano had already earned a deadly reputation with the 1792 eruption, the worst volcanic disaster in Japan's history.",
+  "mots_cles": [
+    "Mount Unzen",
+    "Shimabara",
+    "Nagasaki Prefecture",
+    "Kyushu",
+    "Mount Fugen",
+    "Heisei Shinzan",
+    "1792 eruption",
+    "composite volcanoes"
+  ],
+  "texte": "Located near the city of Shimabara in Nagasaki Prefecture, on Japan’s western island of Kyushu, Mount Unzen isn’t just a single volcano - it’s a cluster of composite volcanoes. The most prominent are Mount Fugen, rising over 4,400 feet (1,341 meters), and Heisei Shinzan, which towers at more than 4,800 feet (1,463 meters) - though the latter wouldn’t even exist until after 1989, formed in the aftermath of a catastrophic eruption. But long before that, Mount Unzen had already earned a deadly reputation. In 1792, it unleashed a massive eruption that triggered the worst volcanic disaster in Japan’s history.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 71,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

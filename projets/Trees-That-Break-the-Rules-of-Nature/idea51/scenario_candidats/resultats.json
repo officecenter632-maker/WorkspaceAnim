@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 51,
+    "id": 51,
+    "texte": "Among the most famous are ginkgos; one at the temple Hosen-ji stood just 0.7 miles from the blast, the temple was destroyed, but the ginkgo's roots survived and it sprouted new buds the next spring and is still alive."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5779,
+      "video_id": "MD8PMpoYccE",
+      "titre_video": "Death by Lava Is MUCH Worse Than You Think",
+      "segment_id": 2,
+      "debut": 38.0,
+      "fin": 73.12,
+      "titre": "Mount Unzen and its deadly reputation",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.569,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 18,
+      "debut": 731.09,
+      "fin": 773.53,
+      "titre": "Searching for a colleague amid the ruins",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5684,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 27,
+      "debut": 1484.91,
+      "fin": 1556.51,
+      "titre": "Surviving submarines, the DF-41 silo strike and radioactive fallout",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5666,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 82,
+      "debut": 4118.22,
+      "fin": 4165.8,
+      "titre": "T plus 30 minutes: tens of millions dead and leadership crashes",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.565,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 70,
+      "debut": 2966.35,
+      "fin": 2997.72,
+      "titre": "Supervolcanoes and Yellowstone",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.564,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 146,
+      "debut": 8581.89,
+      "fin": 8636.69,
+      "titre": "Underground refuge: Krubera Cave in Georgia",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5622,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 224,
+      "debut": 10540.38,
+      "fin": 10593.53,
+      "titre": "Blast damage by distance from ground zero",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5598,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 8,
+      "debut": 284.8,
+      "fin": 348.0,
+      "titre": "The Toba supereruption bottleneck",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5587,
+      "video_id": "r8mu868qqBA",
+      "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "segment_id": 23,
+      "debut": 745.53,
+      "fin": 807.12,
+      "titre": "Yanghai Tombs: 789 grams of high-THC cannabis",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5584,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 35,
+      "debut": 1930.32,
+      "fin": 1970.81,
+      "titre": "Infrastructure collapse: power grid, ports, rail and radioactive plumes",
+      "frames": false
+    }
+  ]
+}
