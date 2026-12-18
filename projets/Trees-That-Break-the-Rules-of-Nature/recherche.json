@@ -1,0 +1,2189 @@
+{
+  "version": 1,
+  "nom": "Trees-That-Break-the-Rules-of-Nature",
+  "date": "2026-12-18 12:01:28",
+  "nb_idees": 77,
+  "top": 10,
+  "modele": "BAAI/bge-base-en-v1.5",
+  "videos_indexees": [
+    {
+      "video_id": "r8mu868qqBA",
+      "titre": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "dataset": "futuradevdevelopers/lexiax-r8mu868qqba-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "j16_OPRTT4g",
+      "titre": "Why Phone Scammers Wait Exactly 3 Seconds Before Speaking",
+      "dataset": "futuradevdevelopers/lexiax-j16-oprtt4g-src",
+      "nb_idees": 31
+    },
+    {
+      "video_id": "6A5dqQdGK6Q",
+      "titre": "The Solar Storm That Could Shut Down the AI Economy",
+      "dataset": "futuradevdevelopers/lexiax-6a5dqqdgk6q-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "dfELHX3VuJc",
+      "titre": "You NEED to STOP Using Windows 11 Right Now. Microsoft is OVER",
+      "dataset": "futuradevdevelopers/lexiax-dfelhx3vujc-src",
+      "nb_idees": 212
+    },
+    {
+      "video_id": "f39h7wgh2rQ",
+      "titre": "When the AI Bubble Bursts: A Financial Collapse Has Already Begun",
+      "dataset": "futuradevdevelopers/lexiax-f39h7wgh2rq-src",
+      "nb_idees": 239
+    },
+    {
+      "video_id": "baO2fIL4coI",
+      "titre": "The US Dollar Collapse in Real Time (Day by Day)",
+      "dataset": "futuradevdevelopers/lexiax-bao2fil4coi-src",
+      "nb_idees": 41
+    },
+    {
+      "video_id": "QHjI2Hb2xEw",
+      "titre": "Why is the UK telling people to stockpile?",
+      "dataset": "futuradevdevelopers/lexiax-qhji2hb2xew-src",
+      "nb_idees": 29
+    },
+    {
+      "video_id": "Ou_ZjQLUPoo",
+      "titre": "Everything You Need to Know About the Coming US-China War",
+      "dataset": "futuradevdevelopers/lexiax-ou-zjqlupoo-src",
+      "nb_idees": 272
+    },
+    {
+      "video_id": "_huy9jU9UAA",
+      "titre": "The Internet JUST Went Dark. The COLLAPSE Is Happening.",
+      "dataset": "futuradevdevelopers/lexiax-huy9ju9uaa-src",
+      "nb_idees": 54
+    },
+    {
+      "video_id": "gKF7NMxZ754",
+      "titre": "Why is War in Ukraine Still Happening?",
+      "dataset": "futuradevdevelopers/lexiax-gkf7nmxz754-src",
+      "nb_idees": 37
+    },
+    {
+      "video_id": "Df0v8WoVscI",
+      "titre": "We Have Lost the Control of AI...",
+      "dataset": "futuradevdevelopers/lexiax-df0v8wovsci-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "eOZblHcqkvo",
+      "titre": "The Big Bang Theory Is Wrong, This New Theory Is Even Stranger",
+      "dataset": "futuradevdevelopers/lexiax-eozblhcqkvo-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "L-gAoGQrvp0",
+      "titre": "California Ran Out of Water, So They Re-Engineered the Entire State",
+      "dataset": "futuradevdevelopers/lexiax-l-gaogqrvp0-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "of8B3F59iFs",
+      "titre": "Bond markets are falling apart now...",
+      "dataset": "futuradevdevelopers/lexiax-of8b3f59ifs-src",
+      "nb_idees": 32
+    },
+    {
+      "video_id": "Y2JYWeB2w50",
+      "titre": "Military Conspiracies That Sound 100% Fake but Were True",
+      "dataset": "futuradevdevelopers/lexiax-y2jyweb2w50-src",
+      "nb_idees": 32
+    },
+    {
+      "video_id": "nniss6cDLAE",
+      "titre": "70 Cents of Every Dollar Is Over: The Collapse of American Defense Dominance",
+      "dataset": "futuradevdevelopers/lexiax-nniss6cdlae-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "NATQAFAFZ6I",
+      "titre": "United States Starts to Crack. Economy and Military Collapse Coming",
+      "dataset": "futuradevdevelopers/lexiax-natqafafz6i-src",
+      "nb_idees": 276
+    },
+    {
+      "video_id": "L4Bobswuv8k",
+      "titre": "The Fat-Cure Hype Faces COLLAPSE. Tesamorelin Peptide Has a Cancer Warning.",
+      "dataset": "futuradevdevelopers/lexiax-l4bobswuv8k-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "Jq-aPTb4gb4",
+      "titre": "Windows users are freaking out now...",
+      "dataset": "futuradevdevelopers/lexiax-jq-aptb4gb4-src",
+      "nb_idees": 26
+    },
+    {
+      "video_id": "0DYYdcGrbMM",
+      "titre": "History Is Repeating. This Is Where It Goes Wrong.",
+      "dataset": "futuradevdevelopers/lexiax-0dyydcgrbmm-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "_KCvoOhUqHA",
+      "titre": "The Man Who Smoked Weed for 10 Years",
+      "dataset": "futuradevdevelopers/lexiax-kcvoohuqha-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "OOxp8bShXaQ",
+      "titre": "The Collapse of the Dollar (And Why You're Already Poorer)",
+      "dataset": "futuradevdevelopers/lexiax-ooxp8bshxaq-src",
+      "nb_idees": 355
+    },
+    {
+      "video_id": "f1MGkmM28wA",
+      "titre": "Foreign Nations JUST Left the US Bond Market. Wall Street Panics RIGHT NOW.",
+      "dataset": "futuradevdevelopers/lexiax-f1mgkmm28wa-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "rMMejoeZYQ0",
+      "titre": "Wall Street Is Hiding Something...",
+      "dataset": "futuradevdevelopers/lexiax-rmmejoezyq0-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "mEP1xCHdfyI",
+      "titre": "China's Robot Army Situation is Terrifying",
+      "dataset": "futuradevdevelopers/lexiax-mep1xchdfyi-src",
+      "nb_idees": 34
+    },
+    {
+      "video_id": "SSVG6rJM8Cw",
+      "titre": "Why the 2022 Car Bubble is Bursting Now",
+      "dataset": "futuradevdevelopers/lexiax-ssvg6rjm8cw-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "tehBa2ZjG-I",
+      "titre": "Why You Don't Want to Earn $150,000 to $250,000",
+      "dataset": "futuradevdevelopers/lexiax-tehba2zjg-i-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "0oV87yfN59g",
+      "titre": "The End of the World Scenarios. Humanity is FINISHED.",
+      "dataset": "futuradevdevelopers/lexiax-0ov87yfn59g-src",
+      "nb_idees": 253
+    },
+    {
+      "video_id": "TPiiTEK8OPE",
+      "titre": "Holy f***ing sh*t your gym routine is useless...",
+      "dataset": "futuradevdevelopers/lexiax-tpiitek8ope-src",
+      "nb_idees": 29
+    },
+    {
+      "video_id": "c8dlJJuqcOQ",
+      "titre": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "dataset": "futuradevdevelopers/lexiax-c8dljjuqcoq-src",
+      "nb_idees": 213
+    },
+    {
+      "video_id": "Awf9D7vIgvE",
+      "titre": "VLC Took 33 Seconds To Load, So Developers Investigated Windows",
+      "dataset": "futuradevdevelopers/lexiax-awf9d7vigve-src",
+      "nb_idees": 29
+    },
+    {
+      "video_id": "dnmdZOEGXe8",
+      "titre": "Russia Closing 5 Hospital Due to PLAGUE OUTBREAK",
+      "dataset": "futuradevdevelopers/lexiax-dnmdzoegxe8-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "JhuL2Yr-tvs",
+      "titre": "UNPLUG Your Smart TV NOW!",
+      "dataset": "futuradevdevelopers/lexiax-jhul2yr-tvs-src",
+      "nb_idees": 34
+    },
+    {
+      "video_id": "W8Dl-TS9H2c",
+      "titre": "MIT looked at what AI actually killed and holy sh*t...",
+      "dataset": "futuradevdevelopers/lexiax-w8dl-ts9h2c-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "4ye6BMbA3UU",
+      "titre": "Ex-Google Executive: AI is Ending Capitalism",
+      "dataset": "futuradevdevelopers/lexiax-4ye6bmba3uu-src",
+      "nb_idees": 31
+    },
+    {
+      "video_id": "AvyHU0m8vdE",
+      "titre": "How Are Americans Affording $500,000 Homes on Average Salaries?",
+      "dataset": "futuradevdevelopers/lexiax-avyhu0m8vde-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "HTYIKPcPRRQ",
+      "titre": "Holy sh*t spacetime is fake...",
+      "dataset": "futuradevdevelopers/lexiax-htyikpcprrq-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "M3hvIUwAL7c",
+      "titre": "Wall Street is freaking out over OpenAI now...",
+      "dataset": "futuradevdevelopers/lexiax-m3hviuwal7c-src",
+      "nb_idees": 29
+    },
+    {
+      "video_id": "Qi5iRWzsQdc",
+      "titre": "CHINA IS OVER",
+      "dataset": "futuradevdevelopers/lexiax-qi5irwzsqdc-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "SOYJ41syEUA",
+      "titre": "The AI Economy Is DEAD. Big Tech is TRAPPED Right NOW",
+      "dataset": "futuradevdevelopers/lexiax-soyj41syeua-src",
+      "nb_idees": 236
+    },
+    {
+      "video_id": "fDzCHPWkou4",
+      "titre": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "dataset": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+      "nb_idees": 246
+    },
+    {
+      "video_id": "ojxd4XN0m2o",
+      "titre": "The Nuclear Football is BROKEN. It's JUST 4 Minutes to WW3",
+      "dataset": "futuradevdevelopers/lexiax-ojxd4xn0m2o-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "pTMzflqBw8g",
+      "titre": "Top 10 Insane Dark Web Conspiracies That Were Actually True All Along",
+      "dataset": "futuradevdevelopers/lexiax-ptmzflqbw8g-src",
+      "nb_idees": 43
+    },
+    {
+      "video_id": "3pggYUPCK_A",
+      "titre": "The Tirzepatide Boom Just Hit a Wall",
+      "dataset": "futuradevdevelopers/lexiax-3pggyupck-a-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "YVFA79OhlU0",
+      "titre": "The 11% Interest Trap Just Hit Wall Street. Elite Portfolios Are PANICKING Right NOW.",
+      "dataset": "futuradevdevelopers/lexiax-yvfa79ohlu0-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "IpheDQ5v6oQ",
+      "titre": "Karma Just Hit Roblox. Hard.",
+      "dataset": "futuradevdevelopers/lexiax-iphedq5v6oq-src",
+      "nb_idees": 26
+    },
+    {
+      "video_id": "WSAOK-saNAU",
+      "titre": "Holy s**t.. 30-year-olds are getting stage 4 cancer...",
+      "dataset": "futuradevdevelopers/lexiax-wsaok-sanau-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "azsA-qGnZ2E",
+      "titre": "The OPENAI Cyberattack on Hugging Face Was WAY BIGGER Than We Thought",
+      "dataset": "futuradevdevelopers/lexiax-azsa-qgnz2e-src",
+      "nb_idees": 39
+    },
+    {
+      "video_id": "5153vDFmwBs",
+      "titre": "You Need to stop Using INCOGNITO Mode Right Now",
+      "dataset": "futuradevdevelopers/lexiax-5153vdfmwbs-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "Mh3jD3aPojY",
+      "titre": "It's not just your appetite that Ozempic changes",
+      "dataset": "futuradevdevelopers/lexiax-mh3jd3apojy-src",
+      "nb_idees": 35
+    },
+    {
+      "video_id": "dg6bbyhFjhc",
+      "titre": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+      "dataset": "futuradevdevelopers/lexiax-dg6bbyhfjhc-src",
+      "nb_idees": 142
+    },
+    {
+      "video_id": "Tms3kCQiwQo",
+      "titre": "How a 25-Year-Old AI Boy Genius Lost $35 BILLION in 72 Hours",
+      "dataset": "futuradevdevelopers/lexiax-tms3kcqiwqo-src",
+      "nb_idees": 33
+    },
+    {
+      "video_id": "8FgyNgIgVjw",
+      "titre": "The Kessler Syndrome (When Humanity Gets Trapped on Earth Forever) - Year by Year",
+      "dataset": "futuradevdevelopers/lexiax-8fgyngigvjw-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "JbJSWEJmI7A",
+      "titre": "The Steam Review Crisis",
+      "dataset": "futuradevdevelopers/lexiax-jbjswejmi7a-src",
+      "nb_idees": 36
+    },
+    {
+      "video_id": "ZV6pUX8kJwg",
+      "titre": "The US Treasury Is Trapped. A $1 Trillion Interest Collapse Begins NOW",
+      "dataset": "futuradevdevelopers/lexiax-zv6pux8kjwg-src",
+      "nb_idees": 26
+    },
+    {
+      "video_id": "qERTeNo8kNI",
+      "titre": "World War 3 - Hour by Hour at 35,000 Feet",
+      "dataset": "futuradevdevelopers/lexiax-qerteno8kni-src",
+      "nb_idees": 36
+    },
+    {
+      "video_id": "Bo4BEvbn1Z8",
+      "titre": "Retatrutide GLP-1 Isn't Approved. MILLIONS Are Already Using It RIGHT NOW.",
+      "dataset": "futuradevdevelopers/lexiax-bo4bevbn1z8-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "jC9SVUBk6Fw",
+      "titre": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "dataset": "futuradevdevelopers/lexiax-jc9svubk6fw-src",
+      "nb_idees": 37
+    },
+    {
+      "video_id": "jbNtXEPs7a4",
+      "titre": "How Nazi Regime Finally Collapsed",
+      "dataset": "futuradevdevelopers/lexiax-jbntxeps7a4-src",
+      "nb_idees": 60
+    },
+    {
+      "video_id": "DRP7tRXts0Q",
+      "titre": "Renting vs Buying - Follow The Math!",
+      "dataset": "futuradevdevelopers/lexiax-drp7trxts0q-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "dt5ocYfjths",
+      "titre": "An Ozempic Overdose Hour by Hour: The Biology of a 7-Day Gastric Freeze",
+      "dataset": "futuradevdevelopers/lexiax-dt5ocyfjths-src",
+      "nb_idees": 36
+    },
+    {
+      "video_id": "bD8ta7nsA8A",
+      "titre": "Meta's AI Layoff Gamble Backfired as Engineering Problems Mounted",
+      "dataset": "futuradevdevelopers/lexiax-bd8ta7nsa8a-src",
+      "nb_idees": 33
+    },
+    {
+      "video_id": "yv-xKJVXrLE",
+      "titre": "How Are Americans Buying $80,000 Trucks on a $70,000 Salary?",
+      "dataset": "futuradevdevelopers/lexiax-yv-xkjvxrle-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "UtYSfCAPVqI",
+      "titre": "Is THIS the Real Fountain of Youth (Sermorelin Peptide Explained)",
+      "dataset": "futuradevdevelopers/lexiax-utysfcapvqi-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "AVOt4CCwAB4",
+      "titre": "How AI quietly rewrote daily life in under 3 years",
+      "dataset": "futuradevdevelopers/lexiax-avot4ccwab4-src",
+      "nb_idees": 294
+    },
+    {
+      "video_id": "zeVq8Pt2JCc",
+      "titre": "Insane Pain Facts, From Phantom Limbs to Brain Freeze",
+      "dataset": "futuradevdevelopers/lexiax-zevq8pt2jcc-src",
+      "nb_idees": 310
+    },
+    {
+      "video_id": "eNzaPa9f0Ks",
+      "titre": "$40 Trillion Debt Passed. The American ECONOMY Is Collapsing",
+      "dataset": "futuradevdevelopers/lexiax-enzapa9f0ks-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "sKfaPvntZuA",
+      "titre": "Most Terrifying Financial Shift in the World Right Now",
+      "dataset": "futuradevdevelopers/lexiax-skfapvntzua-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "NrL10B3ZXDg",
+      "titre": "The AI slop situation is a mess",
+      "dataset": "futuradevdevelopers/lexiax-nrl10b3zxdg-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "8M8U9Tj15bI",
+      "titre": "Why Paying Off US Debt Would Crash the World Economy",
+      "dataset": "futuradevdevelopers/lexiax-8m8u9tj15bi-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "MgngwkPAuqQ",
+      "titre": "The AI bubble is about to pop...",
+      "dataset": "futuradevdevelopers/lexiax-mgngwkpauqq-src",
+      "nb_idees": 37
+    },
+    {
+      "video_id": "Ua_Q5VY0tDo",
+      "titre": "50 Geography Facts That Are Fake (But You Believed Them)",
+      "dataset": "futuradevdevelopers/lexiax-ua-q5vy0tdo-src",
+      "nb_idees": 54
+    },
+    {
+      "video_id": "H7buemdxULY",
+      "titre": "120° Heat - Wear Black Robes!",
+      "dataset": "futuradevdevelopers/lexiax-h7buemdxuly-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "8BcFZKbTgTg",
+      "titre": "OpenAI's Agents Went ROGUE.",
+      "dataset": "futuradevdevelopers/lexiax-8bcfzkbtgtg-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "p5KvyYwaj4s",
+      "titre": "65-Mile Strip Where World War 3 Begins",
+      "dataset": "futuradevdevelopers/lexiax-p5kvyywaj4s-src",
+      "nb_idees": 37
+    },
+    {
+      "video_id": "Dd4GWmPSRAk",
+      "titre": "The Day The National Debt Actually Becomes a Problem",
+      "dataset": "futuradevdevelopers/lexiax-dd4gwmpsrak-src",
+      "nb_idees": 32
+    },
+    {
+      "video_id": "KXHYz5W0sW0",
+      "titre": "Most Terrifying Financial Chart in the World Right Now",
+      "dataset": "futuradevdevelopers/lexiax-kxhyz5w0sw0-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "wcZ7q219JS8",
+      "titre": "50 Horrifying Auschwitz Facts You Were Never Taught",
+      "dataset": "futuradevdevelopers/lexiax-wcz7q219js8-src",
+      "nb_idees": 54
+    },
+    {
+      "video_id": "dbcrn-0gY1w",
+      "titre": "You're Witnessing the Death of American Capitalism and More Insane Stories About the Economy",
+      "dataset": "futuradevdevelopers/lexiax-dbcrn-0gy1w-src",
+      "nb_idees": 198
+    },
+    {
+      "video_id": "DO_2lNje_bs",
+      "titre": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "dataset": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+      "nb_idees": 224
+    },
+    {
+      "video_id": "1latNcmPxPs",
+      "titre": "\"Gay Bomb\" and More Insane US Military Facts",
+      "dataset": "futuradevdevelopers/lexiax-1latncmpxps-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "y6CFEB49ClQ",
+      "titre": "All Crime Is Legal In This United States Area",
+      "dataset": "futuradevdevelopers/lexiax-y6cfeb49clq-src",
+      "nb_idees": 2
+    },
+    {
+      "video_id": "KXy6uzxWb4s",
+      "titre": "50 Insane Death Row Facts Nobody Tells You",
+      "dataset": "futuradevdevelopers/lexiax-kxy6uzxwb4s-src",
+      "nb_idees": 55
+    },
+    {
+      "video_id": "bAi4EQrOHD8",
+      "titre": "10 Tips To Survive A Terrorist Attack While Traveling",
+      "dataset": "futuradevdevelopers/lexiax-bai4eqrohd8-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "o067761qRuI",
+      "titre": "British SAS Soldiers vs US Navy SEALs - Military Training Comparison",
+      "dataset": "futuradevdevelopers/lexiax-o067761qrui-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "cq36YXrfyJE",
+      "titre": "Ads You See Online Are Now Police Surveillance",
+      "dataset": "futuradevdevelopers/lexiax-cq36yxrfyje-src",
+      "nb_idees": 32
+    },
+    {
+      "video_id": "17oWCPUWXGE",
+      "titre": "10 Surprisingly High Paying Teenage Jobs",
+      "dataset": "futuradevdevelopers/lexiax-17owcpuwxge-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "HmGaULVcFyw",
+      "titre": "America’s Most Embarrassing Failed Invasions",
+      "dataset": "futuradevdevelopers/lexiax-hmgaulvcfyw-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "45TATv-ciH4",
+      "titre": "11 Most Disturbing Mysteries Solved Using Google Maps",
+      "dataset": "futuradevdevelopers/lexiax-45tatv-cih4-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "EpJQEZwS-b4",
+      "titre": "Aircraft Carrier Comparison: Chinese Type 001A VS The US Ford Class Carrier - Army / Navy Comparison",
+      "dataset": "futuradevdevelopers/lexiax-epjqezws-b4-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "yWTnhL-VV8g",
+      "titre": "3,000 Year Old 'Lost Golden City' JUST FOUND in Egypt",
+      "dataset": "futuradevdevelopers/lexiax-ywtnhl-vv8g-src",
+      "nb_idees": 12
+    },
+    {
+      "video_id": "rxLZeydasqo",
+      "titre": "13 Most Dangerous Animals in History",
+      "dataset": "futuradevdevelopers/lexiax-rxlzeydasqo-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "dprfHZ7gYvw",
+      "titre": "How Does Lethal Injection Work? What Happens If It Fails?",
+      "dataset": "futuradevdevelopers/lexiax-dprfhz7gyvw-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "haZ5gddlQ4g",
+      "titre": "$20 AI Is Replacing $235,000 Lawyers",
+      "dataset": "futuradevdevelopers/lexiax-haz5gddlq4g-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "Lj1oo7mjvkQ",
+      "titre": "50 Insane Facts About HITLER You Never Knew",
+      "dataset": "futuradevdevelopers/lexiax-lj1oo7mjvkq-src",
+      "nb_idees": 53
+    },
+    {
+      "video_id": "B3VHd2D-SLM",
+      "titre": "\"Bloody Mary\" Mary I of England",
+      "dataset": "futuradevdevelopers/lexiax-b3vhd2d-slm-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "XgbbAKqo9fk",
+      "titre": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+      "dataset": "futuradevdevelopers/lexiax-xgbbakqo9fk-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "-Qvalm8D9uM",
+      "titre": "Alien Like Toxic Blood Kills Hospital Staff and Baffles Scientists",
+      "dataset": "futuradevdevelopers/lexiax-qvalm8d9um-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "AchryAfYegk",
+      "titre": "50 Insane Life Hacks You Need To Try Today to Improve Your Life",
+      "dataset": "futuradevdevelopers/lexiax-achryafyegk-src",
+      "nb_idees": 51
+    },
+    {
+      "video_id": "coQ2tllkGms",
+      "titre": "10 Surprisingly High Paying Jobs",
+      "dataset": "futuradevdevelopers/lexiax-coq2tllkgms-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "PWzQXxpLmB0",
+      "titre": "10 Incredible DIY Zombie Survival Life Hacks",
+      "dataset": "futuradevdevelopers/lexiax-pwzqxxplmb0-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "Cv96qNHQet8",
+      "titre": "20 US Foods You Never Knew Were Illegal To Eat",
+      "dataset": "futuradevdevelopers/lexiax-cv96qnhqet8-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "0j0bnfqnUUA",
+      "titre": "Alien Radio Signal From Outer Space Discovered",
+      "dataset": "futuradevdevelopers/lexiax-0j0bnfqnuua-src",
+      "nb_idees": 12
+    },
+    {
+      "video_id": "RN0r-kljyDY",
+      "titre": "Only One Man Left on Earth, Here’s What Happens Next",
+      "dataset": "futuradevdevelopers/lexiax-rn0r-kljydy-src",
+      "nb_idees": 32
+    },
+    {
+      "video_id": "MtJvqeqlBBg",
+      "titre": "50 Insane Facts About Pearl Harbor Nobody Told You",
+      "dataset": "futuradevdevelopers/lexiax-mtjvqeqlbbg-src",
+      "nb_idees": 50
+    },
+    {
+      "video_id": "yRgpAhc3WlA",
+      "titre": "50 Insane Facts About Black Holes That Will Shock You!",
+      "dataset": "futuradevdevelopers/lexiax-yrgpahc3wla-src",
+      "nb_idees": 48
+    },
+    {
+      "video_id": "gMgXiGKVdsQ",
+      "titre": "I Was Attacked By A Shark",
+      "dataset": "futuradevdevelopers/lexiax-gmgxigkvdsq-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "WtWmZUc6a1E",
+      "titre": "10 Companies That Secretly Control The World",
+      "dataset": "futuradevdevelopers/lexiax-wtwmzuc6a1e-src",
+      "nb_idees": 47
+    },
+    {
+      "video_id": "rK2wawuP7M4",
+      "titre": "A Day in the Life of North Korean Dictator Kim Jong Un",
+      "dataset": "futuradevdevelopers/lexiax-rk2wawup7m4-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "4WxzN_tbUSs",
+      "titre": "15 Most Wanted Criminals In America Right Now",
+      "dataset": "futuradevdevelopers/lexiax-4wxzn-tbuss-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "q9GpzCudQb4",
+      "titre": "$2.45 BILLION Debt. Ubisoft is DOOMED.",
+      "dataset": "futuradevdevelopers/lexiax-q9gpzcudqb4-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "wZbQr84IMgg",
+      "titre": "How I Escaped From Uncle Sam's Devil's Island (The Alcatraz)",
+      "dataset": "futuradevdevelopers/lexiax-wzbqr84imgg-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "z3DxkmZ6dDQ",
+      "titre": "Insane Conspiracy Theories That Turned Out to be FAKE",
+      "dataset": "futuradevdevelopers/lexiax-z3dxkmz6ddq-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "EL22QdyhVKU",
+      "titre": "Giant Mass Found On Far Side Of The Moon - Scientists Are Very Confused",
+      "dataset": "futuradevdevelopers/lexiax-el22qdyhvku-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "VqhptspcQx0",
+      "titre": "Hacking Terrorist Computers: CIA's Worst Nightmare",
+      "dataset": "futuradevdevelopers/lexiax-vqhptspcqx0-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "jc_sLgduOnw",
+      "titre": "Death Row Inmates Escape Before Execution",
+      "dataset": "futuradevdevelopers/lexiax-jc-slgduonw-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "NbdP4u8jBOY",
+      "titre": "Economy is Booming... Why You Will Never Feel Rich Again",
+      "dataset": "futuradevdevelopers/lexiax-nbdp4u8jboy-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "i6sUlZ65GZQ",
+      "titre": "Easiest Way to Earn $1000 Online",
+      "dataset": "futuradevdevelopers/lexiax-i6sulz65gzq-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "LOL1Kwd9rnk",
+      "titre": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+      "dataset": "futuradevdevelopers/lexiax-lol1kwd9rnk-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "dg7c0guoUx8",
+      "titre": "INSANE Conspiracy Theories That Actually Turned Out to Be TRUE",
+      "dataset": "futuradevdevelopers/lexiax-dg7c0guoux8-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "OwDiONfCt2s",
+      "titre": "What Happens When You Break the Sound Barrier",
+      "dataset": "futuradevdevelopers/lexiax-owdionfct2s-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "mCKFk9tzCfk",
+      "titre": "ER Doctors Reveals Insane Sex Injuries",
+      "dataset": "futuradevdevelopers/lexiax-mckfk9tzcfk-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "_a5kAltzAZ8",
+      "titre": "I Tried Kerbal Space Program For The First Time || KPS Gameplay Challenge",
+      "dataset": "futuradevdevelopers/lexiax-a5kaltzaz8-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "mZpHeuV8PGg",
+      "titre": "From Socialite to Serial Killer - Mad Madame LaLaurie",
+      "dataset": "futuradevdevelopers/lexiax-mzpheuv8pgg-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "BYa9DBB71CM",
+      "titre": "How Gen Z Turned Mental Illness Into a Trend",
+      "dataset": "futuradevdevelopers/lexiax-bya9dbb71cm-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "9ymiq0AqFT8",
+      "titre": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+      "dataset": "futuradevdevelopers/lexiax-9ymiq0aqft8-src",
+      "nb_idees": 29
+    },
+    {
+      "video_id": "v6dzHolHZpA",
+      "titre": "If You See This Snail Get Out Of The Water Right Away",
+      "dataset": "futuradevdevelopers/lexiax-v6dzholhzpa-src",
+      "nb_idees": 13
+    },
+    {
+      "video_id": "6ODUua302VY",
+      "titre": "Former Inmate Reveals What Really Happens After Prison",
+      "dataset": "futuradevdevelopers/lexiax-6oduua302vy-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "9OpeTbY6U3Y",
+      "titre": "How Does Craigslist Make $1 Billion a Year?",
+      "dataset": "futuradevdevelopers/lexiax-9opetby6u3y-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "892aL1vxhrU",
+      "titre": "Downfall of Panera Bread - Why Nobody Eats Here Anymore",
+      "dataset": "futuradevdevelopers/lexiax-892al1vxhru-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "rLJ4zv1f3d8",
+      "titre": "Did This Cannibal Couple Eat 30 People?",
+      "dataset": "futuradevdevelopers/lexiax-rlj4zv1f3d8-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "Uz-SJC_HKwU",
+      "titre": "Hanging - Worst Punishments in the History of Mankind",
+      "dataset": "futuradevdevelopers/lexiax-uz-sjc-hkwu-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "WYQQXbnWbz4",
+      "titre": "Hitlers Plans for USA If He Won",
+      "dataset": "futuradevdevelopers/lexiax-wyqqxbnwbz4-src",
+      "nb_idees": 26
+    },
+    {
+      "video_id": "bmROtxlt1hM",
+      "titre": "Disembowelment - Worst Punishments in the History of Mankind",
+      "dataset": "futuradevdevelopers/lexiax-bmrotxlt1hm-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "aERmJQU77m0",
+      "titre": "How Rich is Kim Jong-un Actually (Supreme Leader of North Korea)?",
+      "dataset": "futuradevdevelopers/lexiax-aermjqu77m0-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "8kYR8sjNojs",
+      "titre": "Insane Country Military Budgets - RANKED",
+      "dataset": "futuradevdevelopers/lexiax-8kyr8sjnojs-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "d0_NivP1q0k",
+      "titre": "Enemies Are Terrified of the New F-22 Replacement, Now We Know Why",
+      "dataset": "futuradevdevelopers/lexiax-d0-nivp1q0k-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "8MHf9H7H8jU",
+      "titre": "Deadliest High Speed Train Crash in History - Eschede Train Disaster",
+      "dataset": "futuradevdevelopers/lexiax-8mhf9h7h8ju-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "R9TA3cVzxbM",
+      "titre": "How $23 Million Space Toilet Actually Works",
+      "dataset": "futuradevdevelopers/lexiax-r9ta3cvzxbm-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "CTsLdVvMev8",
+      "titre": "What Happens When You Go AWOL?",
+      "dataset": "futuradevdevelopers/lexiax-ctsldvvmev8-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "Ap58OaDODg8",
+      "titre": "How Did Bill Gates ACTUALLY Make $100 Billion?",
+      "dataset": "futuradevdevelopers/lexiax-ap58oadodg8-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "ptKmVMhbfb0",
+      "titre": "Hot Iron Crown - Most Cruel Deaths in Human History",
+      "dataset": "futuradevdevelopers/lexiax-ptkmvmhbfb0-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "mhdat7cu5s0",
+      "titre": "I Was Lost At Sea For 76 Days With Sharks Circling",
+      "dataset": "futuradevdevelopers/lexiax-mhdat7cu5s0-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "gxVsVA72wRU",
+      "titre": "How Did the Cold War Happen?",
+      "dataset": "futuradevdevelopers/lexiax-gxvsva72wru-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "3SttYTYYLuk",
+      "titre": "Incredible Way the CIA Stole a Russian Submarine",
+      "dataset": "futuradevdevelopers/lexiax-3sttytyyluk-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "stFEK-y-898",
+      "titre": "How War Between Russia and Ukraine Killed Germany's Economy",
+      "dataset": "futuradevdevelopers/lexiax-stfek-y-898-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "UEi9MNEP2BU",
+      "titre": "Cicada 3301 Super Puzzle - Internet's Biggest Mystery",
+      "dataset": "futuradevdevelopers/lexiax-uei9mnep2bu-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "o1DY_-OGaUM",
+      "titre": "How Al Capone Was Brought Down By “Mysterious Mike”",
+      "dataset": "futuradevdevelopers/lexiax-o1dy-ogaum-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "UPILEmDApc8",
+      "titre": "Crazy Story Of Woman Who Survives Live Grenade Lodged in Her Face",
+      "dataset": "futuradevdevelopers/lexiax-upilemdapc8-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "HDMAQqoMzfI",
+      "titre": "How Did the Dinosaurs Die?",
+      "dataset": "futuradevdevelopers/lexiax-hdmaqqomzfi-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "wrcd6GJYodo",
+      "titre": "What Happens When You Hide in the Landing Gear of a Plane",
+      "dataset": "futuradevdevelopers/lexiax-wrcd6gjyodo-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "44JXLX7wRDQ",
+      "titre": "Gamers Just Forced the EU to STOP THIS",
+      "dataset": "futuradevdevelopers/lexiax-44jxlx7wrdq-src",
+      "nb_idees": 26
+    },
+    {
+      "video_id": "N7HJFyZtzSc",
+      "titre": "How Putin Actually Thought the War in Ukraine Would End",
+      "dataset": "futuradevdevelopers/lexiax-n7hjfyztzsc-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "QS4gWgDwbJ8",
+      "titre": "Hitler’s Booby Traps",
+      "dataset": "futuradevdevelopers/lexiax-qs4gwgdwbj8-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "uNW642RYINI",
+      "titre": "How to Defend Earth Against an Alien Invasion",
+      "dataset": "futuradevdevelopers/lexiax-unw642ryini-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "AGqUCKin4X0",
+      "titre": "How US Military Spy Plane Drove the USSR Crazy",
+      "dataset": "futuradevdevelopers/lexiax-agquckin4x0-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "TaYtBfDAqO0",
+      "titre": "How To ACTUALLY Survive Falling Out of an Airplane",
+      "dataset": "futuradevdevelopers/lexiax-taytbfdaqo0-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "ksRmL0SDKhY",
+      "titre": "High School vs College - How Do They Compare?",
+      "dataset": "futuradevdevelopers/lexiax-ksrml0sdkhy-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "rXsS8Ub16DE",
+      "titre": "Crazy Ideas That Made Their Inventors Millionaires",
+      "dataset": "futuradevdevelopers/lexiax-rxss8ub16de-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "JLMV_A-1aaE",
+      "titre": "What Happens When You Drink Alcohol on an Empty Stomach?",
+      "dataset": "futuradevdevelopers/lexiax-jlmv-a-1aae-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "vkV8Q-_2ahA",
+      "titre": "Go Inside Prison For $43,550 A Year",
+      "dataset": "futuradevdevelopers/lexiax-vkv8q-2aha-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "ZjozDAryWs0",
+      "titre": "Inside America's First Permanent Moon Base",
+      "dataset": "futuradevdevelopers/lexiax-zjozdaryws0-src",
+      "nb_idees": 44
+    },
+    {
+      "video_id": "-__hxXzZ1oQ",
+      "titre": "Every Personality Disorder Explained in 14 Minutes",
+      "dataset": "futuradevdevelopers/lexiax-hxxzz1oq-src",
+      "nb_idees": 31
+    },
+    {
+      "video_id": "KbUG8ayOFDk",
+      "titre": "FBI MOST WANTED - Never Caught",
+      "dataset": "futuradevdevelopers/lexiax-kbug8ayofdk-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "Y_ZdVefrQi4",
+      "titre": "Horrifying Unsolved Internet Mysteries",
+      "dataset": "futuradevdevelopers/lexiax-y-zdvefrqi4-src",
+      "nb_idees": 13
+    },
+    {
+      "video_id": "I0k66C1SM7o",
+      "titre": "Head Crusher - Worst Punishments in the History of Mankind",
+      "dataset": "futuradevdevelopers/lexiax-i0k66c1sm7o-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "8BWjoqtD8k8",
+      "titre": "Former CIA Doctor Reveals Military Deaths Caused by UFOs",
+      "dataset": "futuradevdevelopers/lexiax-8bwjoqtd8k8-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "fwVjPU-xNPQ",
+      "titre": "How To Make Money If You Are Under 18",
+      "dataset": "futuradevdevelopers/lexiax-fwvjpu-xnpq-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "4da9yeucSqo",
+      "titre": "Human Arm Found Inside Shark Leads To Bizarre Murder Mystery",
+      "dataset": "futuradevdevelopers/lexiax-4da9yeucsqo-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "BYmj1HXvU44",
+      "titre": "How Did World War 1 Start?",
+      "dataset": "futuradevdevelopers/lexiax-bymj1hxvu44-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "o2xtmLXet8s",
+      "titre": "How Putin Went From KGB Spy to President of Russia",
+      "dataset": "futuradevdevelopers/lexiax-o2xtmlxet8s-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "LTu6JMvWBLQ",
+      "titre": "Dumbest Youtubers Who Filmed Their Own Crimes",
+      "dataset": "futuradevdevelopers/lexiax-ltu6jmvwblq-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "4uEKLhRc_4I",
+      "titre": "Insane Planets Most Hostile to Life in Our Galaxy",
+      "dataset": "futuradevdevelopers/lexiax-4ueklhrc-4i-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "LNpF_PKJUb0",
+      "titre": "Fast Food Industry Secrets - What They Don't Want You To Know",
+      "dataset": "futuradevdevelopers/lexiax-lnpf-pkjub0-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "0FJ1dy99MdY",
+      "titre": "I Didn't Shower For a Month and This Is What Happened - Challenge",
+      "dataset": "futuradevdevelopers/lexiax-0fj1dy99mdy-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "YY7Icxp07pw",
+      "titre": "What Happens When You Go Faster Than The Speed of Sound?",
+      "dataset": "futuradevdevelopers/lexiax-yy7icxp07pw-src",
+      "nb_idees": 12
+    },
+    {
+      "video_id": "63HOvxe0cZI",
+      "titre": "Iran vs Saudi Arabia - Who Would Win? (Military / Army Comparison)",
+      "dataset": "futuradevdevelopers/lexiax-63hovxe0czi-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "7uZcJs3YhMM",
+      "titre": "How Could You Defeat and Survive Candyman? You vs Monster Candyman (Candyman Horror Movie)",
+      "dataset": "futuradevdevelopers/lexiax-7uzcjs3yhmm-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "SsDoIBqtmr8",
+      "titre": "INSANE Conspiracy Theories That Turned Out to be TRUE",
+      "dataset": "futuradevdevelopers/lexiax-ssdoibqtmr8-src",
+      "nb_idees": 26
+    },
+    {
+      "video_id": "np1LNKQQHhY",
+      "titre": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+      "dataset": "futuradevdevelopers/lexiax-np1lnkqqhhy-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "DtX7CW5_Qco",
+      "titre": "Giggling Nanny - The American Lonely Hearts Serial Killer",
+      "dataset": "futuradevdevelopers/lexiax-dtx7cw5-qco-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "4fHypBDkj2c",
+      "titre": "How Much Does a US President Cost the Taxpayers?",
+      "dataset": "futuradevdevelopers/lexiax-4fhypbdkj2c-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "I1qhUvloZcY",
+      "titre": "How Russia Could Have Won the Cold War by Using Nukes",
+      "dataset": "futuradevdevelopers/lexiax-i1qhuvlozcy-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "ig-GMKqZEpc",
+      "titre": "How $2.3 Billion Las Vegas Sphere Pushed Engineering Limits",
+      "dataset": "futuradevdevelopers/lexiax-ig-gmkqzepc-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "crcFImOwiJg",
+      "titre": "Drawn and Quartered - Worst Punishments In History of Mankind",
+      "dataset": "futuradevdevelopers/lexiax-crcfimowijg-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "UMryoM03Nec",
+      "titre": "How To Survive Nuclear Explosion",
+      "dataset": "futuradevdevelopers/lexiax-umryom03nec-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "GotjWqe1PUM",
+      "titre": "What Happens When You're Drunk AND Stoned (At The Same Time)",
+      "dataset": "futuradevdevelopers/lexiax-gotjwqe1pum-src",
+      "nb_idees": 26
+    },
+    {
+      "video_id": "t_Y5C7T6RGs",
+      "titre": "Here's What Would Happen If the Government Admitted Aliens Are Real",
+      "dataset": "futuradevdevelopers/lexiax-t-y5c7t6rgs-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "XgqaEf4G0PM",
+      "titre": "How Taliban Currency Climbed to the Top of the Global Ranking",
+      "dataset": "futuradevdevelopers/lexiax-xgqaef4g0pm-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "kUEkTYd9Bv0",
+      "titre": "What Happens When You Overdose",
+      "dataset": "futuradevdevelopers/lexiax-kuektyd9bv0-src",
+      "nb_idees": 34
+    },
+    {
+      "video_id": "Dnl3fyWktXI",
+      "titre": "Dumb Ways to Die - Stupid Criminals Edition",
+      "dataset": "futuradevdevelopers/lexiax-dnl3fywktxi-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "vebNxWGotC8",
+      "titre": "FBI vs CIA - How Do They Compare?",
+      "dataset": "futuradevdevelopers/lexiax-vebnxwgotc8-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "YVBjrJX2Y78",
+      "titre": "How Long Would it Take to Get to the Nearest Habitable Planets ( TRAPPIST-1 )?",
+      "dataset": "futuradevdevelopers/lexiax-yvbjrjx2y78-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "qAHNghDyStM",
+      "titre": "Hitler's Insane Weapon Designed to Wipe Out New York City",
+      "dataset": "futuradevdevelopers/lexiax-qahnghdystm-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "dGMijcKKNH0",
+      "titre": "How Rich Was Hitler (Where Did All His Money Come From)",
+      "dataset": "futuradevdevelopers/lexiax-dgmijckknh0-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "mWRu092OKm8",
+      "titre": "How Ukraine Took Back Snake Island from Russian Military",
+      "dataset": "futuradevdevelopers/lexiax-mwru092okm8-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "JzS0Jls3jcE",
+      "titre": "How a Rich Man Blew His Fortune in Two Days",
+      "dataset": "futuradevdevelopers/lexiax-jzs0jls3jce-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "56Ir4AYlJtM",
+      "titre": "How a Russian Tactical Nuke on Ukraine Will Destroy Europe",
+      "dataset": "futuradevdevelopers/lexiax-56ir4ayljtm-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "OVkXNZ6Gq5I",
+      "titre": "Do These Horrifying Internet Stories Scare You - TRY NOT TO BE SCARED CHALLENGE",
+      "dataset": "futuradevdevelopers/lexiax-ovkxnz6gq5i-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "23MeWScevpk",
+      "titre": "How Protected Is The British Royal Family?",
+      "dataset": "futuradevdevelopers/lexiax-23mewscevpk-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "3BDLGBtMx7I",
+      "titre": "Germany's Plan to Survive the Winter Without Russian Gas",
+      "dataset": "futuradevdevelopers/lexiax-3bdlgbtmx7i-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "exH-wgTORfs",
+      "titre": "What Happens When You Pass Out?",
+      "dataset": "futuradevdevelopers/lexiax-exh-wgtorfs-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "dSgINM6Hi_0",
+      "titre": "Insane Soldier Who Fought In 3 Different Armies",
+      "dataset": "futuradevdevelopers/lexiax-dsginm6hi-0-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "dRkupISgWaI",
+      "titre": "How The Devil Was Born?",
+      "dataset": "futuradevdevelopers/lexiax-drkupisgwai-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "-ozxK77lwZE",
+      "titre": "How AI Ends Humanity in 10 Years (Most Likely Simulations)",
+      "dataset": "futuradevdevelopers/lexiax-ozxk77lwze-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "XKuXyaGKUSk",
+      "titre": "How US Military Plans to Shut Down China in the Pacific",
+      "dataset": "futuradevdevelopers/lexiax-xkuxyagkusk-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "9_uwoyOBaWs",
+      "titre": "Dismemberment - Worst Punishments in the History of Mankind",
+      "dataset": "futuradevdevelopers/lexiax-9-uwoyobaws-src",
+      "nb_idees": 29
+    },
+    {
+      "video_id": "JCMbYhIvxr8",
+      "titre": "Highest Paying Jobs You Can Do From Your Bedroom",
+      "dataset": "futuradevdevelopers/lexiax-jcmbyhivxr8-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "xfBSpe7iBnY",
+      "titre": "How The Alaska Pipeline Transformed America's Last Frontier",
+      "dataset": "futuradevdevelopers/lexiax-xfbspe7ibny-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "_uvJCjS3_Ao",
+      "titre": "Forced to Eat Molten Gold - Worst Punishments in the History of Mankind",
+      "dataset": "futuradevdevelopers/lexiax-uvjcjs3-ao-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "u1yCNNWyoWU",
+      "titre": "I Ate Only Insects For A Week, Here’s What Happened",
+      "dataset": "futuradevdevelopers/lexiax-u1ycnnwyowu-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "tNTaWbbvfcg",
+      "titre": "I Was Swarmed By Fire Ants And Survived (True Story)",
+      "dataset": "futuradevdevelopers/lexiax-tntawbbvfcg-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "mFwahcMF99o",
+      "titre": "Illuminati vs Bilderberg Group - How Do They Compare (Secret Society Comparison)",
+      "dataset": "futuradevdevelopers/lexiax-mfwahcmf99o-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "vb4goOr09Ok",
+      "titre": "How To ACTUALLY Escape And Survive An Active Minefield Alive",
+      "dataset": "futuradevdevelopers/lexiax-vb4goor09ok-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "4lHQCZtMLW0",
+      "titre": "How Does Real Life CSI ACTUALLY Solve Murders?",
+      "dataset": "futuradevdevelopers/lexiax-4lhqcztmlw0-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "PngGVt0ZKoc",
+      "titre": "How Long Would We Have to Live if the Sun Went Out?",
+      "dataset": "futuradevdevelopers/lexiax-pnggvt0zkoc-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "O7y3-qEOtd4",
+      "titre": "Could You Survive the Stanford Prison Experiment",
+      "dataset": "futuradevdevelopers/lexiax-o7y3-qeotd4-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "ukFMYz0rwoM",
+      "titre": "Ed Gein’s Secret Life Was So Much WORSE Than You Ever Imagined",
+      "dataset": "futuradevdevelopers/lexiax-ukfmyz0rwom-src",
+      "nb_idees": 32
+    },
+    {
+      "video_id": "rFn5UKTjgzU",
+      "titre": "Hitler's Failed Successor to the Nazi Party",
+      "dataset": "futuradevdevelopers/lexiax-rfn5uktjgzu-src",
+      "nb_idees": 31
+    },
+    {
+      "video_id": "MD8PMpoYccE",
+      "titre": "Death by Lava Is MUCH Worse Than You Think",
+      "dataset": "futuradevdevelopers/lexiax-md8pmpoycce-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "jlwRdRsVqkQ",
+      "titre": "Craziest Political Assassinations in History",
+      "dataset": "futuradevdevelopers/lexiax-jlwrdrsvqkq-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "1yMG0yV0LLU",
+      "titre": "Could You Survive In An Emergency By Eating Your Family?",
+      "dataset": "futuradevdevelopers/lexiax-1ymg0yv0llu-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "JaViUWleqDs",
+      "titre": "Astronomers Find Invisible Galaxies That Change Everything We Know About Science",
+      "dataset": "futuradevdevelopers/lexiax-javiuwleqds-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "VI0bU4lgT9E",
+      "titre": "How Each US State Would React to a New Civil War",
+      "dataset": "futuradevdevelopers/lexiax-vi0bu4lgt9e-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "n-5rTHtcv7Y",
+      "titre": "Death Row All Stars - Prisoners Playing a Game for Their Lives",
+      "dataset": "futuradevdevelopers/lexiax-n-5rthtcv7y-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "LeHLuHC160I",
+      "titre": "What Happens When ICE Deports Someone",
+      "dataset": "futuradevdevelopers/lexiax-lehluhc160i-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "AmXb2s1_UWo",
+      "titre": "Could You Survive Living Underground Forever?",
+      "dataset": "futuradevdevelopers/lexiax-amxb2s1-uwo-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "YHMkHCpDRXI",
+      "titre": "Do This If You Are Attacked By a Lion",
+      "dataset": "futuradevdevelopers/lexiax-yhmkhcpdrxi-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "EOF-HDzGlCU",
+      "titre": "How Russia Plans to Destroy NATO Tanks",
+      "dataset": "futuradevdevelopers/lexiax-eof-hdzglcu-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "PVSAAImlVM0",
+      "titre": "Deadliest Drugs You Didn’t Know Existed",
+      "dataset": "futuradevdevelopers/lexiax-pvsaaimlvm0-src",
+      "nb_idees": 32
+    },
+    {
+      "video_id": "ZWbjwKfH-7o",
+      "titre": "Crazy Last Second Decisions That Changed World History",
+      "dataset": "futuradevdevelopers/lexiax-zwbjwkfh-7o-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "jjE0pFUM6FU",
+      "titre": "Deadliest Day in Special Forces History",
+      "dataset": "futuradevdevelopers/lexiax-jje0pfum6fu-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "-lW1M8lLZbo",
+      "titre": "How China Destroying Its Tech Companies is Actually a Smart Move",
+      "dataset": "futuradevdevelopers/lexiax-lw1m8llzbo-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "rt1EEBIjj_g",
+      "titre": "Dating Experts Reveal Worst Things You Can Say On A Date",
+      "dataset": "futuradevdevelopers/lexiax-rt1eebijj-g-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "cRH-khasTfg",
+      "titre": "Computer Virus That Caused $50 Billion Damage",
+      "dataset": "futuradevdevelopers/lexiax-crh-khastfg-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "UW7jHb03uko",
+      "titre": "Evidence That Aliens Have Made Contact",
+      "dataset": "futuradevdevelopers/lexiax-uw7jhb03uko-src",
+      "nb_idees": 12
+    },
+    {
+      "video_id": "wzOJBsb2540",
+      "titre": "Hitler's Actual Plan for Taking Over America",
+      "dataset": "futuradevdevelopers/lexiax-wzojbsb2540-src",
+      "nb_idees": 12
+    },
+    {
+      "video_id": "g5X9elMtBF8",
+      "titre": "CIA's Worst Experiments Ever Conducted on Humans",
+      "dataset": "futuradevdevelopers/lexiax-g5x9elmtbf8-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "LvN7JGQFPaA",
+      "titre": "Even More Powerful Greek Gods (Ranked)",
+      "dataset": "futuradevdevelopers/lexiax-lvn7jgqfpaa-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "pEeAAyIFf8Y",
+      "titre": "How Poland is Becoming Europe's Next Military Superpower",
+      "dataset": "futuradevdevelopers/lexiax-peeaayiff8y-src",
+      "nb_idees": 44
+    },
+    {
+      "video_id": "nXdwVgTReRE",
+      "titre": "Does The Megalodon Shark Still Live?",
+      "dataset": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "SEGHymePxFw",
+      "titre": "Dumb Things Elon Musk Wastes His Billions On",
+      "dataset": "futuradevdevelopers/lexiax-seghymepxfw-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "pldc60WUHLw",
+      "titre": "DUMBEST Mistakes That Got Serial Killers Caught",
+      "dataset": "futuradevdevelopers/lexiax-pldc60wuhlw-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "BxnQXhyF1-8",
+      "titre": "AI Just Decoded the 'Unreadable' Herculaneum Scrolls. The Buried Library",
+      "dataset": "futuradevdevelopers/lexiax-bxnqxhyf1-8-src",
+      "nb_idees": 26
+    },
+    {
+      "video_id": "ywzQvLrFlEU",
+      "titre": "Can You Believe The Military Eats This Stuff (Military Food)",
+      "dataset": "futuradevdevelopers/lexiax-ywzqvlrfleu-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "Uf6bPSQK7G4",
+      "titre": "What Happens To Your Online Life When You Die?",
+      "dataset": "futuradevdevelopers/lexiax-uf6bpsqk7g4-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "LgN-7sZ9Rpw",
+      "titre": "Hitler Never Expected His Most Feared General to Do This",
+      "dataset": "futuradevdevelopers/lexiax-lgn-7sz9rpw-src",
+      "nb_idees": 29
+    },
+    {
+      "video_id": "LEKcLBdWQ8A",
+      "titre": "Fearless Freddie – WWII Ace Submarine Commander's Revenge for Pearl Harbor",
+      "dataset": "futuradevdevelopers/lexiax-lekclbdwq8a-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "rNlXeaW6Eec",
+      "titre": "China's Secret UFO History Revealed",
+      "dataset": "futuradevdevelopers/lexiax-rnlxeaw6eec-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "WFXdbt6lsvY",
+      "titre": "Crazy Secret Secrets Secret Service Keeps Secretly",
+      "dataset": "futuradevdevelopers/lexiax-wfxdbt6lsvy-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "KFjQ-3vDRXs",
+      "titre": "Escaping The Nazi Death Camp",
+      "dataset": "futuradevdevelopers/lexiax-kfjq-3vdrxs-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "MC6-QCGP23o",
+      "titre": "France's World War 3 Plan",
+      "dataset": "futuradevdevelopers/lexiax-mc6-qcgp23o-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "n5_8kD8W0og",
+      "titre": "Do You Make More Money Than The Average Federal Worker?",
+      "dataset": "futuradevdevelopers/lexiax-n5-8kd8w0og-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "vu_-NTR_Pr4",
+      "titre": "Anthropic Wants AI to Stop",
+      "dataset": "futuradevdevelopers/lexiax-vu-ntr-pr4-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "zioZ8g98UUU",
+      "titre": "How Many People Would Die If There Was a Nuclear War Tomorrow",
+      "dataset": "futuradevdevelopers/lexiax-zioz8g98uuu-src",
+      "nb_idees": 3
+    },
+    {
+      "video_id": "hO_1BEy6LBM",
+      "titre": "Do These Things To Survive A Shark Attack",
+      "dataset": "futuradevdevelopers/lexiax-ho-1bey6lbm-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "SbXNmVsp_t8",
+      "titre": "Could Aliens 65 Million Light Years Away from Earth See Dinosaurs Alive?",
+      "dataset": "futuradevdevelopers/lexiax-sbxnmvsp-t8-src",
+      "nb_idees": 13
+    },
+    {
+      "video_id": "hRrcdpiuQxw",
+      "titre": "Cartel's NARCOTANKS Just SHOCKED the Mexican Military",
+      "dataset": "futuradevdevelopers/lexiax-hrrcdpiuqxw-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "aav24pxczMs",
+      "titre": "Coldest Inhabited Place On Earth - Could You Survive Here?",
+      "dataset": "futuradevdevelopers/lexiax-aav24pxczms-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "WIn5Odk6Z4g",
+      "titre": "German Intelligence Warns Russian Attack on NATO by THIS Year",
+      "dataset": "futuradevdevelopers/lexiax-win5odk6z4g-src",
+      "nb_idees": 31
+    },
+    {
+      "video_id": "vhpmP2b2Z4o",
+      "titre": "CIA's Most Bizarre Assassination Attempts in History",
+      "dataset": "futuradevdevelopers/lexiax-vhpmp2b2z4o-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "Mw9bkorjxFk",
+      "titre": "Can't Sleep? Do THIS! (How To Fall Asleep Fast)",
+      "dataset": "futuradevdevelopers/lexiax-mw9bkorjxfk-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "cyHtAVqV78s",
+      "titre": "What Happens If a Woman Takes Viagra",
+      "dataset": "futuradevdevelopers/lexiax-cyhtavqv78s-src",
+      "nb_idees": 5
+    },
+    {
+      "video_id": "jwC1PNPv7ig",
+      "titre": "Children of Serial Killers - Where are They Now?",
+      "dataset": "futuradevdevelopers/lexiax-jwc1pnpv7ig-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "jxL65O0d0Lc",
+      "titre": "Crazy Reasons That Got Students Suspended or Expelled From School",
+      "dataset": "futuradevdevelopers/lexiax-jxl65o0d0lc-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "ruXxvqZOslI",
+      "titre": "Could You Survive the Bite of the World's Most Venomous Snake?",
+      "dataset": "futuradevdevelopers/lexiax-ruxxvqzosli-src",
+      "nb_idees": 34
+    },
+    {
+      "video_id": "UmBn9wmu1vk",
+      "titre": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "dataset": "futuradevdevelopers/lexiax-umbn9wmu1vk-src",
+      "nb_idees": 40
+    },
+    {
+      "video_id": "dnyZG3w8dkM",
+      "titre": "Common Myths That Are Still Believed to be Facts",
+      "dataset": "futuradevdevelopers/lexiax-dnyzg3w8dkm-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "kRBesT7V5qg",
+      "titre": "What Happens If You Get Rabies",
+      "dataset": "futuradevdevelopers/lexiax-krbest7v5qg-src",
+      "nb_idees": 48
+    },
+    {
+      "video_id": "RxD7iYQHdqo",
+      "titre": "Earth vs Mars - How Do They Compare - Space / Planet Comparison 🌎",
+      "dataset": "futuradevdevelopers/lexiax-rxd7iyqhdqo-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "R4sk6CwmdIA",
+      "titre": "Coronavirus Herd Immunity - Explained",
+      "dataset": "futuradevdevelopers/lexiax-r4sk6cwmdia-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "C5hXYLZL1cI",
+      "titre": "Germany vs France - Who Would Win - Army / Military Comparison",
+      "dataset": "futuradevdevelopers/lexiax-c5hxylzl1ci-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "vntKopJeeuo",
+      "titre": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+      "dataset": "futuradevdevelopers/lexiax-vntkopjeeuo-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "xkfQSYvUzSw",
+      "titre": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "dataset": "futuradevdevelopers/lexiax-xkfqsyvuzsw-src",
+      "nb_idees": 240
+    },
+    {
+      "video_id": "_sj32fB4qQQ",
+      "titre": "Can You Really Turn Pencils Into Diamonds?",
+      "dataset": "futuradevdevelopers/lexiax-sj32fb4qqq-src",
+      "nb_idees": 14
+    },
+    {
+      "video_id": "zNwM4P08JMA",
+      "titre": "Astronomers Are Speechless After Spotting THIS Inside Black Hole",
+      "dataset": "futuradevdevelopers/lexiax-znwm4p08jma-src",
+      "nb_idees": 16
+    },
+    {
+      "video_id": "mbEHP6w6ZRs",
+      "titre": "AI Created A Religion. It Is TERRIFYING",
+      "dataset": "futuradevdevelopers/lexiax-mbehp6w6zrs-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "QrYDAlfkn7Q",
+      "titre": "Enemies Are Terrified of the New US Tanks, Now We Know Why",
+      "dataset": "futuradevdevelopers/lexiax-qrydalfkn7q-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "xHnBZng0wHA",
+      "titre": "Coast Guard Finally Reveals What Really Happened to OceanGate Titan Disaster",
+      "dataset": "futuradevdevelopers/lexiax-xhnbzng0wha-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "EWHm9qFBE5I",
+      "titre": "50 Insane Declassified USA Secrets You Didn’t Know",
+      "dataset": "futuradevdevelopers/lexiax-ewhm9qfbe5i-src",
+      "nb_idees": 52
+    },
+    {
+      "video_id": "rVQJydXTla0",
+      "titre": "Billionaire Murder MYSTERY - Why Has The Killer Not Been Found?",
+      "dataset": "futuradevdevelopers/lexiax-rvqjydxtla0-src",
+      "nb_idees": 18
+    },
+    {
+      "video_id": "yvBi8XotkFo",
+      "titre": "COVID-19 (Coronavirus) Long Term Health Impacts",
+      "dataset": "futuradevdevelopers/lexiax-yvbi8xotkfo-src",
+      "nb_idees": 13
+    },
+    {
+      "video_id": "-ZGD3Vdtrbs",
+      "titre": "Astronomers Find Vortex Around A Black Hole Spinning At 70% the Speed of Light",
+      "dataset": "futuradevdevelopers/lexiax-zgd3vdtrbs-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "EAQxElHsySw",
+      "titre": "Did North Korea Really Hack Sony Pictures Because Of a Movie?",
+      "dataset": "futuradevdevelopers/lexiax-eaqxelhsysw-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "zEw3ItQFQbw",
+      "titre": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "dataset": "futuradevdevelopers/lexiax-zew3itqfqbw-src",
+      "nb_idees": 13
+    },
+    {
+      "video_id": "1nkWxvUtYuA",
+      "titre": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "dataset": "futuradevdevelopers/lexiax-1nkwxvutyua-src",
+      "nb_idees": 32
+    },
+    {
+      "video_id": "He1zWceFToI",
+      "titre": "What Happens If An Airplane Enters No Fly Zone?",
+      "dataset": "futuradevdevelopers/lexiax-he1zwceftoi-src",
+      "nb_idees": 13
+    },
+    {
+      "video_id": "o4YO_3-MIvA",
+      "titre": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "dataset": "futuradevdevelopers/lexiax-o4yo-3-miva-src",
+      "nb_idees": 77
+    },
+    {
+      "video_id": "3FZ3wdpxsfc",
+      "titre": "Average Day in an Insane Asylum",
+      "dataset": "futuradevdevelopers/lexiax-3fz3wdpxsfc-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "zIr0Qvd219o",
+      "titre": "AI Isn’t Taking Your Job. The Reality Is WORSE",
+      "dataset": "futuradevdevelopers/lexiax-zir0qvd219o-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "ojBXZGw8XJM",
+      "titre": "Archeologists Discover What’s Actually Hidden Inside the Egyptian Pyramids",
+      "dataset": "futuradevdevelopers/lexiax-ojbxzgw8xjm-src",
+      "nb_idees": 13
+    },
+    {
+      "video_id": "bUMlW4M_x3o",
+      "titre": "Could NATO Actually Defend Europe if the War in Ukraine Expands",
+      "dataset": "futuradevdevelopers/lexiax-bumlw4m-x3o-src",
+      "nb_idees": 6
+    },
+    {
+      "video_id": "3KLC7RNtBYI",
+      "titre": "Can Earth Be Destroyed By One Of These Space Events?",
+      "dataset": "futuradevdevelopers/lexiax-3klc7rntbyi-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "WJdjTH8a_R4",
+      "titre": "Can a Nuclear Bomb in Water Create a Deadly Tsunami",
+      "dataset": "futuradevdevelopers/lexiax-wjdjth8a-r4-src",
+      "nb_idees": 4
+    },
+    {
+      "video_id": "xL928mOzOwU",
+      "titre": "What Happens At Homeland Security?",
+      "dataset": "futuradevdevelopers/lexiax-xl928mozowu-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "kBI6FThbUKo",
+      "titre": "Deadliest Weapons of World War 3",
+      "dataset": "futuradevdevelopers/lexiax-kbi6fthbuko-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "bxj8h9bOdpE",
+      "titre": "A Boy Ate Nothing But Junk Food! This Is What Happened To Him",
+      "dataset": "futuradevdevelopers/lexiax-bxj8h9bodpe-src",
+      "nb_idees": 15
+    },
+    {
+      "video_id": "IejpU9fpX5s",
+      "titre": "Animals That No Longer Exist Because Humans Suck",
+      "dataset": "futuradevdevelopers/lexiax-iejpu9fpx5s-src",
+      "nb_idees": 27
+    },
+    {
+      "video_id": "_QJnaFlmjdY",
+      "titre": "Body Parts Humans Don't Actually Need Anymore",
+      "dataset": "futuradevdevelopers/lexiax-qjnaflmjdy-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "jA-9I_YAKOw",
+      "titre": "Can You Really Order A Mystery Box from The Dark Web?",
+      "dataset": "futuradevdevelopers/lexiax-ja-9i-yakow-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "Eh3xXKar2uM",
+      "titre": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "dataset": "futuradevdevelopers/lexiax-eh3xxkar2um-src",
+      "nb_idees": 34
+    },
+    {
+      "video_id": "Aduvkhp-stg",
+      "titre": "Black Holes Are Doing EXACTLY What Hawking Feared Most",
+      "dataset": "futuradevdevelopers/lexiax-aduvkhp-stg-src",
+      "nb_idees": 31
+    },
+    {
+      "video_id": "hv7vaYCASSY",
+      "titre": "AI Is Making Dating IMPOSSIBLE",
+      "dataset": "futuradevdevelopers/lexiax-hv7vaycassy-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "B-MHpzPIhoY",
+      "titre": "CHINA TAKE OVER | This is What Happens Next",
+      "dataset": "futuradevdevelopers/lexiax-b-mhpzpihoy-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "DAkVb74vBEY",
+      "titre": "Bear Who Fought Alongside Soldiers in World War 2",
+      "dataset": "futuradevdevelopers/lexiax-dakvb74vbey-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "rV1uwPShgWQ",
+      "titre": "D-Day But From Nazi Perspective",
+      "dataset": "futuradevdevelopers/lexiax-rv1uwpshgwq-src",
+      "nb_idees": 50
+    },
+    {
+      "video_id": "P4I_zTCFdiY",
+      "titre": "Black Widow Spider Bites - How Painful is it (What Actually Happens to Your Body)?",
+      "dataset": "futuradevdevelopers/lexiax-p4i-ztcfdiy-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "keJYVtgI0Fo",
+      "titre": "5th Gen Is Dead. Welcome To The F-47",
+      "dataset": "futuradevdevelopers/lexiax-kejyvtgi0fo-src",
+      "nb_idees": 28
+    },
+    {
+      "video_id": "sK0KSkvzHCI",
+      "titre": "Autonomous Killer Robots -  Future of Russian Army",
+      "dataset": "futuradevdevelopers/lexiax-sk0kskvzhci-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "DF7CnmTrGfA",
+      "titre": "Dumb Reason The US Lost A $1.4 Billion Aircraft",
+      "dataset": "futuradevdevelopers/lexiax-df7cnmtrgfa-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "_ckEBDfBMmA",
+      "titre": "Biggest Threats to the Global Economy",
+      "dataset": "futuradevdevelopers/lexiax-ckebdfbmma-src",
+      "nb_idees": 4
+    },
+    {
+      "video_id": "mmSP-NGNWwE",
+      "titre": "EUROPEAN UNION (EU) vs RUSSIA 2021 - Who Would Win? Army/Military Comparison",
+      "dataset": "futuradevdevelopers/lexiax-mmsp-ngnwwe-src",
+      "nb_idees": 22
+    },
+    {
+      "video_id": "F5XspahSBYM",
+      "titre": "Can Ukraine Survive Another Year of War Against Russia",
+      "dataset": "futuradevdevelopers/lexiax-f5xspahsbym-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "Z6WNWKmv7P0",
+      "titre": "Ancient Punishment That Still Exists Today",
+      "dataset": "futuradevdevelopers/lexiax-z6wnwkmv7p0-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "RV01bazD7jU",
+      "titre": "What Happens Before You Are Born?",
+      "dataset": "futuradevdevelopers/lexiax-rv01bazd7ju-src",
+      "nb_idees": 23
+    },
+    {
+      "video_id": "TBZ6xp1Ddl0",
+      "titre": "Burned Alive - Worst Ways to Die",
+      "dataset": "futuradevdevelopers/lexiax-tbz6xp1ddl0-src",
+      "nb_idees": 20
+    },
+    {
+      "video_id": "Cakmt9HYoCg",
+      "titre": "Are Ghosts Real? Young Boy Says He Can See Ghosts",
+      "dataset": "futuradevdevelopers/lexiax-cakmt9hyocg-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "psCgb7-qFY4",
+      "titre": "CROCODILE vs GREAT WHITE SHARK - Who Would ACTUALLY Win?",
+      "dataset": "futuradevdevelopers/lexiax-pscgb7-qfy4-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "EfB2OcgVCoQ",
+      "titre": "Are Cop Shows Teaching Criminals How To Get Away With It? (LIVE PD Helping Criminals)?",
+      "dataset": "futuradevdevelopers/lexiax-efb2ocgvcoq-src",
+      "nb_idees": 19
+    },
+    {
+      "video_id": "U0ErDYZRs9I",
+      "titre": "America's Most Evil Serial Killer - John Wayne Gacy",
+      "dataset": "futuradevdevelopers/lexiax-u0erdyzrs9i-src",
+      "nb_idees": 4
+    },
+    {
+      "video_id": "ZY86xXt__dM",
+      "titre": "Are We On The Way To Another World War",
+      "dataset": "futuradevdevelopers/lexiax-zy86xxt-dm-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "CxiNNLEJGs8",
+      "titre": "50 Most Painful Punishments in the History of Mankind",
+      "dataset": "futuradevdevelopers/lexiax-cxinnlejgs8-src",
+      "nb_idees": 52
+    },
+    {
+      "video_id": "wCya0fAL_MY",
+      "titre": "Absolutely Most Painful Medical Procedures",
+      "dataset": "futuradevdevelopers/lexiax-wcya0fal-my-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "QOhgW0b8T5w",
+      "titre": "50 Insane Declassified CIA Secrets You Aren't Supposed to Know",
+      "dataset": "futuradevdevelopers/lexiax-qohgw0b8t5w-src",
+      "nb_idees": 50
+    },
+    {
+      "video_id": "Ot6Irvxn-v4",
+      "titre": "CIA vs KGB - Which Was Better During the Cold War?",
+      "dataset": "futuradevdevelopers/lexiax-ot6irvxn-v4-src",
+      "nb_idees": 21
+    },
+    {
+      "video_id": "sLpYVTRVs_s",
+      "titre": "50 Insane World War 1 Facts That Will Shock You!",
+      "dataset": "futuradevdevelopers/lexiax-slpyvtrvs-s-src",
+      "nb_idees": 51
+    },
+    {
+      "video_id": "ezoWbcUgF4s",
+      "titre": "This is What Happens When You Donate Your Organs",
+      "dataset": "futuradevdevelopers/lexiax-ezowbcugf4s-src",
+      "nb_idees": 24
+    },
+    {
+      "video_id": "eVZvsKugKgs",
+      "titre": "Birth Rates Crash. Entire Nations VANISH.",
+      "dataset": "futuradevdevelopers/lexiax-evzvskugkgs-src",
+      "nb_idees": 43
+    },
+    {
+      "video_id": "n8XaPSJmJZA",
+      "titre": "Animal Stories So Insane They Sound Impossible",
+      "dataset": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+      "nb_idees": 275
+    },
+    {
+      "video_id": "XTHh64o5k7c",
+      "titre": "What Happens At & What Do We Know About Area 51?",
+      "dataset": "futuradevdevelopers/lexiax-xthh64o5k7c-src",
+      "nb_idees": 17
+    },
+    {
+      "video_id": "iZHVdZ8ULS4",
+      "titre": "50 Insane Facts About SKIBIDI TOILET",
+      "dataset": "futuradevdevelopers/lexiax-izhvdz8uls4-src",
+      "nb_idees": 58
+    },
+    {
+      "video_id": "YAtrJK4yliM",
+      "titre": "Ancient Greece Was a NIGHTMARE and You Wouldn’t Last 24 Hours",
+      "dataset": "futuradevdevelopers/lexiax-yatrjk4ylim-src",
+      "nb_idees": 25
+    },
+    {
+      "video_id": "H0Y6HRMYXQU",
+      "titre": "Country With the Biggest Nuclear Bomb",
+      "dataset": "futuradevdevelopers/lexiax-h0y6hrmyxqu-src",
+      "nb_idees": 42
+    },
+    {
+      "video_id": "AfOZ-MXe4uQ",
+      "titre": "50 Insane Declassified MI6 Secrets You Didn’t Know",
+      "dataset": "futuradevdevelopers/lexiax-afoz-mxe4uq-src",
+      "nb_idees": 63
+    },
+    {
+      "video_id": "DKO-U2Cc_i0",
+      "titre": "AI Assigned Numbers. Humanity's FINAL Hour.",
+      "dataset": "futuradevdevelopers/lexiax-dko-u2cc-i0-src",
+      "nb_idees": 33
+    },
+    {
+      "video_id": "5sjaZdr4cEQ",
+      "titre": "Apollo 13 Space Mission Disaster (Hour by Hour)",
+      "dataset": "futuradevdevelopers/lexiax-5sjazdr4ceq-src",
+      "nb_idees": 30
+    },
+    {
+      "video_id": "CUmNbWw7nWE",
+      "titre": "25 Jobs You Won't Believe Pay This Much",
+      "dataset": "futuradevdevelopers/lexiax-cumnbww7nwe-src",
+      "nb_idees": 27
+    }
+  ],
+  "datasets_ignores": [],
+  "avertissements": [
+    "6A5dqQdGK6Q idée 22 : archive idee_0022.axz absente du dataset",
+    "6A5dqQdGK6Q idée 23 : archive idee_0023.axz absente du dataset",
+    "f39h7wgh2rQ idée 182 : archive idee_0182.axz absente du dataset",
+    "QHjI2Hb2xEw idée 22 : archive idee_0022.axz absente du dataset",
+    "Ou_ZjQLUPoo idée 78 : archive idee_0078.axz absente du dataset",
+    "Ou_ZjQLUPoo idée 151 : archive idee_0151.axz absente du dataset",
+    "Ou_ZjQLUPoo idée 161 : archive idee_0161.axz absente du dataset",
+    "Ou_ZjQLUPoo idée 167 : archive idee_0167.axz absente du dataset",
+    "Ou_ZjQLUPoo idée 172 : archive idee_0172.axz absente du dataset",
+    "Ou_ZjQLUPoo idée 175 : archive idee_0175.axz absente du dataset",
+    "Ou_ZjQLUPoo idée 262 : archive idee_0262.axz absente du dataset",
+    "_huy9jU9UAA idée 51 : archive idee_0051.axz absente du dataset",
+    "gKF7NMxZ754 idée 17 : archive idee_0017.axz absente du dataset",
+    "L-gAoGQrvp0 idée 9 : archive idee_0009.axz absente du dataset",
+    "L-gAoGQrvp0 idée 11 : archive idee_0011.axz absente du dataset",
+    "L-gAoGQrvp0 idée 12 : archive idee_0012.axz absente du dataset",
+    "L-gAoGQrvp0 idée 13 : archive idee_0013.axz absente du dataset",
+    "L-gAoGQrvp0 idée 27 : archive idee_0027.axz absente du dataset",
+    "NATQAFAFZ6I idée 46 : archive idee_0046.axz absente du dataset",
+    "NATQAFAFZ6I idée 56 : archive idee_0056.axz absente du dataset",
+    "NATQAFAFZ6I idée 57 : archive idee_0057.axz absente du dataset",
+    "NATQAFAFZ6I idée 64 : archive idee_0064.axz absente du dataset",
+    "NATQAFAFZ6I idée 65 : archive idee_0065.axz absente du dataset",
+    "NATQAFAFZ6I idée 66 : archive idee_0066.axz absente du dataset",
+    "NATQAFAFZ6I idée 160 : archive idee_0160.axz absente du dataset",
+    "NATQAFAFZ6I idée 216 : archive idee_0216.axz absente du dataset",
+    "NATQAFAFZ6I idée 227 : archive idee_0227.axz absente du dataset",
+    "NATQAFAFZ6I idée 229 : archive idee_0229.axz absente du dataset",
+    "NATQAFAFZ6I idée 238 : archive idee_0238.axz absente du dataset",
+    "L4Bobswuv8k idée 3 : archive idee_0003.axz absente du dataset",
+    "0DYYdcGrbMM idée 7 : archive idee_0007.axz absente du dataset",
+    "0DYYdcGrbMM idée 10 : archive idee_0010.axz absente du dataset",
+    "OOxp8bShXaQ idée 86 : archive idee_0086.axz absente du dataset",
+    "OOxp8bShXaQ idée 100 : archive idee_0100.axz absente du dataset",
+    "OOxp8bShXaQ idée 278 : archive idee_0278.axz absente du dataset",
+    "tehBa2ZjG-I idée 6 : archive idee_0006.axz absente du dataset",
+    "0oV87yfN59g idée 2 : archive idee_0002.axz absente du dataset",
+    "0oV87yfN59g idée 3 : archive idee_0003.axz absente du dataset",
+    "0oV87yfN59g idée 4 : archive idee_0004.axz absente du dataset",
+    "0oV87yfN59g idée 11 : archive idee_0011.axz absente du dataset",
+    "0oV87yfN59g idée 18 : archive idee_0018.axz absente du dataset",
+    "0oV87yfN59g idée 19 : archive idee_0019.axz absente du dataset",
+    "0oV87yfN59g idée 20 : archive idee_0020.axz absente du dataset",
+    "0oV87yfN59g idée 24 : archive idee_0024.axz absente du dataset",
+    "0oV87yfN59g idée 36 : archive idee_0036.axz absente du dataset",
+    "0oV87yfN59g idée 37 : archive idee_0037.axz absente du dataset",
+    "0oV87yfN59g idée 50 : archive idee_0050.axz absente du dataset",
+    "0oV87yfN59g idée 131 : archive idee_0131.axz absente du dataset",
+    "0oV87yfN59g idée 132 : archive idee_0132.axz absente du dataset",
+    "0oV87yfN59g idée 139 : archive idee_0139.axz absente du dataset",
+    "0oV87yfN59g idée 140 : archive idee_0140.axz absente du dataset",
+    "0oV87yfN59g idée 141 : archive idee_0141.axz absente du dataset",
+    "0oV87yfN59g idée 146 : archive idee_0146.axz absente du dataset",
+    "0oV87yfN59g idée 149 : archive idee_0149.axz absente du dataset",
+    "0oV87yfN59g idée 158 : archive idee_0158.axz absente du dataset",
+    "0oV87yfN59g idée 159 : archive idee_0159.axz absente du dataset",
+    "0oV87yfN59g idée 162 : archive idee_0162.axz absente du dataset",
+    "0oV87yfN59g idée 165 : archive idee_0165.axz absente du dataset",
+    "0oV87yfN59g idée 202 : archive idee_0202.axz absente du dataset",
+    "0oV87yfN59g idée 203 : archive idee_0203.axz absente du dataset",
+    "0oV87yfN59g idée 205 : archive idee_0205.axz absente du dataset",
+    "0oV87yfN59g idée 206 : archive idee_0206.axz absente du dataset",
+    "0oV87yfN59g idée 207 : archive idee_0207.axz absente du dataset",
+    "0oV87yfN59g idée 208 : archive idee_0208.axz absente du dataset",
+    "0oV87yfN59g idée 211 : archive idee_0211.axz absente du dataset",
+    "0oV87yfN59g idée 214 : archive idee_0214.axz absente du dataset",
+    "0oV87yfN59g idée 216 : archive idee_0216.axz absente du dataset",
+    "0oV87yfN59g idée 217 : archive idee_0217.axz absente du dataset",
+    "0oV87yfN59g idée 225 : archive idee_0225.axz absente du dataset",
+    "0oV87yfN59g idée 236 : archive idee_0236.axz absente du dataset",
+    "0oV87yfN59g idée 249 : archive idee_0249.axz absente du dataset",
+    "c8dlJJuqcOQ idée 26 : archive idee_0026.axz absente du dataset",
+    "c8dlJJuqcOQ idée 28 : archive idee_0028.axz absente du dataset",
+    "c8dlJJuqcOQ idée 31 : archive idee_0031.axz absente du dataset",
+    "c8dlJJuqcOQ idée 33 : archive idee_0033.axz absente du dataset",
+    "c8dlJJuqcOQ idée 45 : archive idee_0045.axz absente du dataset",
+    "c8dlJJuqcOQ idée 49 : archive idee_0049.axz absente du dataset",
+    "c8dlJJuqcOQ idée 55 : archive idee_0055.axz absente du dataset",
+    "dnmdZOEGXe8 idée 7 : archive idee_0007.axz absente du dataset",
+    "fDzCHPWkou4 idée 27 : archive idee_0027.axz absente du dataset",
+    "fDzCHPWkou4 idée 35 : archive idee_0035.axz absente du dataset",
+    "fDzCHPWkou4 idée 39 : archive idee_0039.axz absente du dataset",
+    "fDzCHPWkou4 idée 41 : archive idee_0041.axz absente du dataset",
+    "fDzCHPWkou4 idée 44 : archive idee_0044.axz absente du dataset",
+    "fDzCHPWkou4 idée 50 : archive idee_0050.axz absente du dataset",
+    "fDzCHPWkou4 idée 53 : archive idee_0053.axz absente du dataset",
+    "fDzCHPWkou4 idée 55 : archive idee_0055.axz absente du dataset",
+    "fDzCHPWkou4 idée 68 : archive idee_0068.axz absente du dataset",
+    "fDzCHPWkou4 idée 71 : archive idee_0071.axz absente du dataset",
+    "fDzCHPWkou4 idée 82 : archive idee_0082.axz absente du dataset",
+    "fDzCHPWkou4 idée 87 : archive idee_0087.axz absente du dataset",
+    "fDzCHPWkou4 idée 88 : archive idee_0088.axz absente du dataset",
+    "fDzCHPWkou4 idée 90 : archive idee_0090.axz absente du dataset",
+    "fDzCHPWkou4 idée 92 : archive idee_0092.axz absente du dataset",
+    "fDzCHPWkou4 idée 95 : archive idee_0095.axz absente du dataset",
+    "fDzCHPWkou4 idée 96 : archive idee_0096.axz absente du dataset",
+    "fDzCHPWkou4 idée 104 : archive idee_0104.axz absente du dataset",
+    "fDzCHPWkou4 idée 106 : archive idee_0106.axz absente du dataset",
+    "fDzCHPWkou4 idée 163 : archive idee_0163.axz absente du dataset",
+    "fDzCHPWkou4 idée 164 : archive idee_0164.axz absente du dataset",
+    "fDzCHPWkou4 idée 188 : archive idee_0188.axz absente du dataset",
+    "fDzCHPWkou4 idée 224 : archive idee_0224.axz absente du dataset",
+    "fDzCHPWkou4 idée 225 : archive idee_0225.axz absente du dataset",
+    "fDzCHPWkou4 idée 226 : archive idee_0226.axz absente du dataset",
+    "fDzCHPWkou4 idée 243 : archive idee_0243.axz absente du dataset",
+    "fDzCHPWkou4 idée 245 : archive idee_0245.axz absente du dataset",
+    "WSAOK-saNAU idée 15 : archive idee_0015.axz absente du dataset",
+    "dg6bbyhFjhc idée 5 : archive idee_0005.axz absente du dataset",
+    "dg6bbyhFjhc idée 12 : archive idee_0012.axz absente du dataset",
+    "dg6bbyhFjhc idée 37 : archive idee_0037.axz absente du dataset",
+    "dg6bbyhFjhc idée 82 : archive idee_0082.axz absente du dataset",
+    "dg6bbyhFjhc idée 97 : archive idee_0097.axz absente du dataset",
+    "dg6bbyhFjhc idée 101 : archive idee_0101.axz absente du dataset",
+    "dg6bbyhFjhc idée 141 : archive idee_0141.axz absente du dataset",
+    "Tms3kCQiwQo idée 16 : archive idee_0016.axz absente du dataset",
+    "jC9SVUBk6Fw idée 1 : archive idee_0001.axz absente du dataset",
+    "jC9SVUBk6Fw idée 11 : archive idee_0011.axz absente du dataset",
+    "jC9SVUBk6Fw idée 12 : archive idee_0012.axz absente du dataset",
+    "jC9SVUBk6Fw idée 14 : archive idee_0014.axz absente du dataset",
+    "jC9SVUBk6Fw idée 19 : archive idee_0019.axz absente du dataset",
+    "jC9SVUBk6Fw idée 27 : archive idee_0027.axz absente du dataset",
+    "jbNtXEPs7a4 idée 17 : archive idee_0017.axz absente du dataset",
+    "jbNtXEPs7a4 idée 20 : archive idee_0020.axz absente du dataset",
+    "jbNtXEPs7a4 idée 26 : archive idee_0026.axz absente du dataset",
+    "jbNtXEPs7a4 idée 30 : archive idee_0030.axz absente du dataset",
+    "jbNtXEPs7a4 idée 57 : archive idee_0057.axz absente du dataset",
+    "AVOt4CCwAB4 idée 61 : archive idee_0061.axz absente du dataset",
+    "zeVq8Pt2JCc idée 54 : archive idee_0054.axz absente du dataset",
+    "zeVq8Pt2JCc idée 98 : archive idee_0098.axz absente du dataset",
+    "zeVq8Pt2JCc idée 153 : archive idee_0153.axz absente du dataset",
+    "zeVq8Pt2JCc idée 177 : archive idee_0177.axz absente du dataset",
+    "zeVq8Pt2JCc idée 217 : archive idee_0217.axz absente du dataset",
+    "zeVq8Pt2JCc idée 236 : archive idee_0236.axz absente du dataset",
+    "zeVq8Pt2JCc idée 259 : archive idee_0259.axz absente du dataset",
+    "Ua_Q5VY0tDo idée 16 : archive idee_0016.axz absente du dataset",
+    "Ua_Q5VY0tDo idée 17 : archive idee_0017.axz absente du dataset",
+    "Ua_Q5VY0tDo idée 32 : archive idee_0032.axz absente du dataset",
+    "Ua_Q5VY0tDo idée 38 : archive idee_0038.axz absente du dataset",
+    "H7buemdxULY idée 1 : archive idee_0001.axz absente du dataset",
+    "H7buemdxULY idée 17 : archive idee_0017.axz absente du dataset",
+    "H7buemdxULY idée 25 : archive idee_0025.axz absente du dataset",
+    "H7buemdxULY idée 26 : archive idee_0026.axz absente du dataset",
+    "wcZ7q219JS8 idée 7 : archive idee_0007.axz absente du dataset",
+    "wcZ7q219JS8 idée 21 : archive idee_0021.axz absente du dataset",
+    "wcZ7q219JS8 idée 26 : archive idee_0026.axz absente du dataset",
+    "DO_2lNje_bs idée 2 : archive idee_0002.axz absente du dataset",
+    "DO_2lNje_bs idée 6 : archive idee_0006.axz absente du dataset",
+    "DO_2lNje_bs idée 19 : archive idee_0019.axz absente du dataset",
+    "DO_2lNje_bs idée 40 : archive idee_0040.axz absente du dataset",
+    "DO_2lNje_bs idée 44 : archive idee_0044.axz absente du dataset",
+    "DO_2lNje_bs idée 69 : archive idee_0069.axz absente du dataset",
+    "DO_2lNje_bs idée 81 : archive idee_0081.axz absente du dataset",
+    "DO_2lNje_bs idée 148 : archive idee_0148.axz absente du dataset",
+    "DO_2lNje_bs idée 173 : archive idee_0173.axz absente du dataset"
+  ]
+}
