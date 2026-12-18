@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.4839,
+  "idee_recherchee": {
+    "numero": 14,
+    "id": 14,
+    "texte": "In the church courtyard of Santa María del Tule in southern Mexico stands a Montezuma cypress called El Árbol del Tule, only about 116 feet tall, less than half the height of General Sherman."
+  },
+  "video_id": "XgbbAKqo9fk",
+  "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+  "url_video": "https://www.youtube.com/watch?v=XgbbAKqo9fk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XgbbAKqo9fk&t=99s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xgbbakqo9fk-src",
+  "segment_id": 4,
+  "debut": 99.42,
+  "fin": 122.59,
+  "duree_s": 23.17,
+  "temps_estime": false,
+  "titre": "Meeting amateur pilot Ralph Flores",
+  "resume": "Early in 1963, Klaben met Ralph Flores, a 41-year-old Mexican-American aircraft mechanic and amateur pilot who wanted to leave Alaska for California. They agreed to share expenses and flew first to Whitehorse, capital of the Yukon Territory.",
+  "mots_cles": [
+    "Ralph Flores",
+    "amateur pilot",
+    "aircraft mechanic",
+    "1963",
+    "Whitehorse",
+    "Yukon Territory",
+    "shared flight"
+  ],
+  "texte": "Early in 1963, Klaben met a 41-year old Mexican-American amateur pilot by the name of Ralph Flores. He was an aircraft mechanic that hailed from California and he too wanted to get back home and leave Alaska. The pair agreed to share the expenses of the journey and off they went to their first destination which was the capital of the Yukon Territory, Whitehorse, the most populated place in that wild part of the world.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 47,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

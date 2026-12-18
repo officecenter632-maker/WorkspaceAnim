@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.4976,
+  "idee_recherchee": {
+    "numero": 14,
+    "id": 14,
+    "texte": "In the church courtyard of Santa María del Tule in southern Mexico stands a Montezuma cypress called El Árbol del Tule, only about 116 feet tall, less than half the height of General Sherman."
+  },
+  "video_id": "HDMAQqoMzfI",
+  "titre_video": "How Did the Dinosaurs Die?",
+  "url_video": "https://www.youtube.com/watch?v=HDMAQqoMzfI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=HDMAQqoMzfI&t=139s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-hdmaqqomzfi-src",
+  "segment_id": 8,
+  "debut": 139.58,
+  "fin": 161.8,
+  "duree_s": 22.22,
+  "temps_estime": false,
+  "titre": "The Chicxulub Crater confirms the theory",
+  "resume": "In 1991 a massive crater was discovered at the edge of the Yucatan Peninsula extending into the Gulf of Mexico. The Chicxulub Crater, 112 miles (180 km) wide and named for a nearby village, convinced many scientists and made the Alvarez hypothesis the widely accepted theory for the extinction of non-avian dinosaurs.",
+  "mots_cles": [
+    "Chicxulub Crater",
+    "Yucatan Peninsula",
+    "Gulf of Mexico",
+    "1991",
+    "112 miles",
+    "180 km",
+    "Alvarez hypothesis",
+    "non-avian dinosaurs"
+  ],
+  "texte": "In 1991, a massive meteor crater was discovered on the edge of the Yucatán Peninsula, extending into the Gulf of Mexico. The Chicxulub Crater, which was named for a nearby village, is 112 miles in diameter (180 km). For many in the scientific community, this crater confirms the Alvarez hypothesis--it has become the widely accepted theory for the extinction of non avian dinosaurs.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 44,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

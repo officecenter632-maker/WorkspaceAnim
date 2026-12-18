@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.4886,
+  "idee_recherchee": {
+    "numero": 14,
+    "id": 14,
+    "texte": "In the church courtyard of Santa María del Tule in southern Mexico stands a Montezuma cypress called El Árbol del Tule, only about 116 feet tall, less than half the height of General Sherman."
+  },
+  "video_id": "L-gAoGQrvp0",
+  "titre_video": "California Ran Out of Water, So They Re-Engineered the Entire State",
+  "url_video": "https://www.youtube.com/watch?v=L-gAoGQrvp0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=L-gAoGQrvp0&t=401s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-l-gaogqrvp0-src",
+  "segment_id": 11,
+  "debut": 401.18,
+  "fin": 443.54,
+  "duree_s": 42.36,
+  "temps_estime": false,
+  "titre": "Spanish Revival marketing and the fantasy mission past",
+  "resume": "The railroad barons run a psychological campaign hijacking the Spanish Revival, printing millions of brochures selling a peaceful Mediterranean lifestyle and a \"Path of the Padres\". Author Robert Senkewicz describes the invented fantasy of missions, happy Indians and a bucolic Arcadia, while the real boom rested on the decimation of native populations.",
+  "mots_cles": [
+    "Spanish Revival",
+    "brochures",
+    "Path of the Padres",
+    "Robert Senkewicz",
+    "missions",
+    "fantasy past",
+    "Arcadia",
+    "railroad marketing"
+  ],
+  "texte": "They launched a massive psychological campaign that hijacked the idea of the Spanish Revival. The printed millions of brochures promote a romantic idea of a peaceful, idyllic Mediterranean lifestyle on the California coast. New rail lines advertised to customers that they could take them on the “Path of the Padres”. Author Robert Senkewicz, who has extensively written about this time period in California, says, “these people create a fantasy past of the missions… the heroic evangelizing missionaries, and happy contented Indians… everybody was living together in this bucolic Arcadia.” The reality was pure horror. The state’s economic boom was mostly being built on the decimation of those populations and that lifestyle.",
+  "frames": {
+    "archive": null,
+    "nb": 85,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

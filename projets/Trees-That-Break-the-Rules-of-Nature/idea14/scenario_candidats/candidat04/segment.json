@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.4907,
+  "idee_recherchee": {
+    "numero": 14,
+    "id": 14,
+    "texte": "In the church courtyard of Santa María del Tule in southern Mexico stands a Montezuma cypress called El Árbol del Tule, only about 116 feet tall, less than half the height of General Sherman."
+  },
+  "video_id": "Ou_ZjQLUPoo",
+  "titre_video": "Everything You Need to Know About the Coming US-China War",
+  "url_video": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo&t=6623s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ou-zjqlupoo-src",
+  "segment_id": 161,
+  "debut": 6623.66,
+  "fin": 6652.96,
+  "duree_s": 29.3,
+  "temps_estime": false,
+  "titre": "The Spratly Islands and who occupies them",
+  "resume": "China says it moved around the South China Sea more than other claimants despite not being a seafaring nation. The Spratly Islands, a 164,000 square mile area named after 19th century British captain Richard Spratly, have military presences on about 100 reefs and atolls from the PRC, Malaysia, Taiwan, the Philippines and Vietnam.",
+  "mots_cles": [
+    "Spratly Islands",
+    "Richard Spratly",
+    "164,000 square miles",
+    "reefs and atolls",
+    "military presence",
+    "Malaysia",
+    "Taiwan",
+    "Vietnam"
+  ],
+  "texte": "historical claims. The country was never really a seafaring nation unlike Britain and France, but China said it did do a fair bit of moving around the South China Sea. [music] More so, it says than the other countries currently claiming space in the water. There are the Spratly Islands, [music] a 164,000 square mile area named after 19th century British sea captain named Richard Spratly. [music] Right now, there's a military presence on the 100 or so reefs and atolls not only from the PRC, but also Malaysia, Taiwan, [music] the Philippines, and Vietnam. Let's now",
+  "frames": {
+    "archive": null,
+    "nb": 58,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

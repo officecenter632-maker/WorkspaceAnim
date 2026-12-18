@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.4809,
+  "idee_recherchee": {
+    "numero": 14,
+    "id": 14,
+    "texte": "In the church courtyard of Santa María del Tule in southern Mexico stands a Montezuma cypress called El Árbol del Tule, only about 116 feet tall, less than half the height of General Sherman."
+  },
+  "video_id": "ZWbjwKfH-7o",
+  "titre_video": "Crazy Last Second Decisions That Changed World History",
+  "url_video": "https://www.youtube.com/watch?v=ZWbjwKfH-7o",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZWbjwKfH-7o&t=110s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zwbjwkfh-7o-src",
+  "segment_id": 2,
+  "debut": 110.4,
+  "fin": 187.12,
+  "duree_s": 76.72,
+  "temps_estime": false,
+  "titre": "Roosevelt is shot and gives a 53-minute speech",
+  "resume": "In 1912 Theodore Roosevelt was shot in the chest outside the Gilpatrick Hotel by a would-be assassin at five feet. He stopped the crowd from hurting the shooter, refused to go to the hospital, checked that the bullet had not hit his lung and delivered a 53-minute speech, showing his wound and joking about a bull moose.",
+  "mots_cles": [
+    "Theodore Roosevelt",
+    "assassination attempt",
+    "Gilpatrick Hotel",
+    "bull moose",
+    "53 minute speech",
+    "bullet wound",
+    "campaign event",
+    "Bull Moose campaign"
+  ],
+  "texte": "Teddy Roosevelt's Speech Makes Him Bulletproof “I do not care a rap for being shot, not a rap”. So recounted America's most badass president as he proceeded to deliver a 53 minute speech after being shot in the chest. Just before this, Roosevelt entered his car outside the Gilpatrick Hotel and stood up to wave to the throng of supporters around him. Suddenly from only five feet away, a would-be assassin fired a revolver, the bullet striking Roosevelt in the right breast. The crowd instantly fell upon the shooter in a frenzy, but above the raging din Roosevelt's voice roared out like a mighty lion, “Don't hurt him! Bring him here, I want to see him.” Incredibly, Roosevelt stopped the crowd from exacting vigilante justice on the man who had just tried to murder him. Even more incredibly, as his doctor ordered the driver to head straight for the hospital, Roosevelt said instead, “You get me to that speech.” Roosevelt coughed three times in his hand, and not seeing blood decided that the bullet hadn't penetrated his lung. Sticking a hand inside his jacket, he discovered a dime-sized hole from the slug on his chest. Paying it no mind, Roosevelt headed to his campaign event where he went on to quip, “I don't know whether you fully understand that I have just been shot.” Roosevelt then opened his jacket and showed the audience his bullet wound, remarking, “It takes more than that to kill a bull moose!”. He then promised to keep his speech short as a consequence, but delivered a 53 minute tirade anyways.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 154,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
