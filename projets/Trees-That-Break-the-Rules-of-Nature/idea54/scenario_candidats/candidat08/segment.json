@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5275,
+  "idee_recherchee": {
+    "numero": 54,
+    "id": 54,
+    "texte": "The ginkgo survives by being incredibly tough, while the next tree survives by being incredibly strange."
+  },
+  "video_id": "7uZcJs3YhMM",
+  "titre_video": "How Could You Defeat and Survive Candyman? You vs Monster Candyman (Candyman Horror Movie)",
+  "url_video": "https://www.youtube.com/watch?v=7uZcJs3YhMM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=7uZcJs3YhMM&t=45s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-7uzcjs3yhmm-src",
+  "segment_id": 2,
+  "debut": 45.68,
+  "fin": 60.16,
+  "duree_s": 14.48,
+  "temps_estime": false,
+  "titre": "Premise: how to defeat and survive Candyman",
+  "resume": "The narrator rewinds the scene: you summoned an ancient ghost you thought was an urban legend and now the hook-handed wraith is after your soul. The video frames its question: how can you defeat and survive Candyman?",
+  "mots_cles": [
+    "Candyman",
+    "urban legend",
+    "wraith",
+    "survive",
+    "defeat",
+    "You vs",
+    "premise",
+    "ghost"
+  ],
+  "texte": "But hold up, let's pump the brakes and press rewind. So, you called out to an ancient ghost refusing to believe it was anything more than an urban legend, now the hook-handed wraith is after your very soul. How are you going to defeat and survive Candyman?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 29,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

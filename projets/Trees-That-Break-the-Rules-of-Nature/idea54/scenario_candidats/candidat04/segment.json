@@ -1,0 +1,39 @@
+{
+  "rang": 4,
+  "score": 0.5397,
+  "idee_recherchee": {
+    "numero": 54,
+    "id": 54,
+    "texte": "The ginkgo survives by being incredibly tough, while the next tree survives by being incredibly strange."
+  },
+  "video_id": "o4YO_3-MIvA",
+  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+  "url_video": "https://www.youtube.com/watch?v=o4YO_3-MIvA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o4YO_3-MIvA&t=511s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-o4yo-3-miva-src",
+  "segment_id": 13,
+  "debut": 511.1,
+  "fin": 545.16,
+  "duree_s": 34.06,
+  "temps_estime": true,
+  "titre": "Humanity can survive nuclear winter",
+  "resume": "With a much smaller population, survivors might manage by hunting, fishing or worse. Like the Toba eruption, nuclear winter would act as a genetic bottleneck that humanity has the means to overcome.",
+  "mots_cles": [
+    "survival",
+    "extinction risk",
+    "cannibalism",
+    "genetic barrier",
+    "Toba",
+    "resilience"
+  ],
+  "texte": "But with a much reduced population, you might be able to rely on hunting and fishing to survive . If not, there are always billions of freshly fried human bodies lying around. A nuclear winter would destroy civilization and possibly push humanity to the brink of extinction. But this is not a threat we have n't faced before. As the Toba supervolcano showed us, we as a species have everything we need to survive and thrive in the face of any disaster. And because these disasters act as genetic barriers, our children will be even more capable of surviving whatever the future throws at them.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

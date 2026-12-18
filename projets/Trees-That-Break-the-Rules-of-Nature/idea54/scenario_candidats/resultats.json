@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 54,
+    "id": 54,
+    "texte": "The ginkgo survives by being incredibly tough, while the next tree survives by being incredibly strange."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5598,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.545,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 13,
+      "debut": 324.58,
+      "fin": 338.27,
+      "titre": "Conclusion: it depends how deep you have to go",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5404,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5397,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 13,
+      "debut": 511.1,
+      "fin": 545.16,
+      "titre": "Humanity can survive nuclear winter",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.534,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 191,
+      "debut": 9499.2,
+      "fin": 9549.52,
+      "titre": "Glass builds a log raft and travels downriver",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5298,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 116,
+      "debut": 5547.2,
+      "fin": 5606.24,
+      "titre": "Sea cucumber organs, holothurin and regrowth",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5291,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5275,
+      "video_id": "7uZcJs3YhMM",
+      "titre_video": "How Could You Defeat and Survive Candyman? You vs Monster Candyman (Candyman Horror Movie)",
+      "segment_id": 2,
+      "debut": 45.68,
+      "fin": 60.16,
+      "titre": "Premise: how to defeat and survive Candyman",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5261,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 8,
+      "debut": 161.63,
+      "fin": 176.76,
+      "titre": "Warm-water argument against survival undermined",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5232,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 203,
+      "debut": 10859.81,
+      "fin": 10906.51,
+      "titre": "Preparing for Alaska: gasoline, fuel stabilizer and spare tires",
+      "frames": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5298,
+  "idee_recherchee": {
+    "numero": 54,
+    "id": 54,
+    "texte": "The ginkgo survives by being incredibly tough, while the next tree survives by being incredibly strange."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=5547s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 116,
+  "debut": 5547.2,
+  "fin": 5606.24,
+  "duree_s": 59.04,
+  "temps_estime": false,
+  "titre": "Sea cucumber organs, holothurin and regrowth",
+  "resume": "The expelled organs can tangle the attacker's gills and may contain the poison holothurin. The sea cucumber survives because, like other echinoderms such as sea stars, it can regrow lost organs and appendages.",
+  "mots_cles": [
+    "holothurin",
+    "echinoderms",
+    "regeneration",
+    "sea star",
+    "regrow organs",
+    "sea cucumber",
+    "poison",
+    "sea urchins"
+  ],
+  "texte": "the sea cucumber ejects its intestines and other slimecoed [music] organs out of its anus and toward the threat. The organs can then get wrapped around the attacker and caught in its gills. This not only incapacitates the animal trying to eat the sea cucumber, but can also cause it to suffocate to death. The internal organs also sometimes contain a poison called holothurine, which can also be deadly to the sea cucumber's attacker. The craziest part is that once the sea cucumber ejects its internal organs [music] to defend itself, it will carry on as if nothing happened. The reason sea cucumbers don't die from this defense [music] mechanism is that they are echinoderms. Echinoderms also consist of creatures like sea stars, sea urchins, and blastoids, which can all regenerate damaged or lost body parts. A good example of [music] this is when a sea star loses one of its arms, it can regrow the entire appendage back. The sea cucumber uses this ability to regrow its internal organs after using its original set as a deadly net to deter or even kill a predator. The sea cucumber's defense mechanism is pretty insane, but there are a few animals that can top it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 118,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

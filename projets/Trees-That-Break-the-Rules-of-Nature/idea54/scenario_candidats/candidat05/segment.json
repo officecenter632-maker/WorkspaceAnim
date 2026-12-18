@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.534,
+  "idee_recherchee": {
+    "numero": 54,
+    "id": 54,
+    "texte": "The ginkgo survives by being incredibly tough, while the next tree survives by being incredibly strange."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=9499s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 191,
+  "debut": 9499.2,
+  "fin": 9549.52,
+  "duree_s": 50.32,
+  "temps_estime": false,
+  "titre": "Glass builds a log raft and travels downriver",
+  "resume": "Crawling for days eating berries and roots, Glass builds a makeshift raft from logs and plants and paddles along the river. After six weeks he reaches a camp, in a mock happy ending.",
+  "mots_cles": [
+    "makeshift raft",
+    "logs",
+    "river travel",
+    "berries and roots",
+    "six weeks",
+    "Hugh Glass",
+    "survival"
+  ],
+  "texte": "days pass like this with you crawling along the riverside with a few dozen maggots eating [music] your rotting flesh and you drink the water as you go and scavenge all the berries and roots you can find along the way. So far, you're still alive, but you're not getting anywhere fast. And your knees really hurt at this point. You need a plan, a big move to up the pace and get going. And that's when you have your second Eureka moment. You notice [music] a few good-sized logs nearby. Are you thinking what I'm thinking? In the classic Big Boss fashion, you make a makeshift [music] raft using the logs and a few pieces from plants. Noah would be proud. And on you go, paddling along. It's not the most comfortable boat in the world, but anything is better than crawling at this point. After six long weeks, somehow, against all odds, you make it. There were cheers and hugs all around, and emotions were high, and they all lived [music] happily ever after.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 101,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
