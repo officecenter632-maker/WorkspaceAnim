@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.5531,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "video_id": "yRgpAhc3WlA",
+  "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+  "url_video": "https://www.youtube.com/watch?v=yRgpAhc3WlA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=yRgpAhc3WlA&t=308s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yrgpahc3wla-src",
+  "segment_id": 12,
+  "debut": 308.87,
+  "fin": 325.09,
+  "duree_s": 16.22,
+  "temps_estime": false,
+  "titre": "Atom and nucleus stadium analogy",
+  "resume": "An atom is 100,000 times bigger than its nucleus. If the atom were the biggest NFL stadium in the US, the nucleus would be a marble in the middle of the field, which is still far from the Planck length.",
+  "mots_cles": [
+    "atom size",
+    "nucleus",
+    "NFL stadium analogy",
+    "marble",
+    "100,000 times",
+    "Planck length",
+    "scale comparison"
+  ],
+  "texte": "Fact Eleven! But the size of an atom is 100,000 times bigger than its nucleus. So, if the atom was the size of the biggest NFL stadium in the US, the nucleus would be a marble in the middle of the field. So that’s almost the size of a Planck Length, right?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 33,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

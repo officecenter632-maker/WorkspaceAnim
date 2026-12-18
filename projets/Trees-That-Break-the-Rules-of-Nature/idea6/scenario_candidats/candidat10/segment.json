@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5516,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "video_id": "TaYtBfDAqO0",
+  "titre_video": "How To ACTUALLY Survive Falling Out of an Airplane",
+  "url_video": "https://www.youtube.com/watch?v=TaYtBfDAqO0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=TaYtBfDAqO0&t=480s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-taytbfdaqo0-src",
+  "segment_id": 11,
+  "debut": 480.42,
+  "fin": 507.92,
+  "duree_s": 27.5,
+  "temps_estime": false,
+  "titre": "Choosing a landing surface",
+  "resume": "Look down for a landing area that gives: tree canopy, haystack, snow drift, swampland or grass; even power lines beat bare ground because they break the fall. Surfaces that spread or absorb impact over a longer time can mean broken bones instead of fatal internal organ trauma.",
+  "mots_cles": [
+    "landing area",
+    "tree canopy",
+    "haystack",
+    "snow drift",
+    "swamp",
+    "power lines",
+    "absorb impact",
+    "internal organ trauma"
+  ],
+  "texte": "Your next step is to look down for a suitable landing area. It’s best if you can land on or in anything that offers give such as a tree canopy, haystack or snow drift. Swampland or grass are better than plain ground. Even power lines are preferable to the ground, because they break your fall. Any ground cover that spreads your impact over a longer period, or absorbs it in stages, could mean the difference between a couple of broken bones and severe trauma to internal organs.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

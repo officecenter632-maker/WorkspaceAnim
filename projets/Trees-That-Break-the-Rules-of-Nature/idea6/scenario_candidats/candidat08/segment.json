@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5523,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=4961s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 103,
+  "debut": 4961.6,
+  "fin": 5008.96,
+  "duree_s": 47.36,
+  "temps_estime": false,
+  "titre": "#10 Sarcosuchus (SuperCroc)",
+  "resume": "Sarcosuchus imperator, nicknamed SuperCroc, reached 40 ft and 20,000 lb, dwarfing the 20-ft Lolong. Growth rings suggest one individual wasn't done growing at over 40 years old, so it may have grown even larger.",
+  "mots_cles": [
+    "Sarcosuchus",
+    "SuperCroc",
+    "giant crocodile",
+    "40 feet",
+    "Lolong",
+    "growth rings",
+    "prehistoric crocodile",
+    "20,000 lb"
+  ],
+  "texte": "over 20 feet long, a saltwater crocodile named Lolong is the largest officially recorded crocodile ever discovered. Yet, Lolong would have been nothing more than a moderatelysized meal for Sarasucus, which reached [music] 40 feet and weighed 20,000 lb. Because crocodiles are one of the few species of animals on Earth that never stopped growing, it's actually not known if Super Croc, as Sarosucus is nicknamed, could grow even larger than this. Scientists conducting tests on the growth rings of one Sarasucus' remains discovered that the giant crocodile wasn't done growing yet, even though it was over 40 years old when it died. With modern saltwater crocs living for up to 70 years, [music] it's quite possible that scientists have simply not discovered enough Sarosucus' remains to discover how truly monstrous these super crocs grew. [music] Number",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 94,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

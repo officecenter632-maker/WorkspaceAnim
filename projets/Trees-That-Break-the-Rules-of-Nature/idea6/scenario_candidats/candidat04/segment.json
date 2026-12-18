@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5652,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "video_id": "Ua_Q5VY0tDo",
+  "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+  "url_video": "https://www.youtube.com/watch?v=Ua_Q5VY0tDo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ua_Q5VY0tDo&t=456s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ua-q5vy0tdo-src",
+  "segment_id": 16,
+  "debut": 456.8,
+  "fin": 491.36,
+  "duree_s": 34.56,
+  "temps_estime": false,
+  "titre": "The Amazon is longer than the Nile",
+  "resume": "Fact 37: the Nile looks like the longest river from space, but multiple studies suggest the Amazon is longer. Its tributaries and dense rainforest made it hard to measure, and it wins by only about 65 miles (105 km).",
+  "mots_cles": [
+    "longest river",
+    "Nile",
+    "Amazon River",
+    "tributaries",
+    "rainforest",
+    "river length",
+    "105 km"
+  ],
+  "texte": "37. While the Nile is certainly impressive, and looks the longest from space, it’s not the longest river in the world. There have been multiple studies that suggest that the much-harder-to-visually-gauge Amazon River is longer. Because the Amazon has multiple tributaries, and incredibly dense rainforest cover, it’s taken a much longer time to accurately measure it down to the last inch. And the data shows that the Amazon wins… but not by much. Just 65 miles (105 km) But it’s enough to be crowned the longest river in the world. Beyond record-breaking rivers, people can’t even agree on basic facts about them…",
+  "frames": {
+    "archive": null,
+    "nb": 69,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

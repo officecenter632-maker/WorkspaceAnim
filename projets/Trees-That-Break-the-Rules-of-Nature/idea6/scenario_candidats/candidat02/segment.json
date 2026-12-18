@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5734,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "video_id": "jC9SVUBk6Fw",
+  "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+  "url_video": "https://www.youtube.com/watch?v=jC9SVUBk6Fw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jC9SVUBk6Fw&t=1027s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jc9svubk6fw-src",
+  "segment_id": 27,
+  "debut": 1027.92,
+  "fin": 1078.0,
+  "duree_s": 50.08,
+  "temps_estime": false,
+  "titre": "The secondary skylight and Earth overhead",
+  "resume": "About 100 feet (30 m) ahead the ceiling cracks open and diffuse gray-blue Earthlight shines through. The secondary skylight is 10 feet (3 m) wide at its widest with rough basalt ledges for handholds, and Earth in full phase hangs directly overhead.",
+  "mots_cles": [
+    "secondary skylight",
+    "Earthlight",
+    "ceiling fissure",
+    "10 feet wide",
+    "basalt handholds",
+    "Earth overhead",
+    "relief"
+  ],
+  "texte": "You look up. 100 feet (30 meters) ahead of you the ceiling cracks open. It’s a small fissure, maybe a few feet wide. But it’s running perpendicular to the tube. And through it, somehow, light. It’s gray and blue and diffuse. Earthlight pressing deep through a hole in the Moon. You rush toward it. The compromised boot fires off a bevy of frantic warnings into your visor. You run anyway. Your legs are making this decision for you. The secondary skylight opens up above you, 10 feet (3 meters) across at its widest. It narrows back down to a slot at one end. The walls are rough basalt, fractured by geological time into ledges and cracks and handholds that have been waiting for this very moment. You stop at the base and tilt your helmet back. Improbably, Earth is directly overhead. It’s in full phase, a blue-and-white orb so tantalizingly close you can hardly bear to look at it.",
+  "frames": {
+    "archive": null,
+    "nb": 100,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

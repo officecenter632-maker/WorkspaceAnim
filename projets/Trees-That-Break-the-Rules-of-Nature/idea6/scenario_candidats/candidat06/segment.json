@@ -1,0 +1,39 @@
+{
+  "rang": 6,
+  "score": 0.5556,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "video_id": "yRgpAhc3WlA",
+  "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+  "url_video": "https://www.youtube.com/watch?v=yRgpAhc3WlA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=yRgpAhc3WlA&t=325s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yrgpahc3wla-src",
+  "segment_id": 13,
+  "debut": 325.09,
+  "fin": 340.59,
+  "duree_s": 15.5,
+  "temps_estime": false,
+  "titre": "Planck length is far smaller still",
+  "resume": "The Planck length is a quadrillion times smaller than a nucleus, requiring the stadium and marble trick again. If the whole Earth were the size of an atom, a Planck length would be smaller than a proton at the Earth's core.",
+  "mots_cles": [
+    "Planck length",
+    "quadrillion times smaller",
+    "proton",
+    "Earth as an atom",
+    "size analogy",
+    "smallest scale"
+  ],
+  "texte": "Fact Twelve! Nope! You need to go a quadrillion times smaller than that and then do the football stadium and marble trick again. If the whole Earth was the size of an atom, a Planck Length would be smaller than a proton in the core of the Earth.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 31,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

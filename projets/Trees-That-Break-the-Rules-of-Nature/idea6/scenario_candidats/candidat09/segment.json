@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5518,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "video_id": "yRgpAhc3WlA",
+  "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+  "url_video": "https://www.youtube.com/watch?v=yRgpAhc3WlA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=yRgpAhc3WlA&t=290s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-yrgpahc3wla-src",
+  "segment_id": 11,
+  "debut": 290.8,
+  "fin": 308.87,
+  "duree_s": 18.07,
+  "temps_estime": false,
+  "titre": "Planck length compared to dust and Earth",
+  "resume": "To illustrate how small the Planck length is, the narration compares a speck of dust to the Earth. On a log scale that dust speck sits halfway between the mass of the Earth and the mass of an atom.",
+  "mots_cles": [
+    "Planck length",
+    "speck of dust",
+    "log scale",
+    "Earth mass",
+    "atom mass",
+    "size comparison",
+    "scale"
+  ],
+  "texte": "Fact Ten! If you want to understand just how small the Planck Length really is, picture a speck of dust by your window. Compare that speck of dust to the size of the Earth. It’s tiny! But on a log scale, that speck of dust is the halfway point between the mass of the Earth and the mass of an atom.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 36,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

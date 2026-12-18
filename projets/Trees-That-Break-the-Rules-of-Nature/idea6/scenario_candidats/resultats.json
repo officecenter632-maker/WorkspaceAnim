@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.582,
+      "video_id": "dg6bbyhFjhc",
+      "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+      "segment_id": 82,
+      "debut": 3954.33,
+      "fin": 4030.87,
+      "titre": "Slenderman's appearance and abilities",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5734,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 27,
+      "debut": 1027.92,
+      "fin": 1078.0,
+      "titre": "The secondary skylight and Earth overhead",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5661,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5652,
+      "video_id": "Ua_Q5VY0tDo",
+      "titre_video": "50 Geography Facts That Are Fake (But You Believed Them)",
+      "segment_id": 16,
+      "debut": 456.8,
+      "fin": 491.36,
+      "titre": "The Amazon is longer than the Nile",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5566,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 99,
+      "debut": 4766.24,
+      "fin": 4824.16,
+      "titre": "#14 Titanoboa",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5556,
+      "video_id": "yRgpAhc3WlA",
+      "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+      "segment_id": 13,
+      "debut": 325.09,
+      "fin": 340.59,
+      "titre": "Planck length is far smaller still",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5531,
+      "video_id": "yRgpAhc3WlA",
+      "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+      "segment_id": 12,
+      "debut": 308.87,
+      "fin": 325.09,
+      "titre": "Atom and nucleus stadium analogy",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5523,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 103,
+      "debut": 4961.6,
+      "fin": 5008.96,
+      "titre": "#10 Sarcosuchus (SuperCroc)",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5518,
+      "video_id": "yRgpAhc3WlA",
+      "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+      "segment_id": 11,
+      "debut": 290.8,
+      "fin": 308.87,
+      "titre": "Planck length compared to dust and Earth",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5516,
+      "video_id": "TaYtBfDAqO0",
+      "titre_video": "How To ACTUALLY Survive Falling Out of an Airplane",
+      "segment_id": 11,
+      "debut": 480.42,
+      "fin": 507.92,
+      "titre": "Choosing a landing surface",
+      "frames": true
+    }
+  ]
+}

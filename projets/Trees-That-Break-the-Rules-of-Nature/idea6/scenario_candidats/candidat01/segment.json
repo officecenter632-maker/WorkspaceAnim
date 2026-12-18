@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.582,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "Being tall isn't the same as being big: a tree about 100 feet shorter than Hyperion is so massive it makes Hyperion look skinny."
+  },
+  "video_id": "dg6bbyhFjhc",
+  "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+  "url_video": "https://www.youtube.com/watch?v=dg6bbyhFjhc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dg6bbyhFjhc&t=3954s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dg6bbyhfjhc-src",
+  "segment_id": 82,
+  "debut": 3954.33,
+  "fin": 4030.87,
+  "duree_s": 76.54,
+  "temps_estime": false,
+  "titre": "Slenderman's appearance and abilities",
+  "resume": "Slenderman's abilities keep changing with the myth. He is over 180 cm tall, thin, in a suit and tie, with very long arms and bony fingers, and no face. He can sprout tentacles, teleport, is stronger than an adult and invulnerable to damage.",
+  "mots_cles": [
+    "Slenderman",
+    "appearance",
+    "faceless",
+    "tentacles",
+    "teleportation",
+    "invulnerable",
+    "long arms",
+    "suit and tie"
+  ],
+  "texte": "Being a product of the tulpa effect, Slenderman's abilities are difficult to determine, because they are constantly changing when new ideas about the myth are added him. Physically, Slenderman is tall over 180 cm and always dressed in what looks like an elegant suit with tie. His strange height emphasized by hands that are so long, which he reaches to his knees, like gorilla, but he stands straight like a man . The fingers on each hand are extremely long and bony, which gives it bizarre and nightmarish in appearance. As the name suggests, Slenderman is very thin, and what's most embarrassing is that complete absence of any facial features . No eyes, mouth, ears or nose. Its the face is just empty space, as if A white bag was placed over the man's head. Initially, Slenderman could emit tentacles from your body or just turn your limbs into tentacles which he used to grab the victim or to subdue her by force. He also capable of moving extremely quickly, although it seems to prefer just teleportation from one place to another, and we we can't blame him for that, because it's would definitely be our favorite way movement. Despite his thin build, he stronger than an adult and, it seems , completely invulnerable to any damage, which makes fighting him really heavy.",
+  "frames": {
+    "archive": null,
+    "nb": 153,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}
