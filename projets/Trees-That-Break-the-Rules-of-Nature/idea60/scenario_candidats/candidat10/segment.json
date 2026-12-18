@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.4785,
+  "idee_recherchee": {
+    "numero": 60,
+    "id": 60,
+    "texte": "The dragon's blood tree only looks violent; the next tree actually is."
+  },
+  "video_id": "dg6bbyhFjhc",
+  "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+  "url_video": "https://www.youtube.com/watch?v=dg6bbyhFjhc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dg6bbyhFjhc&t=4859s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dg6bbyhfjhc-src",
+  "segment_id": 101,
+  "debut": 4859.69,
+  "fin": 4927.94,
+  "duree_s": 68.25,
+  "temps_estime": false,
+  "titre": "Valak's history: Vatican seal and the nuns' monastery",
+  "resume": "Valak was killed by a Vatican demon-hunting team, who sealed the rift with the blood of Christ. After the monastery was bombed in World War II the rift reopened, Valak took the form of a nun to mock the pious nuns, killed most by 1952, was sealed again, and was later released by a Satanist.",
+  "mots_cles": [
+    "Valak history",
+    "Vatican",
+    "blood of Christ",
+    "World War II",
+    "nuns",
+    "1952",
+    "Satanist",
+    "demonic rift"
+  ],
+  "texte": "Here's why you really should read reviews on Yelp. Although the Duke managed to summon Valaka from hell, later killed by an elite Vatican task force to combat demons. Vatican priests sealed the demonic rift by sprinkling his blood of Christ, one of the most powerful and sacred relics Vatican. However, hundreds of years later, under during World War II, monastery bombed, the rift opened, allowing Balak to enter our world again world. Having captured the monastery where they lived pious nuns, Balak took the form of nuns to mock their faith, and also because the nuns' clothes look really creepy. Over the years, Balak persecuted the monastery, while the nuns tried to beg for salvation from evil spirit, but in vain. By 1952 he had killed several nuns, leaving only two in alive. Personally, we would have run away a long time ago. before the first murder, but perhaps in The nuns simply didn't have a working car. After a time corresponding to the duration feature film, Valaka again sealed with the blood of Christ. Although he is later released by a devotee Satanist, Balak, President of Hell, # not the president of our hell, now he will come for your soul. So how exactly are you going to",
+  "frames": {
+    "archive": null,
+    "nb": 136,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

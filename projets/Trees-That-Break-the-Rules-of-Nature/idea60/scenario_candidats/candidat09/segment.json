@@ -1,0 +1,39 @@
+{
+  "rang": 9,
+  "score": 0.4791,
+  "idee_recherchee": {
+    "numero": 60,
+    "id": 60,
+    "texte": "The dragon's blood tree only looks violent; the next tree actually is."
+  },
+  "video_id": "ruXxvqZOslI",
+  "titre_video": "Could You Survive the Bite of the World's Most Venomous Snake?",
+  "url_video": "https://www.youtube.com/watch?v=ruXxvqZOslI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ruXxvqZOslI&t=474s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ruxxvqzosli-src",
+  "segment_id": 18,
+  "debut": 474.48,
+  "fin": 507.52,
+  "duree_s": 33.04,
+  "temps_estime": true,
+  "titre": "Death by boomslang venom",
+  "resume": "Once massive bleeding has set in, doctors can do nothing and vital organs shut down from blood loss, for example through a flooded brain or fluid-filled lungs. Without antivenom, boomslang venom kills within 24 hours.",
+  "mots_cles": [
+    "organ failure",
+    "blood loss",
+    "death",
+    "24 hours",
+    "no antivenom",
+    "boomslang"
+  ],
+  "texte": "You plead with the doctors to help you, but at this point, there is nothing they can do. It’s too late. The venom from the boomslang has caused unstoppable bleeding throughout every part of your body. As the minutes tick by, you continue to bleed both externally and internally. Eventually, your body can’t cope with the loss of blood anymore, and your vital organs shut down. There are a number of organs that can fail and lead to your death in this snake bite scenario. Perhaps your brain was flooded by blood or your lungs filled with fluids. Regardless, the outcome is the same. Without the antivenom present, boomslang venom kills you in less than 24 hours after being bitten.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 67,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

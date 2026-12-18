@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.4941,
+  "idee_recherchee": {
+    "numero": 60,
+    "id": 60,
+    "texte": "The dragon's blood tree only looks violent; the next tree actually is."
+  },
+  "video_id": "DKO-U2Cc_i0",
+  "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
+  "url_video": "https://www.youtube.com/watch?v=DKO-U2Cc_i0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DKO-U2Cc_i0&t=2042s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dko-u2cc-i0-src",
+  "segment_id": 28,
+  "debut": 2042.05,
+  "fin": 2071.97,
+  "duree_s": 29.92,
+  "temps_estime": true,
+  "titre": "Days 80 to 91: the treeline and Echelon's red headquarters",
+  "resume": "At the edge of the forest at night, when agents and drones hunt, the narrator looks back at the dark city where only Echelon's headquarters glows red like a warning. They camp in the forest to rest, heal and grieve.",
+  "mots_cles": [
+    "treeline",
+    "forest camp",
+    "Echelon headquarters",
+    "red glow",
+    "night hunting",
+    "grieving",
+    "days 80 to 91"
+  ],
+  "texte": "Days 80 to 91. We stood at the edge of the treeine. Night was falling and that was when it became the most dangerous. That's when the agents and drones hunted. I looked back at the city thinking about everything that had changed. The buildings and the skyscrapers were merging with the inky black knight devoid of power. All except one. Echelon's headquarters loomed over the ruins and it was glowing red. Not like a beacon. It was a warning. We walked slowly into the forest and set up camp. We needed to rest, to heal, to grieve.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 59,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

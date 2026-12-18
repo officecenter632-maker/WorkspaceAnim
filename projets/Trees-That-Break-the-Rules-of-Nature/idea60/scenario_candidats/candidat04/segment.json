@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.4982,
+  "idee_recherchee": {
+    "numero": 60,
+    "id": 60,
+    "texte": "The dragon's blood tree only looks violent; the next tree actually is."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=1874s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 46,
+  "debut": 1874.56,
+  "fin": 1969.44,
+  "duree_s": 94.88,
+  "temps_estime": false,
+  "titre": "Corbett tracks and kills the Champawat tigress",
+  "resume": "Corbett arrived at Champawat armed with a rifle and a mustache and found villagers barricaded in their homes. After the tigress killed a 16-year-old girl, he followed the blood trail and shot her, ending a reign of terror.",
+  "mots_cles": [
+    "Corbett",
+    "Champawat",
+    "tigress killed",
+    "16-year-old girl",
+    "blood trail",
+    "rifle",
+    "villagers barricaded"
+  ],
+  "texte": "Bengal tigers weigh on average about 300 lb and are 8 ft long from head to tail. When hunting the single deadliest tiger to ever stock humans, you'd think that Corbett would have equipped himself with perhaps a suit of T45 power armor, or at minimum a tactical nuclear weapon or two. But instead, Corbett took off into the deep jungle armed with nothing more than his trusty rifle and a proper gloriously British mustache. Corbett tracked the tiger down to a village named Chawat, where he discovered that the locals had fortified themselves at home. Tiger roars had been heard in the jungle, and by now the tigress's reputation was so fierce that nobody dared to leave home, unless absolutely necessary. Some of the people had not left home for nearly a week. Soon after his arrival, though, the tigress struck again, this time, killing a 16-year-old girl and dragging her lifeless body into the jungle to feed. This proved to be the last mistake the tigress [music] would ever make, though, as she left behind tracks which were easy for Corbett to track and follow. Splashes of blood from the victim also helped mark the tiger's path. After a few hours of tracking, Corbett ran straight into [music] the tigris, interrupting her feasting, and the two immediately engaged in a duel to the death. The tigris left and lashed out with a razor-sharp claws while Corbett deafly parried with his hunting rifle and counterattacked. Men and beast danced and weaved around each other in a deadly dance of death. Claws and blades flashing, lashing out at each other, seeking an opening to land a mortal strike. Just kidding. Corbett pretty much just shot the tigers in the face because that's how guns work. And just like that, the reign of one of the deadliest tigers in history was over.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 189,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "rang": 3,
+  "score": 0.5067,
+  "idee_recherchee": {
+    "numero": 60,
+    "id": 60,
+    "texte": "The dragon's blood tree only looks violent; the next tree actually is."
+  },
+  "video_id": "ruXxvqZOslI",
+  "titre_video": "Could You Survive the Bite of the World's Most Venomous Snake?",
+  "url_video": "https://www.youtube.com/watch?v=ruXxvqZOslI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ruXxvqZOslI&t=161s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ruxxvqzosli-src",
+  "segment_id": 7,
+  "debut": 161.04,
+  "fin": 201.52,
+  "duree_s": 40.48,
+  "temps_estime": false,
+  "titre": "Two scenarios: boomslang and inland taipan",
+  "resume": "Two bite scenarios compare a hemotoxic snake, the boomslang, with a neurotoxic one, the inland taipan, often considered the deadliest snake in the world. In both, the victim could die within hours without antivenom.",
+  "mots_cles": [
+    "boomslang",
+    "inland taipan",
+    "hemotoxin",
+    "neurotoxin",
+    "deadliest snake",
+    "antivenom"
+  ],
+  "texte": "We are going to make you the victim of two different snake bites. This is because we need to find out what happens if you are bit by a deadly snake that uses haemotoxins versus a snake that uses neurotoxins in its venom. Both are deadly, so it’s important to pay attention so that you know exactly what will happen to your body and how to survive these snake attacks. In the first venomous snake bite scenario, you will be bitten by the boomslang snake, which has injected you with an incredibly powerful and deadly hemotoxin. In the second scenario, you will be bitten by an inland taipan, which is often considered the most deadly snake in the entire world due to the incredibly deadly nature of the neurotoxins in its venom. In both scenarios, you could be dead within hours if you don’t receive the antivenom in time.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

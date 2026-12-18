@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.4865,
+  "idee_recherchee": {
+    "numero": 60,
+    "id": 60,
+    "texte": "The dragon's blood tree only looks violent; the next tree actually is."
+  },
+  "video_id": "tNTaWbbvfcg",
+  "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+  "url_video": "https://www.youtube.com/watch?v=tNTaWbbvfcg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=tNTaWbbvfcg&t=266s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tntawbbvfcg-src",
+  "segment_id": 9,
+  "debut": 266.13,
+  "fin": 338.12,
+  "duree_s": 71.99,
+  "temps_estime": true,
+  "titre": "Ants Climbing the Arm Unnoticed",
+  "resume": "While the narrator watches the Humvee, his hand has punched into a fire ant nest in the rotten wood. The angry ants attack the leather glove without effect and march up the sealed sleeve toward his neck, the only opening, while he stays motionless and unaware until he feels sharp pains on his neck.",
+  "mots_cles": [
+    "fire ant nest",
+    "angry ants",
+    "glove",
+    "sleeve",
+    "neck",
+    "motionless",
+    "first stings",
+    "unaware"
+  ],
+  "texte": "as I am carefully watching the Humvee move in our direction I'm not paying attention to my left hand unbeknownst to me when I reached out to brace myself against the fallen tree truck to stop my roll I punched into the soft rotting wood and straight into a nest of fire ants the ants are now angry extremely angry and they are on the warpath dozens upon dozens of them have already begun attacking my gloved hand but thanks to the tough leather I feel nothing now they're moving their way up my hand to my arm and because my uniform is sealed at the wrists they can't find a way in they can only keep marching up my arm closer and closer to my neck and the only entry point to attack my body and I am completely unaware that any of this is happening the Humvee is moving slowly the person in the turret carefully scanning with binoculars he looks in our direction and I remain utterly motionless holding my breath so that I don't accidentally make a small leaf or twig move as I inhale then I feel a sharp pain on my neck a moment later a second sharp pain great some bug just bit me and it's probably still crawling around on me I just hope it's not venomous and I pushed the thought away I can't move I can't give myself away I can't fail my training",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 144,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
