@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.6218,
+  "idee_recherchee": {
+    "numero": 47,
+    "id": 47,
+    "texte": "The claim that Pando is 80,000 years old was never based on real evidence; aspens have grown there for at least 9,000 years, and a recent genetic study puts Pando between 12,000 and 37,000 years old."
+  },
+  "video_id": "HDMAQqoMzfI",
+  "titre_video": "How Did the Dinosaurs Die?",
+  "url_video": "https://www.youtube.com/watch?v=HDMAQqoMzfI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=HDMAQqoMzfI&t=80s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-hdmaqqomzfi-src",
+  "segment_id": 5,
+  "debut": 80.88,
+  "fin": 95.06,
+  "duree_s": 14.18,
+  "temps_estime": false,
+  "titre": "Time gap comparison: Stegosaurus, T-rex and humans",
+  "resume": "The 80 million years separating Stegosaurus and Tyrannosaurus is greater than the 66 million years separating Tyrannosaurus from modern humanity. The video presents this as a mind-bending fact about deep time.",
+  "mots_cles": [
+    "deep time",
+    "80 million years",
+    "66 million years",
+    "Stegosaurus",
+    "Tyrannosaurus",
+    "modern humans",
+    "time comparison"
+  ],
+  "texte": "Try to wrap your mind around this crazy fact--the time period separating the existence of Stegosaurus and Tyrannosaurus (80 million years) is greater than the time period separating Tyrannosaurus and modern humanity or you (66 million years).",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 29,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.6695,
+  "idee_recherchee": {
+    "numero": 47,
+    "id": 47,
+    "texte": "The claim that Pando is 80,000 years old was never based on real evidence; aspens have grown there for at least 9,000 years, and a recent genetic study puts Pando between 12,000 and 37,000 years old."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=54s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 4,
+  "debut": 54.67,
+  "fin": 69.06,
+  "duree_s": 14.39,
+  "temps_estime": false,
+  "titre": "Megalodon size and extinction date",
+  "resume": "Most scientists believe the Megalodon went extinct about 2 million years ago. It grew up to 59 feet (18 m) long and had teeth 7 inches (18 cm) long.",
+  "mots_cles": [
+    "Megalodon",
+    "extinct 2 million years ago",
+    "59 feet",
+    "18 meters",
+    "teeth",
+    "7 inches",
+    "size"
+  ],
+  "texte": "Most scientists believe the Megalodon went extinct around 2 million years ago- and that's good news for anybody who enjoys taking dips in the ocean as these monsters grew to sizes up to 59 feet in length (18 meters) and sported teeth seven inches (18 cm) long!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 29,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

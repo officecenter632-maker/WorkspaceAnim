@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.631,
+  "idee_recherchee": {
+    "numero": 47,
+    "id": 47,
+    "texte": "The claim that Pando is 80,000 years old was never based on real evidence; aspens have grown there for at least 9,000 years, and a recent genetic study puts Pando between 12,000 and 37,000 years old."
+  },
+  "video_id": "B3VHd2D-SLM",
+  "titre_video": "\"Bloody Mary\" Mary I of England",
+  "url_video": "https://www.youtube.com/watch?v=B3VHd2D-SLM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=B3VHd2D-SLM&t=686s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-b3vhd2d-slm-src",
+  "segment_id": 18,
+  "debut": 686.65,
+  "fin": 728.27,
+  "duree_s": 41.62,
+  "temps_estime": false,
+  "titre": "Mary's appearance, age and a political match",
+  "resume": "At 38, Mary was considered unattractive, her looks worn by years of suffering, as a Spaniard's unflattering description reports. Her child-bearing years were running out and Philip very likely married her for political gain rather than love.",
+  "mots_cles": [
+    "Mary I appearance",
+    "age 38",
+    "Spaniard description",
+    "Philip II",
+    "political marriage",
+    "unloved",
+    "child-bearing"
+  ],
+  "texte": "The now 38-year-old Mary was not exactly perceived as attractive. Far from it actually, as the charms of her face had faded from years of intense mental pain and suffering. One Spaniard reportedly remarked, “the Queen is not pretty, not at all, is low, fragile structure instead of fat, with very white hair and blond, has no eyebrows, is holy, she dresses very badly.” She was also getting older and her child-bearing years were quickly slipping away. Though it is a harsh sentiment, Phillip very likely only married Mary for political gain, not for love. This is made all the more sad when you consider that she had also gone through a period of feeling unloved by her father. It seemed she could not catch a break. Life had not been good to her and her misfortunes would only continue.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

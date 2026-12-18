@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.6274,
+  "idee_recherchee": {
+    "numero": 47,
+    "id": 47,
+    "texte": "The claim that Pando is 80,000 years old was never based on real evidence; aspens have grown there for at least 9,000 years, and a recent genetic study puts Pando between 12,000 and 37,000 years old."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=4601s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 95,
+  "debut": 4601.68,
+  "fin": 4640.0,
+  "duree_s": 38.32,
+  "temps_estime": false,
+  "titre": "Evidence: HMS Challenger megalodon teeth",
+  "resume": "In 1875 HMS Challenger dredged up megalodon teeth later dated to 10,000 to 15,000 years ago, suggesting megalodon survived past the ice age. Because shark skeletons are cartilage and only teeth fossilize, finding evidence of a modern megalodon is very unlikely.",
+  "mots_cles": [
+    "HMS Challenger",
+    "1875",
+    "megalodon teeth",
+    "10,000 years old",
+    "cartilage",
+    "fossil evidence",
+    "deep sea expedition",
+    "ice age survival"
+  ],
+  "texte": "1875, the HMS Challenger, out on a deep sea expedition, dredged up a pair of megalodon teeth, which were later dated as being 10,000 to 15,000 years old. This moves the date up for the last living megalodon to just before the start of human civilization. And if one megalodon survived past the ice age, then it's not a stretch of the imagination to believe that others did, too, and may continue to thrive in the deepest depths. Unfortunately, because shark skeletons are made up of cartilage, which quickly disintegrates in seawater, only teeth survive a megalodon's death. So, the odds of finding teeth from modern megalodons lurking in extremely deep water are astronomically low. [music] Yet,",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 76,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

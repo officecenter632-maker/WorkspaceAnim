@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 47,
+    "id": 47,
+    "texte": "The claim that Pando is 80,000 years old was never based on real evidence; aspens have grown there for at least 9,000 years, and a recent genetic study puts Pando between 12,000 and 37,000 years old."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6695,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 4,
+      "debut": 54.67,
+      "fin": 69.06,
+      "titre": "Megalodon size and extinction date",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6467,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 20,
+      "debut": 1086.6,
+      "fin": 1154.8,
+      "titre": "The Toba eruption and the genetic bottleneck debate",
+      "frames": false
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6368,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 109,
+      "debut": 5195.04,
+      "fin": 5247.84,
+      "titre": "#4 Megalodon",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6336,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 12,
+      "debut": 237.11,
+      "fin": 268.42,
+      "titre": "HMS Challenger Megalodon teeth dated 10,000 years old",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.631,
+      "video_id": "B3VHd2D-SLM",
+      "titre_video": "\"Bloody Mary\" Mary I of England",
+      "segment_id": 18,
+      "debut": 686.65,
+      "fin": 728.27,
+      "titre": "Mary's appearance, age and a political match",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6274,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 95,
+      "debut": 4601.68,
+      "fin": 4640.0,
+      "titre": "Evidence: HMS Challenger megalodon teeth",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6242,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 6,
+      "debut": 217.36,
+      "fin": 258.24,
+      "titre": "First kills in the 1970s and bodies left uneaten",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6228,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 94,
+      "debut": 4576.32,
+      "fin": 4601.68,
+      "titre": "Living fossils: megamouth shark and coelacanth",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6218,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 5,
+      "debut": 80.88,
+      "fin": 95.06,
+      "titre": "Time gap comparison: Stegosaurus, T-rex and humans",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.6197,
+      "video_id": "LOL1Kwd9rnk",
+      "titre_video": "Gorilla vs Bear - Who Would Win? - Animal Comparison",
+      "segment_id": 10,
+      "debut": 147.51,
+      "fin": 159.59,
+      "titre": "Lifespan and picking adults in their prime",
+      "frames": true
+    }
+  ]
+}
