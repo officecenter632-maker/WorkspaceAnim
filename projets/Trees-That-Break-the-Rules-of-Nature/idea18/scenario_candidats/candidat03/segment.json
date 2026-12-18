@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.4886,
+  "idee_recherchee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "video_id": "Tms3kCQiwQo",
+  "titre_video": "How a 25-Year-Old AI Boy Genius Lost $35 BILLION in 72 Hours",
+  "url_video": "https://www.youtube.com/watch?v=Tms3kCQiwQo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Tms3kCQiwQo&t=485s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tms3kcqiwqo-src",
+  "segment_id": 16,
+  "debut": 485.96,
+  "fin": 537.6,
+  "duree_s": 51.64,
+  "temps_estime": false,
+  "titre": "Structural flaw: both legs bet on the same thesis",
+  "resume": "His long-short fund bought AI winners and shorted AI losers, so both sides paid off only if AI delivered, and doubts about AI's timeline would lose money on both legs at once, making it one enormous bet. His team was controlling rather than managing $45 billion, much of it borrowed and repayable on demand.",
+  "mots_cles": [
+    "long-short hedge fund",
+    "single thesis",
+    "correlated bets",
+    "directional bet",
+    "borrowed capital",
+    "repayable on demand",
+    "no real hedges",
+    "concentration risk"
+  ],
+  "texte": "There was also a crucial structural problem in Leopold’s portfolio. He styled his fund as a long-short hedge fund. He bought the stocks that he thought would win the AI revolution and shorted the ones he thought would lose it. Both sides of his portfolio hinged on the same thesis. Basically, his long positions on semiconductor and infrastructure companies paid off if AI delivered. His short positions against software companies also paid off if AI delivered. But the moment the market started questioning whether AI would arrive on schedule, it would collapse. He'd lose money on both legs at once. From that perspective, it all looked like one enormous unhinged bet. In many ways, it was. Also, Leopold’s small team was not managing $45 billion at all. They were controlling it. A vast chunk of that was borrowed. It was money that all had to be returned on demand the moment the lenders got nervous.",
+  "frames": {
+    "archive": null,
+    "nb": 104,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

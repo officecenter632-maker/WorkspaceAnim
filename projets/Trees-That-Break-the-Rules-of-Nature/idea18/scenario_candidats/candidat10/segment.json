@@ -1,0 +1,39 @@
+{
+  "rang": 10,
+  "score": 0.4809,
+  "idee_recherchee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "video_id": "KFjQ-3vDRXs",
+  "titre_video": "Escaping The Nazi Death Camp",
+  "url_video": "https://www.youtube.com/watch?v=KFjQ-3vDRXs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=KFjQ-3vDRXs&t=258s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-kfjq-3vdrxs-src",
+  "segment_id": 8,
+  "debut": 258.24,
+  "fin": 284.27,
+  "duree_s": 26.03,
+  "temps_estime": false,
+  "titre": "Three days hidden, then breaking out",
+  "resume": "Vrba and Wetzler stayed motionless in the wood for three days and nights without food or water until the guards gave up. The wood refused to move at first, but after frantic pushing they lifted it and got out into the night.",
+  "mots_cles": [
+    "three days",
+    "no food or water",
+    "woodpile",
+    "breaking free",
+    "guards give up",
+    "night escape"
+  ],
+  "texte": "They stayed in the wood for a full three days and nights without eating or drinking, growing sore from never moving. Finally, the third day was done and they heard the guards giving up on their search. Now was their chance, and they eagerly pushed on the wood. It refused to move. They frantically pushed some more and shoved on it as hard as they could. As they grew frantic it finally gave way and they lifted it up off of them. They were free in the night but this was only the very beginning.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 52,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.4868,
+  "idee_recherchee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "video_id": "1latNcmPxPs",
+  "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+  "url_video": "https://www.youtube.com/watch?v=1latNcmPxPs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=1latNcmPxPs&t=83s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-1latncmpxps-src",
+  "segment_id": 3,
+  "debut": 83.59,
+  "fin": 162.64,
+  "duree_s": 79.05,
+  "temps_estime": true,
+  "titre": "Number 14: Operation Paul Bunyan, the tree-cutting show of force",
+  "resume": "On August 18, 1976, unarmed American soldiers and South Korean contractors trying to cut a poplar tree in the Joint Security Area were attacked by North Korean troops with ax handles and axes, and two American officers were killed. Three days later, over 800 infantrymen, engineers and South Korean special forces with 27 helicopters and a tank cut the tree down in Operation Paul Bunyan, and the North Koreans did not retaliate.",
+  "mots_cles": [
+    "Operation Paul Bunyan",
+    "Joint Security Area",
+    "North Korea",
+    "poplar tree",
+    "ax murder",
+    "show of force",
+    "1976",
+    "DMZ"
+  ],
+  "texte": "Number Fourteen: Operation Paul Bunyan On August 18, 1976, a group of American soldiers and South Korean contractors entered the Joint Security Area to cut down a 98-foot poplar tree that was obscuring the United Nations headquarters view of an observation post. Not expecting any resistance from the North Koreans, the unarmed Americans were met by a nearly 20-man-strong North Korean patrol. Without warning, the North Koreans pounced on the group and began beating them with ax handles and then slashing them with axes the South Koreans had dropped. When it was all said and done, two American officers were hacked to death, and numerous South Koreans were wounded. This blatant murder of two American Army officers infuriated the United States, and so the US decided a show of force was necessary. This became known as Operation Pual Bunyan. Three days later, over 800 American infantrymen, engineers, and South Korean special forces troops, along with 27 helicopters and a tank, set out with one mission in mind: cut down that tree. As the operation kicked off, not a single North Korean dared say or do anything, and the show of force went off without a hitch. In the words of one American who took part, the operation \"blew [the North Koreans'] minds,\" and they did not retaliate. And if that didn't \"blow your mind,\" this next military invention will.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 158,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

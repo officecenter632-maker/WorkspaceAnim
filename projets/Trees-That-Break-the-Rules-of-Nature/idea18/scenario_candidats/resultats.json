@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5113,
+      "video_id": "RN0r-kljyDY",
+      "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+      "segment_id": 28,
+      "debut": 593.68,
+      "fin": 628.32,
+      "titre": "Why one pair cannot repopulate Earth",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.4886,
+      "video_id": "3SttYTYYLuk",
+      "titre_video": "Incredible Way the CIA Stole a Russian Submarine",
+      "segment_id": 17,
+      "debut": 581.44,
+      "fin": 630.91,
+      "titre": "Claws break and only part of the K-129 is recovered",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.4886,
+      "video_id": "Tms3kCQiwQo",
+      "titre_video": "How a 25-Year-Old AI Boy Genius Lost $35 BILLION in 72 Hours",
+      "segment_id": 16,
+      "debut": 485.96,
+      "fin": 537.6,
+      "titre": "Structural flaw: both legs bet on the same thesis",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.4868,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 3,
+      "debut": 83.59,
+      "fin": 162.64,
+      "titre": "Number 14: Operation Paul Bunyan, the tree-cutting show of force",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.4867,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 188,
+      "debut": 9068.99,
+      "fin": 9115.79,
+      "titre": "Patching the rule: the AI targets the communications tower",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.486,
+      "video_id": "vu_-NTR_Pr4",
+      "titre_video": "Anthropic Wants AI to Stop",
+      "segment_id": 9,
+      "debut": 369.68,
+      "fin": 409.52,
+      "titre": "Toward AI building its successor",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.4859,
+      "video_id": "rVQJydXTla0",
+      "titre_video": "Billionaire Murder MYSTERY - Why Has The Killer Not Been Found?",
+      "segment_id": 10,
+      "debut": 317.0,
+      "fin": 362.74,
+      "titre": "Forensic failures by the police",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.4842,
+      "video_id": "f39h7wgh2rQ",
+      "titre_video": "When the AI Bubble Bursts: A Financial Collapse Has Already Begun",
+      "segment_id": 182,
+      "debut": 9199.16,
+      "fin": 9233.6,
+      "titre": "Once a rule becomes law, the system locks in who can scale: the trap is built",
+      "frames": false
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.4809,
+      "video_id": "tNTaWbbvfcg",
+      "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+      "segment_id": 2,
+      "debut": 31.0,
+      "fin": 79.98,
+      "titre": "Course Rules and the Stakes of Failure",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.4809,
+      "video_id": "KFjQ-3vDRXs",
+      "titre_video": "Escaping The Nazi Death Camp",
+      "segment_id": 8,
+      "debut": 258.24,
+      "fin": 284.27,
+      "titre": "Three days hidden, then breaking out",
+      "frames": true
+    }
+  ]
+}

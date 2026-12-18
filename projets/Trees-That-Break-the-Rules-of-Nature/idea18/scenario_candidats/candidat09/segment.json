@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.4809,
+  "idee_recherchee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "video_id": "tNTaWbbvfcg",
+  "titre_video": "I Was Swarmed By Fire Ants And Survived (True Story)",
+  "url_video": "https://www.youtube.com/watch?v=tNTaWbbvfcg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=tNTaWbbvfcg&t=31s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-tntawbbvfcg-src",
+  "segment_id": 2,
+  "debut": 31.0,
+  "fin": 79.98,
+  "duree_s": 48.98,
+  "temps_estime": true,
+  "titre": "Course Rules and the Stakes of Failure",
+  "resume": "Six months earlier the narrator was an ordinary teenager. The course is about 30 miles with three waypoints to hit in order, six instructors hunting the trainees, and a 36-hour limit. Getting caught, missing a waypoint or running over time means failing, being washed back or kicked out.",
+  "mots_cles": [
+    "waypoints",
+    "36 hours",
+    "instructors",
+    "washed back",
+    "fail",
+    "30 miles",
+    "compass",
+    "training program"
+  ],
+  "texte": "six months ago I was just a regular teenager and now I'm hiking through the deep woods on the alert for the squad of instructors whose job it is to hunt me and my partner down our goal is simple we have to reach three different way points and check in with an instructor at each before hitting our extraction site the total course is about 30 miles but the waypoints are set up so that you have to take a long winding path to get to each and they each have to be hit in Secession causing you to double back for part of your route the entire time there's six instructors hunting you and if you get caught you fail if you miss a waypoint you fail if you take longer than 36 hours to complete the course you fail failure means you get washed back have to try the entire program again with a different class or you simply get kicked out of the program entirely I don't want to fail",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 98,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

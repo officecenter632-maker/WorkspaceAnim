@@ -1,0 +1,42 @@
+{
+  "rang": 8,
+  "score": 0.4842,
+  "idee_recherchee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "video_id": "f39h7wgh2rQ",
+  "titre_video": "When the AI Bubble Bursts: A Financial Collapse Has Already Begun",
+  "url_video": "https://www.youtube.com/watch?v=f39h7wgh2rQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=f39h7wgh2rQ&t=9199s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-f39h7wgh2rq-src",
+  "segment_id": 182,
+  "debut": 9199.16,
+  "fin": 9233.6,
+  "duree_s": 34.44,
+  "temps_estime": true,
+  "titre": "Once a rule becomes law, the system locks in who can scale: the trap is built",
+  "resume": "Once a rule becomes law companies need not sell endless disruption: the system itself locks in who can scale, competition becomes slower and more controlled, and the pressure to grow forever eases. What feels intentional this time is that the next regulatory framework sits in draft through 2025 and 2026 awaiting the right political moment; the trap is built and the question is when it springs.",
+  "mots_cles": [
+    "regulation lock-in",
+    "competition controlled",
+    "regulatory framework",
+    "draft rules 2025 2026",
+    "political moment",
+    "the trap is built",
+    "growth narrative",
+    "market structure"
+  ],
+  "texte": "Once a rule becomes a law, the story changes. Companies don't need to keep selling the idea of endless disruption at the same intensity. The system itself starts to lock in who can scale and who can't. Competition doesn't disappear, but it becomes slower and more controlled. That takes the pressure off of the narrative that everything has to grow forever. What's different this time is how intentional it feels. You can already see the pieces of the next regulatory framework sitting in draft form through 2025 and 2026 just waiting for the right political moment to move. The trap is built. The only question left is when it springs.",
+  "frames": {
+    "archive": null,
+    "nb": 69,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

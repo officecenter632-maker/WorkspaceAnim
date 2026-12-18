@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.4886,
+  "idee_recherchee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "video_id": "3SttYTYYLuk",
+  "titre_video": "Incredible Way the CIA Stole a Russian Submarine",
+  "url_video": "https://www.youtube.com/watch?v=3SttYTYYLuk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=3SttYTYYLuk&t=581s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-3sttytyyluk-src",
+  "segment_id": 17,
+  "debut": 581.44,
+  "fin": 630.91,
+  "duree_s": 49.47,
+  "temps_estime": false,
+  "titre": "Claws break and only part of the K-129 is recovered",
+  "resume": "Partway up two of Clementine's claws broke and most of K-129 fell back to the seafloor, leaving only a chunk. Langley first wanted to abort, but the engineers argued a reset risked coming back empty-handed, and a portion of the sub entered the moon pool; a second expedition never happened.",
+  "mots_cles": [
+    "claws broke",
+    "partial recovery",
+    "K-129 fell",
+    "Langley",
+    "moon pool",
+    "missiles unrecovered",
+    "second expedition cancelled"
+  ],
+  "texte": "But partway up, two of Clementine’s claws broke, and submarine they held snapped. Most of the K-129 broke away, and fell back to the seafloor, although a chunk was still in her grasp. The recovery team had to relay this news back to Langley. The first reaction from the home office was to abort and try again. But the engineers of the Glomar Explorer knew that if they stopped and reset, they were likely to come back completely empty-handed. Even a partial success had been far from assured. In the end, their boss at the CIA relented and let the team continue with the lift. At last, a portion of the submarine rose up and into the moon pool. Everyone intended to make necessary repairs and adjustments to the equipment, and return to the site the next time ocean conditions were favorable, the following summer. The missiles--and most of the sub--remained unrecovered. But a second expedition would never happen.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 99,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

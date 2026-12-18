@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.486,
+  "idee_recherchee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "video_id": "vu_-NTR_Pr4",
+  "titre_video": "Anthropic Wants AI to Stop",
+  "url_video": "https://www.youtube.com/watch?v=vu_-NTR_Pr4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vu_-NTR_Pr4&t=369s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vu-ntr-pr4-src",
+  "segment_id": 9,
+  "debut": 369.68,
+  "fin": 409.52,
+  "duree_s": 39.84,
+  "temps_estime": true,
+  "titre": "Toward AI building its successor",
+  "resume": "Anthropic said in April 2026 that Claude made more than 800 fixes in a month, cutting one class of system errors by a factor of 1,000. With enough compute, machines could design their own replacements, which Anthropic says has not happened and is not inevitable.",
+  "mots_cles": [
+    "Claude bug fixes",
+    "recursive self-improvement",
+    "AI successor",
+    "compute",
+    "system errors",
+    "April 2026",
+    "not inevitable"
+  ],
+  "texte": "In April 2026, Anthropic said Claude made more than 800 fixes, reducing one class of system errors by a factor of 1,000. A human team might take years to clear something like that. The model did it in a single month. Give the system enough computing power, and machines could design and build their own replacements. Humans wouldn’t be needed. While Anthropic is sounding the alarm, it’s also careful to say that this hasn’t happened. It’s \"not inevitable.\" But it \"could come sooner than most institutions are prepared for.\" If the model is building its successor, the industry needs a rulebook, something that decides when to keep going and when to stop. It just so happens Anthropic already has one.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 80,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

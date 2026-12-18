@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.4859,
+  "idee_recherchee": {
+    "numero": 18,
+    "id": 18,
+    "texte": "The Tule tree still follows the basic rule of every tree so far, one tree and one trunk; the next tree broke that rule completely."
+  },
+  "video_id": "rVQJydXTla0",
+  "titre_video": "Billionaire Murder MYSTERY - Why Has The Killer Not Been Found?",
+  "url_video": "https://www.youtube.com/watch?v=rVQJydXTla0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rVQJydXTla0&t=317s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rvqjydxtla0-src",
+  "segment_id": 10,
+  "debut": 317.0,
+  "fin": 362.74,
+  "duree_s": 45.74,
+  "temps_estime": false,
+  "titre": "Forensic failures by the police",
+  "resume": "The family's private investigators found that police had not vacuumed around the bodies for hairs or fibers, had not fingerprinted people present, and had not properly checked entry points despite up to nine ways in and a lockbox with a key outside. Dozens of palm prints and fingerprints apparently went unnoticed.",
+  "mots_cles": [
+    "police mistakes",
+    "fingerprints",
+    "palm prints",
+    "fibers",
+    "entry points",
+    "lockbox key",
+    "botched investigation"
+  ],
+  "texte": "As the police investigation went on the Sherman children, for obvious reasons, continued with their own at the same time. It was not long before their private investigators found yet further task force shortcomings. They had not vacuumed around the bodies to collect fibers or hairs that the assailant may have left behind. They did not fingerprint anyone present in the house at the time to help identify a possible culprit. They even failed to examine the home for a point of entry beyond an absence of broken locks or windows. There were as many as nine ways to enter as well as a lockbox with a key left outside for the real estate agent. Then there were the dozens of apparently unnoticed palm and fingerprints left at the scene. With so much forensic evidence overlooked or lost, the case dragged on, and eventually grew cold.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 92,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
