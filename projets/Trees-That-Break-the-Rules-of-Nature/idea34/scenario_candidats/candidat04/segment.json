@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.4771,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "mZpHeuV8PGg",
+  "titre_video": "From Socialite to Serial Killer - Mad Madame LaLaurie",
+  "url_video": "https://www.youtube.com/watch?v=mZpHeuV8PGg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=mZpHeuV8PGg&t=542s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-mzpheuv8pgg-src",
+  "segment_id": 20,
+  "debut": 542.86,
+  "fin": 563.92,
+  "duree_s": 21.06,
+  "temps_estime": true,
+  "titre": "The mansion today: from school to bank",
+  "resume": "The house still stands, though the current building is an 1838 version based on the original. It has been a school, apartments, a refuge for delinquent teens, a furniture store and a bar, was bought by Nicolas Cage, and is now owned by a bank, a fitting tribute to blood money luxury.",
+  "mots_cles": [
+    "LaLaurie mansion",
+    "1838 rebuild",
+    "Nicolas Cage",
+    "bank owner",
+    "furniture store",
+    "school",
+    "apartments",
+    "Royal Street"
+  ],
+  "texte": "As for that house, it is still there today. Well, it isn’t quite the original, but an 1838 version based on the original. Over the years it was a school, a block of apartments, a refuge for teenage delinquents, a furniture store, a bar, and it was later purchased by the actor Nicolas Cage. It’s now owned by a bank, a fitting tribute to a woman who lavished herself with luxuries bought with blood money.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 42,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

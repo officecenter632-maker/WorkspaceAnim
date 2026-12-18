@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.4716,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "r8mu868qqBA",
+  "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+  "url_video": "https://www.youtube.com/watch?v=r8mu868qqBA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=r8mu868qqBA&t=435s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-r8mu868qqba-src",
+  "segment_id": 15,
+  "debut": 435.52,
+  "fin": 484.32,
+  "duree_s": 48.8,
+  "temps_estime": false,
+  "titre": "Blue lotus in Ancient Egypt: euphoria and symbol of immortality",
+  "resume": "Not all ancient drugs were about violence; the Egyptians used blue lotus for euphoria and healing. The flower is rare and endangered, appears in the Book of the Dead, was found on Tutankhamun's body by Howard Carter in 1922, and symbolized life and immortality.",
+  "mots_cles": [
+    "blue lotus",
+    "Ancient Egypt",
+    "euphoria",
+    "Book of the Dead",
+    "Howard Carter",
+    "Tutankhamun",
+    "1922",
+    "immortality",
+    "endangered"
+  ],
+  "texte": "Not all drugs in the ancient world were associated with anger and violence though. Some were actually taken for their healing properties. And some were taken to make the users happy…and achieve a feeling of true euphoria. Which is why Ancient Egypt turned to the blue lotus flower. Though many alternative medicine companies are marketing blue lotus today, they’re not actually selling the same thing Egyptians were consuming. The actual flower is actually quite rare, and is considered endangered. The blue lotus was incredibly important to Ancient Egypt. It’s mentioned several times in the Book of the Dead. In 1922, archaeologist Howard Carter found blue lotus petals covering the body of the recently unearthed Tutankhamun. It was found on countless ancient papyri scrolls. It was such an integral party of Ancient Egyptian culture, the blue lotus came to symbolize life and immortality itself.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.4645,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "UmBn9wmu1vk",
+  "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+  "url_video": "https://www.youtube.com/watch?v=UmBn9wmu1vk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UmBn9wmu1vk&t=826s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umbn9wmu1vk-src",
+  "segment_id": 22,
+  "debut": 826.64,
+  "fin": 888.68,
+  "duree_s": 62.04,
+  "temps_estime": false,
+  "titre": "Xi'an's sinking monuments",
+  "resume": "In Xi'an the Bell Tower has sunk 395 mm and the 1,300-year-old Big Wild Goose Pagoda has tilted 1,198 mm. The subsidence zone has grown to 158 square kilometres since 1959, with 48 exceeding 500 mm.",
+  "mots_cles": [
+    "Xi'an",
+    "Bell Tower",
+    "Big Wild Goose Pagoda",
+    "tilting monuments",
+    "subsidence funnels",
+    "heritage",
+    "since 1959"
+  ],
+  "texte": "Now, let’s talk about Xi’an, a city out in China’s central west. It’s not immune to the sinking blues, either. There’s been some serious subsidence happening there too. You won’t believe it, but even their ancient structures feel the squeeze. The symbolic bell tower has sunk by 395 millimeters! And the Big Wild Goose Pagoda, with over 1,300 years of history, has tilted over by 1,198 millimeters! It’s almost like a real-life version of the Leaning Tower of Pisa! Most of Xi’an’s sinking is happening in urban and suburban areas. Since they started to keep track in 1959, the subsidence zone has grown to a massive 158 square kilometers. And 48 square kilometers of that is experiencing subsidence of over 500 millimeters. That’s no small sinkhole! Large-scale leveling measurements have shown seven big subsidence funnels in the urban planning area. It’s like the ground’s just giving way beneath our feet. With cities sinking and ancient monuments tilting, it’s clear China needs to take serious steps to deal with this sinking situation before it’s too late.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 124,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

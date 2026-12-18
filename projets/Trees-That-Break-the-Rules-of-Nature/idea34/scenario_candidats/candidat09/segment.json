@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.4649,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "r8mu868qqBA",
+  "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+  "url_video": "https://www.youtube.com/watch?v=r8mu868qqBA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=r8mu868qqBA&t=193s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-r8mu868qqba-src",
+  "segment_id": 8,
+  "debut": 193.28,
+  "fin": 221.68,
+  "duree_s": 28.4,
+  "temps_estime": false,
+  "titre": "Girona temple evidence: ancient master chemists",
+  "resume": "A temple to two Eleusinian goddesses near Girona, Spain yielded a vase with ergot remnants and the skeleton of a 25-year-old man showing ergot consumption. This supports the view that ancient people engineered sophisticated pharmaceutical-grade tools to gatekeep power, war and divine revelation.",
+  "mots_cles": [
+    "Girona",
+    "Spain",
+    "temple",
+    "ergot remnants",
+    "skeleton",
+    "master chemists",
+    "pharmaceutical-grade",
+    "gatekeep power"
+  ],
+  "texte": "A temple dedicated to two Eleusinian goddesses was discovered near Girona, Spain. The excavation discovered a vase at the temple with the remnants of ergot in it. But they also found the skeleton of a 25-year-old man that showed he had consumed ergot. It’s just one of many indications that ancient people were not primitive when it came to herbs and substances. They were more like master chemists who engineered sophisticated pharmaceutical-grade biological tools to gatekeep power, war, and divine revelation.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

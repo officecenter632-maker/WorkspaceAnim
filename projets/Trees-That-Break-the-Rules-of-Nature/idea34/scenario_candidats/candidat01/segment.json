@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.5067,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "DAkVb74vBEY",
+  "titre_video": "Bear Who Fought Alongside Soldiers in World War 2",
+  "url_video": "https://www.youtube.com/watch?v=DAkVb74vBEY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DAkVb74vBEY&t=352s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dakvb74vbey-src",
+  "segment_id": 23,
+  "debut": 352.58,
+  "fin": 365.87,
+  "duree_s": 13.29,
+  "temps_estime": true,
+  "titre": "Wojtek's death and memorials",
+  "resume": "Wojtek lived out his days at the zoo and died in 1963 at the age of 22. He is commemorated by sculptures in Edinburgh and Krakow and by memorials at the Imperial War Museum and the Sikorski Museum in London.",
+  "mots_cles": [
+    "1963",
+    "death of Wojtek",
+    "statue",
+    "memorial",
+    "Edinburgh",
+    "Krakow",
+    "Imperial War Museum",
+    "Sikorski Museum"
+  ],
+  "texte": "Wojtek lived out the rest of his days at the zoo, dying in 1963 at the age of 22. Both Edinburgh and K'Kow Zoos have monuments with sculptures of Vojtech . There are also memorials at the Imperial War Museum and the Sorsky Museum in London .",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 26,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

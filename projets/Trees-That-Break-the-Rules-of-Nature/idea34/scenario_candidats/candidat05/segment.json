@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.4718,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "RN0r-kljyDY",
+  "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+  "url_video": "https://www.youtube.com/watch?v=RN0r-kljyDY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=RN0r-kljyDY&t=628s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rn0r-kljydy-src",
+  "segment_id": 29,
+  "debut": 628.32,
+  "fin": 653.05,
+  "duree_s": 24.73,
+  "temps_estime": true,
+  "titre": "The world slowly rebuilds over a year",
+  "resume": "From a secure government facility, you watch the economy and supply chains collapse and then recover as governments launch training programs. Over the year people mourn the vanished and move on, and many countries are transformed.",
+  "mots_cles": [
+    "recovery",
+    "economic collapse",
+    "supply chain",
+    "training programs",
+    "mourning",
+    "government facility",
+    "rebuilding"
+  ],
+  "texte": "From your comfortable new man cave in a government facility, the most secure place in the world, you’re able to watch as the world slowly rebuilds itself. The economic and supply collapse at first is devastating, with so many industries being hollowed out. Governments across the globe quickly institute training programs for a variety of roles - and people step up. As the year wears on, the vanished are mourned, but people start to rebuild and move on - and many countries look little like they did before.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 50,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

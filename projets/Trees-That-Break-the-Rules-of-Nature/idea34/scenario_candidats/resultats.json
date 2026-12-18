@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5067,
+      "video_id": "DAkVb74vBEY",
+      "titre_video": "Bear Who Fought Alongside Soldiers in World War 2",
+      "segment_id": 23,
+      "debut": 352.58,
+      "fin": 365.87,
+      "titre": "Wojtek's death and memorials",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.4862,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 5,
+      "debut": 103.27,
+      "fin": 131.14,
+      "titre": "The old shelter starts to crumble",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.4826,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 21,
+      "debut": 603.76,
+      "fin": 629.39,
+      "titre": "Pachycrocuta's patience and fossil evidence",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.4771,
+      "video_id": "mZpHeuV8PGg",
+      "titre_video": "From Socialite to Serial Killer - Mad Madame LaLaurie",
+      "segment_id": 20,
+      "debut": 542.86,
+      "fin": 563.92,
+      "titre": "The mansion today: from school to bank",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.4718,
+      "video_id": "RN0r-kljyDY",
+      "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+      "segment_id": 29,
+      "debut": 628.32,
+      "fin": 653.05,
+      "titre": "The world slowly rebuilds over a year",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.4716,
+      "video_id": "r8mu868qqBA",
+      "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "segment_id": 15,
+      "debut": 435.52,
+      "fin": 484.32,
+      "titre": "Blue lotus in Ancient Egypt: euphoria and symbol of immortality",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.4657,
+      "video_id": "yWTnhL-VV8g",
+      "titre_video": "3,000 Year Old 'Lost Golden City' JUST FOUND in Egypt",
+      "segment_id": 10,
+      "debut": 257.49,
+      "fin": 291.32,
+      "titre": "Tools and workshops left behind: a sudden, ordered abandonment",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.4656,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 4,
+      "debut": 89.12,
+      "fin": 103.27,
+      "titre": "Scale of the original sarcophagus",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.4649,
+      "video_id": "r8mu868qqBA",
+      "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "segment_id": 8,
+      "debut": 193.28,
+      "fin": 221.68,
+      "titre": "Girona temple evidence: ancient master chemists",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.4645,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 22,
+      "debut": 826.64,
+      "fin": 888.68,
+      "titre": "Xi'an's sinking monuments",
+      "frames": true
+    }
+  ]
+}

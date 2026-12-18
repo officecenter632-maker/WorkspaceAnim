@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.4657,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "yWTnhL-VV8g",
+  "titre_video": "3,000 Year Old 'Lost Golden City' JUST FOUND in Egypt",
+  "url_video": "https://www.youtube.com/watch?v=yWTnhL-VV8g",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=yWTnhL-VV8g&t=257s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ywtnhl-vv8g-src",
+  "segment_id": 10,
+  "debut": 257.49,
+  "fin": 291.32,
+  "duree_s": 33.83,
+  "temps_estime": false,
+  "titre": "Tools and workshops left behind: a sudden, ordered abandonment",
+  "resume": "Entire homes and workshops full of tools and everyday items were found, including spinning and weaving tools and metal and glassmaking slag, as if the inhabitants had simply left. The complete abandonment of such a large industrial center suggests that someone, probably a pharaoh, wanted the city forgotten.",
+  "mots_cles": [
+    "daily life",
+    "spinning",
+    "weaving",
+    "glassmaking",
+    "slag",
+    "industrial center",
+    "abandonment",
+    "pharaoh",
+    "ancient Egyptians"
+  ],
+  "texte": "Egypt's loss is our gain though, as archaelogists have discovered entire homes and workshops full of tools and everyday items, giving them incredible new insights into the daily life of ancient Egyptians. Everything from regular household items to tools used for spinning and weaving, along with metal and glassmaking slag has been discovered, all left behind almost as if the inhabitants simply got up and left suddenly. The complete abandonment of such a large industrial center clearly shows that someone was very motivated to make sure this golden city be forgotten by history- and only a pharaoh would have the power to give such a command.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

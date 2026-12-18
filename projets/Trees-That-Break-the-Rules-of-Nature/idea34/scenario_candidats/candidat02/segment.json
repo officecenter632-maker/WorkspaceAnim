@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.4862,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "Eh3xXKar2uM",
+  "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+  "url_video": "https://www.youtube.com/watch?v=Eh3xXKar2uM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Eh3xXKar2uM&t=103s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-eh3xxkar2um-src",
+  "segment_id": 5,
+  "debut": 103.27,
+  "fin": 131.14,
+  "duree_s": 27.87,
+  "temps_estime": true,
+  "titre": "The old shelter starts to crumble",
+  "resume": "Within a decade the sarcophagus was deteriorating: rain corroded it and its giant support beams had started moving. A collapse could have released a second catastrophic radioactive cloud, and the waste was too dangerous even to measure.",
+  "mots_cles": [
+    "sarcophagus collapse",
+    "corrosion",
+    "rain leaks",
+    "support beams",
+    "radioactive cloud",
+    "structural failure",
+    "1990s"
+  ],
+  "texte": "The world was too busy clapping to see the holes in the story. And there were literal holes. Within a decade, the shelter was crumbling. The giant beams holding it up had started moving as the structure was corroded by rain. The whole thing was in danger of collapsing. It would be an engineering disaster that would have spewed a second catastrophic cloud of radiation across the world. No one knew just how radioactive the waste was. It was too dangerous to even measure. In other words, humanity was staring at a ticking bomb.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 56,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

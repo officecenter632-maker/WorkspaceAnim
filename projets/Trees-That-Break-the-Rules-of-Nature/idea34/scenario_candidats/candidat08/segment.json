@@ -1,0 +1,39 @@
+{
+  "rang": 8,
+  "score": 0.4656,
+  "idee_recherchee": {
+    "numero": 34,
+    "id": 34,
+    "texte": "Its remains now sit in Niger's national museum, with a metal sculpture standing where it once grew."
+  },
+  "video_id": "Eh3xXKar2uM",
+  "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+  "url_video": "https://www.youtube.com/watch?v=Eh3xXKar2uM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Eh3xXKar2uM&t=89s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-eh3xxkar2um-src",
+  "segment_id": 4,
+  "debut": 89.12,
+  "fin": 103.27,
+  "duree_s": 14.15,
+  "temps_estime": true,
+  "titre": "Scale of the original sarcophagus",
+  "resume": "Workers moved about 400,000 cubic meters of concrete and 7,300 tons of metal framework to build the original sarcophagus. The achievement was impressive, but the structure was never meant to last forever.",
+  "mots_cles": [
+    "sarcophagus construction",
+    "concrete",
+    "metal framework",
+    "7,300 tons",
+    "temporary structure",
+    "1986 cleanup"
+  ],
+  "texte": "Still, what those workers had done was nothing short of a miracle. They’d moved over 14 million cubic feet (400,000 cubic meters) of concrete and 7,300 tons of metal framework that made up the original sarcophagus. It was impressive but it was never meant to last forever.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 28,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
