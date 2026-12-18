@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.508,
+  "idee_recherchee": {
+    "numero": 68,
+    "id": 68,
+    "texte": "High-speed cameras showed the seeds fly with backspin that keeps them stable, so they land up to around 150 feet away, making the tree a living grenade."
+  },
+  "video_id": "8BWjoqtD8k8",
+  "titre_video": "Former CIA Doctor Reveals Military Deaths Caused by UFOs",
+  "url_video": "https://www.youtube.com/watch?v=8BWjoqtD8k8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=8BWjoqtD8k8&t=803s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-8bwjoqtd8k8-src",
+  "segment_id": 18,
+  "debut": 803.8,
+  "fin": 847.2,
+  "duree_s": 43.4,
+  "temps_estime": false,
+  "titre": "Council Bluffs: additional witnesses and a hovering object",
+  "resume": "Within an hour 11 more witnesses reported the same reddish ball falling to earth, and later witnesses included a couple who saw a round object with red lights blinking in sequence around its edge hovering briefly. It was speculated that the object descended to treetop height and ejected the molten mass rather than crashing.",
+  "mots_cles": [
+    "witnesses",
+    "red lights",
+    "hovering object",
+    "ejected molten mass",
+    "treetop height",
+    "Council Bluffs",
+    "multiple witnesses"
+  ],
+  "texte": "Within an hour of the event, an additional 11 witnesses came forward, all of whom attested to observing the same object. Witnesses described a bright quote- reddish ball- that fell straight down to earth, followed by a bright flash and flames as reported by the original witnesses. Further investigation revealed additional witnesses throughout the community, including some who had a much better and closer vantage point. One couple who had been driving nearby at the time reported seeing a round object with bright red lights blinking in sequence around its periphery. The object hovered stationary for a few moments before the witnesses lost sight of it. It was thus speculated that the object had not crashed but rather rapidly descended to treetop height and then ejected the molten mass for some unknown purpose.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 87,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5175,
+  "idee_recherchee": {
+    "numero": 68,
+    "id": 68,
+    "texte": "High-speed cameras showed the seeds fly with backspin that keeps them stable, so they land up to around 150 feet away, making the tree a living grenade."
+  },
+  "video_id": "d0_NivP1q0k",
+  "titre_video": "Enemies Are Terrified of the New F-22 Replacement, Now We Know Why",
+  "url_video": "https://www.youtube.com/watch?v=d0_NivP1q0k",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=d0_NivP1q0k&t=694s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-d0-nivp1q0k-src",
+  "segment_id": 17,
+  "debut": 694.56,
+  "fin": 738.72,
+  "duree_s": 44.16,
+  "temps_estime": false,
+  "titre": "60,000-foot altitude and missile reach",
+  "resume": "If NGAD can reach the F-22's 60,000-foot altitude, as the F-22 did when shooting down the Chinese high-altitude balloon in early 2023, JATM and SiAW missiles would fly much farther than from the 30,000 to 40,000 feet of Chinese and Russian jets. NGAD could fire from heights others cannot reach and without visual confirmation.",
+  "mots_cles": [
+    "60,000 feet",
+    "altitude",
+    "Chinese balloon",
+    "2023",
+    "F-22 Raptor",
+    "missile range",
+    "30,000-40,000 feet",
+    "high altitude"
+  ],
+  "texte": "Those weapons systems will come to the fore if the NGAD is capable of reaching the 60,000-foot altitude at which the F-22 can operate. Being capable of flying at this altitude was key to the F-22 Raptor being able to shoot down the Chinese high-altitude balloon that was in the news in early 2023. For the NGAD, being able to reach 60,000 feet would mean that its JATM and SiAW missiles could fly much further than if they were launched from the 30,000 to 40,000-foot altitudes achieved by Chinese and Russian fighter jets. The result? A sixth-generation fighter that can fly so high that other jets can’t reach it, and can fire missiles that hit targets in the air or on the ground without anybody ever achieving visual confirmation that the jet was even in the area.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 88,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

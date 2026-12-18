@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 68,
+    "id": 68,
+    "texte": "High-speed cameras showed the seeds fly with backspin that keeps them stable, so they land up to around 150 feet away, making the tree a living grenade."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5568,
+      "video_id": "H0Y6HRMYXQU",
+      "titre_video": "Country With the Biggest Nuclear Bomb",
+      "segment_id": 29,
+      "debut": 789.66,
+      "fin": 825.06,
+      "titre": "How close the Goldsboro bombs came to detonating",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5332,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 3,
+      "debut": 59.68,
+      "fin": 82.74,
+      "titre": "Japanese jungle tripwires in the Pacific",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5175,
+      "video_id": "d0_NivP1q0k",
+      "titre_video": "Enemies Are Terrified of the New F-22 Replacement, Now We Know Why",
+      "segment_id": 17,
+      "debut": 694.56,
+      "fin": 738.72,
+      "titre": "60,000-foot altitude and missile reach",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5149,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 14,
+      "debut": 396.48,
+      "fin": 430.96,
+      "titre": "Bouncing Betty lethality and the fatal click",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5132,
+      "video_id": "UPILEmDApc8",
+      "titre_video": "Crazy Story Of Woman Who Survives Live Grenade Lodged in Her Face",
+      "segment_id": 5,
+      "debut": 104.74,
+      "fin": 138.53,
+      "titre": "Karla Flores and the live grenade in her cheek",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5089,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 217,
+      "debut": 11502.22,
+      "fin": 11542.62,
+      "titre": "How phytoplasma rewrites plants into puppets",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.508,
+      "video_id": "8BWjoqtD8k8",
+      "titre_video": "Former CIA Doctor Reveals Military Deaths Caused by UFOs",
+      "segment_id": 18,
+      "debut": 803.8,
+      "fin": 847.2,
+      "titre": "Council Bluffs: additional witnesses and a hovering object",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5047,
+      "video_id": "UPILEmDApc8",
+      "titre_video": "Crazy Story Of Woman Who Survives Live Grenade Lodged in Her Face",
+      "segment_id": 6,
+      "debut": 138.53,
+      "fin": 173.05,
+      "titre": "A walking time bomb and the danger to everyone nearby",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5042,
+      "video_id": "dg6bbyhFjhc",
+      "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+      "segment_id": 12,
+      "debut": 442.17,
+      "fin": 510.57,
+      "titre": "Mark 19 grenade launcher as the answer to the xenomorph",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5035,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 225,
+      "debut": 10593.53,
+      "fin": 10653.37,
+      "titre": "Just over two miles out: debris, deafness and the mushroom cloud",
+      "frames": false
+    }
+  ]
+}

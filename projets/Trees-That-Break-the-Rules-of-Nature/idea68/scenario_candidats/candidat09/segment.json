@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5042,
+  "idee_recherchee": {
+    "numero": 68,
+    "id": 68,
+    "texte": "High-speed cameras showed the seeds fly with backspin that keeps them stable, so they land up to around 150 feet away, making the tree a living grenade."
+  },
+  "video_id": "dg6bbyhFjhc",
+  "titre_video": "YOU vs Horror Movie Killers || Could You Defeat and Survive These Horror Villains",
+  "url_video": "https://www.youtube.com/watch?v=dg6bbyhFjhc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=dg6bbyhFjhc&t=442s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-dg6bbyhfjhc-src",
+  "segment_id": 12,
+  "debut": 442.17,
+  "fin": 510.57,
+  "duree_s": 68.4,
+  "temps_estime": false,
+  "titre": "Mark 19 grenade launcher as the answer to the xenomorph",
+  "resume": "The hosts invoke Alfred Nobel, inventor of TNT in 1867, and recommend the automatic Mark 19 grenade launcher. It fires 40mm grenades at up to 375 rounds per minute with 2,212 m maximum range, with 100% damage probability within 5 meters, and its rapid fire makes it an unsurpassed xenomorph killer.",
+  "mots_cles": [
+    "Mark 19",
+    "grenade launcher",
+    "40mm grenades",
+    "Alfred Nobel",
+    "TNT",
+    "explosives",
+    "rate of fire",
+    "xenomorph"
+  ],
+  "texte": "Infographics Show, we have our favorites among great engineers, philosophers and scientists. But when it's time to fight with a genetically perfect super predator with the other side of the galaxy, comes to mind only one name: Alfred Nobel, father modern explosives. Having invented TNT in 1867, Nobel gave people tools to literally move Earth and guide humanity on the path більших і кращих вибухів. This way ultimately led to the holiest of all battle shrines—automatic Mark 19 grenade launcher. Mounted on tripod, Mark 19 fires 40mm grenades at a speed of up to 375 rounds per minute and widely used by armed forces by US forces for operations against manpower and technology. With maximum range shooting range of 2212 meters and effective range of point targets 1500 meters. From the rain of explosive death, which he sows, nowhere to hide. When hit 40 -mm grenade provides 100% probability damage within a radius of up to 5 meters and 50%—on distance of 10 meters, which makes it an unsurpassed tool for destruction xenomorphs. Thanks to the high rate of fire if the first grenade does not will cope with the task, the next three or four will definitely do. One",
+  "frames": {
+    "archive": null,
+    "nb": 137,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

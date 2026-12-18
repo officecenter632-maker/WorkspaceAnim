@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.5568,
+  "idee_recherchee": {
+    "numero": 68,
+    "id": 68,
+    "texte": "High-speed cameras showed the seeds fly with backspin that keeps them stable, so they land up to around 150 feet away, making the tree a living grenade."
+  },
+  "video_id": "H0Y6HRMYXQU",
+  "titre_video": "Country With the Biggest Nuclear Bomb",
+  "url_video": "https://www.youtube.com/watch?v=H0Y6HRMYXQU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=H0Y6HRMYXQU&t=789s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-h0y6hrmyxqu-src",
+  "segment_id": 29,
+  "debut": 789.66,
+  "fin": 825.06,
+  "duree_s": 35.4,
+  "temps_estime": false,
+  "titre": "How close the Goldsboro bombs came to detonating",
+  "resume": "Neither Goldsboro bomb detonated: one was found hanging from a tree by its parachute and the other in a muddy field, partially armed, with part left buried at a secured site. It was later revealed that the hanging bomb had gone three-fourths of the way to fully arming itself.",
+  "mots_cles": [
+    "Goldsboro incident",
+    "near detonation",
+    "partially armed bomb",
+    "parachute",
+    "plutonium core",
+    "North Carolina",
+    "nuclear accident"
+  ],
+  "texte": "Surprisingly, the answer was no. Nuclear bombs are hardy for good reason, and neither bomb detonated upon impact. The bombs were recovered - with one of them found hanging on a tree by its parachute! The other bomb was found in a muddy field, and when it was discovered that it was partially armed but stable, it was decided to leave it there. They removed the explosive part but left the plutonium core at the base of a now-secure location. It wasn’t until years later that it was revealed that the other hanging bomb had gone three-fourths of the way to fully arming itself in the fall - which means we nearly lost North Carolina. It wasn’t the only hair-raising nuclear bomb incident for the US.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 71,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

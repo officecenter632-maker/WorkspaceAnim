@@ -1,0 +1,39 @@
+{
+  "rang": 4,
+  "score": 0.5149,
+  "idee_recherchee": {
+    "numero": 68,
+    "id": 68,
+    "texte": "High-speed cameras showed the seeds fly with backspin that keeps them stable, so they land up to around 150 feet away, making the tree a living grenade."
+  },
+  "video_id": "1nkWxvUtYuA",
+  "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+  "url_video": "https://www.youtube.com/watch?v=1nkWxvUtYuA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=1nkWxvUtYuA&t=396s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-1nkwxvutyua-src",
+  "segment_id": 14,
+  "debut": 396.48,
+  "fin": 430.96,
+  "duree_s": 34.48,
+  "temps_estime": false,
+  "titre": "Bouncing Betty lethality and the fatal click",
+  "resume": "Germany deployed millions of S-mines, each able to wound or kill within 65 feet and take out a squad. Victims had a few seconds between the click and the launch, too little to escape by running or lying flat.",
+  "mots_cles": [
+    "Bouncing Betty",
+    "S-mine",
+    "blast radius",
+    "click",
+    "squad casualties",
+    "psychological terror"
+  ],
+  "texte": "The Germans deployed millions of these across Europe, and they were absolutely devastating. The blast radius could wound or kill anyone within 65 feet (20 meters). Just one could take out an entire squad. In another game of psychological gymnastics, soldiers who triggered one had a few seconds between the initial \"click\" and the launch - about enough time to know you were about to die or be catastrophically injured, but not enough time to do anything about it. Some soldiers tried running. That didn't work. Others tried to lie flat and the mine would bounce right over them and detonate anyway.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 69,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

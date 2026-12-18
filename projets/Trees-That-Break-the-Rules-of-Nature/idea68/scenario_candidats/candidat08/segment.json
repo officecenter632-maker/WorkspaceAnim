@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5047,
+  "idee_recherchee": {
+    "numero": 68,
+    "id": 68,
+    "texte": "High-speed cameras showed the seeds fly with backspin that keeps them stable, so they land up to around 150 feet away, making the tree a living grenade."
+  },
+  "video_id": "UPILEmDApc8",
+  "titre_video": "Crazy Story Of Woman Who Survives Live Grenade Lodged in Her Face",
+  "url_video": "https://www.youtube.com/watch?v=UPILEmDApc8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UPILEmDApc8&t=138s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-upilemdapc8-src",
+  "segment_id": 6,
+  "debut": 138.53,
+  "fin": 173.05,
+  "duree_s": 34.52,
+  "temps_estime": false,
+  "titre": "A walking time bomb and the danger to everyone nearby",
+  "resume": "The grenade should have detonated, making Karla effectively a walking time bomb. It could kill anyone within about 32 feet (10 meters), X-rays showed doctors what they faced, and experts on the scene warned one bad move could kill many people.",
+  "mots_cles": [
+    "walking time bomb",
+    "32 foot radius",
+    "10 meter blast radius",
+    "X-rays",
+    "explosives experts",
+    "risk to staff",
+    "grenade could explode",
+    "danger"
+  ],
+  "texte": "The thing was, this grenade should have gone off, and now Karla was for all intents and purposes a walking time bomb. Staff knew the risks of being near her. That grenade, they were told, was powerful enough to kill anyone within a 32 foot (10 meter) radius should it explode. As for Karla, if that thing exploded she would have more parts than a master jigsaw puzzle. X-rays had showed medical staff what they were dealing with and how the object might be removed. Experts were already on the scene, and that’s why doctors knew how much damage could be caused. As media reports, one bad move and that grenade could kill a lot of people.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 69,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

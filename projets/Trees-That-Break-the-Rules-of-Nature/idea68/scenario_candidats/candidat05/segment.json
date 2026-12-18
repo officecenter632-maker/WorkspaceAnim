@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.5132,
+  "idee_recherchee": {
+    "numero": 68,
+    "id": 68,
+    "texte": "High-speed cameras showed the seeds fly with backspin that keeps them stable, so they land up to around 150 feet away, making the tree a living grenade."
+  },
+  "video_id": "UPILEmDApc8",
+  "titre_video": "Crazy Story Of Woman Who Survives Live Grenade Lodged in Her Face",
+  "url_video": "https://www.youtube.com/watch?v=UPILEmDApc8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UPILEmDApc8&t=104s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-upilemdapc8-src",
+  "segment_id": 5,
+  "debut": 104.74,
+  "fin": 138.53,
+  "duree_s": 33.79,
+  "temps_estime": false,
+  "titre": "Karla Flores and the live grenade in her cheek",
+  "resume": "The victim is Karla Flores, 32, in 2011. At the hospital it was found that a live fragmentation grenade that had failed to explode was lodged in her cheek, and the bang she heard was the grenade leaving its launcher. She told the press she thought a stone hit her.",
+  "mots_cles": [
+    "Karla Flores",
+    "2011",
+    "live grenade",
+    "fragmentation grenade",
+    "lodged in cheek",
+    "unexploded",
+    "grenade launcher",
+    "stone hit me",
+    "hospital"
+  ],
+  "texte": "This happened to a 32-year old called Karla Flores in 2011. She had no idea what had changed the state of her face, but she would soon find after being rushed to the hospital that a live fragmentation grenade had been lodged into her cheek. Yes, a live grenade, it hadn’t exploded for some reason, it was waiting to go off. The bang she had heard had been the release of the grenade from its launcher. This is what she later told the press, “The doctor asked me what happened. I told him that I thought a stone hit me. Then they started to look and discovered that it was some kind of projectile, but they didn't know what it was.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
