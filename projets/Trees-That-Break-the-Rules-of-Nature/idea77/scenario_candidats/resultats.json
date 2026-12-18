@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 77,
+    "id": 77,
+    "texte": "The manchineel doesn't need to be the tallest, biggest or oldest: it is simply the most dangerous tree on Earth."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5515,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 27,
+      "debut": 779.8,
+      "fin": 817.77,
+      "titre": "Number 1 most dangerous animal: humans",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5464,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 172,
+      "debut": 8486.88,
+      "fin": 8526.0,
+      "titre": "#1 Humans: the most dangerous animal",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5445,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 4,
+      "debut": 56.12,
+      "fin": 91.85,
+      "titre": "Leopards climb trees to reach early humans",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5436,
+      "video_id": "1nkWxvUtYuA",
+      "titre_video": "Embarrassingly Simple Objects That Killed WWII Soldiers",
+      "segment_id": 3,
+      "debut": 59.68,
+      "fin": 82.74,
+      "titre": "Japanese jungle tripwires in the Pacific",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5338,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 158,
+      "debut": 7745.52,
+      "fin": 7813.6,
+      "titre": "#13 Leopards: tree-climbing predators of early humans",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5305,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 2,
+      "debut": 15.9,
+      "fin": 36.0,
+      "titre": "Cape Buffalo: it will not run, so climb a tree",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5295,
+      "video_id": "v6dzHolHZpA",
+      "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+      "segment_id": 10,
+      "debut": 439.67,
+      "fin": 503.76,
+      "titre": "2. King cobra",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5189,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 63,
+      "debut": 2818.48,
+      "fin": 2881.52,
+      "titre": "#3 Inland taipan (fierce snake)",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5158,
+      "video_id": "rxLZeydasqo",
+      "titre_video": "13 Most Dangerous Animals in History",
+      "segment_id": 18,
+      "debut": 461.61,
+      "fin": 509.31,
+      "titre": "Number 7 eagle: threat to children from the sky",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5144,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 10,
+      "debut": 217.65,
+      "fin": 238.0,
+      "titre": "Hippopotamus: the most dangerous animal in Africa",
+      "frames": true
+    }
+  ]
+}

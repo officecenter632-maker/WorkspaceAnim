@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.5464,
+  "idee_recherchee": {
+    "numero": 77,
+    "id": 77,
+    "texte": "The manchineel doesn't need to be the tallest, biggest or oldest: it is simply the most dangerous tree on Earth."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=8486s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 172,
+  "debut": 8486.88,
+  "fin": 8526.0,
+  "duree_s": 39.12,
+  "temps_estime": false,
+  "titre": "#1 Humans: the most dangerous animal",
+  "resume": "Humans are the most dangerous animals in history, having driven more species extinct than any other animal and changed the climate and environments of Earth. Humans can also fix the damage and be the most influential in protecting the planet.",
+  "mots_cles": [
+    "humans most dangerous animal",
+    "extinction",
+    "climate change",
+    "environment",
+    "conservation",
+    "top of the list",
+    "human impact"
+  ],
+  "texte": "brings us to the end of our list and to number one. We know that mosquitoes are the most deadly animal in human history. So, what could be left? The first most dangerous animal in history is us. We've done a really good job at endangering [music] or eliminating many living things on the planet. We've even caused more species to go extinct than any other animal in history. Humans have changed the climate and environments of Earth in a way that [music] no other animal could have. That being said, we also have the ability to fix the damage we've done and save the animals and plants still left on our planet. Even if humans are the most dangerous animals in history, we can also be the most influential [music] animals in protecting and saving the planet. This video is based off of",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 78,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

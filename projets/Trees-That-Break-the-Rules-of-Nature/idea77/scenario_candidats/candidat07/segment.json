@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5295,
+  "idee_recherchee": {
+    "numero": 77,
+    "id": 77,
+    "texte": "The manchineel doesn't need to be the tallest, biggest or oldest: it is simply the most dangerous tree on Earth."
+  },
+  "video_id": "v6dzHolHZpA",
+  "titre_video": "If You See This Snail Get Out Of The Water Right Away",
+  "url_video": "https://www.youtube.com/watch?v=v6dzHolHZpA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=v6dzHolHZpA&t=439s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-v6dzholhzpa-src",
+  "segment_id": 10,
+  "debut": 439.67,
+  "fin": 503.76,
+  "duree_s": 64.09,
+  "temps_estime": false,
+  "titre": "2. King cobra",
+  "resume": "The king cobra is the world's longest venomous snake at up to 18.5 ft and can rise a third of its body upright while moving forward. One bite can kill a healthy adult in 15 minutes and even an Asian elephant, and it lives in India, southern China and Southeast Asia. Snake charmers' cobras respond to the flute's movement, not its sound, and 46,000 people die each year from snakebites in India.",
+  "mots_cles": [
+    "king cobra",
+    "longest venomous snake",
+    "snake charmer",
+    "India",
+    "Southeast Asia",
+    "snakebite deaths",
+    "elephant",
+    "hood"
+  ],
+  "texte": "2. The King Cobra The King Cobra is the world’s longest venomous snake and they can grow to a frightening 18.5 ft (5.6 m) in length. When confronted, they can rise up to one-third of their bodies straight off the ground and still move forward to attack. So a large one would be face to face with a human. Their head flairs out and they make a bone-chilling hiss that sounds like a growling dog. One bite can cause the death of a healthy adult human within 15 minutes. The venom is so powerful they are even capable of killing a full-grown Asian Elephant. King cobras live mainly in the rain forests and plains of India, southern China, and Southeast Asia. They are perhaps best known as the snake that is used by snake charmers in South Asia, who coax them to dance from a basket. The charmer's flute entices the cobra by its shape and movement, not by the music it emits. It’s hard to get exact statistics on deaths from Cobras, but we do know that 46,000 people in India alone die each year from snakebites, many of which are by Cobras.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 128,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5189,
+  "idee_recherchee": {
+    "numero": 77,
+    "id": 77,
+    "texte": "The manchineel doesn't need to be the tallest, biggest or oldest: it is simply the most dangerous tree on Earth."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=2818s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 63,
+  "debut": 2818.48,
+  "fin": 2881.52,
+  "duree_s": 63.04,
+  "temps_estime": false,
+  "titre": "#3 Inland taipan (fierce snake)",
+  "resume": "The inland taipan of central east Australia is considered the world's most venomous snake, with one bite able to kill 100 men and venom 200 to 400 times more toxic than a cobra's. Despite that, no documented human fatalities have occurred because all known victims were treated with antivenom.",
+  "mots_cles": [
+    "inland taipan",
+    "fierce snake",
+    "most venomous snake",
+    "Australia",
+    "100 men",
+    "antivenom",
+    "no fatalities",
+    "200 to 400 times cobra"
+  ],
+  "texte": "inland taipon or fierce snake inhabits semi-arid regions of central east Australia and is considered the world's most venomous snake. It's estimated that one bite is enough of a lethal dose to kill at least 100 male adults or about 250,000 mice. Its venom is considered at least 200 to 400 times more toxic than the common cobra. Even worse, the inland taipon has extreme accuracy when attacking, often striking multiple times in the same attack. and it nearly always injects venom rather than delivering a dry bite. Victims should seek medical attention immediately. If left untreated, an inland typon bite can kill a human in 30 to 45 minutes. Aside from pain and inflammation at the sight of the bite, symptoms include headache, nausea, vomiting, abdominal pain, and diarrhea. The victim then collapses or goes into convulsions leading to major organ failure and finally death. Fortunately, there have been no documented human fatalities from an inland taipon bite. All known bite victims have been successfully treated with antivenenom. Number two, cone",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 127,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

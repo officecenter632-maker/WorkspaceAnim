@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5338,
+  "idee_recherchee": {
+    "numero": 77,
+    "id": 77,
+    "texte": "The manchineel doesn't need to be the tallest, biggest or oldest: it is simply the most dangerous tree on Earth."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=7745s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 158,
+  "debut": 7745.52,
+  "fin": 7813.6,
+  "duree_s": 68.08,
+  "temps_estime": false,
+  "titre": "#13 Leopards: tree-climbing predators of early humans",
+  "resume": "Humans evolved in Africa 200,000 to 300,000 years ago alongside predators that hunted early humans. Leopards were especially dangerous since they climb trees, where early humans fled, and can carry heavy prey; one study attributed 70% of baboon deaths to leopards.",
+  "mots_cles": [
+    "leopards",
+    "early humans",
+    "Africa",
+    "tree climbing",
+    "baboons",
+    "70% of baboon deaths",
+    "predation",
+    "human evolution"
+  ],
+  "texte": "human species evolved in Africa between 200,000 and 300,000 years ago, while our early ancestors lived in Africa [music] millions of years before that. This means that some of the animals in Africa evolved to hunt and eat [music] early humans. That's why many of the most dangerous animals in history can be found in Africa. What makes leopards so dangerous to humans is their abilities to climb [music] trees. In early human history, our ancestors climbed trees to get away from predators. Unfortunately, in the case [music] of the leopard, the predator followed them right up said tree. For early humans, there was no place to hide from these stealthy cats. [music] Another advantage the leopard had over humans was its speed and ability to carry a lot of weight in its jaws. Hunting and eating humans [music] was not a problem for leopards. Even if we scured up the tree, it could follow us, kill us, and easily carry our body back down [music] the tree to be eaten. Or if the leopard was feeling particularly lazy, it just eat the human up in the tree. When we look at leopards [music] eating habits today, one study attributed 70% of all baboon deaths to African leopards. In terms of early human evolution, we were not all that different from baboons, which probably indicates [music] the leopards were just as skilled at killing us as baboons. For",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 136,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
