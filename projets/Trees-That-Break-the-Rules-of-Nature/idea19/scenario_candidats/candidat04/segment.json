@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5495,
+  "idee_recherchee": {
+    "numero": 19,
+    "id": 19,
+    "texte": "India is home to the banyan, a fig tree that doesn't grow like a normal tree: it drops roots from its branches into the ground, and those roots thicken into pillars that prop up the branches, letting the tree spread sideways almost endlessly."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=2104s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 51,
+  "debut": 2104.32,
+  "fin": 2164.16,
+  "duree_s": 59.84,
+  "temps_estime": false,
+  "titre": "Halloween masks worn backwards stop tiger attacks in the Ganges Delta",
+  "resume": "In the late 1980s villagers in the Ganges Delta, losing about 60 people a year to ambushing tigers in tall grass, began wearing masks on the back of their heads. The false pair of eyes made tigers think they were being watched, and attacks dropped steeply; the tactic is still used in India.",
+  "mots_cles": [
+    "Ganges Delta",
+    "masks backward",
+    "Halloween masks",
+    "tiger ambush",
+    "60 deaths per year",
+    "tall grass",
+    "India",
+    "tiger attack prevention"
+  ],
+  "texte": "to occasionally snack on humans and in the late 1980s, people living in the Ganges Delta in India discovered a surprising way to drastically reduce the number of tiger attacks on villages. The men of the Delta regularly had to trek through marshy swampland to various job sites, and these were prime hunting grounds for tigers. The tigers, who are ambush predators, could find perfect concealment in the tall grass. And if you've ever seen the Jurassic Park 2 scene where the raptors attacked in the tall grass, then you can pretty much accurately picture what would regularly happen to villagers. 60 people would die a year from tiger attacks in this one area alone until people started getting into the tiger's head. Recognizing that tigers are ambushed predators, the villagers began to wear Halloween masks on their heads backwards. The pair of eyes on the back of their head would fool the tigers into thinking that they were being watched and didn't have the element of surprise. As insane as this sounds, the tactic [music] worked and tiger attacks dropped off steeply in the following months. Today, the tactic is still used in many places in India. And",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 120,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

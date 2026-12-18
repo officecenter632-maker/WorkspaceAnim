@@ -1,0 +1,43 @@
+{
+  "rang": 5,
+  "score": 0.5442,
+  "idee_recherchee": {
+    "numero": 19,
+    "id": 19,
+    "texte": "India is home to the banyan, a fig tree that doesn't grow like a normal tree: it drops roots from its branches into the ground, and those roots thicken into pillars that prop up the branches, letting the tree spread sideways almost endlessly."
+  },
+  "video_id": "t_Y5C7T6RGs",
+  "titre_video": "Here's What Would Happen If the Government Admitted Aliens Are Real",
+  "url_video": "https://www.youtube.com/watch?v=t_Y5C7T6RGs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=t_Y5C7T6RGs&t=487s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-t-y5c7t6rgs-src",
+  "segment_id": 19,
+  "debut": 487.55,
+  "fin": 513.78,
+  "duree_s": 26.23,
+  "temps_estime": false,
+  "titre": "Religion and alien life: major faiths are flexible",
+  "resume": "After individual and government responses, the speech turns to religion as a cornerstone of civilization. Despite the common expectation that religions would implode, Islam and Christianity have in the last two decades proven flexible about alien life.",
+  "mots_cles": [
+    "religion",
+    "alien life",
+    "Islam",
+    "Christianity",
+    "religions implode myth",
+    "flexible beliefs",
+    "cornerstone of civilization",
+    "other intelligent beings",
+    "public response",
+    "faith"
+  ],
+  "texte": "We've covered individual and government responses to the announcement of real-life aliens, but what about religion? For better or worse, religion is a cornerstone of human civilization, and how would it take the news that aliens exist? Despite common thinking, in the last two decades two of the earth's major religions- Islam and Christianity- have proven to be rather flexible on the idea of alien life. While some people expect religions to implode at the revelation of alien life, the truth is that major religions have for quite a while been completely at peace with the idea that other intelligent beings exist in the Universe.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 52,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

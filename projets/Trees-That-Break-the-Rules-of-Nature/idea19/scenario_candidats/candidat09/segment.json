@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5315,
+  "idee_recherchee": {
+    "numero": 19,
+    "id": 19,
+    "texte": "India is home to the banyan, a fig tree that doesn't grow like a normal tree: it drops roots from its branches into the ground, and those roots thicken into pillars that prop up the branches, letting the tree spread sideways almost endlessly."
+  },
+  "video_id": "RxD7iYQHdqo",
+  "titre_video": "Earth vs Mars - How Do They Compare - Space / Planet Comparison 🌎",
+  "url_video": "https://www.youtube.com/watch?v=RxD7iYQHdqo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=RxD7iYQHdqo&t=95s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rxd7iyqhdqo-src",
+  "segment_id": 8,
+  "debut": 95.65,
+  "fin": 102.09,
+  "duree_s": 6.44,
+  "temps_estime": false,
+  "titre": "Similar axial tilt and four seasons",
+  "resume": "Mars and Earth have very similar axial tilts. As a result, both planets experience winter, spring, summer and fall.",
+  "mots_cles": [
+    "axial tilt",
+    "seasons on Mars",
+    "winter",
+    "spring",
+    "summer",
+    "fall",
+    "Earth and Mars similarity"
+  ],
+  "texte": "Mars and Earth have very similar tilts, which means that both Earth and Mars experience winter, spring, summer and fall.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 13,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

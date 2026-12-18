@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.5974,
+  "idee_recherchee": {
+    "numero": 19,
+    "id": 19,
+    "texte": "India is home to the banyan, a fig tree that doesn't grow like a normal tree: it drops roots from its branches into the ground, and those roots thicken into pillars that prop up the branches, letting the tree spread sideways almost endlessly."
+  },
+  "video_id": "zEw3ItQFQbw",
+  "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+  "url_video": "https://www.youtube.com/watch?v=zEw3ItQFQbw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=zEw3ItQFQbw&t=208s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zew3itqfqbw-src",
+  "segment_id": 9,
+  "debut": 208.64,
+  "fin": 240.8,
+  "duree_s": 32.16,
+  "temps_estime": false,
+  "titre": "Bamboo torture in India",
+  "resume": "A second British writer, in Journey Across the Peninsula of India, from Madras to Bombay, describes Indians using bamboo as a quick-growing, strong plant. He calls the method quite common and says the shoot speedily makes its way through the body.",
+  "mots_cles": [
+    "India",
+    "Madras to Bombay",
+    "Journey Across the Peninsula of India",
+    "British writer",
+    "common torture",
+    "bamboo shoot",
+    "Asia"
+  ],
+  "texte": "plant that grows so fast could be used as a tool of torture, so you won’t be surprised to hear it happened in other parts of Asia. We found a book called, “Journey Across the Peninsula of India, from Madras to Bombay,” which describes people in India making use of the hyperactive plant. Again, it’s a British writer and again he talks about this remarkable plant that grows so fast and is so strong. He doesn’t really go into gory detail about the punishment but says it was quite a common method of torture. He said a man is placed on a bamboo shoot, “which speedily makes its way through the body.” All you viewers in the U.S. might be thinking,",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

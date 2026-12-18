@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5403,
+  "idee_recherchee": {
+    "numero": 19,
+    "id": 19,
+    "texte": "India is home to the banyan, a fig tree that doesn't grow like a normal tree: it drops roots from its branches into the ground, and those roots thicken into pillars that prop up the branches, letting the tree spread sideways almost endlessly."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=1770s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 44,
+  "debut": 1770.24,
+  "fin": 1820.0,
+  "duree_s": 49.76,
+  "temps_estime": false,
+  "titre": "Hunters and Nepal's army fail; tigress driven into India",
+  "resume": "The government sent top hunters and later the Nepalese army, but the tigress, with about 200 kills in Nepal, evaded them. Soldiers formed a line through the jungle and pushed her into India, making her India's problem.",
+  "mots_cles": [
+    "Nepalese army",
+    "hunters",
+    "200 kills",
+    "Champawat tigress",
+    "pushed into India",
+    "manhunt",
+    "soldiers"
+  ],
+  "texte": "grew so terrified of the tigris that the government called up some of the best hunters in the land and sent them after her. The tigress managed to avoid all of their efforts and continued to kill, racking up an impressive kill count of 200 people. Eventually, the situation got so bad that the Nepoese army was called in to try to deal with the ferocious tiger, and even they would not prove to be enough to capture or kill her. She managed to avoid hundreds of armed soldiers. Though, at least she stopped killing villagers during the massive hunt. Unable to destroy her, the Nepalese army simply formed a massive line of soldiers and pushed through the thick jungle, forcing the tiger out of Nepal and into India. Having the tiger killing Indian villagers instead of Nepalese villagers was basically a good enough outcome for Nepal's government and they called their forces off. As far as Nepal was concerned, she was India's problem. Now in turn of the century",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 99,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

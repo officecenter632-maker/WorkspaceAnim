@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 19,
+    "id": 19,
+    "texte": "India is home to the banyan, a fig tree that doesn't grow like a normal tree: it drops roots from its branches into the ground, and those roots thicken into pillars that prop up the branches, letting the tree spread sideways almost endlessly."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5974,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 9,
+      "debut": 208.64,
+      "fin": 240.8,
+      "titre": "Bamboo torture in India",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5793,
+      "video_id": "zEw3ItQFQbw",
+      "titre_video": "Bamboo Torture - Worst Punishments in the History of Mankind",
+      "segment_id": 2,
+      "debut": 27.6,
+      "fin": 54.72,
+      "titre": "Bamboo: a very strong, fast-growing plant",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5706,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 217,
+      "debut": 11502.22,
+      "fin": 11542.62,
+      "titre": "How phytoplasma rewrites plants into puppets",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5495,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 51,
+      "debut": 2104.32,
+      "fin": 2164.16,
+      "titre": "Halloween masks worn backwards stop tiger attacks in the Ganges Delta",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5442,
+      "video_id": "t_Y5C7T6RGs",
+      "titre_video": "Here's What Would Happen If the Government Admitted Aliens Are Real",
+      "segment_id": 19,
+      "debut": 487.55,
+      "fin": 513.78,
+      "titre": "Religion and alien life: major faiths are flexible",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5403,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 44,
+      "debut": 1770.24,
+      "fin": 1820.0,
+      "titre": "Hunters and Nepal's army fail; tigress driven into India",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5367,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 17,
+      "debut": 608.35,
+      "fin": 654.64,
+      "titre": "Country Garden buildings tilt in Tangshan",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5364,
+      "video_id": "YHMkHCpDRXI",
+      "titre_video": "Do This If You Are Attacked By a Lion",
+      "segment_id": 9,
+      "debut": 188.1,
+      "fin": 217.65,
+      "titre": "Elephant: mock charges, trees, and playing dead as a last resort",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5315,
+      "video_id": "RxD7iYQHdqo",
+      "titre_video": "Earth vs Mars - How Do They Compare - Space / Planet Comparison 🌎",
+      "segment_id": 8,
+      "debut": 95.65,
+      "fin": 102.09,
+      "titre": "Similar axial tilt and four seasons",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5287,
+      "video_id": "PWzQXxpLmB0",
+      "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+      "segment_id": 19,
+      "debut": 806.18,
+      "fin": 877.64,
+      "titre": "Build a waterproof stick hut",
+      "frames": true
+    }
+  ]
+}
