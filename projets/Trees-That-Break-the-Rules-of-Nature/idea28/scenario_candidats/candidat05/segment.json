@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5941,
+  "idee_recherchee": {
+    "numero": 28,
+    "id": 28,
+    "texte": "Deep roots pay off because in the dry season the surface soil can stay parched for months, while water stays trapped in rock far underground, giving a steady supply however harsh conditions are above."
+  },
+  "video_id": "UmBn9wmu1vk",
+  "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+  "url_video": "https://www.youtube.com/watch?v=UmBn9wmu1vk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UmBn9wmu1vk&t=888s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umbn9wmu1vk-src",
+  "segment_id": 23,
+  "debut": 888.68,
+  "fin": 947.45,
+  "duree_s": 58.77,
+  "temps_estime": true,
+  "titre": "Human demand for groundwater",
+  "resume": "Human activity is the main cause of subsidence, through heavy groundwater pumping. Irrigation, construction work and household use, including rural drinking water, deplete underground reserves.",
+  "mots_cles": [
+    "human causes",
+    "irrigation",
+    "farming",
+    "construction boom",
+    "drinking water",
+    "groundwater depletion",
+    "household use"
+  ],
+  "texte": "But before that, we must know what’s causing all this chaos underground. Well, it turns out, it’s mostly human activities. Yes, the biggest finger gets pointed at our thirst for groundwater. We're talking massive quantities pumped out for everything from watering crops to building skyscrapers. Farming is a thirsty business. Crops need a steady water supply to grow, and groundwater is the primary source in many regions. Large-scale irrigation systems can suck up enormous amounts of water, depleting the underground reserves at an alarming rate. The construction boom in China, particularly in coastal regions, is another major consumer of groundwater. Water is needed for everything from mixing concrete to keeping dust down at construction sites. When multiplied across countless projects, these small demands translate into significant groundwater depletion. Even in our daily lives, we rely on groundwater. In some areas, it's the primary source of drinking water, especially for rural communities. Additionally, household activities like laundry and gardening contribute to the overall demand.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 117,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

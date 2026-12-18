@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 28,
+    "id": 28,
+    "texte": "Deep roots pay off because in the dry season the surface soil can stay parched for months, while water stays trapped in rock far underground, giving a steady supply however harsh conditions are above."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6263,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 13,
+      "debut": 324.58,
+      "fin": 338.27,
+      "titre": "Conclusion: it depends how deep you have to go",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6212,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 24,
+      "debut": 947.45,
+      "fin": 990.85,
+      "titre": "How pumping water compacts the ground",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6201,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 38,
+      "debut": 1296.16,
+      "fin": 1314.88,
+      "titre": "Keeping the habitat Earth-like against a hostile exterior",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.595,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 243,
+      "debut": 11371.38,
+      "fin": 11395.34,
+      "titre": "High ground, leeward slopes and drinking water sources",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5941,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 23,
+      "debut": 888.68,
+      "fin": 947.45,
+      "titre": "Human demand for groundwater",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5934,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 17,
+      "debut": 476.57,
+      "fin": 497.55,
+      "titre": "Day three: emerging and the need for an underground habitat",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5895,
+      "video_id": "UmBn9wmu1vk",
+      "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+      "segment_id": 40,
+      "debut": 1569.36,
+      "fin": 1611.0,
+      "titre": "International cooperation",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5891,
+      "video_id": "AmXb2s1_UWo",
+      "titre_video": "Could You Survive Living Underground Forever?",
+      "segment_id": 6,
+      "debut": 143.1,
+      "fin": 182.06,
+      "titre": "Fresh water: wells, purification, stored and rain water",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5815,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 36,
+      "debut": 1239.12,
+      "fin": 1272.88,
+      "titre": "Water yield per ton of regolith and the scale of mining",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5813,
+      "video_id": "vb4goOr09Ok",
+      "titre_video": "How To ACTUALLY Escape And Survive An Active Minefield Alive",
+      "segment_id": 13,
+      "debut": 310.74,
+      "fin": 355.33,
+      "titre": "Probing technique: angle, depth and side bumps",
+      "frames": true
+    }
+  ]
+}

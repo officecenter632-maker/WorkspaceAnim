@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.6263,
+  "idee_recherchee": {
+    "numero": 28,
+    "id": 28,
+    "texte": "Deep roots pay off because in the dry season the surface soil can stay parched for months, while water stays trapped in rock far underground, giving a steady supply however harsh conditions are above."
+  },
+  "video_id": "AmXb2s1_UWo",
+  "titre_video": "Could You Survive Living Underground Forever?",
+  "url_video": "https://www.youtube.com/watch?v=AmXb2s1_UWo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AmXb2s1_UWo&t=324s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-amxb2s1-uwo-src",
+  "segment_id": 13,
+  "debut": 324.58,
+  "fin": 338.27,
+  "duree_s": 13.69,
+  "temps_estime": false,
+  "titre": "Conclusion: it depends how deep you have to go",
+  "resume": "Survival depends on depth: if very deep because the atmosphere is toxic, people would struggle, while those hiding near the surface from something like Godzilla with a sun room would fare better.",
+  "mots_cles": [
+    "conclusion",
+    "depth",
+    "toxic atmosphere",
+    "Godzilla",
+    "sun room",
+    "near the surface",
+    "underground survival"
+  ],
+  "texte": "In conclusion, it all depends how deep down we have to be. If very deep, perhaps because the atmosphere above is highly toxic, we will struggle. If we are just hiding from Godzilla and can even have a sunroom as we are not far from the surface, we will fare better.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 27,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "rang": 7,
+  "score": 0.5895,
+  "idee_recherchee": {
+    "numero": 28,
+    "id": 28,
+    "texte": "Deep roots pay off because in the dry season the surface soil can stay parched for months, while water stays trapped in rock far underground, giving a steady supply however harsh conditions are above."
+  },
+  "video_id": "UmBn9wmu1vk",
+  "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+  "url_video": "https://www.youtube.com/watch?v=UmBn9wmu1vk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UmBn9wmu1vk&t=1569s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umbn9wmu1vk-src",
+  "segment_id": 40,
+  "debut": 1569.36,
+  "fin": 1611.0,
+  "duree_s": 41.64,
+  "temps_estime": false,
+  "titre": "International cooperation",
+  "resume": "Sharing expertise, best practices, technology and funding with governments, organisations and researchers could help tackle groundwater depletion and subsidence. The speaker considers such collaboration unlikely given China's history.",
+  "mots_cles": [
+    "international cooperation",
+    "technology transfer",
+    "funding",
+    "best practices",
+    "research partnerships",
+    "water management"
+  ],
+  "texte": "Although a lot less likely given China’s history, collaborating with international partners would also be beneficial for sharing knowledge and resources to address land subsidence on a global scale. By exchanging best practices, lessons learned, and scientific expertise, countries can benefit from collective efforts to tackle common groundwater depletion and subsidence challenges. International cooperation can facilitate technology transfer, capacity building, and funding opportunities for implementing sustainable water management strategies. Through partnerships with organizations, governments, and research institutions worldwide, the world can leverage collective expertise and resources to develop innovative solutions and address the root causes of land subsidence.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

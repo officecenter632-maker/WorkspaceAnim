@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5813,
+  "idee_recherchee": {
+    "numero": 28,
+    "id": 28,
+    "texte": "Deep roots pay off because in the dry season the surface soil can stay parched for months, while water stays trapped in rock far underground, giving a steady supply however harsh conditions are above."
+  },
+  "video_id": "vb4goOr09Ok",
+  "titre_video": "How To ACTUALLY Escape And Survive An Active Minefield Alive",
+  "url_video": "https://www.youtube.com/watch?v=vb4goOr09Ok",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vb4goOr09Ok&t=310s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vb4goor09ok-src",
+  "segment_id": 13,
+  "debut": 310.74,
+  "fin": 355.33,
+  "duree_s": 44.59,
+  "temps_estime": false,
+  "titre": "Probing technique: angle, depth and side bumps",
+  "resume": "Prod the dirt at a forty-five degree angle, gently, ideally to about a foot deep, then move the buried stick north, south, east and west to bump a mine from the side. A mine gives firm resistance, and gently tracing its edges tells you whether it is a mine or just a rock.",
+  "mots_cles": [
+    "probe angle",
+    "forty-five degrees",
+    "one foot depth",
+    "four cardinal directions",
+    "bump mine from the side",
+    "mine versus rock",
+    "firm resistance"
+  ],
+  "texte": "Now, mines respond to downwards pressure, so if you prod into the dirt in front of you at a forty five degree angle and make sure to do it nice and easy, you have a decent chance of not setting off the mine you eventually prod into. If possible, you instead want to slowly prod the dirt in front of you with your stick to a depth of about a foot, and then if you hit nothing, move your stick while still buried in all four cardinal directions: north, south, east, and west. You ideally want to 'bump' into a mine from the side while your stick is still buried, because even coming down on a mine at a forty five degree angle can be fatal. You should be able to feel pretty firm resistance from a mine when your buried stick bumps into it, and trying to move your stick gently along the edges of it will let you know if you've truly hit a mine or just a rock.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
