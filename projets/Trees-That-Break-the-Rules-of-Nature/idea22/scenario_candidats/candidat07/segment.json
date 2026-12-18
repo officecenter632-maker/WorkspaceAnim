@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.557,
+  "idee_recherchee": {
+    "numero": 22,
+    "id": 22,
+    "texte": "The Great Banyan no longer has a trunk: cyclones damaged it and a fungus rotted its main trunk, so in 1925 the trunk was cut out to save the rest of the tree."
+  },
+  "video_id": "np1LNKQQHhY",
+  "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+  "url_video": "https://www.youtube.com/watch?v=np1LNKQQHhY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=np1LNKQQHhY&t=426s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-np1lnkqqhhy-src",
+  "segment_id": 10,
+  "debut": 426.63,
+  "fin": 475.64,
+  "duree_s": 49.01,
+  "temps_estime": false,
+  "titre": "Heavy rain, abandoning the raft and moving to the Ednamair",
+  "resume": "Sixteen days after the wreck it finally rained heavily, giving fresh water but forcing constant bailing. On day 17 the raft could no longer be kept afloat, so they moved into the cramped Ednamair with a sail, steered northeast, and lost much of their dried fish and turtle meat to mold.",
+  "mots_cles": [
+    "day 16 rain",
+    "fresh water",
+    "abandon raft",
+    "Ednamair",
+    "sail northeast",
+    "mold dried fish",
+    "flares",
+    "cramped dinghy"
+  ],
+  "texte": "Finally, 16 days after the shipwreck, it rained...and then it rained some more, all night in fact. After the initial joyous relief of getting fresh water, there was a new problem, too much water. The Robertsons took turns, bailing out the raft and the Ednamair. Finally on the 17th day, they finally had to abandon the raft, patching and bailing couldn’t keep it afloat any longer. The castaways moved to the Ednamair, having carefully thought out which items from the raft they could take with them into the cramped space. The Roberstons put up a sail and steered northeast, taking turns rowing when there was no wind. The rain caused mold to grow on the strips of dried fish and turtle meat they had carefully been preserving; they gorged on what they could and discarded the rest. The rain continued on and off over the next few days. More than once, they thought they spotted something in the distance and a few times even used a precious flare or torch to try to attract attention.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 98,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

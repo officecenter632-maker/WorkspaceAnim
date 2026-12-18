@@ -1,0 +1,39 @@
+{
+  "rang": 2,
+  "score": 0.5663,
+  "idee_recherchee": {
+    "numero": 22,
+    "id": 22,
+    "texte": "The Great Banyan no longer has a trunk: cyclones damaged it and a fungus rotted its main trunk, so in 1925 the trunk was cut out to save the rest of the tree."
+  },
+  "video_id": "IejpU9fpX5s",
+  "titre_video": "Animals That No Longer Exist Because Humans Suck",
+  "url_video": "https://www.youtube.com/watch?v=IejpU9fpX5s",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=IejpU9fpX5s&t=163s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-iejpu9fpx5s-src",
+  "segment_id": 7,
+  "debut": 163.4,
+  "fin": 191.98,
+  "duree_s": 28.58,
+  "temps_estime": false,
+  "titre": "Failed conservation and disappearance of the golden toad",
+  "resume": "A reserve of 4 square km, later expanded to 105 square km, did not save the golden toad: only ten or eleven were observed in 1988 and the last on 15 May 1989. Global warming is often blamed, but that theory is disputed.",
+  "mots_cles": [
+    "golden toad",
+    "nature reserve",
+    "conservation",
+    "1989",
+    "global warming",
+    "extinction cause"
+  ],
+  "texte": "Knowing how fragile the toad was and the limited amount of habitable space for this highly specialized species, a reserve of 4 square kilometers was established, and eventually expanded to cover 105 square kilometers. Conservation efforts proved in vain though, and in 1988 only ten or eleven toads were observed. The last observed toad was on May 15th, 1989, and the species is now extinct. Many blame global warming for its extinction, but the theory has since been disputed and other alternates put forward.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

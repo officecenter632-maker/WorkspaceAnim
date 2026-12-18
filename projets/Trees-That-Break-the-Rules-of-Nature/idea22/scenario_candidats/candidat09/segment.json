@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5471,
+  "idee_recherchee": {
+    "numero": 22,
+    "id": 22,
+    "texte": "The Great Banyan no longer has a trunk: cyclones damaged it and a fungus rotted its main trunk, so in 1925 the trunk was cut out to save the rest of the tree."
+  },
+  "video_id": "DO_2lNje_bs",
+  "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+  "url_video": "https://www.youtube.com/watch?v=DO_2lNje_bs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DO_2lNje_bs&t=1719s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-do-2lnje-bs-src",
+  "segment_id": 40,
+  "debut": 1719.44,
+  "fin": 1747.21,
+  "duree_s": 27.77,
+  "temps_estime": true,
+  "titre": "Imperial China: littering was punished by cutting off a hand",
+  "resume": "Imperial China's advice boils down to being neat, clean and respectful. During the Shang Dynasty (1600 to 1046 BCE) littering was strictly prohibited, and anyone caught throwing garbage on the road had a hand cut off.",
+  "mots_cles": [
+    "Imperial China",
+    "Shang Dynasty",
+    "littering",
+    "hand cut off",
+    "garbage on the road",
+    "1600 BCE",
+    "strict punishment"
+  ],
+  "texte": ">> [music] >> Most of the advice for this region and era boils down to be neat, clean, and respectful, and failure to do so might get you into some real legal trouble. During the Shang Dynasty in 1600 to 1046 BCE, littering was strictly prohibited. We're not talking about a fine or even just a little jail time. Laws during this time period stated that anyone caught throwing garbage on the road would be strictly punished by having their hand cut off.",
+  "frames": {
+    "archive": null,
+    "nb": 56,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

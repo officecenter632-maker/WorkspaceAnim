@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 22,
+    "id": 22,
+    "texte": "The Great Banyan no longer has a trunk: cyclones damaged it and a fungus rotted its main trunk, so in 1925 the trunk was cut out to save the rest of the tree."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5778,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 132,
+      "debut": 8005.38,
+      "fin": 8044.08,
+      "titre": "Permian-Triassic extinction and the effects of a supervolcano eruption",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5663,
+      "video_id": "IejpU9fpX5s",
+      "titre_video": "Animals That No Longer Exist Because Humans Suck",
+      "segment_id": 7,
+      "debut": 163.4,
+      "fin": 191.98,
+      "titre": "Failed conservation and disappearance of the golden toad",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5611,
+      "video_id": "45TATv-ciH4",
+      "titre_video": "11 Most Disturbing Mysteries Solved Using Google Maps",
+      "segment_id": 9,
+      "debut": 531.44,
+      "fin": 634.8,
+      "titre": "Niles's sunken car found after nearly a decade",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5604,
+      "video_id": "Eh3xXKar2uM",
+      "titre_video": "Chernobyl's $2.5 Billion Shield Is Failing",
+      "segment_id": 5,
+      "debut": 103.27,
+      "fin": 131.14,
+      "titre": "The old shelter starts to crumble",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.559,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 7,
+      "debut": 133.19,
+      "fin": 161.63,
+      "titre": "Why Megalodon went extinct: climate versus competition",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5582,
+      "video_id": "PngGVt0ZKoc",
+      "titre_video": "How Long Would We Have to Live if the Sun Went Out?",
+      "segment_id": 8,
+      "debut": 223.25,
+      "fin": 260.13,
+      "titre": "Photosynthesis stops and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.557,
+      "video_id": "np1LNKQQHhY",
+      "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+      "segment_id": 10,
+      "debut": 426.63,
+      "fin": 475.64,
+      "titre": "Heavy rain, abandoning the raft and moving to the Ednamair",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5546,
+      "video_id": "HDMAQqoMzfI",
+      "titre_video": "How Did the Dinosaurs Die?",
+      "segment_id": 14,
+      "debut": 243.26,
+      "fin": 261.38,
+      "titre": "Dust blocks the sun and the food chain collapses",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5471,
+      "video_id": "DO_2lNje_bs",
+      "titre_video": "Why Its Illegal To Cut Off Mattress Tags and Other Insane Laws",
+      "segment_id": 40,
+      "debut": 1719.44,
+      "fin": 1747.21,
+      "titre": "Imperial China: littering was punished by cutting off a hand",
+      "frames": false
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5451,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 24,
+      "debut": 1423.51,
+      "fin": 1485.41,
+      "titre": "Number two: the Permian-Triassic Great Dying",
+      "frames": false
+    }
+  ]
+}

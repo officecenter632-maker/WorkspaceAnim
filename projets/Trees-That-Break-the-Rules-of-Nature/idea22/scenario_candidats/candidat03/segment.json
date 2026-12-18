@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.5611,
+  "idee_recherchee": {
+    "numero": 22,
+    "id": 22,
+    "texte": "The Great Banyan no longer has a trunk: cyclones damaged it and a fungus rotted its main trunk, so in 1925 the trunk was cut out to save the rest of the tree."
+  },
+  "video_id": "45TATv-ciH4",
+  "titre_video": "11 Most Disturbing Mysteries Solved Using Google Maps",
+  "url_video": "https://www.youtube.com/watch?v=45TATv-ciH4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=45TATv-ciH4&t=531s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-45tatv-cih4-src",
+  "segment_id": 9,
+  "debut": 531.44,
+  "fin": 634.8,
+  "duree_s": 103.36,
+  "temps_estime": false,
+  "titre": "Niles's sunken car found after nearly a decade",
+  "resume": "Davie's car had been visible submerged in a pond on Google Maps all along, but it was only spotted in 2015 by Brian Houseman, who was decorating a Christmas tree near the Cook Funeral Home. Police divers and wreckers recovered the car with skeletal remains; police suspected an accident, and the area was renamed a memorial park in his honor.",
+  "mots_cles": [
+    "Brian Houseman",
+    "sunken car",
+    "Kent County Sheriff",
+    "skeletal remains",
+    "dental records",
+    "Cook Funeral Home",
+    "memorial park",
+    "Google Maps",
+    "pond"
+  ],
+  "texte": "where he was – had they just checked Google Maps. Unbeknownst to Davie’s family, the man’s car could be seen submerged in a nearby lake on Google Maps. Nobody noticed at all. In fact, it took until 2015 – nearly a decade after Davie’s disappearance – for someone to spot him! Brian Houseman, a local man who had been decorating a Christmas tree outside the Cook Funeral Home in Byron Centre, had been up in a lift when he noticed the sunken car in the pond. Unaware that he’d just discovered the answer to a nine-year-long mystery, Houseman informed the Kent County Sheriff’s Department, who dispatched their dive team to the scene. Once police divers had confirmed that there was indeed a vehicle in the pond, wrecking crews hauled the mud-covered car out of the water and discovered the skeletal remains of Davie Lee Niles in the driver’s seat. It took some time for the police to check the body’s teeth against Davie’s dental records in order to confirm his identity, but uncovering his wallet in the car pointed to a clear picture that it was the missing man. Perhaps even more of a kicker than the fact that the car had been visible from Google Maps almost the entire time, was that the pond where it was found was only half a mile from the bar where Davie had last been seen alive. As upsetting as the ordeal had been for his relatives, Davie’s family were relieved to finally get closure on his disappearance, and glad to have him home, even if it only served to confirm what they had long suspected to have happened to him. While it has never been confirmed exactly how Davie ended up sinking in the lake inside his car, the police have never suspected foul play, chalking it up to most likely being an accident rather than anything more nefarious. Since then, in something of a happy ending to the story, the area where Davie was recovered has been renamed the Davie Lee Miles Memorial Park in his honor.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 207,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
