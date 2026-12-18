@@ -1,0 +1,42 @@
+{
+  "rang": 5,
+  "score": 0.5093,
+  "idee_recherchee": {
+    "numero": 16,
+    "id": 16,
+    "texte": "Because the trunk is so massive and twisted, people long assumed it was several trees fused together, but DNA testing showed it is genetically one single tree."
+  },
+  "video_id": "8BWjoqtD8k8",
+  "titre_video": "Former CIA Doctor Reveals Military Deaths Caused by UFOs",
+  "url_video": "https://www.youtube.com/watch?v=8BWjoqtD8k8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=8BWjoqtD8k8&t=635s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-8bwjoqtd8k8-src",
+  "segment_id": 15,
+  "debut": 635.36,
+  "fin": 693.44,
+  "duree_s": 58.08,
+  "temps_estime": false,
+  "titre": "Nolan's hypothesis: over-connected caudate and putamen, a 'UFO gene'",
+  "resume": "Nolan found that people reporting UAP experiences had over-connection of neurons between the head of the caudate and the putamen, a perception-related area. He hypothesizes that people with heightened sensory abilities may be more likely to perceive UAP, that such people tend to pair with similar partners, and asks whether a UFO gene or human evolution to detect threats is involved.",
+  "mots_cles": [
+    "caudate",
+    "putamen",
+    "neuron over-connection",
+    "perception",
+    "UFO gene",
+    "MRI",
+    "sensory abilities",
+    "Garry Nolan",
+    "evolution"
+  ],
+  "texte": "What Nolan and his team discovered is that people who had claimed to have had a UAP experience had what he described as a quote- over-connection of neurons between the head of the caudate and the putamen. This area of the brain is associated with perception and poses the question of if these over-connections existed prior to the sighting, or if the sighting was possible exactly because of these over-connections. In other words, Nolan proposed as a hypothesis that perhaps people with overdeveloped sensory abilities are more likely to spot the phenomenon, indicating that at some level, UAPs may be either affecting human perception or more likely to be perceived by a certain segment of the population. Even more curious, when Noland investigated the MRIs of several dozen patients, he found that people with this over-developed region of the brain are more likely to seek out a partner with a similar condition than not- could there be a 'UFO gene', or could mankind be evolving over time to better identity a phenomenon perceived as a potential threat?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 116,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

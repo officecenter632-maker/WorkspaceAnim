@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.5074,
+  "idee_recherchee": {
+    "numero": 16,
+    "id": 16,
+    "texte": "Because the trunk is so massive and twisted, people long assumed it was several trees fused together, but DNA testing showed it is genetically one single tree."
+  },
+  "video_id": "fDzCHPWkou4",
+  "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+  "url_video": "https://www.youtube.com/watch?v=fDzCHPWkou4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=fDzCHPWkou4&t=2537s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-fdzchpwkou4-src",
+  "segment_id": 50,
+  "debut": 2537.77,
+  "fin": 2613.66,
+  "duree_s": 75.89,
+  "temps_estime": true,
+  "titre": "Radiation and animals: Chernobyl, Fukushima and Godzilla myths",
+  "resume": "Hollywood promises nuclear power creates monsters, but Chernobyl and Fukushima show real mutations mean aggressive cancerous tumors and quick, painful deaths, not giant size. Biologist Timothy Mousseau, who studied nuclear sites for 25 years, describes small mutations like extra digits and asymmetries, and Chernobyl tree frogs have 44% darker skin, but there are no radioactive superpowers.",
+  "mots_cles": [
+    "Chernobyl",
+    "Fukushima",
+    "Godzilla",
+    "Timothy Mousseau",
+    "radiation mutations",
+    "tree frogs",
+    "cancerous tumors",
+    "radiation adaptation"
+  ],
+  "texte": "But, what about animals or other creatures? From the giant insect movies of the 1950s and '60s to Godzilla himself, Hollywood has promised that nuclear power creates monsters. But, is there any truth to that? Thankfully, in the bleakest way possible, we have Chernobyl and Fukushima as real-world test cases for what long-term radiation does to life. Severe mutations would not be becoming freakishly large or getting atomic breath. Real life is much crueler. Instead, [music] they'd be getting aggressive cancerous tumors. So, animals with extreme genetic mutations as a result of radiation exposure often just end up dying painful and quick deaths. But, there are more subtle and less dangerous mutations out there, too. In the words of Professor Timothy Mousseau, a biological scientist who spent 25 years studying ecosystems at nuclear disaster sites, \"There are mutations that have small or partial effects, and so they don't kill the organism. You might see individuals with extra digits, strange growths, or asymmetries where one leg or wing is longer than another. Some animals do adapt to better [music] handle being in a more radioactive environment.\" Chernobyl tree frogs have on average 44% [music] darker skin than their non-Chernobyl cousins because it helps them better process ionizing radiation. But, we're sorry to tell you that you almost definitely won't be getting any Incredible Hulk-style radioactive superpowers.",
+  "frames": {
+    "archive": null,
+    "nb": 152,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

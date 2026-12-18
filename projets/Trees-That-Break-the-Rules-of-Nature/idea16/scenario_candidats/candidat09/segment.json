@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5011,
+  "idee_recherchee": {
+    "numero": 16,
+    "id": 16,
+    "texte": "Because the trunk is so massive and twisted, people long assumed it was several trees fused together, but DNA testing showed it is genetically one single tree."
+  },
+  "video_id": "EWHm9qFBE5I",
+  "titre_video": "50 Insane Declassified USA Secrets You Didn’t Know",
+  "url_video": "https://www.youtube.com/watch?v=EWHm9qFBE5I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=EWHm9qFBE5I&t=1244s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ewhm9qfbe5i-src",
+  "segment_id": 40,
+  "debut": 1244.62,
+  "fin": 1271.32,
+  "duree_s": 26.7,
+  "temps_estime": true,
+  "titre": "CIA fake vampire attack in the Philippines (No. 12)",
+  "resume": "To squash a rebellion in the Philippines, the CIA captured a rebel, hung him upside down and punctured his throat to drain his blood, exploiting the cultural fear of the aswang, a Filipino vampire. It worked, and it was not the only time such tactics were used.",
+  "mots_cles": [
+    "CIA",
+    "Philippines",
+    "aswang",
+    "fake vampire",
+    "psychological warfare",
+    "cultural fear",
+    "rebels"
+  ],
+  "texte": "Number 12. The CIA faked a vampire attack in the Philippines. In order to squash a rebellion, a scop was conducted to grab one of the rebels patrolling near a deeply embedded rebel fort. He was hung upside down and his throat punctured to drain him of blood. The plan was to draw on the deep cultural fear of the aswang, a Filipino vampire variant. Shockingly, it worked. And it's also deeply messed up. And this was not the only time they tried something like this.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 53,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

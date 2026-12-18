@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 16,
+    "id": 16,
+    "texte": "Because the trunk is so massive and twisted, people long assumed it was several trees fused together, but DNA testing showed it is genetically one single tree."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.5877,
+      "video_id": "RN0r-kljyDY",
+      "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+      "segment_id": 28,
+      "debut": 593.68,
+      "fin": 628.32,
+      "titre": "Why one pair cannot repopulate Earth",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5754,
+      "video_id": "RN0r-kljyDY",
+      "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+      "segment_id": 22,
+      "debut": 444.14,
+      "fin": 456.4,
+      "titre": "One Y chromosome means inbreeding risk",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5365,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 20,
+      "debut": 1086.6,
+      "fin": 1154.8,
+      "titre": "The Toba eruption and the genetic bottleneck debate",
+      "frames": false
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.513,
+      "video_id": "0oV87yfN59g",
+      "titre_video": "The End of the World Scenarios. Humanity is FINISHED.",
+      "segment_id": 217,
+      "debut": 11502.22,
+      "fin": 11542.62,
+      "titre": "How phytoplasma rewrites plants into puppets",
+      "frames": false
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5093,
+      "video_id": "8BWjoqtD8k8",
+      "titre_video": "Former CIA Doctor Reveals Military Deaths Caused by UFOs",
+      "segment_id": 15,
+      "debut": 635.36,
+      "fin": 693.44,
+      "titre": "Nolan's hypothesis: over-connected caudate and putamen, a 'UFO gene'",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5074,
+      "video_id": "fDzCHPWkou4",
+      "titre_video": "World War 3 Protocol. Why Global Nuclear Annihilation Is Inevitable.",
+      "segment_id": 50,
+      "debut": 2537.77,
+      "fin": 2613.66,
+      "titre": "Radiation and animals: Chernobyl, Fukushima and Godzilla myths",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5035,
+      "video_id": "wcZ7q219JS8",
+      "titre_video": "50 Horrifying Auschwitz Facts You Were Never Taught",
+      "segment_id": 26,
+      "debut": 885.6,
+      "fin": 931.44,
+      "titre": "Fact 28: Mengele's twin experiments",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5021,
+      "video_id": "rLJ4zv1f3d8",
+      "titre_video": "Did This Cannibal Couple Eat 30 People?",
+      "segment_id": 5,
+      "debut": 107.33,
+      "fin": 128.23,
+      "titre": "Admission and food items tested for human DNA",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5011,
+      "video_id": "EWHm9qFBE5I",
+      "titre_video": "50 Insane Declassified USA Secrets You Didn’t Know",
+      "segment_id": 40,
+      "debut": 1244.62,
+      "fin": 1271.32,
+      "titre": "CIA fake vampire attack in the Philippines (No. 12)",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5005,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 49,
+      "debut": 2055.12,
+      "fin": 2076.4,
+      "titre": "Broken fangs confirm Corbett's theory",
+      "frames": true
+    }
+  ]
+}

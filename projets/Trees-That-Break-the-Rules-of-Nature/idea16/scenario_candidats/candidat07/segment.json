@@ -1,0 +1,42 @@
+{
+  "rang": 7,
+  "score": 0.5035,
+  "idee_recherchee": {
+    "numero": 16,
+    "id": 16,
+    "texte": "Because the trunk is so massive and twisted, people long assumed it was several trees fused together, but DNA testing showed it is genetically one single tree."
+  },
+  "video_id": "wcZ7q219JS8",
+  "titre_video": "50 Horrifying Auschwitz Facts You Were Never Taught",
+  "url_video": "https://www.youtube.com/watch?v=wcZ7q219JS8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=wcZ7q219JS8&t=885s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-wcz7q219js8-src",
+  "segment_id": 26,
+  "debut": 885.6,
+  "fin": 931.44,
+  "duree_s": 45.84,
+  "temps_estime": false,
+  "titre": "Fact 28: Mengele's twin experiments",
+  "resume": "Mengele was obsessed with twins, believing their genetics held the secret to growing the Aryan race; up to 1,500 twins were taken to his barracks. He injected them with substances to change eye color, infected them with diseases and sewed siblings together, and prisoner doctor Miklós Nyiszli testified he killed 14 twins in one night with chloroform injections for simultaneous autopsies.",
+  "mots_cles": [
+    "Mengele twins",
+    "twin experiments",
+    "1,500 twins",
+    "Miklós Nyiszli",
+    "chloroform injections",
+    "Angel of Death",
+    "human experiments",
+    "artificial conjoined twins"
+  ],
+  "texte": "28. Josef Mengele harbored an obsessive, sadistic fixation on twins, believing their genetics held the secret to rapidly growing the Aryan race. Up to 1,500 twins were pulled from the selection line, spared the gas chambers, and sent to Mengele's special barracks. There, he injected them with unknown substances in attempts to change their eye color. He deliberately infected them with diseases. And surgical sewed siblings together to create artificial conjoined twins. Prisoner doctor Miklós Nyiszli later testified that on one occasion, Mengele personally killed 14 twins in a single night by injecting chloroform directly into their hearts, just so he could conduct simultaneous autopsies the next morning. He called the twins his \"children.\" Survivors called him the Angel of Death.",
+  "frames": {
+    "archive": null,
+    "nb": 91,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

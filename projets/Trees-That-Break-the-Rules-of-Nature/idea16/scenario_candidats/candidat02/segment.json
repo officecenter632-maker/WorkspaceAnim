@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.5754,
+  "idee_recherchee": {
+    "numero": 16,
+    "id": 16,
+    "texte": "Because the trunk is so massive and twisted, people long assumed it was several trees fused together, but DNA testing showed it is genetically one single tree."
+  },
+  "video_id": "RN0r-kljyDY",
+  "titre_video": "Only One Man Left on Earth, Here’s What Happens Next",
+  "url_video": "https://www.youtube.com/watch?v=RN0r-kljyDY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=RN0r-kljyDY&t=444s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rn0r-kljydy-src",
+  "segment_id": 22,
+  "debut": 444.14,
+  "fin": 456.4,
+  "duree_s": 12.26,
+  "temps_estime": true,
+  "titre": "One Y chromosome means inbreeding risk",
+  "resume": "Repopulating the world from a single man's DNA on the Y chromosome side would cause massive inbreeding within generations. Your survival only buys scientists time to find a sustainable solution.",
+  "mots_cles": [
+    "Y chromosome",
+    "inbreeding",
+    "genetic diversity",
+    "single donor",
+    "buying time",
+    "scientists",
+    "repopulation"
+  ],
+  "texte": "The risk of repopulating the world with only one person’s DNA on the Y chromosome side is massive inbreeding within generations. But you do buy the scientists some time while they work on a more sustainable solution.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 24,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.5005,
+  "idee_recherchee": {
+    "numero": 16,
+    "id": 16,
+    "texte": "Because the trunk is so massive and twisted, people long assumed it was several trees fused together, but DNA testing showed it is genetically one single tree."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=2055s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 49,
+  "debut": 2055.12,
+  "fin": 2076.4,
+  "duree_s": 21.28,
+  "temps_estime": false,
+  "titre": "Broken fangs confirm Corbett's theory",
+  "resume": "After killing her, Corbett found the Champawat tiger's fangs were broken, likely from periodontal disease, a struggle with prey or old age. Unable to kill quickly, she turned to humans, which are easy to kill.",
+  "mots_cles": [
+    "broken fangs",
+    "Champawat tiger",
+    "periodontal disease",
+    "injured tiger",
+    "easy prey",
+    "Corbett",
+    "tiger teeth"
+  ],
+  "texte": "Sure enough, after killing her, Corbett discovered that the legendary Chimpawa tiger's fangs were broken. She had likely suffered from some perodontal disease and then struggled with prey or perhaps was simply getting along in years and shattered several of her sharpened fangs. Unable to deliver quick and efficient killing blows, the tigers turned to humans since you really don't need to do much to kill a human being.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 42,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

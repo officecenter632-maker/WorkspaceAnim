@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5021,
+  "idee_recherchee": {
+    "numero": 16,
+    "id": 16,
+    "texte": "Because the trunk is so massive and twisted, people long assumed it was several trees fused together, but DNA testing showed it is genetically one single tree."
+  },
+  "video_id": "rLJ4zv1f3d8",
+  "titre_video": "Did This Cannibal Couple Eat 30 People?",
+  "url_video": "https://www.youtube.com/watch?v=rLJ4zv1f3d8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rLJ4zv1f3d8&t=107s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-rlj4zv1f3d8-src",
+  "segment_id": 5,
+  "debut": 107.33,
+  "fin": 128.23,
+  "duree_s": 20.9,
+  "temps_estime": false,
+  "titre": "Admission and food items tested for human DNA",
+  "resume": "The couple quickly admitted what they had done, telling police they had killed as many as thirty people, and the BBC reported a body was found at the base where they lived. Police confirmed food and meat items from their home were being tested for human DNA.",
+  "mots_cles": [
+    "confession",
+    "30 people",
+    "BBC",
+    "human DNA",
+    "meat items",
+    "body found",
+    "military base",
+    "graphic content"
+  ],
+  "texte": "The couple were quick to admit what they had done, although the BBC tells us that a body of at least one person was found at the base where they lived. The couple told the cops they had killed as many as thirty folks. The BBC writes in the second paragraph, “Police confirmed a number of food and meat items discovered at their home were now being tested for human DNA.” Then below that, “Caution: contains graphic content.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 42,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
