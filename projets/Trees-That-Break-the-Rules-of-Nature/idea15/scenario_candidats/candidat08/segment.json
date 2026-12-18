@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5097,
+  "idee_recherchee": {
+    "numero": 15,
+    "id": 15,
+    "texte": "The Tule tree's trunk is roughly 118 feet in circumference and close to 38 feet across, wider than General Sherman's base; it would take more than 20 adults holding hands to circle it."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=108s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 3,
+  "debut": 108.96,
+  "fin": 143.04,
+  "duree_s": 34.08,
+  "temps_estime": false,
+  "titre": "Gustave: size, legend and the mystery of his teeth",
+  "resume": "Gustave is said to have killed over 300 people. Never captured, he is estimated at 18 to 25 feet and over 2 tons, and scientists first assumed he was about 100 years old until they saw he still has all his teeth.",
+  "mots_cles": [
+    "Gustave",
+    "300 attacks",
+    "18 to 25 feet",
+    "2 tons",
+    "never captured",
+    "crocodile teeth",
+    "age estimate",
+    "African crocodile"
+  ],
+  "texte": "over 300 alleged attacks against humans by the legendary African crocodile Gustav. A beast of a crocodile, Gustaf has never been captured, but has been observed by scientists at a distance. The monster is estimated to be anywhere between 18 to 25 ft long and weigh more than 2 tons. Previously, it was thought that Gustaf had to be around 100 years old in order to have reached such incredible size. But observation of the crocodile when he opened [music] his mouth revealed that Gustaf still had all of his teeth. And crocodiles of that age are nearly toothless. Unlike most other",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 69,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 15,
+    "id": 15,
+    "texte": "The Tule tree's trunk is roughly 118 feet in circumference and close to 38 feet across, wider than General Sherman's base; it would take more than 20 adults holding hands to circle it."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.552,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 27,
+      "debut": 1027.92,
+      "fin": 1078.0,
+      "titre": "The secondary skylight and Earth overhead",
+      "frames": false
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5243,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 99,
+      "debut": 4766.24,
+      "fin": 4824.16,
+      "titre": "#14 Titanoboa",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5241,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 12,
+      "debut": 449.84,
+      "fin": 482.0,
+      "titre": "Locating Gustave and estimating 25 feet",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5226,
+      "video_id": "1latNcmPxPs",
+      "titre_video": "\"Gay Bomb\" and More Insane US Military Facts",
+      "segment_id": 3,
+      "debut": 83.59,
+      "fin": 162.64,
+      "titre": "Number 14: Operation Paul Bunyan, the tree-cutting show of force",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5141,
+      "video_id": "jC9SVUBk6Fw",
+      "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+      "segment_id": 14,
+      "debut": 514.64,
+      "fin": 553.28,
+      "titre": "Walking the cathedral-sized tube",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5108,
+      "video_id": "ZjozDAryWs0",
+      "titre_video": "Inside America's First Permanent Moon Base",
+      "segment_id": 36,
+      "debut": 1239.12,
+      "fin": 1272.88,
+      "titre": "Water yield per ton of regolith and the scale of mining",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5101,
+      "video_id": "Ou_ZjQLUPoo",
+      "titre_video": "Everything You Need to Know About the Coming US-China War",
+      "segment_id": 78,
+      "debut": 3573.13,
+      "fin": 3623.83,
+      "titre": "Invading China: draft sizes and the numbers advantage",
+      "frames": false
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5097,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 3,
+      "debut": 108.96,
+      "fin": 143.04,
+      "titre": "Gustave: size, legend and the mystery of his teeth",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5096,
+      "video_id": "sLpYVTRVs_s",
+      "titre_video": "50 Insane World War 1 Facts That Will Shock You!",
+      "segment_id": 9,
+      "debut": 275.61,
+      "fin": 300.18,
+      "titre": "Trench warfare and No Man's Land",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.509,
+      "video_id": "BYa9DBB71CM",
+      "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+      "segment_id": 12,
+      "debut": 346.96,
+      "fin": 387.35,
+      "titre": "Wildfires: bigger, longer, more frequent",
+      "frames": true
+    }
+  ]
+}

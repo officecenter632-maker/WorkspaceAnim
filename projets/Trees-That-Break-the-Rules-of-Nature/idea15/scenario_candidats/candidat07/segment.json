@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5101,
+  "idee_recherchee": {
+    "numero": 15,
+    "id": 15,
+    "texte": "The Tule tree's trunk is roughly 118 feet in circumference and close to 38 feet across, wider than General Sherman's base; it would take more than 20 adults holding hands to circle it."
+  },
+  "video_id": "Ou_ZjQLUPoo",
+  "titre_video": "Everything You Need to Know About the Coming US-China War",
+  "url_video": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Ou_ZjQLUPoo&t=3573s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-ou-zjqlupoo-src",
+  "segment_id": 78,
+  "debut": 3573.13,
+  "fin": 3623.83,
+  "duree_s": 50.7,
+  "temps_estime": true,
+  "titre": "Invading China: draft sizes and the numbers advantage",
+  "resume": "An invasion of China would take months of preparation and most US amphibious forces, and the US would need a national draft adding up to 145 million personnel. China's 1.3 billion population could muster 753 million defenders, though both sides could equip only a small percentage, leaving the numbers advantage firmly with China.",
+  "mots_cles": [
+    "invasion of China",
+    "national draft",
+    "145 million",
+    "753 million defensive force",
+    "population 1.3 billion",
+    "amphibious forces",
+    "numbers advantage"
+  ],
+  "texte": "In today's scenario, though, we're taking this a step further. Preparation for an invasion of [music] China would take many months and require the mustering of most of the US's amphibious forces. If the US wanted to gather an invasion force and maintain its global commitments as they stand today, it would need to institute a national draft, which could potentially see it add up to 145 million additional personnel to its military. However, China's 1.3 billion strong population could muster up a defensive force of 753 million. Though, with its much smaller military budget, a floundering economy due to the US's stranglehold on its trade, and damage on its infrastructure caused by American air and naval attacks, China would only realistically be able to train up and equip a small percentage of this number. Likewise, the US would only be able to equip a small [music] percentage of its own reservists, leaving the numbers advantage firmly in Chinese hands.",
+  "frames": {
+    "archive": null,
+    "nb": 101,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

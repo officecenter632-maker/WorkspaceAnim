@@ -1,0 +1,39 @@
+{
+  "rang": 9,
+  "score": 0.5096,
+  "idee_recherchee": {
+    "numero": 15,
+    "id": 15,
+    "texte": "The Tule tree's trunk is roughly 118 feet in circumference and close to 38 feet across, wider than General Sherman's base; it would take more than 20 adults holding hands to circle it."
+  },
+  "video_id": "sLpYVTRVs_s",
+  "titre_video": "50 Insane World War 1 Facts That Will Shock You!",
+  "url_video": "https://www.youtube.com/watch?v=sLpYVTRVs_s",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=sLpYVTRVs_s&t=275s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-slpyvtrvs-s-src",
+  "segment_id": 9,
+  "debut": 275.61,
+  "fin": 300.18,
+  "duree_s": 24.57,
+  "temps_estime": false,
+  "titre": "Trench warfare and No Man's Land",
+  "resume": "Much of the war, notably on the Western Front, was fought from trenches housing millions of soldiers. No Man's Land between opposing lines was typically 100 to 300 yards wide, but only 30 yards at Vimy Ridge.",
+  "mots_cles": [
+    "trenches",
+    "Western Front",
+    "No Man's Land",
+    "Vimy Ridge",
+    "trench warfare",
+    "distance between armies"
+  ],
+  "texte": "45. Trenches So, you probably know this already, but much of the war was fought in trenches. On the Western Front, you had many of these things, and millions of soldiers lived in them. Sometimes the opposing armies were not even that far apart, with the space between them being called “No Man’s Land.” Of that space one historian writes, “On the Western Front it was typically between 100 and 300 yards (90 and 275 meters), though only 30 yards (27 meters) on Vimy Ridge.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 49,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

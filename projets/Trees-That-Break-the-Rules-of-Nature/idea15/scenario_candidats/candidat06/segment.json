@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.5108,
+  "idee_recherchee": {
+    "numero": 15,
+    "id": 15,
+    "texte": "The Tule tree's trunk is roughly 118 feet in circumference and close to 38 feet across, wider than General Sherman's base; it would take more than 20 adults holding hands to circle it."
+  },
+  "video_id": "ZjozDAryWs0",
+  "titre_video": "Inside America's First Permanent Moon Base",
+  "url_video": "https://www.youtube.com/watch?v=ZjozDAryWs0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZjozDAryWs0&t=1239s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-zjozdaryws0-src",
+  "segment_id": 36,
+  "debut": 1239.12,
+  "fin": 1272.88,
+  "duree_s": 33.76,
+  "temps_estime": false,
+  "titre": "Water yield per ton of regolith and the scale of mining",
+  "resume": "One ton of processed regolith yields about 50 to 76 kilograms of water, roughly a hundred bottles, depending on ice concentration. A large habitat may need hundreds of liters daily even with recycling, so crews would mine one to ten tons of lunar soil per day in a full industrial operation.",
+  "mots_cles": [
+    "water yield",
+    "50 to 76 kilograms",
+    "per ton of regolith",
+    "industrial mining",
+    "daily water demand",
+    "one to ten tons per day",
+    "hostile environment"
+  ],
+  "texte": "The yield for one ton of processed regolith is anywhere from 110 to 168 pounds (50 to 76 kilograms) of water, or about a hundred bottles of water, depending on the ice concentration. That sounds manageable - until you remember that even with aggressive recycling, a large lunar habitat could require hundreds of liters of water every single day for life support, food prep, hygiene, oxygen production, and thermal control. So, to stay alive, you’re mining anywhere between one and ten tons of lunar soil, every day. That’s a full-blown industrial operation, all in one of the most hostile environments in the solar system.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 67,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
