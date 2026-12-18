@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.6142,
+  "idee_recherchee": {
+    "numero": 37,
+    "id": 37,
+    "texte": "The oldest confirmed bristlecone is Methuselah, named after the biblical man said to have lived 969 years; it has been alive around 4,850 years, and like Hyperion its location is kept secret."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=217s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-n8xapsjmjza-src",
+  "segment_id": 6,
+  "debut": 217.36,
+  "fin": 258.24,
+  "duree_s": 40.88,
+  "temps_estime": false,
+  "titre": "First kills in the 1970s and bodies left uneaten",
+  "resume": "Gustave's first reported kills date to the 1970s, and he is thought to be 63 to 64 years old. Attacks were first blamed on other crocodiles until the 1980s, and many victims were found dismembered but not eaten, a mystery that persists into the 2010s.",
+  "mots_cles": [
+    "1970s",
+    "1980s",
+    "body count",
+    "dismembered bodies",
+    "not eaten",
+    "mystery",
+    "63 years old",
+    "Gustave"
+  ],
+  "texte": "Gustaf of humans began back in the 1970s. And it's [music] thought that Gustaf is around 63 to 64 years old, meaning he must have gotten a taste for people quite early on in his life. Yet, the initial attacks were blamed on other crocodiles. And it wasn't until the 80s that they started being linked to the sightings of one specific and very large croc. Still, his body count was hard to nail down, as Gustaf curiously would not always eat the people [music] he prayed on. Often, bodies would be discovered, dismembered, and in pieces, yet not eaten. Why Gustaf was killing people and not eating them was and still is a mystery, as dismembered bodies have been discovered as recently as the 2010s.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 82,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

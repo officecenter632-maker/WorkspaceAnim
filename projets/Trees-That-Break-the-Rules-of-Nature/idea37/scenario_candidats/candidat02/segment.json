@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.6634,
+  "idee_recherchee": {
+    "numero": 37,
+    "id": 37,
+    "texte": "The oldest confirmed bristlecone is Methuselah, named after the biblical man said to have lived 969 years; it has been alive around 4,850 years, and like Hyperion its location is kept secret."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=218s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 11,
+  "debut": 218.83,
+  "fin": 237.11,
+  "duree_s": 18.28,
+  "temps_estime": false,
+  "titre": "Living fossils: Megamouth Shark and Coelacanth",
+  "resume": "Proponents point to fish thought extinct for millions of years that were later found alive: the Megamouth Shark discovered in 1976, and the Coelacanth, thought extinct for 65 million years until one was fished up in 1938.",
+  "mots_cles": [
+    "Megamouth Shark",
+    "1976",
+    "Coelacanth",
+    "1938",
+    "living fossil",
+    "thought extinct",
+    "65 million years"
+  ],
+  "texte": "Proponents for the Megalodon's survival also point at the recent discoveries of other fish thought to be extinct for millions of years such as the Megamouth Shark, discovered alive and well in 1976. The Coelacanth, a bizarre-looking fish was thought extinct for a whopping 65 million years, until one was fished up in 1938.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 37,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

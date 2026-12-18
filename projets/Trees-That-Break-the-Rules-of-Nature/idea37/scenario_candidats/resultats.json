@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 37,
+    "id": 37,
+    "texte": "The oldest confirmed bristlecone is Methuselah, named after the biblical man said to have lived 969 years; it has been alive around 4,850 years, and like Hyperion its location is kept secret."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6674,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 12,
+      "debut": 237.11,
+      "fin": 268.42,
+      "titre": "HMS Challenger Megalodon teeth dated 10,000 years old",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6634,
+      "video_id": "nXdwVgTReRE",
+      "titre_video": "Does The Megalodon Shark Still Live?",
+      "segment_id": 11,
+      "debut": 218.83,
+      "fin": 237.11,
+      "titre": "Living fossils: Megamouth Shark and Coelacanth",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6623,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 94,
+      "debut": 4576.32,
+      "fin": 4601.68,
+      "titre": "Living fossils: megamouth shark and coelacanth",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6274,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 95,
+      "debut": 4601.68,
+      "fin": 4640.0,
+      "titre": "Evidence: HMS Challenger megalodon teeth",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6206,
+      "video_id": "0DYYdcGrbMM",
+      "titre_video": "History Is Repeating. This Is Where It Goes Wrong.",
+      "segment_id": 7,
+      "debut": 350.96,
+      "fin": 416.8,
+      "titre": "Strauss-Howe generational theory: saecula and the first turning (the High)",
+      "frames": false
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.617,
+      "video_id": "c8dlJJuqcOQ",
+      "titre_video": "Scientists Are Freaking Out Over Space Time (It's Not Real)",
+      "segment_id": 26,
+      "debut": 1193.54,
+      "fin": 1215.3,
+      "titre": "Âge du système solaire et Olympus Mons",
+      "frames": false
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6142,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 6,
+      "debut": 217.36,
+      "fin": 258.24,
+      "titre": "First kills in the 1970s and bodies left uneaten",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6127,
+      "video_id": "r8mu868qqBA",
+      "titre_video": "Why Ancient Human Drug Use Was 10x More Lethal Than Today",
+      "segment_id": 20,
+      "debut": 599.68,
+      "fin": 641.44,
+      "titre": "Scythians and cannabis: princess grave and soothsayers",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6108,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 109,
+      "debut": 5195.04,
+      "fin": 5247.84,
+      "titre": "#4 Megalodon",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.6058,
+      "video_id": "vntKopJeeuo",
+      "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+      "segment_id": 17,
+      "debut": 508.39,
+      "fin": 529.1,
+      "titre": "20,000 years of contamination and closing question",
+      "frames": true
+    }
+  ]
+}

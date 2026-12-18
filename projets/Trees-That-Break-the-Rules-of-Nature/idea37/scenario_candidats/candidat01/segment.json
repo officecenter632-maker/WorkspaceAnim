@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.6674,
+  "idee_recherchee": {
+    "numero": 37,
+    "id": 37,
+    "texte": "The oldest confirmed bristlecone is Methuselah, named after the biblical man said to have lived 969 years; it has been alive around 4,850 years, and like Hyperion its location is kept secret."
+  },
+  "video_id": "nXdwVgTReRE",
+  "titre_video": "Does The Megalodon Shark Still Live?",
+  "url_video": "https://www.youtube.com/watch?v=nXdwVgTReRE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=nXdwVgTReRE&t=237s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-nxdwvgtrere-src",
+  "segment_id": 12,
+  "debut": 237.11,
+  "fin": 268.42,
+  "duree_s": 31.31,
+  "temps_estime": false,
+  "titre": "HMS Challenger Megalodon teeth dated 10,000 years old",
+  "resume": "The question of evidence leads to the 1875 HMS Challenger deep-sea expedition, which dredged up two Megalodon teeth later dated to 10,000 to 15,000 years ago. This would place the last living Megalodon just before human civilization and suggest others may survive in the deep.",
+  "mots_cles": [
+    "HMS Challenger",
+    "1875",
+    "Megalodon teeth",
+    "10,000 to 15,000 years",
+    "evidence",
+    "deep-sea expedition",
+    "Ice Age"
+  ],
+  "texte": "So could a Megalodon still be alive somewhere in the deepest oceans today? Is there any evidence? In 1875 the HMS Challenger out on a deep-sea expedition dredged up a pair of Megalodon teeth which were later dated as being 10,000 to 15,000 years old. This moves the date up for the last living Megalodon to just before the start of human civilization, and if one Megalodon survived past the Ice Age, then it's not a stretch of the imagination to believe that others did too and may continue to thrive in the deepest depths.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 62,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
