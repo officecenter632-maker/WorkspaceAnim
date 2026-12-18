@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5451,
+  "idee_recherchee": {
+    "numero": 32,
+    "id": 32,
+    "texte": "It survived because its roots reached the water table more than 100 feet down, as workers discovered when they dug a well beside it in the winter of 1938."
+  },
+  "video_id": "xfBSpe7iBnY",
+  "titre_video": "How The Alaska Pipeline Transformed America's Last Frontier",
+  "url_video": "https://www.youtube.com/watch?v=xfBSpe7iBnY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xfBSpe7iBnY&t=152s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xfbspe7ibny-src",
+  "segment_id": 5,
+  "debut": 152.51,
+  "fin": 187.6,
+  "duree_s": 35.09,
+  "temps_estime": false,
+  "titre": "Navy exploration in 1944 and Alaska's protective remoteness",
+  "resume": "Winters delayed exploitation until 1944, when the Navy funded exploration along the Brooks Range and found several oil fields. Weather and remoteness again discouraged development, since oil was cheaper to pump in the lower 48 or Canada, so Alaska stayed protected for the time being.",
+  "mots_cles": [
+    "1944",
+    "Brooks Range",
+    "Navy exploration",
+    "oil fields",
+    "remoteness",
+    "lower 48",
+    "Canada",
+    "harsh weather"
+  ],
+  "texte": "However the daunting challenge posed by Alaska's fierce winters delayed any exploitation of these reserves until after World War II, when in 1944 the US Navy funded exploration for oil all along the Brooks Range. Discovering several oil fields, the sheer difficulty presented by Alaska's weather and remoteness both once more discouraged their exploitation. Oil could be more easily pumped out of the ground in the milder climates of the lower 48, or even in less adverse weather conditions in Canada. For the immediate future, the pristine wilderness of Alaska would be protected by its remoteness and brutally cold winter.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 70,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

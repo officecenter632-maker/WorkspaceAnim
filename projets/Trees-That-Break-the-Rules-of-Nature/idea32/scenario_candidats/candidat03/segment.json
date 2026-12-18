@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.5487,
+  "idee_recherchee": {
+    "numero": 32,
+    "id": 32,
+    "texte": "It survived because its roots reached the water table more than 100 feet down, as workers discovered when they dug a well beside it in the winter of 1938."
+  },
+  "video_id": "vntKopJeeuo",
+  "titre_video": "Chernobyl Suicide Squad - 3 Men Who Prevented Even Worse Nuclear Disaster",
+  "url_video": "https://www.youtube.com/watch?v=vntKopJeeuo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vntKopJeeuo&t=315s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-vntkopjeeuo-src",
+  "segment_id": 11,
+  "debut": 315.71,
+  "fin": 348.8,
+  "duree_s": 33.09,
+  "temps_estime": false,
+  "titre": "Myth versus reality of the basement entry",
+  "resume": "The book's author, after five years of research, found that the basement entry was dangerous but less dramatic than the modern myth. Firefighters and others had tried to drain the pool earlier, the three men were all plant workers rather than soldiers, and the water was only waist high.",
+  "mots_cles": [
+    "myth debunked",
+    "five years of research",
+    "waist-high water",
+    "firefighters",
+    "plant workers",
+    "basement entry",
+    "true story"
+  ],
+  "texte": "This was the story that circulated for a long time, but the author of that book we just mentioned said he spent five years researching the disaster and he found out that things were a little different. “The basement entry, while dangerous, wasn't quite as dramatic as modern myth would have you believe,” he said in an interview. He said that firefighters had tried to drain the pool before these three guys, all plant workers and no soldiers, came onto the scene. He said many people had tried to empty that pool, and we don’t know what happened to them. He also said it is true that the basement was flooded and it was hard to find the valves, but he said the water was only waist high.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

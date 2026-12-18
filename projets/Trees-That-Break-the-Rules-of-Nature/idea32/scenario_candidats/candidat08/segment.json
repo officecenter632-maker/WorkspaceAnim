@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5318,
+  "idee_recherchee": {
+    "numero": 32,
+    "id": 32,
+    "texte": "It survived because its roots reached the water table more than 100 feet down, as workers discovered when they dug a well beside it in the winter of 1938."
+  },
+  "video_id": "xfBSpe7iBnY",
+  "titre_video": "How The Alaska Pipeline Transformed America's Last Frontier",
+  "url_video": "https://www.youtube.com/watch?v=xfBSpe7iBnY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xfBSpe7iBnY&t=528s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xfbspe7ibny-src",
+  "segment_id": 16,
+  "debut": 528.78,
+  "fin": 558.79,
+  "duree_s": 30.01,
+  "temps_estime": false,
+  "titre": "Construction begins in 1974 and the wage-driven gold rush",
+  "resume": "After almost four years of delays, work began in March 1974 and continued year round through brutal cold and months of darkness. Wages up to three times the national average set off a modern gold rush of workers heading north.",
+  "mots_cles": [
+    "March 1974",
+    "construction",
+    "Alaskan winter",
+    "high wages",
+    "gold rush",
+    "pipeline workers",
+    "perpetual dark"
+  ],
+  "texte": "At last after almost 4 years of delays and tens of millions of dollars invested, the oil companies were free to start construction, and in March of 1974 work officially began on the massive pipeline. Work would go on year round, with workers facing brutally cold conditions and months of perpetual dark in the Alaskan winter. Yet the pipeline offered wages up to three times the national average, and a modern day gold rush began as men and women from all over the United States rushed up north to work on the pipeline.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 60,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

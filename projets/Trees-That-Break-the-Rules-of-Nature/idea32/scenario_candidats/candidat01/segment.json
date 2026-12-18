@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.5752,
+  "idee_recherchee": {
+    "numero": 32,
+    "id": 32,
+    "texte": "It survived because its roots reached the water table more than 100 feet down, as workers discovered when they dug a well beside it in the winter of 1938."
+  },
+  "video_id": "UmBn9wmu1vk",
+  "titre_video": "China is Sinking: Why 45% of Urban Cities are in Danger",
+  "url_video": "https://www.youtube.com/watch?v=UmBn9wmu1vk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UmBn9wmu1vk&t=654s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-umbn9wmu1vk-src",
+  "segment_id": 18,
+  "debut": 654.64,
+  "fin": 698.82,
+  "duree_s": 44.18,
+  "temps_estime": true,
+  "titre": "Hot water extraction and karst collapse",
+  "resume": "A well near the Country Garden site showed the water level falling from 92 to 145 metres between 2006 and 2017. Henry Lee attributes this to pumping underground hot water from limestone, which weakened karst caves until rock layers collapsed under building weight.",
+  "mots_cles": [
+    "groundwater level",
+    "hot water extraction",
+    "limestone",
+    "karst caves",
+    "Henry Lee",
+    "monitoring well",
+    "rock collapse"
+  ],
+  "texte": "Now, let's dive into the numbers a bit. Monitoring data from a well near the Country Garden neighborhood showed that the water level dropped from 92 meters in 2006 to 145 meters in 2017. That’s a significant drop, averaging about 4.8 meters every year. So, what’s causing this? Henry Lee, a forensic scientist, took a look and figured out the problem. Predictably, he says it’s all about the excessive extraction of underground hot water from the limestone formations in the area, that has led to a decrease in the regional water level. Now, the limestone formation has cast caves that have weakened because of the drop in groundwater pressure. With all the weight from buildings and other infrastructure on the surface, the underground rock layers started collapsing and sinking.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 88,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

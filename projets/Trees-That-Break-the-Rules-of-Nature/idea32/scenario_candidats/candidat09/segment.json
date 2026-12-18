@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.529,
+  "idee_recherchee": {
+    "numero": 32,
+    "id": 32,
+    "texte": "It survived because its roots reached the water table more than 100 feet down, as workers discovered when they dug a well beside it in the winter of 1938."
+  },
+  "video_id": "PWzQXxpLmB0",
+  "titre_video": "10 Incredible DIY Zombie Survival Life Hacks",
+  "url_video": "https://www.youtube.com/watch?v=PWzQXxpLmB0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=PWzQXxpLmB0&t=757s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-pwzqxxplmb0-src",
+  "segment_id": 18,
+  "debut": 757.68,
+  "fin": 806.18,
+  "duree_s": 48.5,
+  "temps_estime": false,
+  "titre": "How to build a snow cave",
+  "resume": "In northern winters, a snow cave is a warm shelter because snow insulates well: dig about three feet into a deep snowbank and add two sharp turns to block wind and trap heat. Bore a small ventilation shaft in the ceiling to avoid CO2 buildup, especially if making a fire.",
+  "mots_cles": [
+    "snow cave",
+    "winter shelter",
+    "snow insulation",
+    "snowbank",
+    "ventilation",
+    "CO2",
+    "trapping heat"
+  ],
+  "texte": "If you've headed up north, then during winter shelter will actually be pretty easy. Simple snow caves can be deceptively warm and comfortable, as snow is a fantastic insulator and the chill of the snow outside your inner chamber will help keep the snow on the inside from melting due to you heating the place up with your body. You can even make small fires inside snow caves, though of course you'll want to ensure that you have proper ventilation. To create a snow cave simply dig into a deep snowbank about three feet down, then level off for a foot or two and make a sharp right or left turn, followed by one more sharp turn. The U-bend you create will help keep out chill winds and trap heat. On the ceiling you'll want to bore out a small ventilation shaft just a few inches wide, because even if you don't light a fire snow caves can get lousy with CO2 from all your breathing.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

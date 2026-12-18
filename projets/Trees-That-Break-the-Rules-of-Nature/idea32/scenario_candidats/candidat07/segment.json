@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.5337,
+  "idee_recherchee": {
+    "numero": 32,
+    "id": 32,
+    "texte": "It survived because its roots reached the water table more than 100 feet down, as workers discovered when they dug a well beside it in the winter of 1938."
+  },
+  "video_id": "jC9SVUBk6Fw",
+  "titre_video": "1 Astronaut. 1 Lunar Lava Tube. A Survival Simulation.",
+  "url_video": "https://www.youtube.com/watch?v=jC9SVUBk6Fw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=jC9SVUBk6Fw&t=727s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-jc9svubk6fw-src",
+  "segment_id": 19,
+  "debut": 727.76,
+  "fin": 776.4,
+  "duree_s": 48.64,
+  "temps_estime": false,
+  "titre": "Water ice on the wall and fresh fractures in the floor",
+  "resume": "The headlamp reveals a sheet of water ice about 6.5 feet (2 m) across where a wall section has sloughed away. Ice normally migrates deeper over geological time, so finding it near the surface means the wall moved recently, and some fracture edges in the basalt are razor sharp and fresh, not worn.",
+  "mots_cles": [
+    "water ice sheet",
+    "lunar ice",
+    "ice migration",
+    "recent wall movement",
+    "fresh fractures",
+    "basalt edges",
+    "geology"
+  ],
+  "texte": "Soon, your headlamp catches something on the far wall that isn’t basalt. You cross the tube floor and are amazed to discover a massive sheet of water ice. It’s 6.5 feet (2 meters) across, exposed where a section of wall has sloughed away. It’s eerily beautiful, and it confuses you… because it shouldn't be here. Ice deposits migrate deeper into tube systems over geological time, pushed down by heat and pressure cycling. For this much ice to be sitting this close to the surface, this wall has moved recently. You look down at the floor you’ve been walking on, reexamining the fracture patterns in the basalt. You saw them as ancient cooling when you first came through. Lava contracting over millions of years into irregular forms, geology textbook stuff. But some of those edges are razor sharp and not worn. That means they’re fresh.",
+  "frames": {
+    "archive": null,
+    "nb": 97,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo",
+    "raison": "archive absente (voir avertissements de recherche.json)"
+  }
+}

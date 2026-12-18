@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5282,
+  "idee_recherchee": {
+    "numero": 32,
+    "id": 32,
+    "texte": "It survived because its roots reached the water table more than 100 feet down, as workers discovered when they dug a well beside it in the winter of 1938."
+  },
+  "video_id": "aav24pxczMs",
+  "titre_video": "Coldest Inhabited Place On Earth - Could You Survive Here?",
+  "url_video": "https://www.youtube.com/watch?v=aav24pxczMs",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=aav24pxczMs&t=245s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-aav24pxczms-src",
+  "segment_id": 7,
+  "debut": 245.82,
+  "fin": 278.59,
+  "duree_s": 32.77,
+  "temps_estime": false,
+  "titre": "Daily life is exhausting: BBC on frost and frozen graves",
+  "resume": "Everyday tasks such as walking to the store or tying a shoelace outside are exhausting, and weather governs every aspect of life, with mistakes risking frostbite. The BBC reports that the ground thaws slowly and is poor for farming, and that digging a grave in frozen ground takes two or three days.",
+  "mots_cles": [
+    "daily life",
+    "frostbite",
+    "BBC",
+    "permafrost",
+    "farming",
+    "frozen ground",
+    "grave digging",
+    "everyday tasks"
+  ],
+  "texte": "Living there is hard on you in many ways. Reports suggest that just a walk down the street to the local store is exhausting, with everyday tasks like tying a shoe lace outside are difficult. The weather rules over every aspect of your life, and get things wrong and it could mean frostbite or worse. The BBC said the same thing. Its journalist said that even though the frost melts during some parts of the year, it melts slowly, and the ground is not much good for farming. Even dying is hard. “It takes two or three days to dig a grave in frozen ground,” wrote the BBC.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

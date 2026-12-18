@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.5601,
+  "idee_recherchee": {
+    "numero": 32,
+    "id": 32,
+    "texte": "It survived because its roots reached the water table more than 100 feet down, as workers discovered when they dug a well beside it in the winter of 1938."
+  },
+  "video_id": "xfBSpe7iBnY",
+  "titre_video": "How The Alaska Pipeline Transformed America's Last Frontier",
+  "url_video": "https://www.youtube.com/watch?v=xfBSpe7iBnY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xfBSpe7iBnY&t=402s",
+  "dataset_kaggle": "futuradevdevelopers/lexiax-xfbspe7ibny-src",
+  "segment_id": 13,
+  "debut": 402.68,
+  "fin": 453.18,
+  "duree_s": 50.5,
+  "temps_estime": false,
+  "titre": "Permafrost problem with burying the pipeline",
+  "resume": "The Interior Department found that burying the pipeline was unfeasible: hot oil would melt surrounding permafrost and cause failure and massive spills. Oil company engineers had underestimated digging in frozen ground and rushed plans for a late 1969 start.",
+  "mots_cles": [
+    "permafrost",
+    "buried pipeline",
+    "hot oil",
+    "Interior Department",
+    "engineering flaws",
+    "oil spill risk",
+    "rushed planning"
+  ],
+  "texte": "Planning to simply bury the pipeline as was standard everywhere around the world, work was all set to begin when the Interior department sent personnel to analyze both the proposed route and the oil companies plans. The investigation quickly discovered that the route and the choice to simply bury the pipeline was completely unfeasible, as the hot oil running through the buried pipeline would heat the permafrost around it and the pipeline would fail, spilling millions of barrels of oil in the process. The oil company engineers had underestimated the difficulty of digging in the frozen permafrost, and completely ignored the ramifications of heating that permafrost with hot oil. It was clear that the oil companies had rushed their preparations in anticipation of having the pipeline operational by late 1969, just months after beginning construction- a notion labeled as ludicrous by Interior Department personnel.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 101,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}
