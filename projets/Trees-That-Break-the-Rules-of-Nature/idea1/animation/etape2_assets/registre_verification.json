@@ -1,11 +1,34 @@
 {
   "idee": 1,
   "passe_1": {
-    "faite": false,
+    "faite": true,
     "angle": "contenu : listing face au speech et aux frames",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "elements_code.json",
+        "changement": "etiquette_lieu : l'instant 1,5 s est rattaché au mot « shoreline » et non à « California » (1,2 s)",
+        "raison": "l'instant cité ne correspondait pas au mot cité"
+      },
+      {
+        "fichier": "assets.json",
+        "changement": "prompts de nappes_brume, decor_foret_sequoias et sequoia_geant : phrase qui dit quels éléments de la frame de référence sont à ignorer (personnage, volet, main, flammes, buisson)",
+        "raison": "piège 25 : les références montrent d'autres éléments que celui à redessiner"
+      },
+      {
+        "fichier": "pieces.json",
+        "changement": "champ convention_gauche_droite ajouté à chaque asset",
+        "raison": "2.4 point 2 : la convention doit être écrite dans pieces.json"
+      },
+      {
+        "fichier": "elements_code.json",
+        "changement": "repere_hauteur, trace_la_ligne : description reformulée avec les ordonnées (trait à y 16 %, sommet de l'arbre à y 9 %)",
+        "raison": "la formule « au-dessus de la mi-hauteur » était ambiguë"
+      }
+    ],
+    "non_verifie": [
+      "rendu réel des images générées (elles n'existent pas encore) : couleurs, formes aux jointures du tronc et de la cime, lisibilité des nappes"
+    ]
   },
   "passe_2": {
     "faite": false,

@@ -13,7 +13,7 @@
       {
         "id": "ecrit_le_lieu",
         "declencheur": "beat 1, « Northern » (0,9 s)",
-        "description": "la carte blanche grandit depuis son bord gauche, puis les lettres de « Northern California » s'écrivent de gauche à droite jusqu'à la fin de « California » (1,5 s)"
+        "description": "la carte blanche grandit depuis son bord gauche, puis les lettres de « Northern California » s'écrivent de gauche à droite jusqu'à l'arrivée de « shoreline » (1,5 s)"
       }
     ],
     "sortie": "disparaît à la coupe franche de 1,8 s, avec le reste du beat 1"
@@ -36,7 +36,7 @@
       {
         "id": "trace_la_ligne",
         "declencheur": "beat 2, « feet » (4,5 s)",
-        "description": "un trait pointillé fin se dessine de gauche à droite depuis le haut de la règle (x 9 %) jusqu'au bord droit de l'image (x 95 %), à y 16 %, au-dessus de la mi-hauteur de la cime, ce qui montre l'arbre qui dépasse le repère"
+        "description": "un trait pointillé fin se dessine de gauche à droite depuis le haut de la règle (x 9 %) jusqu'au bord droit de l'image (x 95 %), à y 16 % ; le trait coupe la cime sous son sommet (y 9 %), ce qui montre l'arbre qui dépasse le repère"
       }
     ],
     "sortie": "reste jusqu'à la fin du beat 2, dernier beat de l'idée"

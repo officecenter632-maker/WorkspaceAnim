@@ -30,7 +30,8 @@
         }
       ],
       "sortie": "remplacé par le décor du beat 2 à la coupe de 1,8 s"
-    }
+    },
+    "convention_gauche_droite": "gauche et droite sont les côtés de l'image"
   },
   "nappes_brume": {
     "fond": "#00FF00",
@@ -84,7 +85,8 @@
         }
       ],
       "sortie": "beat 1 : remplacées par les nappes du beat 2 à la coupe de 1,8 s ; beat 2 : restent jusqu'à la fin du beat"
-    }
+    },
+    "convention_gauche_droite": "gauche et droite sont les côtés de l'image"
   },
   "decor_foret_sequoias": {
     "fond": null,
@@ -117,7 +119,8 @@
         }
       ],
       "sortie": "reste jusqu'à la fin du beat 2, dernier beat de l'idée"
-    }
+    },
+    "convention_gauche_droite": "gauche et droite sont les côtés de l'image"
   },
   "sequoia_geant": {
     "fond": "#FF00FF",
@@ -156,6 +159,7 @@
         }
       ],
       "sortie": "reste jusqu'à la fin du beat 2, dernier beat de l'idée"
-    }
+    },
+    "convention_gauche_droite": "gauche et droite sont les côtés de l'image"
   }
 }
