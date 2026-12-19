@@ -1,79 +1,93 @@
 {
-  "idee": 8,
-  "passe_1": {
-    "faite": true,
-    "angle": "contenu : listing face au speech et aux frames",
-    "date": "2026-12-19",
-    "mises_a_jour": [
-      {
-        "fichier": "assets.json (decor_foret_large)",
-        "changement": "le nuage blanc reçoit son hex mesuré #FCFFFC",
-        "raison": "chaque couleur nommée doit avoir un hex mesuré (2.7, point 4)"
-      },
-      {
-        "fichier": "assets.json (arbre_sherman)",
-        "changement": "le prompt dit d'ignorer le rhinocéros, l'éléphant, les palmiers, le soleil et le décor de la référence",
-        "raison": "la référence c06 · t005035000 montre un rhinocéros devant l'arbre (piège 25)"
-      },
-      {
-        "fichier": "references_code/rc_n1_c06_t005032500_avant_coupe.webp",
-        "changement": "frame rouverte et regardée pendant la passe ; elle montre la même carte blanche arrondie à texte noir que la référence de fiche, ce qui confirme le style repris",
-        "raison": "une frame non regardée ne peut pas être citée (2.1)"
-      }
-    ],
-    "non_verifie": [
-      "rendu des images (elles n'existent pas encore)",
-      "mesure exacte des bords du pied du tronc (à faire sur l'image générée, étape 3)"
-    ]
-  },
-  "passe_2": {
-    "faite": true,
-    "angle": "simulation beat par beat et technique",
-    "date": "2026-12-19",
-    "mises_a_jour": [
-      {
-        "fichier": "assets.json (decor_foret_large, decor_base_tronc)",
-        "changement": "« fond uni crème » remplacé par « aplat crème » pour le ciel",
-        "raison": "le prompt demandait « pleine de bord à bord, sans fond uni » : l'expression « fond uni » prêtait à contradiction (2.11, piège 7)"
-      },
-      {
-        "fichier": "pieces.json (decor_foret_large, plan_qui_s_elargit)",
-        "changement": "précision : le dézoom est terminé avant « bigger » (12,86 s)",
-        "raison": "simulation du beat 3 : le dézoom du groupe et le grandissement de l'arbre auraient pu se chevaucher sur la même pièce"
-      },
-      {
-        "fichier": "elements_code.json (cote_largeur)",
-        "changement": "la cote est attachée au tronc : ses bouts suivent les bords pendant la poussée, l'oscillation et le glissement de 8,04 s",
-        "raison": "simulation du beat 2 : le décor glisse de 2 % à « 52,500 » alors que la cote est encore affichée (objet parent, 2.5 bis)"
-      },
-      {
-        "fichier": "statut.json",
-        "changement": "étape assets à « fait » ; assets de chaque beat renseignés",
-        "raison": "fin de l'étape 2 après les deux passes"
-      },
-      {
-        "fichier": "contrôle par script",
-        "changement": "quatre champs présents partout, aucune durée, aucun « fixe », « immobile » ou « ou », 13 instants recalculés à 0,02 s près, références existantes, ids uniques, JSON valides",
-        "raison": "partie technique de la passe 2"
-      },
-      {
-        "fichier": "assets.json (arbre_sherman, decor_base_tronc)",
-        "changement": "arbre_sherman : liste de couleurs limitée à celles de l'arbre (le fond crème, la colline et le soleil retirés) ; decor_base_tronc : soleil retiré de la liste de couleurs",
-        "raison": "contradiction dans le prompt : des couleurs de décor demandées sur un asset détouré sur fond #FF00FF (2.11, piège 7), et un soleil cité dans un décor qui n'en a pas ; relu mot à mot, aucune autre contradiction"
-      }
-    ],
-    "non_verifie": [
-      "rendu des images (n'existent pas encore)",
-      "bords exacts du pied du tronc et position réelle de la cote (mesurés à l'étape 3)",
-      "beat 1 très court : le nombre de la fiche a 0,69 s pour atteindre 275 ; durées réglées par l'animateur"
-    ]
-  },
-  "decisions_fermees": [
-    "D1 : le décor de forêt et l'arbre entier sont réutilisés au beat 3 sans génération de plus ; le beat 2 a son propre décor de gros plan.",
-    "D2 : les deux transitions sont des coupes franches (comme la coupe vue dans le candidat 06 entre les frames 5032500 et 5033000), la caméra oscille sans saut.",
-    "D3 : fond magenta #FF00FF pour l'arbre : son feuillage est vert (#97A035, #C0C254), ce qui exclut le vert ; aucune couleur proche du magenta dans l'arbre.",
-    "D4 : l'arbre est un seul bloc (aucune partie mobile par rapport à une autre : le balancement et la montée sont faits en bloc), donc aucune pièce détachée ; il n'y a aucun personnage, donc aucun visage.",
-    "D5 : aucun texte dans les images ; les mots affichés viennent du speech (Height, roughly, 275, over 36 feet, Wood volume, about 52,500 cubic feet, Largest single-stem tree on Earth, by volume).",
-    "D6 : cadrage commun du beat 1 et du beat 3 : le pied de l'arbre est à 62 % de la largeur du décor, sur la ligne d'herbe à 88 % de sa hauteur ; la caméra zoome autour de ce point (échelle 1,31 au début du beat 1, 1,05 au beat 3) pour que le bord du décor ne soit jamais visible."
+ "idee": 8,
+ "passe_1": {
+  "faite": true,
+  "angle": "contenu : listing face au speech et aux frames",
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "assets.json (decor_foret_large)",
+    "changement": "le nuage blanc reçoit son hex mesuré #FCFFFC",
+    "raison": "chaque couleur nommée doit avoir un hex mesuré (2.7, point 4)"
+   },
+   {
+    "fichier": "assets.json (arbre_sherman)",
+    "changement": "le prompt dit d'ignorer le rhinocéros, l'éléphant, les palmiers, le soleil et le décor de la référence",
+    "raison": "la référence c06 · t005035000 montre un rhinocéros devant l'arbre (piège 25)"
+   },
+   {
+    "fichier": "references_code/rc_n1_c06_t005032500_avant_coupe.webp",
+    "changement": "frame rouverte et regardée pendant la passe ; elle montre la même carte blanche arrondie à texte noir que la référence de fiche, ce qui confirme le style repris",
+    "raison": "une frame non regardée ne peut pas être citée (2.1)"
+   }
+  ],
+  "non_verifie": [
+   "rendu des images (elles n'existent pas encore)",
+   "mesure exacte des bords du pied du tronc (à faire sur l'image générée, étape 3)"
   ]
+ },
+ "passe_2": {
+  "faite": true,
+  "angle": "simulation beat par beat et technique",
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "assets.json (decor_foret_large, decor_base_tronc)",
+    "changement": "« fond uni crème » remplacé par « aplat crème » pour le ciel",
+    "raison": "le prompt demandait « pleine de bord à bord, sans fond uni » : l'expression « fond uni » prêtait à contradiction (2.11, piège 7)"
+   },
+   {
+    "fichier": "pieces.json (decor_foret_large, plan_qui_s_elargit)",
+    "changement": "précision : le dézoom est terminé avant « bigger » (12,86 s)",
+    "raison": "simulation du beat 3 : le dézoom du groupe et le grandissement de l'arbre auraient pu se chevaucher sur la même pièce"
+   },
+   {
+    "fichier": "elements_code.json (cote_largeur)",
+    "changement": "la cote est attachée au tronc : ses bouts suivent les bords pendant la poussée, l'oscillation et le glissement de 8,04 s",
+    "raison": "simulation du beat 2 : le décor glisse de 2 % à « 52,500 » alors que la cote est encore affichée (objet parent, 2.5 bis)"
+   },
+   {
+    "fichier": "statut.json",
+    "changement": "étape assets à « fait » ; assets de chaque beat renseignés",
+    "raison": "fin de l'étape 2 après les deux passes"
+   },
+   {
+    "fichier": "contrôle par script",
+    "changement": "quatre champs présents partout, aucune durée, aucun « fixe », « immobile » ou « ou », 13 instants recalculés à 0,02 s près, références existantes, ids uniques, JSON valides",
+    "raison": "partie technique de la passe 2"
+   },
+   {
+    "fichier": "assets.json (arbre_sherman, decor_base_tronc)",
+    "changement": "arbre_sherman : liste de couleurs limitée à celles de l'arbre (le fond crème, la colline et le soleil retirés) ; decor_base_tronc : soleil retiré de la liste de couleurs",
+    "raison": "contradiction dans le prompt : des couleurs de décor demandées sur un asset détouré sur fond #FF00FF (2.11, piège 7), et un soleil cité dans un décor qui n'en a pas ; relu mot à mot, aucune autre contradiction"
+   }
+  ],
+  "non_verifie": [
+   "rendu des images (n'existent pas encore)",
+   "bords exacts du pied du tronc et position réelle de la cote (mesurés à l'étape 3)",
+   "beat 1 très court : le nombre de la fiche a 0,69 s pour atteindre 275 ; durées réglées par l'animateur"
+  ]
+ },
+ "decisions_fermees": [
+  "D1 : le décor de forêt et l'arbre entier sont réutilisés au beat 3 sans génération de plus ; le beat 2 a son propre décor de gros plan.",
+  "D2 : les deux transitions sont des coupes franches (comme la coupe vue dans le candidat 06 entre les frames 5032500 et 5033000), la caméra oscille sans saut.",
+  "D3 : fond magenta #FF00FF pour l'arbre : son feuillage est vert (#97A035, #C0C254), ce qui exclut le vert ; aucune couleur proche du magenta dans l'arbre.",
+  "D4 : l'arbre est un seul bloc (aucune partie mobile par rapport à une autre : le balancement et la montée sont faits en bloc), donc aucune pièce détachée ; il n'y a aucun personnage, donc aucun visage.",
+  "D5 : aucun texte dans les images ; les mots affichés viennent du speech (Height, roughly, 275, over 36 feet, Wood volume, about 52,500 cubic feet, Largest single-stem tree on Earth, by volume).",
+  "D6 : cadrage commun du beat 1 et du beat 3 : le pied de l'arbre est à 62 % de la largeur du décor, sur la ligne d'herbe à 88 % de sa hauteur ; la caméra zoome autour de ce point (échelle 1,31 au début du beat 1, 1,05 au beat 3) pour que le bord du décor ne soit jamais visible."
+ ],
+ "acceptation": {
+  "decor_foret_large": {
+   "verdict": "ok",
+   "note": "asset à une seule pièce, aucune articulation ; fond conforme au prompt"
+  },
+  "arbre_sherman": {
+   "verdict": "ok",
+   "note": "asset à une seule pièce, aucune articulation ; fond conforme au prompt"
+  },
+  "decor_base_tronc": {
+   "verdict": "ok",
+   "note": "asset à une seule pièce, aucune articulation ; fond conforme au prompt"
+  }
+ }
 }

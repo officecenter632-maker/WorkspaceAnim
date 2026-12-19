@@ -12,5 +12,12 @@
     "pieces": {
       "arbre_sherman": "assets/arbre_sherman/arbre_sherman.svg"
     }
+  },
+  "decor_base_tronc": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_base_tronc": "decors/decor_base_tronc.svg"
+    }
   }
 }
