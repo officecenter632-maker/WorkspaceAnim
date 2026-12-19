@@ -19,5 +19,12 @@
     "pieces": {
       "decor_aube": "decors/decor_aube.svg"
     }
+  },
+  "decor_clairiere": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_clairiere": "decors/decor_clairiere.svg"
+    }
   }
 }
