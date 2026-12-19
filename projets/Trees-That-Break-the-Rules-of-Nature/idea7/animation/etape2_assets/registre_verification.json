@@ -1,20 +1,77 @@
 {
   "idee": 7,
   "decisions_fermees": [
-    {"id": "D1", "decision": "sequoia_geant réutilisé au beat 3 pour General Sherman, aucune génération de plus", "raison": "un seul arbre dans l'idée, un second asset serait un doublon"},
-    {"id": "D2", "decision": "décor unique pour les 3 beats, zoom en bloc au beat 3", "raison": "même plan de caméra pour le décor et les arbres, aucune génération de plus"},
-    {"id": "D3", "decision": "transition 1 → 2 sans coupe, transition 2 → 3 en coupe franche recadrée", "raison": "le geste « win » prolonge le plan ; la coupe recadrée est celle vue dans c02 (t005032500 → t005033000)"},
-    {"id": "D4", "decision": "fond de détourage magenta #FF00FF pour les deux arbres", "raison": "le vert est exclu par l'olive des cimes (#A5AC40), le magenta est le plus éloigné des couleurs mesurées"},
-    {"id": "D5", "decision": "cartes orange (style c04) au beat 3, étiquettes blanches (style c02) aux beats 1 et 2", "raison": "chaque élément reprend le style de la frame du même beat"},
-    {"id": "D6", "decision": "hauteurs des arbres non affichées", "raison": "absentes du speech, la hauteur est montrée par la forme"},
-    {"id": "D7", "decision": "arbres en un seul bloc, pas de pièces de visage", "raison": "aucun beat ne fait pivoter une partie d'arbre, aucun personnage"}
+    {
+      "id": "D1",
+      "decision": "sequoia_geant réutilisé au beat 3 pour General Sherman, aucune génération de plus",
+      "raison": "un seul arbre dans l'idée, un second asset serait un doublon"
+    },
+    {
+      "id": "D2",
+      "decision": "décor unique pour les 3 beats, zoom en bloc au beat 3",
+      "raison": "même plan de caméra pour le décor et les arbres, aucune génération de plus"
+    },
+    {
+      "id": "D3",
+      "decision": "transition 1 → 2 sans coupe, transition 2 → 3 en coupe franche recadrée",
+      "raison": "le geste « win » prolonge le plan ; la coupe recadrée est celle vue dans c02 (t005032500 → t005033000)"
+    },
+    {
+      "id": "D4",
+      "decision": "fond de détourage magenta #FF00FF pour les deux arbres",
+      "raison": "le vert est exclu par l'olive des cimes (#A5AC40), le magenta est le plus éloigné des couleurs mesurées"
+    },
+    {
+      "id": "D5",
+      "decision": "cartes orange (style c04) au beat 3, étiquettes blanches (style c02) aux beats 1 et 2",
+      "raison": "chaque élément reprend le style de la frame du même beat"
+    },
+    {
+      "id": "D6",
+      "decision": "hauteurs des arbres non affichées",
+      "raison": "absentes du speech, la hauteur est montrée par la forme"
+    },
+    {
+      "id": "D7",
+      "decision": "arbres en un seul bloc, pas de pièces de visage",
+      "raison": "aucun beat ne fait pivoter une partie d'arbre, aucun personnage"
+    }
   ],
   "passe_1": {
-    "faite": false,
+    "faite": true,
     "angle": "contenu : listing face au speech et aux frames",
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "Liste_assets.md",
+        "changement": "hauteurs et positions recalculées : séquoia 64 % de hauteur (au lieu de 66 %), redwood 78 % (au lieu de 80 %), étiquettes de 6,5 % de haut avec leurs nouvelles positions (séquoia y 23,8 % puis 14,2 % ; redwood y 6,7 % puis 9,7 %), hauteur du séquoia au beat 3 environ 87 %",
+        "raison": "à 118 % de rebond, le séquoia (77,9 %) égalait le redwood après son étirement et son recul (77,9 %), ce qui contredisait « lose the height contest » ; l'étiquette du redwood touchait la cime après l'étirement à 104 %"
+      },
+      {
+        "fichier": "elements_code.json",
+        "changement": "mot « durée » retiré de la convention",
+        "raison": "aucune durée écrite dans les blocs, le contrôle par script la détectait"
+      },
+      {
+        "fichier": "pieces.json",
+        "changement": "aucune mise à jour : blocs entree, vie, mouvements, sortie complets pour les 3 assets, déclencheurs conformes à Liste_assets.md, pièces citées existantes",
+        "raison": "vérifié asset par asset"
+      },
+      {
+        "fichier": "references/ et references_code/",
+        "changement": "aucune mise à jour : frames c02 t005017000, t005021000, t005022000, t005032500, t005033000 et c04 t000124500 rouvertes pendant la passe ; ce qui est repris et non repris est exact",
+        "raison": "contrôle des références de style"
+      }
+    ],
+    "non_verifie": [
+      "rendu des images (elles ne sont pas encore générées) : proportions des arbres et absence de #FF00FF à contrôler à la réception des images"
+    ]
+  },
+  "passe_2": {
+    "faite": false,
+    "angle": "simulation beat par beat et technique",
     "date": null,
     "mises_a_jour": [],
     "non_verifie": []
-  },
-  "passe_2": {"faite": false, "angle": "simulation beat par beat et technique", "date": null, "mises_a_jour": [], "non_verifie": []}
+  }
 }

@@ -48,8 +48,8 @@ Les deux arbres et le décor utilisent la même frame de référence (c02 · t00
 
 | élément | beat | type | données | référence de style (niveau · candidat · frame) | style repris (hex, forme, trait, police) | animation | emplacement |
 |---------|------|------|---------|------------------------------------------------|------------------------------------------|-----------|-------------|
-| etiquette_sequoia | 1, 2 | étiquette nominative | titre : « Giant sequoia » | N1 · c02 · t005022000 | boîte blanche #FCFCFC, coins légèrement arrondis, texte gras #0D0E0D sans empattement arrondi, sans bordure | pop au mot « sequoias », flotte, suit l'arbre qui grossit | centre à 48 % de la largeur, 21,5 % de la hauteur au beat 1 (monte à 11,5 % au beat 2) ; boîte de 20 % de large sur 7 % de haut, texte de 3,6 % de haut ; parent : `sequoia_geant` |
-| etiquette_redwood | 1, 2 | étiquette nominative | titre : « Redwood » | N1 · c02 · t005022000 | idem | pop au mot « redwoods », flotte, suit l'arbre qui recule | centre à 76 % de la largeur, 6 % de la hauteur au beat 1 (9 % et 79 % au beat 2) ; boîte de 16 % de large sur 7 % de haut, texte de 3,6 % de haut ; parent : `redwood_cotier` |
+| etiquette_sequoia | 1, 2 | étiquette nominative | titre : « Giant sequoia » | N1 · c02 · t005022000 | boîte blanche #FCFCFC, coins légèrement arrondis, texte gras #0D0E0D sans empattement arrondi, sans bordure | pop au mot « sequoias », flotte, suit l'arbre qui grossit | centre à 48 % de la largeur, 23,8 % de la hauteur au beat 1 (monte à 14,2 % au beat 2) ; boîte de 20 % de large sur 6,5 % de haut, texte de 3,4 % de haut ; parent : `sequoia_geant` |
+| etiquette_redwood | 1, 2 | étiquette nominative | titre : « Redwood » | N1 · c02 · t005022000 | idem | pop au mot « redwoods », flotte, suit l'arbre qui recule | centre à 76 % de la largeur, 6,7 % de la hauteur au beat 1 (9,7 % et 79 % de la largeur au beat 2) ; boîte de 16 % de large sur 6,5 % de haut, texte de 3,4 % de haut ; parent : `redwood_cotier` |
 | carte_nom_arbre | 3 | carte de donnée | petit titre : « TREE: » ; valeur : « General Sherman » | N1 · c04 · t000124500 | carte orange #D48C00, collée au bord gauche, coins droits, petit titre blanc en capitales, valeur blanche en gras plus grande | glisse depuis le bord gauche au mot « General », pulse au mot « Sherman » | x de 0 % à 27 % de la largeur, y de 7 % à 17 % de la hauteur ; texte du titre 2,8 % de haut, valeur 3,9 % de haut |
 | carte_volume | 3 | carte de donnée avec compteur | petit titre : « WOOD VOLUME: » ; valeur : compteur de 0 à « 52,500 » suivi de « cubic feet » | N1 · c04 · t000124500 | carte orange #D48C00, collée au bord gauche, coins droits, petit titre blanc en capitales, valeur blanche en gras plus grande | glisse depuis le bord gauche au mot « roughly », compte de 0 à 52,500 entre « 52,500 » et « feet », pulse au mot « wood » | x de 0 % à 27 % de la largeur, y de 19 % à 30 % de la hauteur, sous la carte du nom ; texte du titre 2,8 % de haut, valeur 3,9 % de haut |
 | transition_beat_1_2 | 1 → 2 | transition | aucune | N1 · c02 · t005021000 | continuité du même plan et du même décor, sans coupe | aucune coupe, l'oscillation de caméra continue | tout l'écran |
@@ -64,16 +64,16 @@ Instants calculés par script (convention en tête de fichier). Positions en % d
 | beat | élément | instant | position (x, y du pied ou du centre) | taille | couche |
 |------|---------|---------|---------------------------------------|--------|--------|
 | 1 | decor_sierra | 0,00 s | plein cadre | 100 % × 100 % (posé à 1,04) | 0 (derrière tout) |
-| 1 | redwood_cotier | 0,00 s | pied à x 76 %, y 93 % | hauteur 80 % (largeur 0,31 fois sa hauteur, soit environ 14 % de la largeur de l'écran) | 1 |
-| 1 | sequoia_geant | 0,00 s | pied à x 48 %, y 95 % | hauteur 66 % (largeur environ 30 % de la largeur de l'écran) | 2 (devant le redwood) |
-| 1 | etiquette_sequoia | 0,35 s (« sequoias ») | x 48 %, y 21,5 % | 20 % × 7 % | 3 |
-| 1 | etiquette_redwood | 4,15 s (« redwoods ») | x 76 %, y 6 % | 16 % × 7 % | 3 |
-| 2 | sequoia_geant | 5,20 s (« win ») | même pied, hauteur de 66 % à 76 % | 115 % | 2 |
-| 2 | redwood_cotier | 5,90 s (« sheer ») | pied de x 76 % à x 79 % | de 83 % à 80 % de hauteur (104 % puis 96 %) | 1 |
-| 2 | etiquette_sequoia | 5,20 s | monte de y 21,5 % à y 11,5 % | inchangée | 3 |
-| 2 | etiquette_redwood | 5,90 s | descend de y 6 % à y 9 % et passe à x 79 % | inchangée | 3 |
+| 1 | redwood_cotier | 0,00 s | pied à x 76 %, y 93 % | hauteur 78 % (largeur 0,31 fois sa hauteur, soit environ 14 % de la largeur de l'écran) | 1 |
+| 1 | sequoia_geant | 0,00 s | pied à x 48 %, y 95 % | hauteur 64 % (largeur 0,8 fois sa hauteur, soit environ 29 % de la largeur de l'écran) | 2 (devant le redwood) |
+| 1 | etiquette_sequoia | 0,35 s (« sequoias ») | x 48 %, y 23,8 % | 20 % × 6,5 % | 3 |
+| 1 | etiquette_redwood | 4,15 s (« redwoods ») | x 76 %, y 6,7 % (après l'étirement à 104 %) | 16 % × 6,5 % | 3 |
+| 2 | sequoia_geant | 5,20 s (« win ») | même pied, hauteur de 64 % à 73,6 % | 115 % | 2 |
+| 2 | redwood_cotier | 5,90 s (« sheer ») | pied de x 76 % à x 79 % | de 81 % à 78 % de hauteur (104 % puis 96 %, soit 81,1 % puis 77,9 %) | 1 |
+| 2 | etiquette_sequoia | 5,20 s | monte de y 23,8 % à y 14,2 % | inchangée | 3 |
+| 2 | etiquette_redwood | 5,90 s | descend de y 6,7 % à y 9,7 % et passe à x 79 % | inchangée | 3 |
 | 3 | transition_beat_2_3 | 6,60 s | coupe franche | échelle 1,18, décalage + 5 % | tout l'écran |
-| 3 | sequoia_geant | 6,60 s | pied vers x 53 %, y 95 % après recadrage | hauteur environ 90 % | 2 |
+| 3 | sequoia_geant | 6,60 s | pied vers x 53 %, y 95 % après recadrage | hauteur environ 87 % | 2 |
 | 3 | carte_nom_arbre | 7,98 s (« General ») | x 0 à 27 %, y 7 à 17 % | 27 % × 10 % | 3 |
 | 3 | carte_volume | 9,02 s (« roughly ») | x 0 à 27 %, y 19 à 30 % | 27 % × 11 % | 3 |
 

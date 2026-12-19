@@ -1,5 +1,5 @@
 {
-  "_convention": "Gauche et droite = côtés de l'image. Instants = début du beat + rang du mot (le premier mot a le rang 0) × (durée du beat ÷ nombre de mots du beat). Aucune durée écrite : l'animateur les calcule. Position en % de l'écran (x, y du centre), hauteur de texte minimale 2,5 % de la hauteur de l'écran.",
+  "_convention": "Gauche et droite = côtés de l'image. Instants = début du beat + rang du mot (le premier mot a le rang 0) × (longueur du beat ÷ nombre de mots du beat). Aucun temps de mouvement n'est écrit : l'animateur les calcule. Position en % de l'écran (x, y du centre), hauteur de texte minimale 2,5 % de la hauteur de l'écran.",
   "etiquette_sequoia": {
     "reference_style": {
       "fichier": "references_code/rc_n1_c02_t005022000_etiquette_blanche.webp",
