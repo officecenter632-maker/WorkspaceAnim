@@ -1,7 +1,7 @@
 {
  "etapes": {
   "speech": "fait",
-  "assets": "",
+  "assets": "fait",
   "images": "",
   "detourage": ""
  },
@@ -13,12 +13,34 @@
    "etat": "a_faire",
    "speech": "Fog blankets the Northern California shoreline.",
    "scenario": "Une côte noyée dans la brume, vue de la mer, avec un brouillard qui avance sur l'eau.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 0.3,
+     "mot": "blankets",
+     "qui": "nappes brume",
+     "quoi": "les trois nappes glissent depuis les bords jusqu'à couvrir le bas de la côte"
+    },
+    {
+     "t": 0.9,
+     "mot": "Northern",
+     "qui": "etiquette lieu",
+     "quoi": "la carte s'ouvre et « Northern California » s'écrit lettre par lettre"
+    },
+    {
+     "t": 1.5,
+     "mot": "shoreline",
+     "qui": "nappe 3 et décor",
+     "quoi": "la nappe de devant avance sur la pointe boisée et la poussée de caméra se resserre sur la côte"
+    }
+   ],
    "reference": {
     "candidat": 4,
     "frame": "t000055000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_cote_brume",
+    "nappes_brume"
+   ]
   },
   {
    "n": 2,
@@ -27,12 +49,41 @@
    "etat": "a_faire",
    "speech": "The coast redwoods growing there often tower beyond 300 feet.",
    "scenario": "Une forêt de grands conifères dans la brume, avec un repère de hauteur à 300 pieds.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 3.6,
+     "mot": "tower",
+     "qui": "séquoia géant",
+     "quoi": "le tronc s'étire vers le haut, la cime le suit, les deux nappes du fond s'écartent"
+    },
+    {
+     "t": 3.9,
+     "mot": "beyond",
+     "qui": "cime du séquoia",
+     "quoi": "la cime se balance de 1,2° et la poussée de caméra se resserre sur elle"
+    },
+    {
+     "t": 4.2,
+     "mot": "300",
+     "qui": "repere hauteur",
+     "quoi": "la règle graduée se remplit de bas en haut jusqu'à 300 pieds"
+    },
+    {
+     "t": 4.5,
+     "mot": "feet",
+     "qui": "repere hauteur et etiquette",
+     "quoi": "le trait pointillé se dessine et la carte « 300 feet » jaillit au-dessus"
+    }
+   ],
    "reference": {
     "candidat": 9,
     "frame": "t000380000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret_sequoias",
+    "sequoia_geant",
+    "nappes_brume"
+   ]
   }
  ]
 }

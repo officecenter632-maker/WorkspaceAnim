@@ -31,11 +31,56 @@
     ]
   },
   "passe_2": {
-    "faite": false,
+    "faite": true,
     "angle": "simulation beat par beat et technique",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "assets.json",
+        "changement": "decor_cote_brume : hex remesurés sur c04 par médiane de zones propres : ciel haut #F2CBCE (était #F3C9B8), ciel à l'horizon #FBAD72 (était #FCDCCC, faux : la frame montre un ciel orange à l'horizon), mer #E49A75 / #C87563 / #974A45, bande du bas #703332, roche #B7552E (était #B36655)",
+        "raison": "piège 5 : hex faux ; le ciel est maintenant décrit en 2 aplats nets (la phrase « grand aplat clair » contredisait deux couleurs de ciel)"
+      },
+      {
+        "fichier": "assets.json",
+        "changement": "nappes_brume : blanc #FCFCFC et bande intérieure #E0ECF8 (étaient #F3FAFC et #D3E3ED)",
+        "raison": "remesuré sur le nuage de la frame c09 t000387000"
+      },
+      {
+        "fichier": "assets.json",
+        "changement": "decor_foret_sequoias : troncs #643414 (était #753316)",
+        "raison": "remesuré sur c09 t000368000 (valeur la plus fréquente du tronc)"
+      },
+      {
+        "fichier": "assets.json",
+        "changement": "sequoia_geant : tronc #643414 ; feuillage principal #183C14, étages d'ombre #10280C, touches très sombres #0C240C (étaient #2A5C2B, #193B18, #0F270F)",
+        "raison": "le vert #2A5C2B est celui de la prairie, pas du feuillage du conifère de la frame, qui est vert très sombre ; le fond #FF00FF reste le plus éloigné de toutes ces couleurs"
+      },
+      {
+        "fichier": "Liste_assets.md",
+        "changement": "couleur du tronc #753316 remplacée par #643414 dans le tableau",
+        "raison": "cohérence avec assets.json"
+      },
+      {
+        "fichier": "pieces.json",
+        "changement": "sequoia_geant, vie : « période de 5 s » remplacé par « lent et régulier »",
+        "raison": "2.5 ter : aucune durée écrite, l'animateur la calcule"
+      },
+      {
+        "fichier": "pieces.json",
+        "changement": "nappes_brume, mouvement s_ecartent : la phrase « ce qui dégage le tronc et la cime » est remplacée par « ce qui découvre le fond de forêt de chaque côté du grand arbre (elles sont derrière lui) »",
+        "raison": "simulation du beat 2 : nappe_1 et nappe_2 sont derrière l'arbre, elles ne le cachent à aucun moment"
+      },
+      {
+        "fichier": "statut.json",
+        "changement": "assets de chaque beat et gestes renseignés ; etapes.assets mis à « fait »",
+        "raison": "le fichier de statut décrit le travail de l'étape 2, à mettre à jour dans le même commit"
+      }
+    ],
+    "non_verifie": [
+      "rendu réel des images générées (elles n'existent pas encore) : formes aux jointures tronc / cime, lisibilité des nappes, ciel en 2 aplats",
+      "passe globale 2.11 bis (assets communs) : le projet compte 77 idées ; aucun champ commun n'est dans assets.json et le dossier assets_communs/ n'existe pas encore",
+      "roche #B7552E et sillons #3D3930 : couleurs de substitution thématiques, non présentes à l'identique dans les frames (roche mesurée sur l'île de c04 ; sillons sur un conifère sombre de c09)"
+    ]
   },
   "decisions_fermees": [
     "D1 : les nappes de brume du beat 1 reviennent au beat 2 avec la même image, sans génération de plus (même brume qui enveloppe la forêt)",

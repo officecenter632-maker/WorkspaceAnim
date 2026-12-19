@@ -81,7 +81,7 @@
             "nappe_2"
           ],
           "declencheur": "beat 2, « tower » (3,6 s)",
-          "description": "nappe_1 glisse vers la gauche et nappe_2 vers la droite, chacune de 18 % de la largeur d'écran, ce qui dégage le tronc et la cime du grand arbre ; nappe_3 reste en bas, devant le pied de l'arbre, et continue sa dérive"
+          "description": "nappe_1 glisse vers la gauche et nappe_2 vers la droite, chacune de 18 % de la largeur d'écran, ce qui découvre le fond de forêt de chaque côté du grand arbre (elles sont derrière lui et ne le cachaient pas) ; nappe_3 reste en bas, devant le pied de l'arbre, et continue sa dérive"
         }
       ],
       "sortie": "beat 1 : remplacées par les nappes du beat 2 à la coupe de 1,8 s ; beat 2 : restent jusqu'à la fin du beat"
@@ -138,7 +138,7 @@
     ],
     "animation": {
       "entree": "présent dès la première image du beat 2, le tronc raccourci (échelle verticale de 0,62, pied ancré au sol à y 88 %) et la cime posée au sommet du tronc raccourci",
-      "vie": "balancement très léger de la cime autour de son pied (rotation de 0,6° de part et d'autre, période de 5 s), le tronc respire d'un demi pour cent en échelle horizontale",
+      "vie": "balancement très léger de la cime autour de son pied (rotation de 0,6° de part et d'autre, lent et régulier), le tronc respire d'un demi pour cent en échelle horizontale",
       "mouvements": [
         {
           "id": "grandit",
