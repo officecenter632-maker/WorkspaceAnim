@@ -1,0 +1,117 @@
+{
+  "decor_foret": {
+    "fond": null,
+    "pieces": [
+      {
+        "id": "decor_foret",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1 et gardé aux beats 2 et 3 (même image, aucune génération de plus)",
+      "vie": "le groupe décor + Hyperion + racines bouge en bloc avec l'oscillation de caméra commune du film ; aucun mouvement propre au décor",
+      "mouvements": [
+        {
+          "id": "poussee_beat1",
+          "pieces": [
+            "decor_foret"
+          ],
+          "declencheur": "beat 1, « Hyperion » (0,00 s)",
+          "description": "poussée lente du groupe décor + Hyperion + éléments attachés : le groupe grossit en bloc de 105 % à 108 % autour du pied de l'arbre (pivot de caméra à y = 560), sans jamais zoomer le décor seul"
+        },
+        {
+          "id": "poussee_beat2",
+          "pieces": [
+            "decor_foret"
+          ],
+          "declencheur": "beat 2, « Water » (3,57 s)",
+          "description": "la poussée reprend depuis 105 % jusqu'à 108 % pendant tout le beat, en bloc avec l'arbre et les racines, sans saut au changement de beat"
+        },
+        {
+          "id": "poussee_beat3",
+          "pieces": [
+            "decor_foret"
+          ],
+          "declencheur": "beat 3, « Scientists » (9,00 s)",
+          "description": "la poussée reprend depuis 105 % jusqu'à 107 % pendant tout le beat, en bloc avec l'arbre, la barre de mesure reste calée sur la cime"
+        }
+      ],
+      "sortie": "reste à l'écran jusqu'à la fin du beat 3"
+    }
+  },
+  "hyperion": {
+    "fond": "#FF00FF",
+    "pieces": [
+      {
+        "id": "hyperion",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, planté sur la ligne du sol ; même asset aux beats 2 et 3",
+      "vie": "balancement très lent de la cime : l'arbre entier pivote de ±0,5° autour du pied du tronc, plus lent que le balancement d'un personnage ; les éléments en code qui lui sont attachés suivent",
+      "mouvements": [
+        {
+          "id": "grandit_vers_plafond",
+          "pieces": [
+            "hyperion"
+          ],
+          "declencheur": "beat 1, « ceiling » (1,38 s)",
+          "description": "l'arbre s'étire vers le haut depuis le pied du tronc d'environ 3 % de sa hauteur, la cime monte jusqu'à presque toucher la ligne du plafond, puis se tient là avec un petit rebond vers le bas"
+        },
+        {
+          "id": "frisson_cime",
+          "pieces": [
+            "hyperion"
+          ],
+          "declencheur": "beat 2, « leaves » (6,29 s)",
+          "description": "quand les gouttes atteignent le feuillage, la cime frémit : rotation de ±1° autour du pied du tronc, trois allers-retours qui s'amortissent, puis retour au balancement lent"
+        },
+        {
+          "id": "arret_sous_barre",
+          "pieces": [
+            "hyperion"
+          ],
+          "declencheur": "beat 3, « cutoff » (9,82 s)",
+          "description": "l'arbre s'étire une dernière fois de 1,5 % de sa hauteur et la cime s'arrête net au bas de la bande de mesure ; l'arbre se tasse de 1 % vers le bas avec un rebond, puis reste à cette hauteur jusqu'à la fin du beat"
+        },
+        {
+          "id": "tressaille_bloque",
+          "pieces": [
+            "hyperion"
+          ],
+          "declencheur": "beat 3, « growing » (13,93 s)",
+          "description": "sur le dernier mot la cime tressaille vers le haut de 0,8 % de sa hauteur sans pouvoir monter, retombe et retrouve le balancement lent"
+        }
+      ],
+      "sortie": "reste à l'écran jusqu'à la fin du beat 3"
+    }
+  },
+  "racines_coupe_sol": {
+    "fond": "#FF00FF",
+    "pieces": [
+      {
+        "id": "racines_coupe_sol",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "absente au début du beat 2 ; elle se dévoile au mot « roots » : la bande de terre apparaît sous la ligne du sol par un volet qui descend depuis la ligne du sol jusqu'au bas de l'écran",
+      "vie": "attachée au pied du tronc, elle suit l'oscillation de caméra et le zoom du groupe ; la racine centrale reste sous le pied de l'arbre",
+      "mouvements": [
+        {
+          "id": "devoile_racines",
+          "pieces": [
+            "racines_coupe_sol"
+          ],
+          "declencheur": "beat 2, « roots » (5,20 s)",
+          "description": "le volet descend depuis la ligne du sol à 81 % jusqu'au bord bas de l'écran et découvre les racines de la gauche vers la droite en même temps ; les racines finissent à leur place sous le tronc"
+        }
+      ],
+      "sortie": "au changement de beat 2 → 3, le volet remonte vers la ligne du sol et la prairie du décor réapparaît dessous"
+    }
+  }
+}

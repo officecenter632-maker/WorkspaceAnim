@@ -1,0 +1,141 @@
+{
+  "_convention": "Gauche et droite = côtés de l'image. Positions en % de l'écran (x depuis la gauche, y depuis le haut), mesurées sur les frames de référence, à ±5 %. L'animateur calcule le temps de chaque geste à l'étape 3 à partir des instants des mots.",
+  "plafond_physique": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c02_t000213000_barre_mesure.webp",
+      "niveau": "N1",
+      "a_reprendre": "trait blanc #FDFDFB à bouts droits, épaisseur d'environ 1 % de la hauteur de l'écran, comme la barre de mesure de la frame",
+      "a_ne_pas_reprendre": "le fond d'espace, la planète, le soleil, le texte « 36 million miles » et tout chiffre de la frame"
+    },
+    "entree": "se dessine de la gauche vers la droite sur toute la largeur utile, au mot « ceiling » (1,38 s)",
+    "vie": "le trait pointillé pulse en continu (opacité qui monte et descend entre 50 % et 90 %) et glisse de 4 px vers le haut et le bas ; la bande translucide dessous scintille doucement",
+    "mouvements": [
+      {
+        "id": "plafond_s_allume",
+        "declencheur": "beat 1, « physics » (1,93 s)",
+        "description": "au mot « physics » le trait devient plein et blanc, la bande de verre translucide sous le trait s'épaissit de 1 % à 3 % de la hauteur de l'écran vers le bas, puis le plafond garde cet éclat jusqu'à la sortie"
+      }
+    ],
+    "sortie": "s'efface en fondu au changement de beat 1 → 2"
+  },
+  "regle_hauteur": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c01_t000046000_regle_gradue.webp",
+      "niveau": "N1",
+      "a_reprendre": "tige verticale étroite lime #9FBB01 découpée en segments réguliers, posée à côté du sujet, sans ombre",
+      "a_ne_pas_reprendre": "la forme de tige de bambou, les pandas, la bulle « Wow! » et l'étiquette de croissance de la frame"
+    },
+    "entree": "pousse du bas vers le haut le long du tronc, de la ligne du sol (y 81 %) jusqu'à la hauteur de la cime (y 15 %), au mot « climb » (4,39 s)",
+    "vie": "la règle suit le balancement de l'arbre sans bouger seule ; ses segments restent nets et ne clignotent pas",
+    "mouvements": [
+      {
+        "id": "segment_haut_s_allume",
+        "declencheur": "beat 2, « foot » (7,91 s)",
+        "description": "au mot « foot » le segment du haut s'éclaire (lime plus clair, épaisseur +50 %), puis chaque segment en dessous s'éclaire à son tour de haut en bas, comme un pied de plus ajouté à chaque marche"
+      },
+      {
+        "id": "regle_s_alourdit",
+        "declencheur": "beat 2, « tougher » (8,73 s)",
+        "description": "au mot « tougher » toute la règle s'assombrit un peu (lime vers #6E8200) pour montrer l'effort, et reste ainsi jusqu'à la sortie"
+      }
+    ],
+    "sortie": "s'efface vers le bas, segment par segment, au changement de beat 2 → 3"
+  },
+  "eau_montee": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c02_t000213000_barre_mesure.webp",
+      "niveau": "N1",
+      "a_reprendre": "aplats ronds et nets, bleu #22C0E3 mesuré sur la petite planète de la frame, sans contour ni ombre",
+      "a_ne_pas_reprendre": "la planète elle-même, le soleil, le fond d'espace et le texte"
+    },
+    "entree": "les gouttes sortent de la racine centrale, au pied du tronc (x 48 %, y 88 %), au mot « roots » (5,20 s) ; l'élément est attaché à l'arbre (parent hyperion)",
+    "vie": "une file d'environ neuf gouttes rondes bleues (1,2 % de la hauteur de l'écran de diamètre) monte en continu le long de l'axe du tronc, chaque goutte en tire une nouvelle derrière elle ; en haut elles se fondent peu à peu dans le feuillage",
+    "mouvements": [
+      {
+        "id": "eau_atteint_feuilles",
+        "declencheur": "beat 2, « leaves » (6,29 s)",
+        "description": "la première goutte atteint le feuillage de la cime (y 18 %) au mot « leaves » et disparaît en s'étalant en trois petites gouttes sur le feuillage"
+      },
+      {
+        "id": "eau_lutte_gravite",
+        "declencheur": "beat 2, « gravity » (6,83 s)",
+        "description": "au mot « gravity » la file de gouttes ralentit nettement et un petit retour vers le bas de 1 % de la hauteur de l'écran s'ajoute à chaque goutte"
+      },
+      {
+        "id": "eau_presque_arretee",
+        "declencheur": "beat 2, « tougher » (8,73 s)",
+        "description": "au mot « tougher » les gouttes du haut presque s'arrêtent et tremblent sur place de ±3 px ; les gouttes du bas se rapprochent des autres comme dans un embouteillage"
+      }
+    ],
+    "sortie": "les gouttes se vident vers le haut et s'effacent en fondu au changement de beat 2 → 3"
+  },
+  "barre_mesure": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c02_t000213000_barre_mesure.webp",
+      "niveau": "N1",
+      "a_reprendre": "crochet blanc #FDFDFB à bouts droits avec un repère au milieu, épaisseur d'environ 1 % de la hauteur de l'écran, étiquette en gras blanc sous la barre",
+      "a_ne_pas_reprendre": "le fond d'espace, la planète, le soleil, le texte « 36 million miles »"
+    },
+    "entree": "un crochet vertical se dessine du bas vers le haut, de la ligne du sol (y 81 %) jusqu'au niveau de la cime (y 15 %), au mot « cutoff » (9,82 s) ; x 64 %",
+    "vie": "la barre est attachée à la scène et suit le zoom de caméra ; le repère du haut respire doucement (opacité entre 80 % et 100 %)",
+    "mouvements": [
+      {
+        "id": "repere_400",
+        "declencheur": "beat 3, « 400 » (10,64 s)",
+        "description": "au mot « 400 » le repère du bas de la bande s'allume à y 15 % et le texte « 400 to 425 feet » apparaît à droite de la barre (x 67 %, y 13 %, hauteur de texte 4 % de l'écran) avec un petit rebond"
+      },
+      {
+        "id": "repere_425",
+        "declencheur": "beat 3, « 425 » (11,19 s)",
+        "description": "au mot « 425 » le repère du haut se dessine à y 11 % et la bande entre les deux repères se remplit de blanc translucide, de bas en haut"
+      },
+      {
+        "id": "bande_pulse",
+        "declencheur": "beat 3, « Past » (11,74 s)",
+        "description": "au mot « Past » la bande translucide s'éclaire une fois (opacité de 25 % à 60 % et retour), puis reste visible"
+      },
+      {
+        "id": "bande_pulse_final",
+        "declencheur": "beat 3, « growing » (13,93 s)",
+        "description": "au mot « growing » la bande s'éclaire une seconde fois, le texte tressaille de 2 px vers le haut puis revient"
+      }
+    ],
+    "sortie": "reste à l'écran jusqu'à la fin du beat 3"
+  },
+  "transition_1_2": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c07_t000246500_transition_volet.webp",
+      "niveau": "N1",
+      "a_reprendre": "rien de visuel : la frame montre un volet circulaire vers une autre scène, qui n'est pas repris parce que le décor est continu",
+      "a_ne_pas_reprendre": "le volet circulaire, la salle de classe, le texte de la frame"
+    },
+    "entree": "coupe franche : le décor et l'arbre ne changent pas ; les éléments en code du beat 1 s'effacent et ceux du beat 2 prennent leur place",
+    "vie": "la caméra continue son oscillation sans saut",
+    "mouvements": [
+      {
+        "id": "raccord_1_2",
+        "declencheur": "beat 1 → 2, 3,3 s",
+        "description": "le plafond s'efface en fondu pendant que la règle de hauteur commence à pousser ; la poussée de caméra du beat 1 se prolonge sans repartir de zéro"
+      }
+    ],
+    "sortie": "le beat 2 démarre sur le même plan"
+  },
+  "transition_2_3": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c07_t000246500_transition_volet.webp",
+      "niveau": "N1",
+      "a_reprendre": "rien de visuel : même raison que pour la transition 1 → 2",
+      "a_ne_pas_reprendre": "le volet circulaire, la salle de classe, le texte de la frame"
+    },
+    "entree": "coupe franche : le décor et l'arbre ne changent pas ; la règle, les gouttes et les racines sortent, la barre de mesure entre",
+    "vie": "la caméra continue son oscillation sans saut",
+    "mouvements": [
+      {
+        "id": "raccord_2_3",
+        "declencheur": "beat 2 → 3, 9,0 s",
+        "description": "les gouttes se vident vers le haut, la règle s'efface vers le bas, le volet des racines remonte vers la ligne du sol ; la barre de mesure commence à se dessiner au mot « cutoff »"
+      }
+    ],
+    "sortie": "le beat 3 démarre sur le même plan"
+  }
+}
