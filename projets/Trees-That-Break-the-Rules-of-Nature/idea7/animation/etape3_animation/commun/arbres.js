@@ -17,7 +17,7 @@
         e = e || {};
         var rot = (e.rot || 0) + b.deg * Math.sin(TAU * t / b.periode + b.phase);
         var resp = 1 + (cfg.respiration || 0) * Math.sin(TAU * t / 3.8 + b.phase);
-        corps.style.transform = 'rotate(' + rot + 'deg) scale(' + ((e.sx || 1) * resp) + ',' + ((e.sy || 1) * resp) + ')';
+        corps.style.transform = 'translate(' + ((e.dx || 0) / s) + 'px,' + ((e.dy || 0) / s) + 'px) rotate(' + rot + 'deg) scale(' + ((e.sx || 1) * resp) + ',' + ((e.sy || 1) * resp) + ')';
       }
     };
   };

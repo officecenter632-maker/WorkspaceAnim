@@ -53,10 +53,41 @@
    "n": 2,
    "debut": 4.5,
    "fin": 6.6,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "but they win on sheer mass.",
    "scenario": "Le séquoia grossit et son tronc massif écrase visuellement le redwood plus fin.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 5.2,
+     "mot": "win",
+     "qui": "sequoia_geant",
+     "quoi": "le séquoia grossit de 100 % à 115 % autour de son pied"
+    },
+    {
+     "t": 5.2,
+     "mot": "win",
+     "qui": "etiquette_sequoia",
+     "quoi": "l'étiquette monte avec le sommet de la couronne"
+    },
+    {
+     "t": 5.9,
+     "mot": "sheer",
+     "qui": "redwood_cotier",
+     "quoi": "le redwood rétrécit à 96 % et glisse de 3 % vers la droite"
+    },
+    {
+     "t": 5.9,
+     "mot": "sheer",
+     "qui": "etiquette_redwood",
+     "quoi": "l'étiquette descend de 3 % et glisse de 3 % avec l'arbre"
+    },
+    {
+     "t": 6.25,
+     "mot": "mass",
+     "qui": "sequoia_geant",
+     "quoi": "le séquoia rebondit à 118 % puis retombe à 115 %"
+    }
+   ],
    "reference": {
     "candidat": 2,
     "frame": "t005021000.webp"

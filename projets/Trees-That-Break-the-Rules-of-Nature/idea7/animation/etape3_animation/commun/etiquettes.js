@@ -11,12 +11,12 @@
       "font-family:'Nunito','Varela Round','Trebuchet MS','Segoe UI',Arial,sans-serif;font-weight:800;font-size:" + (o.police * A.H) + 'px;white-space:nowrap;', parent);
     boite.textContent = o.texte;
     return {
-      /* t : instant dans le speech. Pop de 60 % à 100 % avec dépassement, puis flotte de 0,5 % de H */
-      maj: function (t, dy) {
+      /* t : instant dans le speech. Pop de 60 % à 100 % avec dépassement, puis flotte de 0,5 % de H ; dy, dx : décalage facultatif en px (étiquette qui suit son arbre) */
+      maj: function (t, dy, dx) {
         var p = A.prog(t, o.t0, 0.4), e = F.rebond(p);
         var flotte = t > o.t0 + 0.4 ? 0.005 * A.H * Math.sin(TAU * t / 3.4 + (o.phase || 0)) : 0;
         boite.style.opacity = t < o.t0 ? 0 : Math.min(1, p * 4);
-        boite.style.transform = 'translate(0px,' + (flotte + (dy || 0)) + 'px) scale(' + (0.6 + 0.4 * e) + ')';
+        boite.style.transform = 'translate(' + (dx || 0) + 'px,' + (flotte + (dy || 0)) + 'px) scale(' + (0.6 + 0.4 * e) + ')';
       }
     };
   };
