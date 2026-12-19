@@ -46,5 +46,32 @@
       "bouche_neutre": "assets/naturaliste_1/bouche_neutre.svg",
       "bouche_ouverte": "assets/naturaliste_1/bouche_ouverte.svg"
     }
+  },
+  "naturaliste_2": {
+    "etat": "fait",
+    "ordre": [
+      "jambe_g",
+      "jambe_d",
+      "torse",
+      "bras_g",
+      "bras_d",
+      "tete",
+      "oeil_g",
+      "oeil_d",
+      "bouche_neutre",
+      "bouche_ouverte"
+    ],
+    "pieces": {
+      "jambe_g": "assets/naturaliste_2/jambe_g.svg",
+      "jambe_d": "assets/naturaliste_2/jambe_d.svg",
+      "torse": "assets/naturaliste_2/torse.svg",
+      "bras_g": "assets/naturaliste_2/bras_g.svg",
+      "bras_d": "assets/naturaliste_2/bras_d.svg",
+      "tete": "assets/naturaliste_2/tete.svg",
+      "oeil_g": "assets/naturaliste_2/oeil_g.svg",
+      "oeil_d": "assets/naturaliste_2/oeil_d.svg",
+      "bouche_neutre": "assets/naturaliste_2/bouche_neutre.svg",
+      "bouche_ouverte": "assets/naturaliste_2/bouche_ouverte.svg"
+    }
   }
 }
