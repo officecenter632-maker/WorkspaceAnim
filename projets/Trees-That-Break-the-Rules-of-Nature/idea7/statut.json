@@ -1,0 +1,52 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 4.5,
+   "etat": "a_faire",
+   "speech": "Giant sequoias of the high Sierra Nevada lose the height contest to redwoods,",
+   "scenario": "Montagnes de la Sierra Nevada, un séquoia géant au premier plan ; à côté, un redwood côtier un peu plus haut.",
+   "gestes": [],
+   "reference": {
+    "candidat": 2,
+    "frame": "t005017000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 2,
+   "debut": 4.5,
+   "fin": 6.6,
+   "etat": "a_faire",
+   "speech": "but they win on sheer mass.",
+   "scenario": "Le séquoia grossit et son tronc massif écrase visuellement le redwood plus fin.",
+   "gestes": [],
+   "reference": {
+    "candidat": 2,
+    "frame": "t005021000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 3,
+   "debut": 6.6,
+   "fin": 11.1,
+   "etat": "a_faire",
+   "speech": "The heavyweight champion is General Sherman, with roughly 52,500 cubic feet of wood.",
+   "scenario": "General Sherman seul à l'écran, avec une carte de chiffres qui affiche le volume de bois.",
+   "gestes": [],
+   "reference": {
+    "candidat": 4,
+    "frame": "t000120500.webp"
+   },
+   "assets": []
+  }
+ ]
+}
