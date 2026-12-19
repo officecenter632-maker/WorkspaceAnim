@@ -1,0 +1,23 @@
+{
+ "etapes": { "speech": "fait", "assets": "", "images": "", "detourage": "" },
+ "beats": [
+  { "n": 1, "debut": 0.0, "fin": 3.3, "etat": "a_faire",
+    "speech": "Hyperion is flirting with a ceiling that physics sets for every tree.",
+    "scenario": "Hyperion, un séquoia géant, se dresse dans la forêt ; un plafond invisible se dessine au-dessus de sa cime.",
+    "gestes": [],
+    "reference": { "candidat": 7, "frame": "t000238000.webp" },
+    "assets": [] },
+  { "n": 2, "debut": 3.3, "fin": 9.0, "etat": "a_faire",
+    "speech": "Why? Water has to climb from the roots to the topmost leaves, against gravity, and every extra foot makes it tougher.",
+    "scenario": "L'eau monte des racines jusqu'aux feuilles du haut ; un repère gradué à côté de l'arbre montre que chaque pied de plus rend la montée plus dure.",
+    "gestes": [],
+    "reference": { "candidat": 1, "frame": "t000046000.webp" },
+    "assets": [] },
+  { "n": 3, "debut": 9.0, "fin": 14.2, "etat": "a_faire",
+    "speech": "Scientists calculate the cutoff at around 400 to 425 feet. Past that, no tree is likely to keep growing.",
+    "scenario": "Une barre de mesure verticale marque la limite de 400 à 425 pieds ; l'arbre s'arrête à ce niveau.",
+    "gestes": [],
+    "reference": { "candidat": 2, "frame": "t000213000.webp" },
+    "assets": [] }
+ ]
+}
