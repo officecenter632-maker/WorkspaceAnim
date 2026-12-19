@@ -39,5 +39,31 @@
  },
  "decisions_fermees": [
   "D1 : naturaliste_1 et naturaliste_2 sont réutilisés au beat 2 sans génération de plus (même forme, mêmes pièces)."
- ]
+ ],
+ "acceptation": {
+  "naturaliste_1": {
+   "verdict": "refuse",
+   "defauts": "image = un seul personnage assemblé, pas les 10 pièces demandées ; manches collées au torse ; un oeil dessiné sur le visage ; ni bouches ni deuxième oeil en pièces"
+  },
+  "naturaliste_2": {
+   "verdict": "refuse",
+   "defauts": "un personnage assemblé en doublon à gauche des pièces ; haut des jambes (short) coupé à plat à la hanche, pas arrondi (hanches animées pour la marche)"
+  },
+  "titan_hyperion": {
+   "verdict": "refuse",
+   "defauts": "la pièce corps contient déjà une tête (doublon avec la pièce tete) au lieu de s'arrêter à la nuque"
+  },
+  "decor_foret_dense": {
+   "verdict": "ok",
+   "note": "pièce unique"
+  },
+  "decor_vallee_sequoias": {
+   "verdict": "ok",
+   "note": "pièce unique"
+  },
+  "arbre_hyperion": {
+   "verdict": "ok",
+   "note": "pièce unique"
+  }
+ }
 }
