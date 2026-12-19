@@ -38,5 +38,47 @@
       "bouche_neutre": "assets/titan_hyperion/bouche_neutre.svg",
       "bouche_parle": "assets/titan_hyperion/bouche_parle.svg"
     }
+  },
+  "naturaliste_1_corps": {
+    "etat": "fait",
+    "ordre": [
+      "bras_d_haut",
+      "bras_d_bas",
+      "jambe_d_bas",
+      "cuisse_d",
+      "torse",
+      "tete",
+      "jambe_g_bas",
+      "cuisse_g",
+      "bras_g_haut",
+      "bras_g_bas"
+    ],
+    "pieces": {
+      "bras_d_haut": "assets/naturaliste_1_corps/bras_d_haut.svg",
+      "bras_d_bas": "assets/naturaliste_1_corps/bras_d_bas.svg",
+      "jambe_d_bas": "assets/naturaliste_1_corps/jambe_d_bas.svg",
+      "cuisse_d": "assets/naturaliste_1_corps/cuisse_d.svg",
+      "torse": "assets/naturaliste_1_corps/torse.svg",
+      "tete": "assets/naturaliste_1_corps/tete.svg",
+      "jambe_g_bas": "assets/naturaliste_1_corps/jambe_g_bas.svg",
+      "cuisse_g": "assets/naturaliste_1_corps/cuisse_g.svg",
+      "bras_g_haut": "assets/naturaliste_1_corps/bras_g_haut.svg",
+      "bras_g_bas": "assets/naturaliste_1_corps/bras_g_bas.svg"
+    }
+  },
+  "naturaliste_1_visage": {
+    "etat": "fait",
+    "ordre": [
+      "oeil_g",
+      "oeil_d",
+      "bouche_neutre",
+      "bouche_ouverte"
+    ],
+    "pieces": {
+      "oeil_g": "assets/naturaliste_1_visage/oeil_g.svg",
+      "oeil_d": "assets/naturaliste_1_visage/oeil_d.svg",
+      "bouche_neutre": "assets/naturaliste_1_visage/bouche_neutre.svg",
+      "bouche_ouverte": "assets/naturaliste_1_visage/bouche_ouverte.svg"
+    }
   }
 }
