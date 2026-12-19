@@ -13,12 +13,35 @@
    "etat": "a_faire",
    "speech": "In 2006, two naturalists trekked through a secluded valley of Redwood National Park",
    "scenario": "Dans une forêt dense, un carton de date « 2006 » apparaît ; deux naturalistes marchent à travers une vallée isolée, puis un carton donne le nom du parc : Redwood National Park.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 0.32,
+     "mot": "2006",
+     "qui": "calendrier_2006",
+     "quoi": "la feuille tombe d'en haut et rebondit"
+    },
+    {
+     "t": 1.26,
+     "mot": "trekked",
+     "qui": "naturalistes",
+     "quoi": "ils marchent vers la droite"
+    },
+    {
+     "t": 3.15,
+     "mot": "Redwood",
+     "qui": "bandeau_parc",
+     "quoi": "le bandeau glisse d'en haut, le texte s'écrit"
+    }
+   ],
    "reference": {
     "candidat": 2,
     "frame": "t002076500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret_dense",
+    "naturaliste_1",
+    "naturaliste_2"
+   ]
   },
   {
    "n": 2,
@@ -27,12 +50,30 @@
    "etat": "a_faire",
    "speech": "and spotted a redwood taller than any known tree.",
    "scenario": "Les naturalistes lèvent les yeux : un séquoia domine tous ceux qui l'entourent ; un carton « tallest » s'affiche en haut de l'écran.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 5.07,
+     "mot": "redwood",
+     "qui": "naturalistes",
+     "quoi": "la tête se lève vers l'arbre"
+    },
+    {
+     "t": 5.39,
+     "mot": "taller",
+     "qui": "arbre_hyperion",
+     "quoi": "l'arbre pousse au-dessus des autres, le carton arrive"
+    }
+   ],
    "reference": {
     "candidat": 3,
     "frame": "t000171000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_vallee_sequoias",
+    "arbre_hyperion",
+    "naturaliste_1",
+    "naturaliste_2"
+   ]
   },
   {
    "n": 3,
@@ -41,12 +82,27 @@
    "etat": "a_faire",
    "speech": "They called it Hyperion, after a Titan from Greek mythology.",
    "scenario": "Le nom Hyperion apparaît sur un carton, à côté d'un Titan de la mythologie grecque sur un panneau de couleur, avec sa légende.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 7.96,
+     "mot": "Hyperion",
+     "qui": "carton_hyperion",
+     "quoi": "le carton tombe, le Titan parle"
+    },
+    {
+     "t": 8.92,
+     "mot": "Titan",
+     "qui": "legende_titan",
+     "quoi": "la légende glisse du bas"
+    }
+   ],
    "reference": {
     "candidat": 7,
     "frame": "t000225500.webp"
    },
-   "assets": []
+   "assets": [
+    "titan_hyperion"
+   ]
   }
  ]
 }

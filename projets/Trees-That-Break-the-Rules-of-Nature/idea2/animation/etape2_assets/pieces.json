@@ -1,0 +1,361 @@
+{
+ "decor_foret_dense": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_foret_dense",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image",
+   "vie": "oscillation continue de la caméra ; dérive lente du décor en bloc vers la gauche (environ 1,5 % de la largeur sur le beat) pour accompagner la marche vers la droite",
+   "mouvements": [],
+   "sortie": "glisse vers le bas avec la transition du beat 1 → 2"
+  }
+ },
+ "naturaliste_1": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_g",
+    "parent": "torse",
+    "articulation": "épaule gauche"
+   },
+   {
+    "id": "bras_d",
+    "parent": "torse",
+    "articulation": "épaule droite"
+   },
+   {
+    "id": "jambe_g",
+    "parent": "torse",
+    "articulation": "hanche gauche"
+   },
+   {
+    "id": "jambe_d",
+    "parent": "torse",
+    "articulation": "hanche droite"
+   },
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": "centre de l'œil gauche"
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": "centre de l'œil droit"
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": "ancrage de la bouche"
+   },
+   {
+    "id": "bouche_ouverte",
+    "parent": "tete",
+    "articulation": "ancrage de la bouche"
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image du beat 1, déjà en marche, entre dans l'image depuis la gauche pendant les premiers mots",
+   "vie": "respiration en continu (torse ±1 %, la tête suit) ; clignement régulier des deux yeux, un seul par période de 3,0 s, phase 0,4 s (les yeux s'écrasent vers leur centre) ; la bouche reste neutre sauf aux mots clés",
+   "mouvements": [
+    {
+     "id": "marche",
+     "pieces": [
+      "jambe_g",
+      "jambe_d",
+      "bras_g",
+      "bras_d",
+      "torse"
+     ],
+     "declencheur": "beat 1, « trekked » (1,26 s)",
+     "description": "marche vers la droite de l'image : les deux jambes pivotent en alternance autour des hanches (environ 25° vers l'avant puis vers l'arrière, en opposition), les bras balancent autour des épaules en opposition aux jambes (environ 20°), le torse monte et descend d'environ 1,5 % à chaque pas ; la marche continue jusqu'à la fin du beat 1 (valeurs de départ, à ajuster à l'étape 3)"
+    },
+    {
+     "id": "arret",
+     "pieces": [
+      "jambe_g",
+      "jambe_d",
+      "bras_g",
+      "bras_d"
+     ],
+     "declencheur": "beat 1 → 2, 4,10 s",
+     "description": "au changement de beat, le personnage s'arrête : jambes et bras reviennent à la pose neutre (bras le long du corps, jambes droites) avec un petit rebond, le torse reste droit"
+    },
+    {
+     "id": "leve_les_yeux",
+     "pieces": [
+      "tete"
+     ],
+     "declencheur": "beat 2, « redwood » (5,07 s)",
+     "description": "la tête pivote autour du cou vers le haut et vers la droite de l'image, d'environ 25°, les yeux et la bouche suivent la tête, puis le regard reste levé jusqu'à la fin du beat"
+    },
+    {
+     "id": "stupeur",
+     "pieces": [
+      "bouche_neutre",
+      "bouche_ouverte"
+     ],
+     "declencheur": "beat 2, « taller » (5,39 s)",
+     "description": "la bouche neutre est remplacée par la bouche ouverte (stupeur) au mot, et reste ouverte jusqu'à la fin du beat"
+    },
+    {
+     "id": "montre_l_arbre",
+     "pieces": [
+      "bras_d"
+     ],
+     "declencheur": "beat 2, « taller » (5,39 s)",
+     "description": "le bras droit (côté droit de l'image) pivote autour de l'épaule d'environ 70° vers le haut et vers la droite de l'image, tout droit, pour montrer l'arbre, tenu jusqu'à la fin du beat"
+    }
+   ],
+   "sortie": "s'efface avec le reste du beat 2, à la transition vers le beat 3 (coupe franche)"
+  }
+ },
+ "naturaliste_2": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_g",
+    "parent": "torse",
+    "articulation": "épaule gauche"
+   },
+   {
+    "id": "bras_d",
+    "parent": "torse",
+    "articulation": "épaule droite"
+   },
+   {
+    "id": "jambe_g",
+    "parent": "torse",
+    "articulation": "hanche gauche"
+   },
+   {
+    "id": "jambe_d",
+    "parent": "torse",
+    "articulation": "hanche droite"
+   },
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": "centre de l'œil gauche"
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": "centre de l'œil droit"
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": "ancrage de la bouche"
+   },
+   {
+    "id": "bouche_ouverte",
+    "parent": "tete",
+    "articulation": "ancrage de la bouche"
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image du beat 1, déjà en marche, entre dans l'image depuis la gauche pendant les premiers mots",
+   "vie": "respiration en continu (torse ±1 %, la tête suit) ; clignement régulier des deux yeux, un seul par période de 3,4 s, phase 1,7 s (les yeux s'écrasent vers leur centre) ; la bouche reste neutre sauf aux mots clés",
+   "mouvements": [
+    {
+     "id": "marche",
+     "pieces": [
+      "jambe_g",
+      "jambe_d",
+      "bras_g",
+      "bras_d",
+      "torse"
+     ],
+     "declencheur": "beat 1, « trekked » (1,26 s)",
+     "description": "marche vers la droite de l'image : les deux jambes pivotent en alternance autour des hanches (environ 25° vers l'avant puis vers l'arrière, en opposition), les bras balancent autour des épaules en opposition aux jambes (environ 20°), le torse monte et descend d'environ 1,5 % à chaque pas ; la marche continue jusqu'à la fin du beat 1 (valeurs de départ, à ajuster à l'étape 3)"
+    },
+    {
+     "id": "arret",
+     "pieces": [
+      "jambe_g",
+      "jambe_d",
+      "bras_g",
+      "bras_d"
+     ],
+     "declencheur": "beat 1 → 2, 4,10 s",
+     "description": "au changement de beat, le personnage s'arrête : jambes et bras reviennent à la pose neutre (bras le long du corps, jambes droites) avec un petit rebond, le torse reste droit"
+    },
+    {
+     "id": "leve_les_yeux",
+     "pieces": [
+      "tete"
+     ],
+     "declencheur": "beat 2, « redwood » (5,07 s)",
+     "description": "la tête pivote autour du cou vers le haut et vers la droite de l'image, d'environ 25°, les yeux et la bouche suivent la tête, puis le regard reste levé jusqu'à la fin du beat"
+    },
+    {
+     "id": "stupeur",
+     "pieces": [
+      "bouche_neutre",
+      "bouche_ouverte"
+     ],
+     "declencheur": "beat 2, « taller » (5,39 s)",
+     "description": "la bouche neutre est remplacée par la bouche ouverte (stupeur) au mot, et reste ouverte jusqu'à la fin du beat"
+    },
+    {
+     "id": "recul_surpris",
+     "pieces": [
+      "torse",
+      "tete"
+     ],
+     "declencheur": "beat 2, « taller » (5,39 s)",
+     "description": "le torse se penche légèrement en arrière autour de la taille (environ 6° vers la gauche de l'image) et la tête suit, tenu jusqu'à la fin du beat"
+    }
+   ],
+   "sortie": "s'efface avec le reste du beat 2, à la transition vers le beat 3 (coupe franche)"
+  }
+ },
+ "decor_vallee_sequoias": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_vallee_sequoias",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "arrive par le haut avec la transition du beat 1 → 2",
+   "vie": "oscillation continue de la caméra",
+   "mouvements": [
+    {
+     "id": "leve_la_camera",
+     "pieces": [
+      "decor_vallee_sequoias"
+     ],
+     "declencheur": "beat 2, « redwood » (5,07 s)",
+     "description": "le groupe formé du décor, des deux naturalistes et de l'arbre zoome en bloc d'environ 1,00 à 1,06 autour du pied de l'arbre pendant la suite du beat (les éléments en code ne zooment pas)"
+    }
+   ],
+   "sortie": "coupe franche à la transition du beat 2 → 3"
+  }
+ },
+ "arbre_hyperion": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "arbre_hyperion",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "pousse depuis le sol au mot « taller » : base fixée au sol, il s'étire de 70 % à 100 % de sa hauteur",
+   "vie": "balancement léger de la cime d'environ ±0,6° autour de la base",
+   "mouvements": [
+    {
+     "id": "pousse",
+     "pieces": [
+      "arbre_hyperion"
+     ],
+     "declencheur": "beat 2, « taller » (5,39 s)",
+     "description": "l'arbre s'étire vers le haut d'un seul bloc, base fixe au sol, de 70 % à 100 % de sa hauteur, dépasse la cime des séquoias voisins puis reste tenu, avec un petit rebond à l'arrivée"
+    }
+   ],
+   "sortie": "disparaît avec le beat 2 à la coupe franche de la transition vers le beat 3"
+  }
+ },
+ "titan_hyperion": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "corps",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "corps",
+    "articulation": "cou"
+   },
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": "centre de l'œil gauche"
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": "centre de l'œil droit"
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": "ancrage de la bouche"
+   },
+   {
+    "id": "bouche_parle",
+    "parent": "tete",
+    "articulation": "ancrage de la bouche"
+   }
+  ],
+  "animation": {
+   "entree": "monte avec le panneau de couleur depuis le bas de l'écran à la transition du beat 2 → 3",
+   "vie": "respiration en continu (corps ±1 %, la tête suit) ; clignement régulier des deux yeux, un seul par période de 3,2 s, phase 1,0 s ; la bouche reste neutre hors des mots clés",
+   "mouvements": [
+    {
+     "id": "parle_hyperion",
+     "pieces": [
+      "bouche_neutre",
+      "bouche_parle",
+      "tete"
+     ],
+     "declencheur": "beat 3, « Hyperion » (7,96 s)",
+     "description": "la bouche neutre est remplacée par la bouche qui parle au mot, la tête hoche vers le bas d'environ 4° autour du cou puis revient ; la bouche revient neutre avant le mot suivant"
+    },
+    {
+     "id": "parle_titan",
+     "pieces": [
+      "bouche_neutre",
+      "bouche_parle",
+      "tete"
+     ],
+     "declencheur": "beat 3, « Titan » (8,92 s)",
+     "description": "même geste : bouche qui parle au mot, hochement de la tête d'environ 4° vers le bas, retour neutre"
+    },
+    {
+     "id": "parle_greek",
+     "pieces": [
+      "bouche_neutre",
+      "bouche_parle",
+      "tete"
+     ],
+     "declencheur": "beat 3, « Greek » (9,56 s)",
+     "description": "même geste : bouche qui parle au mot, hochement de la tête d'environ 4° vers le bas, retour neutre ; la bouche reste ouverte plus longtemps sur « mythology »"
+    }
+   ],
+   "sortie": "reste jusqu'à la fin du beat 3 (fin du film)"
+  }
+ }
+}

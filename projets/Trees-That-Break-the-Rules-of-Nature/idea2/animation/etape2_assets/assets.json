@@ -1,0 +1,69 @@
+{
+ "type": "imgen",
+ "projet": "Idée 2 : assets",
+ "dossier": "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/generes",
+ "taches": [
+  {
+   "id": "decor_foret_dense",
+   "titre": "Décor beat 1 : forêt de séquoias dans une vallée isolée",
+   "prompt": "Image pleine de bord à bord, sans fond uni, sans personnage, sans objet tenu. Format : 16:9 paysage (1920x1080). Conserver de la référence le style : illustration vectorielle plate de forêt dense, aplats nets, gros troncs sombres au premier plan, fougères, lumière claire qui filtre au fond, sans ombre portée. Remplacer : l'explorateur et son fusil disparaissent (aucun personnage, aucun objet) et la forêt devient une forêt de séquoias dans une vallée isolée : troncs très hauts, droits et colonnaires, écorce brun-rouge #6A241D, feuillage vert profond, brume claire au fond de la vallée. Composition : sentier de terre et d'herbe qui traverse l'image de gauche à droite, ligne de sol vers 88 % de la hauteur, zone centrale basse dégagée pour y placer deux personnages en pied ; aucun arbre ne dépasse en largeur le centre. Couleurs (mesurées sur la référence) : vert profond #26533C, vert olive #2C3C1B, vert feuillage #4A642E, brume #9CB186, ombres #101917 et #080913. Style : aplats, sans ombre portée, aucun flou de mouvement, image nette. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image ; aucune ressemblance avec une personne réelle ; ne pas reprendre le logo de la chaîne ni le texte de la référence.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c02_t002076500.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "naturaliste_1",
+   "titre": "Naturaliste 1 en pièces détachées",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage. Conserver de la première référence (explorateur dans une forêt) le style graphique : illustration vectorielle plate, aplats nets, sans ombre portée, personnage aux proportions simples, casque de brousse, veste et short. La deuxième référence sert pour les jambes, les bottes et le personnage en pied. Remplacer : le personnage devient un naturaliste aux mains vides (aucun fusil, aucun objet tenu), expression neutre. Naturaliste adulte, corpulence moyenne, cheveux courts foncés, sans moustache, sans barbe, casque de brousse kaki, veste de terrain kaki, short brun, bottes brunes. Sens : le personnage regarde vers la DROITE de l'image (tête de trois quarts vers la droite, pointes des bottes vers la droite). Couleurs (mesurées sur la référence) : casque #BD8130, veste #C08130, peau #D08A70, short #714626, bottes #483111, cheveux #0B1320. Style : aplats uniques, aucune ombre portée, aucun dégradé. Pose : immobile, sans flou de mouvement, pose neutre : debout, bras le long du corps légèrement écartés, jambes droites légèrement écartées ; pièces posées à plat. Pièces détachées (10 pièces séparées, aucune ne touche une autre, toutes à la même échelle), gauche et droite = côtés gauche et droit de l'IMAGE : 1 tete : peau, cheveux, oreilles, cou et casque, SANS yeux, SANS sourcils, SANS bouche, peau continue à l'emplacement des traits (aucun trou) ; 2 torse : veste sans manches, épaules nues coupées net à l'emmanchure, jusqu'à la ceinture, sans short ; 3 bras_g et 4 bras_d : chaque bras est DROIT, jamais plié, en UNE seule pièce de l'épaule à la main : le haut du bras porte la manche kaki qui enveloppe le bras jusqu'au poignet, la main au bout ; l'extrémité de l'épaule est entièrement arrondie (demi-cercle) de la même largeur que la manche, et se prolonge un peu sous l'emmanchure pour le recouvrement ; 5 jambe_g et 6 jambe_d : chaque jambe est droite, en UNE seule pièce de la hanche à la botte : le haut porte le short, l'extrémité de la hanche est arrondie (demi-cercle) de la même largeur que le short et se prolonge sous le bas du torse, la botte est au bout, pointe vers la droite ; 7 oeil_g et 8 oeil_d : un œil chacun, ouvert, rond, centre bien défini (pupille #0B1320 sur blanc #FCFCF7), aplats nets ; 9 bouche_neutre : un petit trait horizontal légèrement courbé #0B1320 ; 10 bouche_ouverte : ovale ouvert #0B1320 de même largeur et même position d'ancrage que la neutre. Aucune extrémité d'articulation coupée à plat, aucun bord droit à une articulation, manches continues autour des bras. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image ; aucune ressemblance avec une personne réelle ; ne pas reprendre le logo de la chaîne ni le texte de la référence.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c02_t002076500.webp",
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c02_t002093000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "naturaliste_2",
+   "titre": "Naturaliste 2 en pièces détachées",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage. Conserver de la première référence (explorateur dans une forêt) le style graphique : illustration vectorielle plate, aplats nets, sans ombre portée, personnage aux proportions simples, casque de brousse, veste et short. La deuxième référence sert pour les jambes, les bottes et le personnage en pied. Remplacer : le personnage devient un naturaliste aux mains vides (aucun fusil, aucun objet tenu), expression neutre. Naturaliste adulte, plus petite et plus fine que le premier, cheveux foncés attachés en queue de cheval qui dépasse sous le casque de brousse kaki, sans moustache, veste de terrain kaki, short brun, bottes brunes. Sens : le personnage regarde vers la DROITE de l'image (tête de trois quarts vers la droite, pointes des bottes vers la droite). Couleurs (mesurées sur la référence) : casque #BD8130, veste #C08130, peau #D08A70, short #714626, bottes #483111, cheveux #0B1320. Style : aplats uniques, aucune ombre portée, aucun dégradé. Pose : immobile, sans flou de mouvement, pose neutre : debout, bras le long du corps légèrement écartés, jambes droites légèrement écartées ; pièces posées à plat. Pièces détachées (10 pièces séparées, aucune ne touche une autre, toutes à la même échelle), gauche et droite = côtés gauche et droit de l'IMAGE : 1 tete : peau, cheveux, oreilles, cou et casque, SANS yeux, SANS sourcils, SANS bouche, peau continue à l'emplacement des traits (aucun trou) ; 2 torse : veste sans manches, épaules nues coupées net à l'emmanchure, jusqu'à la ceinture, sans short ; 3 bras_g et 4 bras_d : chaque bras est DROIT, jamais plié, en UNE seule pièce de l'épaule à la main : le haut du bras porte la manche kaki qui enveloppe le bras jusqu'au poignet, la main au bout ; l'extrémité de l'épaule est entièrement arrondie (demi-cercle) de la même largeur que la manche, et se prolonge un peu sous l'emmanchure pour le recouvrement ; 5 jambe_g et 6 jambe_d : chaque jambe est droite, en UNE seule pièce de la hanche à la botte : le haut porte le short, l'extrémité de la hanche est arrondie (demi-cercle) de la même largeur que le short et se prolonge sous le bas du torse, la botte est au bout, pointe vers la droite ; 7 oeil_g et 8 oeil_d : un œil chacun, ouvert, rond, centre bien défini (pupille #0B1320 sur blanc #FCFCF7), aplats nets ; 9 bouche_neutre : un petit trait horizontal légèrement courbé #0B1320 ; 10 bouche_ouverte : ovale ouvert #0B1320 de même largeur et même position d'ancrage que la neutre. Aucune extrémité d'articulation coupée à plat, aucun bord droit à une articulation, manches continues autour des bras. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image ; aucune ressemblance avec une personne réelle ; ne pas reprendre le logo de la chaîne ni le texte de la référence.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c02_t002076500.webp",
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c02_t002093000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "decor_vallee_sequoias",
+   "titre": "Décor beat 2 : vallée de séquoias à l'aube",
+   "prompt": "Image pleine de bord à bord, sans fond uni, sans personnage. Format : 16:9 paysage (1920x1080). Conserver de la référence : le style de paysage vectoriel plat en aplats, ciel jaune pâle #FDF1B3 avec grand halo de soleil levant jaune clair, collines orange #EF9D30 au premier plan, oiseaux minuscules, sans ombre portée. Remplacer : la montagne rouge devient une vallée de séquoias à l'aube. Sur la gauche et au fond, une forêt de séquoias tous de hauteur voisine (cimes vers 45 % de la hauteur de l'image), troncs brun-rouge #6A241D et #57211A, feuillage vert #26533C et #4A642E ; la droite de l'image (de 60 % à 95 % de la largeur) reste dégagée, avec seulement le ciel et la colline, pour y placer un arbre plus haut. Ligne de sol vers 90 % de la hauteur, zone en bas à gauche dégagée pour y placer deux personnages en pied. Style : aplats nets, sans ombre portée, image nette, aucun arbre plus haut que les autres. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image ; aucune ressemblance avec une personne réelle ; ne pas reprendre le logo de la chaîne ni le texte de la référence.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c03_t000171000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "arbre_hyperion",
+   "titre": "Séquoia géant, plus haut que tous les autres",
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage, l'arbre entier, centré, occupant environ 92 % de la hauteur de l'image. Conserver de la référence le style : forme massive en aplats superposés (la montagne rouge est faite de plusieurs aplats brun-rouge qui montent en pointes), formes simples, sans ombre portée. Remplacer : la montagne devient un séquoia géant isolé, vu de face : tronc droit et massif, très haut, légèrement conique, base évasée avec de gros contreforts, écorce brun-rouge #57211A avec bandes verticales plus claires #6A241D, branches seulement dans le tiers supérieur, feuillage vert foncé #26533C par grandes masses arrondies avec reflets #4A642E, cime nette. Pose : immobile, symétrique, sans flou. Pièce unique : l'arbre entier d'un seul bloc, sans sol ni herbe ni racines détachées ni ombre. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image ; aucune ressemblance avec une personne réelle ; ne pas reprendre le logo de la chaîne ni le texte de la référence.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c03_t000171000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "titan_hyperion",
+   "titre": "Titan Hyperion assis, en pièces détachées",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage. Conserver de la référence (panneau de gauche, figure mythologique assise sur un trône) : le style vectoriel plat en aplats nets, la figure d'un homme âgé barbu et chevelu assis de face sur un trône doré, le drapé blanc, le bâton. Remplacer : la figure devient le Titan Hyperion, homme âgé, longs cheveux et barbe gris #828781, torse nu à peau #F4CBBD, drapé blanc #EDEEE7 autour des hanches, assis de face sur un trône or #FBBE20 et orange #E89200, tenant d'une main un long bâton bleu marine #0D396F (aucun éclair doré, aucune autre arme), l'autre main posée sur le genou. Ne dessiner NI le panneau de couleur, NI les nuages : seulement le Titan et son trône, la base du trône est complète et se termine par une ligne droite horizontale. Sens : le Titan regarde droit devant lui, de face. Style : aplats, sans ombre portée, immobile, sans flou. Pièces détachées (6 pièces séparées, aucune ne touche une autre, même échelle), gauche et droite = côtés de l'IMAGE : 1 corps : tronc, bras, drapé, trône et bâton en un seul bloc, SANS la tête, le cou s'arrête à la base de la nuque avec un bout arrondi qui se prolonge sous la tête ; 2 tete : cheveux, barbe, oreilles, cou, SANS yeux, SANS sourcils, SANS bouche, peau et barbe continues à leur emplacement (aucun trou) ; 3 oeil_g et 4 oeil_d : un œil chacun, ouvert, centre bien défini, aplats nets (paupière lourde, pupille #1E0B2A sur blanc #EDEEE7) ; 5 bouche_neutre : trait légèrement courbé #1E0B2A dans la barbe ; 6 bouche_parle : ovale ouvert #1E0B2A de même largeur et même position d'ancrage que la neutre. Aucun bord droit à l'articulation du cou, extrémité arrondie. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image ; aucune ressemblance avec une personne réelle ; ne pas reprendre le logo de la chaîne ni le texte de la référence.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c07_t000226000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  }
+ ]
+}

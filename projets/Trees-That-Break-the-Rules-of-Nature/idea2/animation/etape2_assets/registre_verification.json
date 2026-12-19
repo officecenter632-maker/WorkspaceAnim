@@ -1,0 +1,18 @@
+{
+ "idee": 2,
+ "passe_1": {
+  "faite": false,
+  "angle": "contenu : listing face au speech et aux frames",
+  "date": null,
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "passe_2": {
+  "faite": false,
+  "angle": "simulation beat par beat et technique",
+  "date": null,
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "decisions_fermees": []
+}

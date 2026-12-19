@@ -1,0 +1,159 @@
+{
+ "_convention": "gauche et droite = côtés de l'image ; aucune durée écrite (l'animateur les calcule à partir des instants du speech) ; instants = début du beat + rang du mot × durée par mot",
+ "calendrier_2006": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t002095500_calendrier_parc.webp",
+   "niveau": "N1",
+   "a_reprendre": "feuille de calendrier blanc cassé #FCFCF7, bandeau supérieur rouge #DA4742 à coins arrondis, gros chiffres sombres en gras, coin de page légèrement relevé",
+   "a_ne_pas_reprendre": "le chiffre 1955, le logo de la chaîne et tout texte de la frame"
+  },
+  "entree": "tombe d'en haut et rebondit une fois dans le coin haut gauche au mot « 2006 » (0,32 s)",
+  "vie": "balancement léger de la feuille d'environ ±2° autour de son coin haut",
+  "mouvements": [
+   {
+    "id": "pose_la_date",
+    "declencheur": "beat 1, « 2006 » (0,32 s)",
+    "description": "la feuille arrive par le haut, ralentit en rebondissant une fois, puis le chiffre 2006 est déjà lisible dessus"
+   }
+  ],
+  "sortie": "s'envole vers le haut à la transition du beat 1 → 2"
+ },
+ "bandeau_parc": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t002095500_calendrier_parc.webp",
+   "niveau": "N1",
+   "a_reprendre": "bandeau blanc cassé #FCFCF7 à coins arrondis en haut de l'écran, texte sombre centré",
+   "a_ne_pas_reprendre": "le texte « Jim Corbett National Park » et le logo de la chaîne"
+  },
+  "entree": "glisse depuis le haut de l'écran au mot « Redwood » (3,15 s)",
+  "vie": "flottaison verticale douce d'environ ±0,5 % de la hauteur",
+  "mouvements": [
+   {
+    "id": "texte_parc",
+    "declencheur": "beat 1, « Redwood » (3,15 s)",
+    "description": "le texte « Redwood National Park » s'écrit lettre par lettre de gauche à droite pendant que le bandeau arrive, et finit d'être lisible à « Park »"
+   }
+  ],
+  "sortie": "remonte hors de l'écran à la transition du beat 1 → 2"
+ },
+ "carton_hauteur": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c03_t000171000_carton_hauteur.webp",
+   "niveau": "N1",
+   "a_reprendre": "carton blanc #FCFFFC à coins arrondis, petite ligne de titre en majuscules et grande ligne en gras bleu nuit #08071B",
+   "a_ne_pas_reprendre": "le texte « TALLEST MOUNTAIN », Olympus Mons, les chiffres, le logo de la chaîne"
+  },
+  "entree": "glisse depuis la gauche de l'écran au mot « taller » (5,39 s)",
+  "vie": "flottaison verticale douce d'environ ±0,5 % de la hauteur",
+  "mouvements": [
+   {
+    "id": "texte_hauteur",
+    "declencheur": "beat 2, « taller » (5,39 s)",
+    "description": "la petite ligne « REDWOOD: » apparaît d'abord, puis la grande ligne « Taller than any known tree » s'écrit mot par mot en suivant les mots du speech jusqu'à « tree »"
+   }
+  ],
+  "sortie": "disparaît en fondu à la transition du beat 2 → 3"
+ },
+ "panneau_couleur": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c07_t000226000_panneau_legende.webp",
+   "niveau": "N1",
+   "a_reprendre": "panneau vertical bleu #3098D7 plein cadre en hauteur, base de nuage gris clair #D1D2CF en bas, liseré blanc entre panneaux",
+   "a_ne_pas_reprendre": "les deux autres panneaux, Phobos, Deimos, les textes et le logo de la chaîne"
+  },
+  "entree": "monte depuis le bas de l'écran à la transition du beat 2 → 3",
+  "vie": "le nuage de base ondule légèrement (déplacement horizontal d'environ ±0,8 %)",
+  "mouvements": [
+   {
+    "id": "monte_panneau",
+    "declencheur": "beat 2 → 3, 7,00 s",
+    "description": "le panneau (bleu avec sa base de nuage) monte du bas de l'écran jusqu'à sa place au centre, avec un petit rebond, le Titan monte avec lui"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin du beat 3"
+ },
+ "carton_hyperion": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c03_t000171000_carton_hauteur.webp",
+   "niveau": "N1",
+   "a_reprendre": "carton blanc #FCFFFC à coins arrondis, grand texte gras bleu nuit #08071B",
+   "a_ne_pas_reprendre": "le texte de la frame, les chiffres et le logo de la chaîne"
+  },
+  "entree": "tombe d'en haut au mot « Hyperion » (7,96 s)",
+  "vie": "flottaison verticale douce d'environ ±0,5 % de la hauteur",
+  "mouvements": [
+   {
+    "id": "texte_nom",
+    "declencheur": "beat 3, « Hyperion » (7,96 s)",
+    "description": "le mot « Hyperion » s'écrit lettre par lettre de gauche à droite pendant la chute du carton"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin du beat 3"
+ },
+ "legende_titan": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c07_t000226000_panneau_legende.webp",
+   "niveau": "N1",
+   "a_reprendre": "bande grise #D1D2CF en bas du panneau, texte sombre en gras centré",
+   "a_ne_pas_reprendre": "les légendes Phobos (fear) et Deimos (dread)"
+  },
+  "entree": "apparaît au mot « Titan » (8,92 s) en glissant depuis le bas",
+  "vie": "aucune dérive : la bande reste collée au bas du panneau, elle suit son ondulation",
+  "mouvements": [
+   {
+    "id": "texte_legende",
+    "declencheur": "beat 3, « Titan » (8,92 s)",
+    "description": "le texte « A Titan from Greek mythology » s'écrit mot par mot en suivant le speech, « Greek » à son instant puis « mythology »"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin du beat 3"
+ },
+ "fond_uni_beat3": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c07_t000226000_panneau_legende.webp",
+   "niveau": "N1",
+   "a_reprendre": "fond violet nuit #1E0B2A du panneau central",
+   "a_ne_pas_reprendre": "la planète rouge, les étoiles et le logo de la chaîne"
+  },
+  "entree": "présent dès la coupe franche du beat 2 → 3",
+  "vie": "oscillation continue de la caméra (le fond est plein cadre, jamais de bord visible)",
+  "mouvements": [],
+  "sortie": "reste jusqu'à la fin du film"
+ },
+ "transition_1_2": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t002087500_transition_floue.webp",
+   "niveau": "N1",
+   "a_reprendre": "raccord par défilement vertical flou entre deux plans",
+   "a_ne_pas_reprendre": "le contenu des plans de la frame"
+  },
+  "entree": "démarre à 4,10 s, à la fin de « Park »",
+  "vie": "flou de mouvement vertical léger pendant tout le glissement",
+  "mouvements": [
+   {
+    "id": "glisse_vers_le_haut",
+    "declencheur": "beat 1 → 2, 4,10 s",
+    "description": "le plan du beat 1 glisse vers le bas hors de l'écran et le plan du beat 2 descend d'en haut pour le remplacer (la caméra lève les yeux), avec un flou vertical qui monte puis retombe"
+   }
+  ],
+  "sortie": "se termine quand le plan du beat 2 est en place"
+ },
+ "transition_2_3": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c07_t000223000_apparition_panneau.webp",
+   "niveau": "N1",
+   "a_reprendre": "coupe franche vers un fond sombre puis arrivée du panneau",
+   "a_ne_pas_reprendre": "les panneaux Phobos et Deimos"
+  },
+  "entree": "démarre à 7,00 s, au début de « They »",
+  "vie": "aucune",
+  "mouvements": [
+   {
+    "id": "coupe_franche",
+    "declencheur": "beat 2 → 3, 7,00 s",
+    "description": "coupe franche du plan du beat 2 vers le fond sombre du beat 3, puis le panneau monte (voir panneau_couleur)"
+   }
+  ],
+  "sortie": "immédiate"
+ }
+}
