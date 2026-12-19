@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 4.1,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "In 2006, two naturalists trekked through a secluded valley of Redwood National Park",
    "scenario": "Dans une forêt dense, un carton de date « 2006 » apparaît ; deux naturalistes marchent à travers une vallée isolée, puis un carton donne le nom du parc : Redwood National Park.",
    "gestes": [
