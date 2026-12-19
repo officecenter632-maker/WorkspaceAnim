@@ -5,5 +5,12 @@
     "pieces": {
       "decor_sierra": "decors/decor_sierra.svg"
     }
+  },
+  "sequoia_geant": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "sequoia_geant": "assets/sequoia_geant/sequoia_geant.svg"
+    }
   }
 }
