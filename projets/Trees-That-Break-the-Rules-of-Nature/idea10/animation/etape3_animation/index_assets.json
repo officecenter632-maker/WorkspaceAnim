@@ -1,0 +1,51 @@
+{
+  "decor_foret": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_foret": "decors/decor_foret.svg"
+    }
+  },
+  "decor_ecorce": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_ecorce": "decors/decor_ecorce.svg"
+    }
+  },
+  "decor_brume_foret": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_brume_foret": "decors/decor_brume_foret.svg"
+    }
+  },
+  "flammes": {
+    "etat": "fait",
+    "ordre": [
+      "flamme_grande",
+      "flamme_moyenne",
+      "flamme_fine"
+    ],
+    "pieces": {
+      "flamme_grande": "assets/flammes/flamme_grande.svg",
+      "flamme_moyenne": "assets/flammes/flamme_moyenne.svg",
+      "flamme_fine": "assets/flammes/flamme_fine.svg"
+    }
+  },
+  "cone_graines": {
+    "etat": "fait",
+    "ordre": [
+      "cone_ferme",
+      "cone_ouvert",
+      "graine_a",
+      "graine_b"
+    ],
+    "pieces": {
+      "cone_ferme": "assets/cone_graines/cone_ferme.svg",
+      "cone_ouvert": "assets/cone_graines/cone_ouvert.svg",
+      "graine_a": "assets/cone_graines/graine_a.svg",
+      "graine_b": "assets/cone_graines/graine_b.svg"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "flammes": {
+    "flamme_grande": {
+      "x": 407,
+      "y": 862
+    },
+    "flamme_moyenne": {
+      "x": 1087,
+      "y": 860
+    },
+    "flamme_fine": {
+      "x": 1517,
+      "y": 860
+    }
+  },
+  "cone_graines": {
+    "cone_ferme": {
+      "x": 237,
+      "y": 206
+    },
+    "cone_ouvert": {
+      "x": 654,
+      "y": 206
+    },
+    "graine_a": {
+      "x": 1084,
+      "y": 500
+    },
+    "graine_b": {
+      "x": 1461,
+      "y": 490
+    }
+  }
+}
