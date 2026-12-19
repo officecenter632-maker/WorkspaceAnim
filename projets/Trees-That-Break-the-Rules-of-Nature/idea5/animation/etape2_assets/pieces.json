@@ -1,0 +1,323 @@
+{
+ "decor_foret": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image du beat 1, il revient aux beats 2, 3 et 4 après chaque iris",
+   "vie": "oscillation douce de la caméra en continu (décalage de 0,5 % de l'écran), brume qui dérive lentement vers la gauche",
+   "mouvements": [
+    {
+     "id": "inclinaison_vers_la_cime",
+     "pieces": [
+      "decor"
+     ],
+     "declencheur": "beat 1, « rises » (1,99 s)",
+     "description": "le décor descend en bloc de 10 % de l'écran avec l'arbre posé dessus, pour révéler la cime (la caméra monte), puis reprend sa dérive douce"
+    },
+    {
+     "id": "avance_vers_l_entree",
+     "pieces": [
+      "decor"
+     ],
+     "declencheur": "beat 4, « inside » (11,61 s)",
+     "description": "zoom avant de 8 % en bloc, centré sur la barrière, comme si on franchissait l'entrée"
+    }
+   ],
+   "sortie": "recouvert par l'iris vers le beat suivant"
+  }
+ },
+ "arbre_hyperion": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "arbre",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image du beat 1, posé au centre du décor",
+   "vie": "balancement très léger de la cime (rotation de 0,5° autour de la base) et frémissement du feuillage",
+   "mouvements": [
+    {
+     "id": "se_dresse",
+     "pieces": [
+      "arbre"
+     ],
+     "declencheur": "beat 1, « Hyperion » (0,0 s)",
+     "description": "l'arbre grandit de 95 % à 100 % de sa taille en gardant son pied au sol, avec un léger rebond, pour marquer son arrivée"
+    },
+    {
+     "id": "monte_avec_la_camera",
+     "pieces": [
+      "arbre"
+     ],
+     "declencheur": "beat 1, « rises » (1,99 s)",
+     "description": "il descend en bloc avec le décor de 10 % de l'écran, la cime entre dans le cadre"
+    }
+   ],
+   "sortie": "recouvert par l'iris vers le beat 2, revient dans le décor des beats 2 à 4 sans bouger, avec son balancement de vie"
+  }
+ },
+ "randonneur_1": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_g",
+    "parent": "torse",
+    "articulation": "épaule gauche"
+   },
+   {
+    "id": "bras_d",
+    "parent": "torse",
+    "articulation": "épaule droite"
+   },
+   {
+    "id": "jambe_g",
+    "parent": "torse",
+    "articulation": "hanche gauche"
+   },
+   {
+    "id": "jambe_d",
+    "parent": "torse",
+    "articulation": "hanche droite"
+   },
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": "face"
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": "face"
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": "face"
+   },
+   {
+    "id": "bouche_ouverte",
+    "parent": "tete",
+    "articulation": "face"
+   }
+  ],
+  "animation": {
+   "entree": "entre par la gauche de l'écran dans la clairière, juste après l'iris du début du beat 2, en marchant",
+   "vie": "respiration du torse de 1 %, clignement des yeux (les deux yeux s'écrasent vers leur centre) toutes les 3 à 4 s, balancement léger des bras",
+   "mouvements": [
+    {
+     "id": "marche_hors_sentier",
+     "pieces": [
+      "jambe_g",
+      "jambe_d",
+      "bras_g",
+      "bras_d"
+     ],
+     "declencheur": "beat 2, « hikers » (5,38 s)",
+     "description": "marche vers la droite de l'image : jambes en ciseaux autour des hanches (environ 25° de chaque côté, en alternance), bras en balancier inverse des jambes (environ 20°), torse qui monte et descend de 1 % à chaque pas"
+    },
+    {
+     "id": "cherche_et_trouve",
+     "pieces": [
+      "tete",
+      "bouche_neutre",
+      "bouche_ouverte"
+     ],
+     "declencheur": "beat 2, « tracked » (5,67 s)",
+     "description": "la tête s'incline de 10° vers l'avant et vers la droite de l'image, la bouche ouverte remplace la neutre (surprise de la découverte), puis retour à la bouche neutre"
+    },
+    {
+     "id": "pietine_le_sol",
+     "pieces": [
+      "jambe_g",
+      "jambe_d",
+      "torse",
+      "tete"
+     ],
+     "declencheur": "beat 2, « wore » (6,8 s)",
+     "description": "piétinement sur place : jambes qui frappent le sol en alternance rapide (environ 15° vers l'avant), torse qui s'abaisse de 2 % à chaque frappe, la tête suit en rebondissant"
+    },
+    {
+     "id": "regarde_le_sol",
+     "pieces": [
+      "tete"
+     ],
+     "declencheur": "beat 2, « ground » (7,65 s)",
+     "description": "la tête s'incline de 15° vers le bas, vers le sol piétiné devant lui, et reste baissée jusqu'à la fin du beat"
+    }
+   ],
+   "sortie": "disparaît avec le reste du décor au moment de l'iris vers le beat 3"
+  }
+ },
+ "randonneur_2": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_g",
+    "parent": "torse",
+    "articulation": "épaule gauche"
+   },
+   {
+    "id": "bras_d",
+    "parent": "torse",
+    "articulation": "épaule droite"
+   },
+   {
+    "id": "jambe_g",
+    "parent": "torse",
+    "articulation": "hanche gauche"
+   },
+   {
+    "id": "jambe_d",
+    "parent": "torse",
+    "articulation": "hanche droite"
+   },
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": "face"
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": "face"
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": "face"
+   },
+   {
+    "id": "bouche_ouverte",
+    "parent": "tete",
+    "articulation": "face"
+   }
+  ],
+  "animation": {
+   "entree": "entre par la gauche de l'écran dans la clairière, juste après l'iris du début du beat 2, en marchant",
+   "vie": "respiration du torse de 1 %, clignement des yeux (les deux yeux s'écrasent vers leur centre) toutes les 3 à 4 s, balancement léger des bras",
+   "mouvements": [
+    {
+     "id": "marche_hors_sentier",
+     "pieces": [
+      "jambe_g",
+      "jambe_d",
+      "bras_g",
+      "bras_d"
+     ],
+     "declencheur": "beat 2, « hikers » (5,38 s)",
+     "description": "marche vers la droite de l'image : jambes en ciseaux autour des hanches (environ 25° de chaque côté, en alternance), bras en balancier inverse des jambes (environ 20°), torse qui monte et descend de 1 % à chaque pas"
+    },
+    {
+     "id": "cherche_et_trouve",
+     "pieces": [
+      "tete",
+      "bouche_neutre",
+      "bouche_ouverte"
+     ],
+     "declencheur": "beat 2, « tracked » (5,67 s)",
+     "description": "la tête s'incline de 10° vers l'avant et vers la droite de l'image, la bouche ouverte remplace la neutre (surprise de la découverte), puis retour à la bouche neutre"
+    },
+    {
+     "id": "pietine_le_sol",
+     "pieces": [
+      "jambe_g",
+      "jambe_d",
+      "torse",
+      "tete"
+     ],
+     "declencheur": "beat 2, « wore » (6,8 s)",
+     "description": "piétinement sur place : jambes qui frappent le sol en alternance rapide (environ 15° vers l'avant), torse qui s'abaisse de 2 % à chaque frappe, la tête suit en rebondissant"
+    },
+    {
+     "id": "regarde_le_sol",
+     "pieces": [
+      "tete"
+     ],
+     "declencheur": "beat 2, « ground » (7,65 s)",
+     "description": "la tête s'incline de 15° vers le bas, vers le sol piétiné devant lui, et reste baissée jusqu'à la fin du beat"
+    }
+   ],
+   "sortie": "disparaît avec le reste du décor au moment de l'iris vers le beat 3"
+  }
+ },
+ "objets_zone": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "barriere",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "panneau",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "sol_pietine",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "le sol piétiné apparaît au beat 2, la barrière et le panneau au beat 3, puis tous restent présents au beat 4",
+   "vie": "le panneau oscille de 1° autour de son poteau, le grillage frémit d'1 % de sa largeur",
+   "mouvements": [
+    {
+     "id": "sol_s_etale",
+     "pieces": [
+      "sol_pietine"
+     ],
+     "declencheur": "beat 2, « wore » (6,8 s)",
+     "description": "la tache de terre s'agrandit depuis le pied de l'arbre, de 0 à 100 % de sa taille, en s'étalant vers la gauche et vers la droite de l'image"
+    },
+    {
+     "id": "barriere_se_deploie",
+     "pieces": [
+      "barriere"
+     ],
+     "declencheur": "beat 3, « sealed » (9,91 s)",
+     "description": "la barrière glisse depuis la droite de l'image jusqu'au pied de l'arbre et se pose devant, avec un petit rebond vertical de 2 %"
+    },
+    {
+     "id": "panneau_tombe",
+     "pieces": [
+      "panneau"
+     ],
+     "declencheur": "beat 3, « sealed » (9,91 s)",
+     "description": "le panneau descend du haut de l'écran sur 15 % de l'écran et se plante à côté de la barrière, avec un balancement amorti de 5°"
+    }
+   ],
+   "sortie": "la barrière et le panneau restent jusqu'à la fin du film ; le sol piétiné est recouvert par la barrière au beat 3"
+  }
+ }
+}

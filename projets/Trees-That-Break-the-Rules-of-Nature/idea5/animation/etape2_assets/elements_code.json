@@ -1,0 +1,165 @@
+{
+ "_convention": "Style tiré des candidats 04, 06 et 09 de l'idée 5 ; hex mesurés sur les frames ; aucun texte de la frame n'est repris. Les textes affichés viennent du speech.",
+ "etiquette_lieu": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c04_t000116500_badge_lieu.webp",
+   "niveau": "N1",
+   "a_reprendre": "texte sombre en gras sur fond clair, centré en haut de l'écran, lettres capitales, apparition lettre par lettre ; fond brume #A4E6D6 et texte #2F3E3A",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "le texte « REDWOOD NATIONAL PARK » s'écrit lettre par lettre en haut de l'écran au mot « Redwood »",
+  "vie": "léger flottement vertical de 0,5 % de l'écran",
+  "mouvements": [
+   {
+    "id": "ecrit_le_lieu",
+    "declencheur": "beat 1, « Redwood » (3,12 s)",
+    "description": "les lettres apparaissent de gauche à droite sur deux lignes, centrées en haut de l'écran"
+   }
+  ],
+  "sortie": "s'efface en fondu avec l'iris vers le beat 2"
+ },
+ "cote_hauteur": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c06_t000006500_pin_rayons.webp",
+   "niveau": "N1",
+   "a_reprendre": "trait fin et repère circulaire sombre sur fond clair, couleur trait #6E9D38 sur fond #B7D66E, extrémités arrondies",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "une flèche verticale à double pointe se dessine du pied de l'arbre vers la cime, sur le côté gauche de l'arbre, au mot « 380 »",
+  "vie": "la flèche pulse de 3 % en épaisseur",
+  "mouvements": [
+   {
+    "id": "mesure_la_hauteur",
+    "declencheur": "beat 1, « 380 » (2,27 s)",
+    "description": "la flèche se dessine de bas en haut sur toute la hauteur de l'arbre, puis le texte « 380 feet » apparaît à côté, en toutes lettres, comme dans le speech"
+   }
+  ],
+  "sortie": "s'efface avec l'iris vers le beat 2"
+ },
+ "carton_annee": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c04_t000116500_badge_lieu.webp",
+   "niveau": "N1",
+   "a_reprendre": "petit carton blanc à coins arrondis en haut à gauche, texte sombre en gras, ombre très légère #5F8A7F",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "le carton blanc « 2022 » tombe du haut de l'écran en haut à gauche au mot « 2022 »",
+  "vie": "balancement de 1° du carton",
+  "mouvements": [
+   {
+    "id": "pose_l_annee",
+    "declencheur": "beat 3, « 2022 » (9,06 s)",
+    "description": "le carton descend de 10 % de l'écran depuis le haut avec un rebond amorti et se pose en haut à gauche"
+   }
+  ],
+  "sortie": "s'efface en fondu avec l'iris vers le beat 4"
+ },
+ "symbole_interdit": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c06_t000006500_pin_rayons.webp",
+   "niveau": "N1",
+   "a_reprendre": "cercle avec rayons courts qui jaillissent autour d'un repère, couleur rayons #6E9D38",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "un cercle rouge #F16B4C barré d'une diagonale se dessine sur le panneau vide au mot « sealed »",
+  "vie": "le symbole pulse de 4 % en continu, le panneau oscille avec lui",
+  "mouvements": [
+   {
+    "id": "barre_la_zone",
+    "declencheur": "beat 3, « sealed » (9,91 s)",
+    "description": "le cercle se dessine dans le sens des aiguilles d'une montre depuis le haut, puis la diagonale le traverse de haut en bas vers la droite de l'image, attaché au panneau qui le porte"
+   }
+  ],
+  "sortie": "reste avec le panneau jusqu'à la fin du film"
+ },
+ "carton_amende": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c04_t000134000_bulle.webp",
+   "niveau": "N1",
+   "a_reprendre": "carte blanche #FDFFFD à coins arrondis, texte sombre gras, petite pointe sous la carte, ombre légère #8C84A2",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "une carte blanche arrondie surgit au centre de l'écran, légèrement à gauche, au mot « $5,000 »",
+  "vie": "flottement vertical de 1 % de l'écran",
+  "mouvements": [
+   {
+    "id": "montre_l_amende",
+    "declencheur": "beat 4, « $5,000 » (13,6 s)",
+    "description": "la carte grandit de 0 à 100 % avec un rebond, le nombre défile de 0 jusqu'à « $5,000 » en comptant de gauche à droite"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin du film"
+ },
+ "carton_peine": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c09_t000588500_calendrier.webp",
+   "niveau": "N1",
+   "a_reprendre": "carte calendrier blanche #F6D1B6 avec bandeau rouge #F16B4C en haut et deux anneaux, texte sombre #4E2125",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "un carton calendrier avec le texte « SIX MONTHS » entre à droite de la carte de l'amende au mot « six »",
+  "vie": "le carton oscille de 2° autour de ses anneaux",
+  "mouvements": [
+   {
+    "id": "montre_la_peine",
+    "declencheur": "beat 4, « six » (14,17 s)",
+    "description": "le carton glisse depuis la droite de l'image sur 20 % de l'écran et se pose à droite de la carte de l'amende, avec un rebond amorti"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin du film"
+ },
+ "transition_iris_1_2": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c04_t000135000_iris.webp",
+   "niveau": "N1",
+   "a_reprendre": "cercle qui grandit depuis un point et laisse voir la scène suivante à l'intérieur, bord net sans flou",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "le cercle naît d'un point au pied de l'arbre au début du beat 2",
+  "vie": "le bord du cercle reste net et le contenu des deux scènes continue à bouger",
+  "mouvements": [
+   {
+    "id": "iris_2",
+    "declencheur": "beat 2, « Its » (3,97 s)",
+    "description": "un cercle grandit depuis le pied de l'arbre jusqu'à dépasser les bords de l'écran ; à l'intérieur la scène du beat suivante, à l'extérieur la scène qui finit"
+   }
+  ],
+  "sortie": "le cercle sort de l'écran et la scène du beat est seule visible"
+ },
+ "transition_iris_2_3": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c04_t000135000_iris.webp",
+   "niveau": "N1",
+   "a_reprendre": "cercle qui grandit depuis un point et laisse voir la scène suivante à l'intérieur, bord net sans flou",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "le cercle naît d'un point au pied de l'arbre au début du beat 3",
+  "vie": "le bord du cercle reste net et le contenu des deux scènes continue à bouger",
+  "mouvements": [
+   {
+    "id": "iris_3",
+    "declencheur": "beat 3, « By » (8,78 s)",
+    "description": "un cercle grandit depuis le pied de l'arbre jusqu'à dépasser les bords de l'écran ; à l'intérieur la scène du beat suivante, à l'extérieur la scène qui finit"
+   }
+  ],
+  "sortie": "le cercle sort de l'écran et la scène du beat est seule visible"
+ },
+ "transition_iris_3_4": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c04_t000135000_iris.webp",
+   "niveau": "N1",
+   "a_reprendre": "cercle qui grandit depuis un point et laisse voir la scène suivante à l'intérieur, bord net sans flou",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte et donnée de la frame"
+  },
+  "entree": "le cercle naît d'un point au pied de l'arbre au début du beat 4",
+  "vie": "le bord du cercle reste net et le contenu des deux scènes continue à bouger",
+  "mouvements": [
+   {
+    "id": "iris_4",
+    "declencheur": "beat 4, « Step » (11,33 s)",
+    "description": "un cercle grandit depuis le pied de l'arbre jusqu'à dépasser les bords de l'écran ; à l'intérieur la scène du beat suivante, à l'extérieur la scène qui finit"
+   }
+  ],
+  "sortie": "le cercle sort de l'écran et la scène du beat est seule visible"
+ }
+}

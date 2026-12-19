@@ -1,0 +1,61 @@
+{
+ "type": "imgen",
+ "projet": "Idée 5 : assets",
+ "dossier": "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/generes",
+ "taches": [
+  {
+   "id": "decor_foret",
+   "titre": "Décor : clairière de forêt de séquoias dans la brume",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c04_t000121000.webp",
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c04_t000116500.webp"
+   ],
+   "prompt": "Image pleine de bord à bord, sans fond uni, format 16:9 paysage (1920x1080). Conserver de la référence le style (herbes hautes en aplats, ciel de brume en bandes douces, cadrage large) ; remplacer le décor de savane par une clairière de forêt de séquoias côtiers en Californie. Décrire : en haut une brume claire #A4E6D6 avec des bandes plus pâles #D2F2EA ; au loin et sur les côtés des troncs droits très hauts, sans cime visible, de couleur #5D322B avec des bandes d'ombre #492127 ; feuillage bas sombre #4E4C07 ; sous-bois d'herbes hautes #C7B420 et #93761E ; sol de terre #836D24 ; un sentier de terre étroit #C2A837 sur la gauche. Le centre de l'image reste dégagé (un grand arbre y sera posé plus tard), sans personnage, sans animal, sans objet. Style : illustration vectorielle plate en aplats nets, sans dégradé, sans ombre portée, sans flou, contours simples comme dans la référence. Pose : image fixe, sans flou de mouvement. Interdits : aucun logo (ni celui de la chaîne ni un logo réel), aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image (les panneaux sont dessinés vides) ; aucune ressemblance avec une personne réelle.",
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "arbre_hyperion",
+   "titre": "Arbre : Hyperion, séquoia côtier géant",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c04_t000121000.webp"
+   ],
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, l'arbre entier avec de la marge. Grande image 16:9. Garder de la référence le style des végétaux (aplats, formes simples). Un seul séquoia côtier géant, vu de face, centré, du pied à la cime pointue, très haut et étroit, tronc droit, pied évasé avec de gros contreforts de racines, branches courtes et horizontales surtout en haut, petites touffes de feuillage. Couleurs : écorce #5D322B avec bandes d'ombre verticales #492127, feuillage #4E4C07 avec touffes claires #C7B420. La couleur #FF00FF n'apparaît nulle part dans l'arbre. Un seul bloc, sans pièces séparées, sans herbe autour, sans personnage. Style : illustration vectorielle plate en aplats nets, sans dégradé, sans ombre portée, sans flou, contours simples comme dans la référence. Pose : immobile, sans flou de mouvement. Interdits : aucun logo (ni celui de la chaîne ni un logo réel), aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image (les panneaux sont dessinés vides) ; aucune ressemblance avec une personne réelle.",
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "randonneur_1",
+   "titre": "Randonneur 1 (pièces détachées)",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c04_t000121000.webp",
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c04_t000119000.webp"
+   ],
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Garder de la référence le style des personnages (silhouettes simples, grosses têtes, aplats) ; remplacer le personnage par un randonneur adulte en tenue de randonnée. La première référence sert au style et aux couleurs de peau, la deuxième au corps entier et aux proportions. Le randonneur regarde vers la droite de l'image : tête de trois quarts vers la droite, pieds et chaussures vers la droite. Pièces séparées, à la même échelle, pose neutre à plat, aucune pièce ne touche une autre : tête (peau, cheveux, oreille, cou, sans yeux, sans sourcils, sans bouche, peau continue à la place des traits), torse (avec un sac à dos, sans manches ni bras, épaules nues coupées net à l'emmanchure), bras gauche et bras droit (chacun une seule pièce droite avec sa manche et sa main, bout d'épaule entièrement arrondi qui se prolonge sous l'emmanchure, jamais coupé à plat), jambe gauche et jambe droite (chacune une seule pièce droite avec sa chaussure, haut arrondi de la largeur du bas du torse qui se prolonge sous le torse), oeil gauche et oeil droit (aplats ouverts avec un centre net), bouche neutre fermée, bouche ouverte (même largeur et même ancrage que la neutre). Gauche et droite sont les côtés gauche et droit de l'image. Couleurs : haut kaki #BB954D, short brun #5D322B, sac à dos #836D24, cheveux #4C213A, peau #E1AD5F. La couleur #00FF00 n'apparaît nulle part dans le personnage. Style : illustration vectorielle plate en aplats nets, sans dégradé, sans ombre portée, sans flou, contours simples comme dans la référence. Pose : neutre, sans flou de mouvement ; mains vides. Interdits : aucun logo (ni celui de la chaîne ni un logo réel), aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image (les panneaux sont dessinés vides) ; aucune ressemblance avec une personne réelle.",
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "randonneur_2",
+   "titre": "Randonneur 2 (pièces détachées)",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c04_t000121000.webp",
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c04_t000119000.webp"
+   ],
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Garder de la référence le style des personnages (silhouettes simples, grosses têtes, aplats) ; remplacer le personnage par un randonneur adulte en tenue de randonnée. La première référence sert au style et aux couleurs de peau, la deuxième au corps entier et aux proportions. Le randonneur regarde vers la droite de l'image : tête de trois quarts vers la droite, pieds et chaussures vers la droite. Pièces séparées, à la même échelle, pose neutre à plat, aucune pièce ne touche une autre : tête (peau, cheveux, oreille, cou, sans yeux, sans sourcils, sans bouche, peau continue à la place des traits), torse (avec un sac à dos, sans manches ni bras, épaules nues coupées net à l'emmanchure), bras gauche et bras droit (chacun une seule pièce droite avec sa manche et sa main, bout d'épaule entièrement arrondi qui se prolonge sous l'emmanchure, jamais coupé à plat), jambe gauche et jambe droite (chacune une seule pièce droite avec sa chaussure, haut arrondi de la largeur du bas du torse qui se prolonge sous le torse), oeil gauche et oeil droit (aplats ouverts avec un centre net), bouche neutre fermée, bouche ouverte (même largeur et même ancrage que la neutre). Gauche et droite sont les côtés gauche et droit de l'image. Couleurs : veste orange #F16B4C, pantalon sombre #35161F, sac à dos #6A3A3B, cheveux #492127, peau #F2BFA4. La couleur #00FF00 n'apparaît nulle part dans le personnage. Style : illustration vectorielle plate en aplats nets, sans dégradé, sans ombre portée, sans flou, contours simples comme dans la référence. Pose : neutre, sans flou de mouvement ; mains vides. Interdits : aucun logo (ni celui de la chaîne ni un logo réel), aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image (les panneaux sont dessinés vides) ; aucune ressemblance avec une personne réelle.",
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "objets_zone",
+   "titre": "Objets de la zone fermée : barrière, panneau vide, sol piétiné",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c06_t000001500.webp",
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea5/animation/etape2_assets/references/r_c04_t000121000.webp"
+   ],
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Trois éléments séparés, à la même échelle, qui ne se touchent pas. Garder de la première référence le style du grillage (losanges réguliers, aplats) et de la seconde le style des herbes et de la terre. Élément 1, barrière : un grand panneau de grillage losangé #259DBA avec cadre #1B7790 et deux poteaux #1B7790, vu de face, large, tenu droit par deux petits pieds. Élément 2, panneau d'interdiction vide : un poteau en bois #5D322B portant un panneau carré blanc #FDFFFD à bord rouge #F16B4C, entièrement vide (aucun symbole, aucune lettre). Élément 3, sol piétiné : une grande tache ovale de terre nue #836D24 avec des zones plus claires #C2A837 et quelques brins d'herbe écrasés #93761E sur le bord, vue de dessus légèrement inclinée. La couleur #00FF00 n'apparaît nulle part. Style : illustration vectorielle plate en aplats nets, sans dégradé, sans ombre portée, sans flou, contours simples comme dans la référence. Pose : sans flou de mouvement. Interdits : aucun logo (ni celui de la chaîne ni un logo réel), aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image (les panneaux sont dessinés vides) ; aucune ressemblance avec une personne réelle.",
+   "depend_de": [],
+   "desactive": false
+  }
+ ]
+}
