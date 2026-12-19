@@ -12,7 +12,7 @@
 2. **Clone partiel, pas le dépôt entier** (il contient des milliers de fichiers) : `git clone --depth 1 --filter=blob:none --sparse <url> && cd WorkspaceAnim && git sparse-checkout set outils projets/<projet>/ideaN`. Les fichiers à la racine (dont cette procédure) sont inclus. Le jeton passe par un en-tête (`git -c http.extraheader="Authorization: Basic <base64 de x-access-token:JETON>" ...`) : il n'est ni affiché ni écrit dans `.git/config`.
 3. **Ne lire que la section de l'étape en cours** (étape 1 : « Étape 1 » ; étape 2 : « Étape 2 » jusqu'à 2.12 ; étape 3 : « Étape 3 »). Cette procédure est longue : ne pas la relire en entier à chaque session. Les principes (« Principe directeur ») se lisent une fois.
 4. **Pousser sans conflit** : d'autres agents poussent sur `main` en même temps. Avant chaque push : `git pull --rebase origin main`, puis `git push origin main`. On ne modifie que le dossier de son idée.
-5. **Écrire tous les fichiers d'un bloc en un seul appel** (script ou plusieurs `create_file` d'affilée), puis lancer le contrôle automatique de 2.10 au lieu de réécrire des vérifications à la main.
+5. **Écrire tous les fichiers d'un bloc en un seul appel** (script ou plusieurs `create_file` d'affilée), puis lancer le contrôle automatique de 2.9 au lieu de réécrire des vérifications à la main.
 
 Une idée du JSON devient une animation en plusieurs étapes. Chaque étape produit un fichier qui sert d'entrée à la suivante. On avance idée par idée, en commençant par l'idée 1.
 
@@ -248,50 +248,41 @@ Mots maximum : NNN (115 %) | Mots minimum : NNN (85 %) | Mots obtenus : NNN | Du
 
 ## Étape 2 : lister les assets et écrire leurs prompts
 
-**But :** à partir du speech et des frames des candidats, obtenir la liste des images à générer (les assets), chacune avec son image de référence, son fond (ou l'absence de fond) et son **prompt complet**. Tout ce qui doit bouger est généré **en pièces détachées**, pour que l'animation en code soit fluide. Aucune validation humaine : l'agent fait tout et livre les fichiers, après **deux passes de vérification complètes** notées dans un registre (2.10).
+**But :** à partir du speech et des frames des candidats, obtenir la liste des images à générer (les assets), chacune avec son image de référence, son fond (ou l'absence de fond) et son **prompt complet**. Tout ce qui doit bouger est généré **en pièces détachées**. Aucune validation humaine : l'agent fait tout et livre les fichiers.
+
+> **Version allégée (étape 2 rapide).** Cette étape doit se faire **en une seule séance, sans relire la procédure plusieurs fois**. L'ancienne version complète (checklist de 35 cases, 46 pièges, deux passes manuelles) est archivée dans `archives/procedure_animation_complete_avant_allegement.md` : **ne pas la lire**, sauf si l'utilisateur le demande. Les contrôles qu'un agent faisait à la main sont maintenant faits par **un script** (2.9).
 
 **Principes**
-- **Les assets sont des images fixes.** Il n'y a ni GIF ni vidéo. Le mouvement est fait en code à l'étape suivante, en déplaçant et en faisant pivoter des pièces.
-- **Ce qui bouge est généré en pièces détachées**, dans une seule image par élément (un personnage, une porte, un ventilateur, une balance…). On ne génère ni planches de poses ni élément entier à plusieurs poses : la pose se calcule en code.
-- **Rien d'inventé.** Un asset existe seulement si un beat du speech en a besoin et s'il correspond à un élément visible dans les frames d'un candidat retenu. On n'emprunte rien à un candidat non retenu.
-- **Deux passes de vérification.** Une fois les fichiers produits, l'agent les vérifie en entier deux fois de suite (contenu, puis simulation et technique) et note à chaque passe ce qu'il a mis à jour. Les agents oublient des détails : une seule relecture ne suffit pas. L'étape 3 ne commence que si les trois passes sont faites.
-- **Deux push, pas plus.** Un commit et un push sur `main` après les fichiers de 2.8, puis un seul après les deux passes de vérification (pas un par passe). L'agent ne pousse pas plus souvent, pour ne pas perdre de temps ; si le travail s'interrompt, il reprend depuis le dernier push.
-- **Mêmes références.** Les images de référence viennent uniquement des frames des candidats listés dans `plan_scenario.md`.
+- **Les assets sont des images fixes** (ni GIF ni vidéo). Le mouvement est fait en code à l'étape 3.
+- **Ce qui bouge est généré en pièces détachées**, une seule image par élément. Pas de planches de poses.
+- **Rien d'inventé.** Un asset existe seulement si un beat du speech en a besoin et s'il correspond à un élément visible dans les frames d'un candidat **retenu** (ceux de `plan_scenario.md`).
+- **N'appliquer que les règles qui concernent l'idée.** Un décor, un arbre, une statue ou un objet qui ne bouge que d'un bloc est **une image unique** : pas de pièces, pas de visage, pas de torse (on saute 2.4). Les règles sur les bras, les manches et les visages ne valent que s'il y a un personnage à membres mobiles.
+- **Ordre de travail, sans détour :** regarder les frames (2.1) → écrire les 5 fichiers de 2.8 **d'un seul passage** → lancer le script (2.9) → passe 2 courte (2.10) → commit et push → écrire la requête d'images (2.12) tout de suite si les conditions de 2.12 sont réunies.
+- **Deux push, pas plus** : un commit et un push après les fichiers de 2.8, un seul après les deux passes (si le travail s'interrompt, la reprise se fait depuis le dernier push).
 
 Entrées : `speech_adapte.md` (beats), `plan_scenario.md` (candidats retenus), et pour chaque candidat retenu `segment.json` et `frames.axz`.
 
 ### 2.1 Regarder les frames
 
-Pour chaque candidat retenu : extraire `frames.axz` (zip de WebP, `tNNNNNNNNN.webp` = instant en millisecondes), faire une planche-contact pour situer les passages, puis ouvrir en pleine taille **seulement 1 à 2 frames par beat** (instant du beat dans le candidat), et seulement si le candidat montre vraiment un élément à reprendre. Quand aucun candidat ne montre le sujet (cas fréquent : le candidat ne sert alors qu'au style), la planche-contact suffit pour le style et on ouvre au plus 1 frame par candidat. Une frame qu'on n'a pas regardée ne peut pas être citée. **Les couleurs (hex) se mesurent sur 1 ou 2 frames clés par candidat**, pas sur toutes.
-
-**En regardant les frames, relever aussi les éléments graphiques** (compteurs, chiffres animés, barres, courbes, flèches, jauges, cadres, bandeaux, formes, icônes simples, transitions visibles). Ils ne sont pas des assets, mais ils servent de **références de style** pour les infographies faites en code (2.2 bis). On ne part jamais de zéro : un graphique du speech est dessiné en s'inspirant d'un élément réellement vu dans les frames d'un candidat retenu.
+Pour chaque candidat retenu : extraire `frames.axz` (zip de WebP, `tNNNNNNNNN.webp` = instant en millisecondes) dans un dossier temporaire, faire **une** planche-contact pour situer les passages, puis ouvrir en pleine taille **1 à 2 frames par beat** (celles de l'instant du beat). Une frame qu'on n'a pas regardée ne peut pas être citée. En même temps, relever les **éléments graphiques** vus (compteurs, barres, flèches, cadres, transitions) : ils servent de références de style pour les éléments faits en code (2.2 bis).
 
 ### 2.2 Décider ce qui est un asset
 
-Pour chaque élément visible dans les frames d'un beat :
 - **Est un asset** : un décor, un personnage, un objet ou une icône qui doit exister comme fichier image.
-- **N'est jamais un asset** (fait en code ou au montage) : les textes et chiffres, les cartons et badges, le logo de la chaîne du projet (celui qui est fourni, jamais celui des frames de référence), les bandeaux de narrateur, et tout ce qui est géométrique ou graphique (barres, courbes, flèches, jauges, compteurs, traits, formes simples).
+- **N'est jamais un asset** (fait en code) : textes et chiffres, cartons et badges, logo de la chaîne du projet (celui qui est fourni, jamais celui des frames), bandeaux, et tout ce qui est géométrique (barres, courbes, flèches, jauges, compteurs, traits, formes simples).
 
-Ces éléments en code sont quand même notés dans une section « Éléments faits en code » de `Liste_assets.md`, sans prompt, pour que l'étape suivante sache les dessiner.
+Les éléments en code sont notés dans la section « Éléments faits en code » de `Liste_assets.md`, sans prompt.
 
 ### 2.2 bis Fiche de chaque élément fait en code
 
-Chaque élément fait en code (compteur, barre, jauge, courbe, flèche, icône, cadre…) reçoit une fiche **courte** : une ligne du tableau ci-dessous, avec les hex mesurés et l'animation en une phrase, sans description longue. L'étape suivante dessine l'élément d'après cette fiche, sans deviner.
+Chaque élément en code (et chaque transition entre beats) reçoit une fiche, pour que l'étape 3 le dessine sans deviner :
+1. **Référence de style** : la frame d'un élément graphique du même genre dans les **candidats retenus** (niveau 1), copiée dans `references_code/`. Si le niveau 1 n'en montre aucune, regarder les autres candidats de l'idée (niveau 2), puis ceux des autres idées (niveau 3). En dernier seulement, **style décidé par l'agent** (niveau 4) : sobre, dérivé des couleurs mesurées sur les frames et les assets, avec la mention « aucune référence trouvée, niveaux cherchés : … ».
+2. **Ce qui est repris** : palette hex mesurée, forme, trait, police, position. **Jamais** le logo, les badges, les textes ni les chiffres de la frame.
+3. **Type** adapté à la donnée (compteur pour un total, barre ou jauge pour une part, barres côte à côte pour comparer, courbe pour une évolution).
+4. **Données exactes de `speech_adapte.md`**, sans rien ajouter : un chiffre présent seulement dans `recherches.md` n'est pas affiché. Quand le speech dit un mot (« nearly half »), l'écran affiche ce mot.
+5. **Animation** : voir 2.5 ter.
 
-1. **Chercher une référence de style, dans cet ordre, et s'arrêter au premier niveau qui en donne une.** L'agent ne décide lui-même qu'en dernier.
-   - **Niveau 1 : les candidats retenus** de l'idée (ceux de `plan_scenario.md`). Prendre l'élément graphique le plus proche de l'élément voulu (un compteur pour un compteur, des barres pour des barres).
-   - **Niveau 2 : les autres candidats de la même idée** (`scenario_candidats/`, non retenus). Ouvrir leur planche-contact et leurs frames. Ils ne fournissent ici que du **style graphique**, jamais d'assets ni de contenu.
-   - **Niveau 3 : les candidats des autres idées de la même recherche** (même chaîne, donc même univers visuel). Même usage : style graphique seulement.
-   - **Niveau 4 : décision de l'agent**, seulement si les niveaux 1 à 3 ne montrent aucun élément graphique utilisable. L'agent définit alors un style sobre, **dérivé de ce qui existe déjà** : la palette hex et les aplats des frames des candidats retenus et des assets générés, sans ombre, formes simples. Il écrit dans la fiche « style décidé par l'agent, aucune référence trouvée » et indique **quels niveaux il a cherchés**.
-   La frame choisie est copiée dans `references_code/`, avec son niveau noté dans la fiche.
-2. **Décrire ce qui est repris** de cette référence : palette (hex mesurée sur la frame), forme (barre pleine ou contour, coins droits ou arrondis), épaisseur des traits, police ou allure des chiffres, position à l'écran, ombre ou non, façon d'apparaître et de bouger.
-3. **Choisir le type** adapté à la donnée : compteur pour un total, jauge ou barre pour une part, barres côte à côte pour comparer deux valeurs, courbe pour une évolution, icônes répétées pour une proportion (« un sur treize »). Le type doit pouvoir se lire en quelques secondes.
-4. **Donner les données exactes** de `speech_adapte.md` (chiffres, unités, étiquettes), **sans en ajouter** : un chiffre qui est dans `recherches.md` mais pas dans le speech n'est pas affiché. Les textes affichés (titres, étiquettes) sont écrits en toutes lettres dans la fiche. Quand le speech dit un mot (« nearly half »), l'écran affiche ce mot ; le dessin (la part d'un donut) peut suivre le chiffre exact de `recherches.md`, mais le chiffre exact n'est pas écrit.
-7. **Les transitions entre beats** (volet, glissement, fondu) vues dans les frames sont aussi des éléments en code, avec leur fiche (frame de référence, durée).
-5. **Dire l'animation** : ce qui entre, comment (compte, grandit, se dessine), à quel beat, pour quelle durée.
-6. **Ne pas reprendre** le logo, les badges, les textes et les chiffres de la frame de référence : seul le style est repris.
-
-Les fiches sont écrites dans `Liste_assets.md`, section « Éléments faits en code », au format :
+Format dans `Liste_assets.md`, section « Éléments faits en code » :
 
 ```
 | élément | beat | type | données | référence de style (niveau · candidat · frame) | style repris (hex, forme, trait, police) | animation | emplacement |
@@ -299,10 +290,7 @@ Les fiches sont écrites dans `Liste_assets.md`, section « Éléments faits en 
 
 ### 2.3 Prévoir les mouvements de chaque asset
 
-À partir des beats, noter pour chaque asset les mouvements qu'il doit faire (marcher, lever le bras, hocher la tête, ouvrir une porte, tourner, se balancer…). Trois cas :
-- **Il ne bouge pas par lui-même** (il peut être déplacé, zoomé ou apparaître en code) : une image unique.
-- **Il bouge d'un seul bloc** (glisse, tourne, grossit) : une image unique.
-- **Il a des parties qui bougent les unes par rapport aux autres** : il est décomposé en **pièces détachées** (2.4).
+Pour chaque asset, noter les mouvements voulus par les beats. Trois cas : il ne bouge pas par lui-même (image unique), il bouge d'un seul bloc (image unique), ou il a des parties qui bougent les unes par rapport aux autres (pièces détachées, 2.4).
 
 ### 2.4 Décomposer en pièces détachées
 
@@ -331,47 +319,25 @@ Pour un asset à parties mobiles :
 
 ### 2.5 Une ligne par asset
 
-Un asset qui revient d'un beat à l'autre n'est listé qu'une fois, avec la même forme partout. Chaque ligne contient :
-- **id** : nom court, lettres, chiffres, `_`, `.` et `-` seulement (c'est aussi le nom du fichier généré) ;
-- **beats** : les numéros de beats où il apparaît ;
-- **remplace** : l'élément de la frame de référence qu'il remplace ;
-- **nature** : *structurel conservé* (même rôle, même place, même taille) ou *thématique remplacé* (nouveau contenu du sujet, même forme visuelle) ;
-- **mouvements** : ceux prévus en 2.3, et la liste des **pièces** si l'asset est décomposé (id, parent, articulation) ;
-- **image de référence** : le candidat et la frame choisie (nom du fichier) ;
-- **zone utile** et **à ne pas reprendre** (logo, badge, texte) ;
-- **détourage** : oui ou non, et le **fond** (2.6).
-- **commun** (facultatif, ajouté par la passe globale de 2.11 bis dans la tâche de `assets.json`, jamais dans le tableau de `Liste_assets.md`) : voir 2.11 bis.
+Un asset qui revient d'un beat à l'autre n'est listé qu'une fois. Colonnes du tableau de `Liste_assets.md`, dans cet ordre (l'application lit les colonnes 1, 2 et 6) :
+**id** (lettres, chiffres, `_`, `.`, `-` ; c'est le nom du fichier généré) · **beats** (`1, 2`) · **remplace** (l'élément de la frame) · **nature** (*structurel conservé* ou *thématique remplacé*) · **mouvements** (et liste des pièces avec id, parent, articulation s'il y en a) · **image de référence** (`c07 · t001500`) · **zone utile et à ne pas reprendre** · **détourage** (oui/non et fond, 2.6).
 
 ### 2.5 bis Mise en place par beat
 
-Pour chaque beat, `Liste_assets.md` note **où et quand** chaque asset et chaque élément en code apparaît, pour que l'étape 3 n'ait rien à deviner :
-- **instant d'apparition**, en secondes : début du beat + rang du mot-clé × durée par mot (durée du beat divisée par son nombre de mots) ;
-- **position** (x et y en % de l'écran, à ±5 %), **taille** (hauteur en % de l'écran) et **couche** (derrière ou devant), **mesurées sur la frame de référence** du même beat, pas devinées ;
-- **cadrage** : si l'écran est partagé en panneaux plus étroits que l'image (deux panneaux côte à côte), dire quelle partie de l'image reste visible, et placer les assets dans cette partie ;
-- **objet parent** : un avis posé sur une porte suit la rotation du battant ;
-- **éléments à séparer après génération** (deux objets dans une même image, plusieurs personnages entiers) : listés pour l'étape 3 ;
-- aucun élément n'en cache un autre sans que ce soit voulu (un compteur ne cache pas un visage).
+Pour chaque beat, `Liste_assets.md` note **où et quand** chaque asset et chaque élément en code apparaît :
+- **instant d'apparition** = début du beat + rang du mot-clé (à partir de 0) × durée par mot (durée du beat ÷ nombre de mots). **Calculé par le script** (2.9), jamais à l'œil ;
+- **position** (x, y en % de l'écran), **taille** (hauteur en %) et **couche** (derrière ou devant), **mesurées sur la frame de référence** du beat ;
+- **cadrage** si l'écran est partagé en panneaux ; **objet parent** si l'élément suit une pièce mobile ; **éléments à séparer après génération** (deux objets dans une même image) ;
+- un titre `### Beat N · …` par beat avec une ligne `**Cadrage** : …` (lues par l'application), un décor par beat, aucun élément en code posé sur un visage.
 
-### 2.5 ter Animation de chaque asset (obligatoire)
+### 2.5 ter Animation de chaque asset et de chaque élément en code (obligatoire)
 
-**Chaque asset a une consigne d'animation écrite, sans exception.** Sans elle, l'étape 3 oublie ou invente le mouvement. Il n'existe pas d'asset « fixe » : un décor, un objet, un personnage qui ne fait rien pendant le beat reçoivent quand même un mouvement de vie, écrit.
-
-Elle est écrite dans `pieces.json`, dans un bloc `animation` par asset généré, et dans `elements_code.json` pour **chaque élément fait en code** (compteurs, étiquettes, flèches, cercles, donuts, textes sur objets, formes) **et chaque transition**, avec la même structure. Chaque entrée de `elements_code.json` porte aussi un champ `reference_style` (fichier de `references_code/`, niveau, à reprendre, à ne pas reprendre) : la frame que l'étape 3 doit regarder avant de dessiner l'élément. Un élément en code sans bloc d'animation ni référence de style est une erreur, comme un asset sans bloc :
-- **`entree`** : comment il arrive (présent dès la première image, glisse, tombe, fondu, après quelle transition).
-- **`vie`** : le mouvement **continu** tant qu'il est à l'écran (respiration, balancement, pulsation, oscillation et poussée de caméra, défilement derrière un autre élément). Jamais « immobile ».
-- **`mouvements`** : un par geste voulu par le speech, avec `id`, les `pieces` concernées (ids de `pieces.json`), le `declencheur` (beat et mot-clé du speech, avec l'instant de 2.5 bis) et la `description` exacte du geste : quelle pièce, autour de quelle articulation, vers où (gauche et droite = côtés de l'image), de combien (angle ou fraction de l'écran), ce qui bouge avec elle (la tête suit, l'objet attaché suit), ce qui se passe après (tenu, retour à la pose neutre, rebond).
-- **`sortie`** : comment il disparaît ou ce qui le recouvre.
-
-**Les durées ne sont pas écrites.** L'animateur (étape 3) les calcule à partir des instants du speech. L'agent décrit le geste, pas sa durée.
-
-Règles :
-1. Un mouvement qui plie un membre est décrit avec ses deux segments (2.4).
-2. Un décor ou un groupe qui zoome zoome **en bloc** avec ce qui est posé dessus, jamais seul ; les éléments en code ne zooment pas.
-3. Un objet attaché à une pièce mobile le dit (« l'avis suit le battant »).
-4. Un asset qui apparaît dans plusieurs beats a une consigne par beat.
-5. Le geste correspond au sens du mot du speech (un « record » ne se mime pas en souriant).
-6. Un élément en code est animé aussi : arrivée (glisse, se dessine, compte, apparaît lettre par lettre), vie continue (flottaison, pulsation), changement de valeur au mot du speech, sortie. Il est décrit par ce qui bouge (le nombre défile de 0 à X, la part se dessine dans le sens des aiguilles d'une montre depuis le haut), jamais par « il apparaît » seul. Un texte posé sur un objet est attaché à lui (parent).
-7. Quand le mouvement est visible dans les frames des candidats, l'amplitude est mesurée dessus ; sinon une valeur de départ est écrite et notée « à ajuster à l'étape 3 » dans `Liste_assets.md`.
+Chaque asset (dans `pieces.json`) et chaque élément en code ou transition (dans `elements_code.json`) a un bloc `animation` avec quatre champs, **tous remplis** :
+- **`entree`** : comment il arrive ; **`vie`** : le mouvement continu tant qu'il est à l'écran (respiration, balancement, pulsation, poussée de caméra : jamais « immobile » ni « fixe ») ; **`mouvements`** : un par geste du speech, avec `id`, `pieces` (ids de `pieces.json`), `declencheur` (`beat N, « mot » (7,3 s)`) et `description` (quelle pièce, autour de quelle articulation, vers où, de combien, ce qui suit) ; **`sortie`** : comment il disparaît.
+- **Aucune durée écrite** (l'animateur les calcule), aucun « ou » (choix tranché).
+- Un décor qui zoome zoome **en bloc** avec ce qui est posé dessus ; un objet attaché à une pièce mobile le dit ; un geste correspond au sens du mot du speech ; un mouvement qui plie un membre est décrit avec ses deux segments.
+- Chaque élément en code porte aussi `reference_style` (fichier de `references_code/`, niveau, `a_reprendre`, `a_ne_pas_reprendre`).
+- Amplitude mesurée sur les frames quand le mouvement y est visible, sinon valeur de départ notée « à ajuster à l'étape 3 ».
 
 ### 2.6 Choisir l'image de référence et le fond
 
@@ -476,78 +442,34 @@ Le fichier est produit pendant l'étape 2, au même moment que `pieces.json`, et
 
 Une tâche d'`assets.json` = une génération (un asset avec toutes ses pièces, ou une image de petits éléments). Chaque tâche a au moins une référence. Les images générées prennent le nom de l'`id`. Les chemins sont relatifs au dépôt et le restent ; dans les requêtes de 2.12 ils sont écrits au format `github:officecenter632-maker/WorkspaceAnim/<chemin>@main`.
 
-### 2.9 Checklist de vérification
+### 2.9 Contrôle automatique (remplace l'ancienne checklist de 35 cases)
 
-Cette checklist est déroulée **en entier à chaque passe** de 2.10 (deux fois), pas une seule fois. Une case n'est cochée que si l'agent a rouvert les fichiers et les frames pour la vérifier.
+Une fois les fichiers de 2.8 écrits, lancer, depuis la racine du dépôt :
 
-- [ ] Toutes les frames citées ont été regardées.
-- [ ] Chaque asset renvoie à au moins un beat et à un élément d'une frame d'un candidat retenu.
-- [ ] Chaque objet, personnage ou décor visible dans les beats est dans la liste, dans une image de petits éléments ou dans « Éléments faits en code ».
-- [ ] Aucun asset n'est un texte, un badge, un logo ou une forme géométrique.
-- [ ] Aucun GIF ni animation n'est demandé dans les prompts : images fixes uniquement.
-- [ ] Chaque asset à parties mobiles est décomposé en pièces, avec parent et articulation pour chaque pièce, et seulement les pièces utiles aux mouvements des beats.
-- [ ] Les prompts de pièces demandent des pièces séparées, à la même échelle, avec recouvrement aux articulations.
-- [ ] **Bras = 2 pièces** (bras + avant-bras avec la main), jamais 3 ; aucune pièce n'est découpée si aucun beat ne l'anime.
-- [ ] **Le torse est demandé sans manches** (emmanchure nue) et la manche est sur le haut du bras (2.4, point 6).
-- [ ] **Les prompts imposent des extrémités arrondies avec recouvrement à chaque articulation animée**, « jamais coupées à plat » (2.4, point 7).
-- [ ] **La caméra oscille dans tous les plans**, sans arrêt ni saut entre deux beats (principe 12, 3.3 ter), et aucun bord de l'image n'apparaît aux extrêmes.
-- [ ] **TOUS les personnages ont un visage en pièces, enfants et secondaires compris** (un personnage d'un seul bloc a quand même ses yeux et sa bouche isolés : `isoler_traits.py` avec le nom du bloc) (tête sans traits, yeux, sourcils si besoin, bouche neutre et variantes) et `pieces.json` décrit pour lui clignement, bouche et expression de chaque beat (2.4, point 8).
-- [ ] Chaque génération a un « détourage » oui ou non. S'il est oui, le prompt donne une couleur de fond en hexadécimal, identique pour toutes les pièces d'un élément, qui n'apparaît pas dans l'asset. S'il est non, le prompt ne mentionne aucune couleur de fond.
-- [ ] Le JSON est valide, les `id` sont uniques et valides, chaque tâche a au moins une référence existante.
-- [ ] Chaque prompt contient les interdits (logo, badges, bandeaux, texte).
-- [ ] **Récapitulatif par beat** : chaque beat a un décor (ou un fond uni noté), ses assets, ses éléments en code et ses données. Aucun beat sans fond ; aucun asset ou élément absent du récapitulatif.
-- [ ] **Chaque donnée affichée est dans `speech_adapte.md`** (pas seulement dans `recherches.md`).
-- [ ] Aucun prompt ne contient de texte à écrire dans l'image ; les textes sont dans les fiches.
-- [ ] Les hex des prompts sont mesurés sur la frame ; la couleur de fond est choisie sur ces mesures (2.6).
-- [ ] Aucune contradiction dans un prompt (assis/debout, entier/partiel, avec/sans fond) ; au plus 10 pièces par génération ; les mouvements qui plient un membre ont deux segments.
-- [ ] Les références identiques (même frame pour plusieurs assets) sont voulues ; une génération n'a pas deux fois la même référence.
-- [ ] **Mise en place** : chaque beat a, pour chaque asset et chaque élément en code, un instant, une position, une taille, une couche (2.5 bis) ; les parents, les panneaux et les éléments à séparer sont notés.
-- [ ] Un asset coupé dans sa frame de référence a une deuxième référence en pied.
-- [ ] Gauche et droite sont définis (côtés de l'image) dans les prompts et dans `pieces.json`.
-- [ ] Les transitions entre beats ont une fiche.
-- [ ] **Les instants** de la mise en place sont recalculés par script et concordent avec le speech.
-- [ ] **Aucun recouvrement involontaire** : chaque élément en code est placé hors des visages et des pieds ; décor et personnages viennent du même plan de caméra.
-- [ ] **Taille minimale d'un texte** : 2,5 % de la hauteur de l'écran.
-- [ ] Un asset réutilisé dans un autre beat est noté (réutilisation, aucune génération de plus).
-- [ ] **Animation (2.5 ter)** : chaque asset a un bloc `animation` dans `pieces.json` avec `entree`, `vie`, `mouvements` et `sortie` ; aucun asset « fixe » ; chaque geste du speech a sa description exacte (pièce, articulation, sens, amplitude, déclencheur) ; aucune durée écrite.
-- [ ] Chaque élément fait en code a une fiche complète (type, données, référence de style, style repris, animation, emplacement).
-- [ ] **`elements_code.json` (2.5 ter)** : chaque élément en code et chaque transition de `Liste_assets.md` y a une entrée avec `reference_style` (le fichier existe dans `references_code/`), `entree`, `vie`, `mouvements` et `sortie` ; aucune durée, aucun « fixe », aucun « ou » (choix tranché).
-- [ ] Chaque référence de style est une frame réellement regardée, copiée dans `references_code/`, avec son niveau (1 à 3). Un style décidé par l'agent (niveau 4) n'est accepté que si les niveaux 1 à 3 ont été cherchés et sont cités dans la fiche.
-- [ ] Les couleurs et formes des fiches viennent des frames, pas d'une invention ; les chiffres viennent du speech.
-- [ ] Le style des éléments en code est cohérent avec celui des assets générés (mêmes aplats, mêmes couleurs).
+```
+python3 outils/check_etape2.py projets/<projet>/ideaN
+```
 
-### 2.10 Deux passes de vérification et registre
+Le script vérifie en quelques secondes : JSON valides, `id` uniques, références existantes, une tâche d'`assets.json` = une entrée de `pieces.json`, blocs `animation` à quatre champs partout, éléments en code présents dans `Liste_assets.md` et `elements_code.json` avec leur `reference_style`, interdits « logo » et « texte » dans chaque prompt, mots interdits (durée écrite, « fixe », « immobile », « ou »), et **recalcul de chaque instant « mot (T s) »** à partir de `speech_adapte.md` (0,02 s près). Il affiche les erreurs et les avertissements.
 
-Une fois les fichiers de 2.8 produits, l'agent **ne passe pas à l'étape 3**. Il fait **deux passes de vérification complètes, l'une après l'autre**, et note chacune dans `registre_verification.json`. La première passe trouve des oublis ; la deuxième trouve ce que la première a manqué et confirme que les fichiers sont cohérents et prêts.
+On corrige **toutes les erreurs** (les avertissements se lisent d'un coup d'œil) et on relance jusqu'à « OK ». Le script ne juge pas le contenu : c'est la passe 2.
 
-**Règles communes aux deux passes**
-- **Complète.** Chaque passe déroule toute la checklist 2.9 sur tous les fichiers, relit `speech_adapte.md` beat par beat et ne rouvre les frames de référence que pour lever un doute précis (une référence ou une couleur citée). Une passe faite de mémoire ne compte pas.
-- **Chaque passe a son angle**, en plus de la checklist :
-  - **Passe 1, contenu** : le listing face au speech et aux frames. Chaque beat, chaque élément visible, chaque asset et élément en code, chaque donnée, chaque référence, chaque couleur mesurée. **Et l'animation et les références de style, un par un** : pour chaque asset de `pieces.json` et chaque élément en code et chaque transition de `elements_code.json`, (a) le bloc `entree`, `vie`, `mouvements`, `sortie` existe et chaque champ est rempli ; (b) chaque geste correspond au sens du mot du speech et a son déclencheur exact (beat, mot-clé, instant de `Liste_assets.md`) ; (c) la description dit ce qui bouge, comment, dans quel sens et de combien, pas seulement « apparaît » ; (d) aucune durée, aucun « fixe » ni « immobile », aucun « ou » (choix non tranché) ; (e) les pièces citées existent dans `pieces.json` ; (f) la `reference_style` pointe une frame **rouverte et regardée pendant la passe**, dont le fichier existe, et ce qu'elle dit de reprendre et de ne pas reprendre est exact.
-  - **Passe 2, simulation et technique** : pour chaque beat, dérouler l'animation seconde par seconde en pensée, avec l'instant de chaque mot-clé du speech. Vérifier que l'étape 3 pourra construire l'écran **sans rien deviner** : le décor ; la position, la taille et la couche de chaque asset (2.5 bis) ; les pièces de chaque mouvement ; chaque élément en code avec sa fiche et son instant d'apparition ; les textes et chiffres affichés (tous dans le speech) ; l'accord de style entre assets et éléments en code ; ce qui se recouvre à l'écran ; les objets attachés à une pièce mobile ; les éléments à séparer après génération ; les transitions entre beats. **Pour l'animation** : à l'instant de chaque mot-clé, dérouler l'arrivée, la vie continue et la sortie de chaque élément en code et de chaque asset, et vérifier que (a) un élément qui glisse ou grossit ne couvre aucun visage pendant son arrivée, pas seulement une fois posé ; (b) deux mouvements successifs d'un même personnage s'enchaînent (retour à la pose neutre ou geste suivant écrit) et ne demandent pas la même pièce au même instant ; (c) chaque élément qui apparaît a sa sortie au changement de beat ; (d) un élément attaché (texte d'avis, panneau, étiquette de source) suit bien son parent ; (e) les mouvements de vie de deux éléments voisins ne les font pas se chevaucher ; (f) le beat le plus court (beat 5) peut contenir tous ses gestes sans que l'ordre écrit soit impossible. Tout ce qui manque est ajouté. **Puis la partie technique** : JSON valides, `id` uniques, chemins existants, cohérence entre `Liste_assets.md`, `assets.json`, `pieces.json`, `elements_code.json`, `references/` et `references_code/` (chaque élément en code et chaque transition de `Liste_assets.md` a une entrée dans `elements_code.json` et inversement ; chaque asset de `assets.json` a un bloc `animation` dans `pieces.json` ; chaque `reference_style.fichier` existe ; **contrôle par script** : quatre champs présents partout ; aucune durée (« en 0,8 s », « pendant 2 s », « durée », « secondes ») ; aucun asset ou élément « fixe » ou « immobile » (« pieds fixes » décrit un point d'ancrage et reste permis) ; aucun « ou » entre deux choix ; **chaque instant cité « mot-clé (T s) » est recalculé** (début du beat + rang du mot × durée du beat ÷ nombre de mots) et doit tomber sur ce mot à 0,02 s près ; les instants de déclenchement sont permis, ce ne sont pas des durées), relecture mot à mot de chaque prompt (2.7) et des pièges de 2.11 un par un (contradictions, format, hex, couleur de fond, texte dans l'image), et tout ce que la passe 1 a noté dans `non_verifie`.
+### 2.10 Deux passes de vérification et registre (version rapide)
 
-- **Chaque passe corrige tout de suite** ce qu'elle trouve, dans les fichiers, et **note chaque mise à jour dans le registre** (fichier, changement, raison). Une passe qui ne trouve rien l'écrit (« aucune mise à jour ») : ce n'est pas une raison de la bâcler.
-- **Ordre strict.** La passe 2 commence seulement quand la passe 1 est à `true`. Une passe passe à `true` seulement quand toutes ses corrections sont faites et sauvegardées. Une correction faite pendant la passe 2 est revérifiée aussitôt (relire la partie modifiée et les fichiers liés) et notée.
-- **Un fichier, un bloc ou une fiche ajouté après une passe n'est couvert par aucune passe.** Il est vérifié avec les mêmes contrôles (angle de la passe 1 et de la passe 2) et le registre le dit, ligne par ligne, dans `mises_a_jour` (« revérification animation : ... ») ; sinon la passe concernée repasse à `false`. Un fichier non vérifié est noté dans `non_verifie`.
-- **Contrôle automatique (obligatoire, gain de temps).** La partie technique de la passe 2 (JSON valides, `id` uniques, chemins, cohérence entre fichiers, blocs d'animation complets, mots interdits, recalcul de chaque instant « mot (T s) ») est faite par `python3 outils/check_etape2.py projets/<projet>/ideaN`. L'agent ne réécrit pas ces contrôles : il lance le script, corrige chaque ERREUR, relance jusqu'à `OK` et note le résultat dans le registre. Le script ne remplace pas la relecture du contenu (passe 1), la simulation beat par beat, la relecture mot à mot des prompts ni les pièges de 2.11.
-- **Un seul commit et push après les deux passes**, avec le message « Idée N : vérification passes 1 et 2 ».
-- **L'étape 3 ne commence que si `passe_1` et `passe_2` sont à `true`.**
+L'étape 3 ne commence que si `passe_1` et `passe_2` sont à `true` dans `registre_verification.json` (les outils de 2.12 et 2.13 lisent ces deux champs).
 
-**Format de `registre_verification.json`.** Il est créé en 2.8, avec les deux passes à `false`. L'agent met `faite` à `true` à la fin de chaque passe, renseigne la date, liste les mises à jour et ce qui n'a pas pu être vérifié (par exemple le rendu des images, qui n'existent pas encore) :
+- **Passe 1 = le script de 2.9** : quand il affiche « OK », l'agent met `passe_1.faite` à `true` (avec la date) dans le registre. Pas de relecture manuelle d'une checklist.
+- **Passe 2 = une relecture ciblée, une seule fois, de ce que le script ne voit pas.** Pour chaque beat, en regardant `speech_adapte.md` et les frames de référence déjà ouvertes : (a) chaque objet visible est dans la liste, dans une image de petits éléments ou dans « Éléments faits en code » ; (b) chaque donnée affichée est dans le speech ; (c) chaque prompt se lit sans contradiction (assis/debout, fond, hex mesurés, format 16:9, couleur de fond écrite, aucun texte à écrire dans l'image) ; (d) un élément qui arrive ne couvre aucun visage ; (e) deux mouvements successifs d'un même asset s'enchaînent ; (f) le beat le plus court peut contenir ses gestes. On corrige tout de suite, on relance le script, on note chaque correction dans `passe_2.mises_a_jour` (fichier, changement, raison ; « aucune mise à jour » si rien), puis on met `passe_2.faite` à `true` avec la date.
+- Un fichier ajouté après le script est vérifié en relançant le script.
+- **Un seul commit et push** après les deux passes : « Idée N : vérification passes 1 et 2 ».
+
+Format de `registre_verification.json` (créé en 2.8 avec les deux passes à `false`) :
 
 ```json
 {
   "idee": N,
-  "passe_1": {
-    "faite": false,
-    "angle": "contenu : listing face au speech et aux frames",
-    "date": null,
-    "mises_a_jour": [
-      {"fichier": "assets.json", "changement": "...", "raison": "..."}
-    ],
-    "non_verifie": []
-  },
-  "passe_2": {"faite": false, "angle": "simulation beat par beat et technique", "date": null, "mises_a_jour": [], "non_verifie": []}
+  "passe_1": {"faite": false, "angle": "contrôle automatique : outils/check_etape2.py", "date": null, "mises_a_jour": [], "non_verifie": []},
+  "passe_2": {"faite": false, "angle": "relecture ciblée beat par beat", "date": null, "mises_a_jour": [], "non_verifie": []}
 }
 ```
 
@@ -557,55 +479,21 @@ Quand un choix reste ouvert (réutiliser un asset dans un autre beat, type d'ouv
 
 Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du beat 1, sans génération de plus ; (D2) ouverture et fermeture en coupe franche ; (D3) fond vert pour la mère malgré son jean teal #23868F, tolérance de détourage réglée à l'étape 3.
 
-### 2.11 Pièges à anticiper (erreurs de dernière minute)
+### 2.11 Pièges essentiels
 
-1. **Un beat sans décor** : les éléments détourés flottent dans le vide. Vérifier le décor de chaque beat.
-2. **Un chiffre ou un nom qui n'est pas dans le speech** (venu de `recherches.md`) : ne pas l'afficher.
-3. **Un mouvement impossible avec les pièces prévues** (croiser les bras avec des bras d'un seul bloc).
-4. **Une couleur de fond trop proche d'un vêtement** (haut violet et fond magenta) : le détourage mange le vêtement.
-5. **Un hex faux** (recopié d'un autre élément, estimé à l'œil) : l'image sort d'une autre couleur que celle voulue.
-6. **Du texte dans l'image** (« FOR RENT », « PAYCHECK ») : orthographe fausse ; mettre le texte en code.
-7. **Une pose contradictoire** (« assis » puis « pose debout bras écartés »).
-8. **Un objet tenu dans la référence repris par erreur** (papiers dans les mains du père).
-9. **Une référence qui montre un élément caché** (décor derrière des personnages) : le modèle doit inventer les parties masquées ; le dire dans « à vérifier ».
-10. **Le logo ou les badges de la chaîne des frames** repris dans l'image ou dans le code.
-11. **Une référence qui n'existe pas dans le dépôt** : les chemins de `assets.json` restent relatifs et sont convertis en références `github:...@main` dans la requête (2.12) ; un chemin faux fait échouer la génération. Les vérifier avant de pousser.
-12. **Aucun format** précisé : l'image sort carrée ; toujours écrire le format.
-13. **Des jambes ou des chaussures inventées** parce que la frame de référence est en plan serré : deuxième référence en pied.
-14. **Un chiffre exact affiché alors que le speech dit un mot** (« nearly half » écrit « 49 % »).
-15. **Un panneau plus étroit que l'image** : l'asset est placé hors du champ visible.
-16. **Un objet posé sur une pièce mobile qui ne la suit pas** (l'avis reste en l'air quand la porte tourne).
-17. **Un élément en code qui cache un visage** ou un asset.
-18. **Gauche et droite ambigus** : côté du personnage ou côté de l'image.
-19. **Deux objets dans une même image** sans noter qu'il faudra les séparer à l'étape 3.
-20. **Une transition oubliée** entre deux beats.
-21. **Décor et personnages tirés de plans de caméra différents** (un plan zoomé et un plan large) : les échelles ne s'accordent pas. Même plan pour le décor et les personnages en pied.
-22. **Une couleur mesurée sur une frame zoomée ou sur une zone mélangée au décor** (un jean « teal » mesuré clair alors qu'il est saturé) : mesurer sur le plan large, par médiane des pixels de la pièce.
-23. **Un élément en code posé sur des personnages en pied** (icônes en bas, étiquette sur les jambes) : réserver le haut de l'écran (20 %) aux éléments en code quand les personnages sont en pied, et placer chaque élément en vérifiant les visages et les pieds.
-24. **Un décor ou une référence qui contient un objet que l'asset refait** (fauteuil dans le décor et chaise dans l'asset) : deux objets pour un seul, retirer l'un des deux.
-25. **Une référence qui montre d'autres éléments que celui à redessiner** (une frame à trois panneaux) : le prompt dit lesquels ignorer.
-26. **Un beat très court** (moins de 3 s) : le noter dans la mise en place ; l'animateur règle les durées pour tenir dans la fenêtre.
-27. **Un asset qui doit revenir dans un autre beat sans être listé** : le noter dans le récapitulatif par beat (réutilisation, aucune génération de plus).
-28. **Un instant noté à l'œil** : calculer chaque instant par script (début du beat + rang du mot × durée par mot) et comparer.
-29. **Un texte d'accessoire (« FOR RENT » sur un panneau) pris pour une donnée** : le noter comme texte d'accessoire, présent seulement là où il est lisible.
-30. **Un asset sans consigne d'animation**, ou un asset marqué « fixe » : l'étape 3 l'oublie ou l'invente. Tous ont un bloc `animation` (2.5 ter).
-31. **Une durée écrite à la place du geste** : l'agent décrit le mouvement, l'animateur calcule les durées.
-32. **Un décor qui zoome seul** alors que des personnages sont posés dessus : ils glissent dans le décor ; zoomer le groupe.
-
-33. **Un torse généré avec ses manches** : le bout de manche reste immobile quand le bras pivote et dépasse de l'épaule. Demander le torse sans manches, la manche sur le haut du bras (2.4, point 6).
-34. **Une main découpée à part** : un bras en trois pièces (bras, avant-bras, main) multiplie les jointures à caler pour rien. La main fait partie de l'avant-bras.
-35. **Une pièce découpée sans être animée** : chaque pièce en plus est une jointure en plus à caler. On ne découpe que ce qui bouge.
-36. **Des membres coupés à plat** (le bras est un bloc de manche, l'avant-bras commence par un bord droit avec une marche) : aucun pivot ne peut réparer ça, les pièces ne se recouvrent pas. Asset refusé et regénéré (principe 8, 2.4 point 7), jamais rustiné.
-40. **Une caméra figée**, ou qui s'arrête ou saute au changement de beat : l'image paraît morte. L'oscillation est continue sur tout le film (principe 12).
-38. **Un visage figé** : yeux et bouche peints dans la tête, aucun clignement, aucune expression. Le corps respire mais le personnage est mort. Visage en pièces et animé (principe 11, 2.4 point 8).
-39. **Des clignements synchrones** entre deux personnages : ça se voit tout de suite. Chaque personnage a sa phase et sa période (3.3 bis). À l'inverse, **des clignements irréguliers, rares ou doubles au hasard** paraissent désordonnés : le rythme d'un personnage est régulier (un clignement par période, toujours le même intervalle).
-41. **Un visage animé pour certains personnages seulement** (parents oui, enfants non) : tous les personnages à l'écran ont yeux et bouche en pièces et clignent, enfants et personnages secondaires compris (principe 11).
-42. **Réécrire le moteur au lieu de copier `moteur_commun/`, ou améliorer le moteur sans le noter dans `AMELIORATIONS.md`** : on refait 6 fois le même travail, et les améliorations se perdent. Installer avec `installer_moteur.py`, modifier la copie seulement, noter chaque modification (principe 13).
-43. **Utiliser un ancien asset sans le repasser au test d'acceptation** : le travailleur de bureau, généré avant la règle des bras en deux pièces, avait des bras d'une seule manche coudée (coupés au poignet), des jambes et une chaise tournées à gauche alors que la tête et l'ordinateur regardaient à droite, et une chaise deux fois trop petite. Il a fallu le regénérer. Revérifier tout asset antérieur à une règle (principe 14) et dire sens, bras et proportions dans le prompt (2.4 point 9).
-37. **Réparer au lieu de regénérer** (déplacer des formes, ajouter un recouvrement, reconstruire les bras en vectoriel, décaler le montage pour cacher un défaut de forme) : le défaut revient dans l'animation. Interdit.
-44. **Un speech qui recopie la phrase de l'idée et lui ajoute une phrase** pour atteindre le plancher de mots : c'est une copie augmentée, pas une réécriture. Reformuler toute la phrase dans le style de la vidéo de référence, sur les mêmes points (1.7, points 6 et 7).
-45. **Proposer plusieurs formulations du speech et demander à l'utilisateur de choisir** : c'est à l'agent de choisir et de continuer (principe 7, 1.7 point 8). Une seule version, sa raison dans « Décisions prises ».
-46. **Un speech ou un scénario qui dépend d'une autre idée** (ouverture qui fait écho à l'idée précédente, décor repris « parce qu'il est déjà fait », fin qui prépare l'idée suivante) : un autre agent, qui traite l'idée seule, ne peut pas le reproduire. Chaque idée se justifie par ses seules entrées (principe 17) ; les assets communs sont trouvés après coup par 2.11 bis.
+1. Un beat sans décor : les éléments détourés flottent dans le vide.
+2. Un chiffre ou un nom qui n'est pas dans le speech (venu de `recherches.md`) : ne pas l'afficher ; un mot du speech (« nearly half ») ne devient pas un chiffre exact à l'écran.
+3. Du texte dans l'image : orthographe fausse. Le texte se met en code.
+4. Un hex estimé à l'œil ou recopié d'un autre élément ; une couleur de fond trop proche d'un vêtement ou d'une couleur de l'asset (2.6).
+5. Aucun format écrit dans le prompt : l'image sort carrée. Toujours « 16:9 ».
+6. Un prompt contradictoire (assis puis debout, entier puis partiel, avec puis sans fond) ou qui reprend un objet tenu dans la référence.
+7. Le logo ou les badges de la chaîne des frames repris dans l'image ou dans le code.
+8. Une frame en plan serré pour un personnage dont il faut les jambes : deuxième référence en pied (2.6).
+9. Décor et personnages tirés de plans de caméra différents : les échelles ne s'accordent pas.
+10. Un élément en code posé sur un visage ou sur des pieds ; un panneau plus étroit que l'image qui met l'asset hors champ.
+11. Un asset sans bloc `animation`, une durée écrite à la place du geste, un objet posé sur une pièce mobile qui ne la suit pas.
+12. Un asset mal généré (membres coupés à plat, torse avec manches, pièces qui ne se recouvrent pas) : **refusé et regénéré, jamais réparé** (principe 8).
+13. Un speech ou un scénario qui dépend d'une autre idée (principe 17) : chaque idée se justifie par ses seules entrées.
 
 ### 2.11 bis Passe globale : identifier les assets communs entre idées
 
