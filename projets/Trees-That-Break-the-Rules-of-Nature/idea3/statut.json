@@ -46,7 +46,7 @@
    "n": 2,
    "debut": 3.0,
    "fin": 7.8,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "The Statue of Liberty, pedestal and torch included, tops out at only 305 feet.",
    "scenario": "À côté du séquoia, la Statue de la Liberté est plus petite ; un trait de niveau part de la cime de l'arbre, une cote verticale affiche 305 feet.",
    "gestes": [
