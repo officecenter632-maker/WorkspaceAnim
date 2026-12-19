@@ -165,6 +165,7 @@ Lire les sous-titres de la vidéo de référence du projet (`projets/<projet>/re
 5. La langue est celle de `idea.json`.
 6. **Réécrire, ne pas recopier.** Chaque phrase du speech est reformulée : on garde le sens, les chiffres, les noms propres et les lieux exacts, on change les mots, la construction et le rythme pour suivre le style de la vidéo de référence (1.6). Une phrase de l'idée recopiée mot pour mot est une erreur, même si le reste du speech est reformulé.
 7. **Atteindre la longueur en reformulant, pas en ajoutant.** Le plancher et le plafond de mots (1.3) se respectent en choisissant la formulation (tournure plus développée ou plus ramassée, connecteurs, verbes plus imagés), sur les **mêmes points** que l'idée. Il est interdit d'atteindre le plancher en laissant la phrase de l'idée intacte et en lui collant devant ou derrière une accroche, une chute ou une phrase de plus. Un fait nouveau n'entre que par la recherche (1.5), avec sa source. Une idée courte donne un speech court : la longueur reste proche de celle de l'idée, dans la marge de 1.3.
+8. **Choisir seul la bonne formulation, sans proposer de variantes.** L'agent peut rédiger plusieurs versions pour lui-même, mais il n'en livre **qu'une** : il juge lui-même et garde celle qui (a) garde tous les points et le sens de l'idée, (b) tombe dans la fenêtre de mots de 1.3, (c) suit le mieux le style de la vidéo de référence (1.6), (d) se découpe le mieux en beats et s'illustre le mieux avec les frames du candidat. Il ne présente jamais « version A / B / C » à l'utilisateur, ne demande jamais « laquelle préfères-tu ? » et n'attend aucune validation avant de passer à la suite. Son choix et sa raison tiennent en une ligne dans « Décisions prises ». L'utilisateur corrige après coup s'il le souhaite (principe 7).
 
 #### 1.8 Découper en beats
 
@@ -223,6 +224,7 @@ Mots maximum : NNN (115 %) | Mots minimum : NNN (85 %) | Mots obtenus : NNN | Du
 
 #### 1.10 Vérifications avant de passer à l'étape 2
 
+- [ ] Une seule version du speech est livrée, choisie par l'agent (1.7, point 8) : ni variantes A/B/C, ni question à l'utilisateur sur la formulation.
 - [ ] Tous les points de l'idée sont présents et le sens n'a pas changé.
 - [ ] **Aucune phrase de l'idée n'est recopiée mot pour mot** : le speech est une réécriture dans le style de la vidéo de référence (1.7, points 6 et 7), sans phrase d'accroche ou de chute collée au texte de l'idée pour atteindre le plancher.
 - [ ] Le plan du scénario existe et le speech le suit.
@@ -592,6 +594,7 @@ Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du b
 43. **Utiliser un ancien asset sans le repasser au test d'acceptation** : le travailleur de bureau, généré avant la règle des bras en deux pièces, avait des bras d'une seule manche coudée (coupés au poignet), des jambes et une chaise tournées à gauche alors que la tête et l'ordinateur regardaient à droite, et une chaise deux fois trop petite. Il a fallu le regénérer. Revérifier tout asset antérieur à une règle (principe 14) et dire sens, bras et proportions dans le prompt (2.4 point 9).
 37. **Réparer au lieu de regénérer** (déplacer des formes, ajouter un recouvrement, reconstruire les bras en vectoriel, décaler le montage pour cacher un défaut de forme) : le défaut revient dans l'animation. Interdit.
 44. **Un speech qui recopie la phrase de l'idée et lui ajoute une phrase** pour atteindre le plancher de mots : c'est une copie augmentée, pas une réécriture. Reformuler toute la phrase dans le style de la vidéo de référence, sur les mêmes points (1.7, points 6 et 7).
+45. **Proposer plusieurs formulations du speech et demander à l'utilisateur de choisir** : c'est à l'agent de choisir et de continuer (principe 7, 1.7 point 8). Une seule version, sa raison dans « Décisions prises ».
 
 ### 2.11 bis Passe globale : identifier les assets communs entre idées
 
