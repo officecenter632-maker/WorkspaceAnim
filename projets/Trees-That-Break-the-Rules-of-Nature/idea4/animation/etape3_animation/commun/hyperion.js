@@ -20,6 +20,7 @@
         e = e || {};
         var rot = 0.5 * Math.sin(TAU * t / 9.3 + 0.6) + (e.rot || 0);
         corps.style.transform = 'rotate(' + rot + 'deg) scale(1,' + (1 + (e.etire || 0)) + ')';
+        return rot;  /* rotation du moment, pour les éléments attachés à l'arbre (eau) */
       }
     };
   };

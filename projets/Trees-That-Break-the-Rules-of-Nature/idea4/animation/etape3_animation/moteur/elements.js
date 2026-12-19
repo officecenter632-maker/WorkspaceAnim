@@ -98,4 +98,93 @@
       }
     };
   };
+  /* --- Idée 4, beat 2 : règle de hauteur et file de gouttes (ajouts, voir AMELIORATIONS.md) --- */
+  function lisse(x) { return x * x * (3 - 2 * x); }
+  function hex(c) { return [parseInt(c.substr(1, 2), 16), parseInt(c.substr(3, 2), 16), parseInt(c.substr(5, 2), 16)]; }
+  function melange(a, b, k) {
+    var x = hex(a), y = hex(b);
+    return '#' + [0, 1, 2].map(function (i) { return ('0' + Math.round(x[i] + (y[i] - x[i]) * k).toString(16)).slice(-2); }).join('');
+  }
+
+  /* regle_hauteur : tige verticale en segments réguliers, qui pousse du bas vers le haut, s'éclaire de haut en bas, puis s'assombrit.
+     o = { x, yBas, yHaut (px), n, w (px), t0, d (pousse), eclaire {t0, d}, lourd {t0, d}, sortie {t0, d} } */
+  A.creerRegle = function (parent, o) {
+    var n = o.n || 14, w = o.w || 14, gap = 5, L = o.yBas - o.yHaut, h = (L - (n - 1) * gap) / n;
+    var CLAIR = '#9FBB01', ECLAT = '#D3EC3C', SOMBRE = '#6E8200';
+    var segs = [];
+    for (var i = 0; i < n; i++) {
+      var e = A.el('div', 'position:absolute;left:' + (o.x - w / 2) + 'px;top:' + (o.yBas - (i + 1) * h - i * gap) + 'px;width:' + w + 'px;height:' + h + 'px;transform-origin:50% 100%;opacity:0;pointer-events:none;', parent);
+      segs.push(e);
+    }
+    return {
+      maj: function (t) {
+        var p = F.sortie3(A.prog(t, o.t0, o.d)), lourd = lisse(A.prog(t, o.lourd.t0, o.lourd.d));
+        segs.forEach(function (e, i) {
+          var vu = A.clamp(p * n - i, 0, 1);
+          var pas = o.eclaire.d / n;
+          var lit = lisse(A.prog(t, o.eclaire.t0 + (n - 1 - i) * pas, 0.15));
+          var sor = F.entree3(A.prog(t, o.sortie.t0 + (n - 1 - i) * (o.sortie.d * 0.6 / n), o.sortie.d * 0.4));
+          var largeur = w * (1 + 0.5 * lit);
+          e.style.width = largeur + 'px'; e.style.left = (o.x - largeur / 2) + 'px';
+          e.style.background = melange(melange(CLAIR, ECLAT, lit), SOMBRE, 0.85 * lourd);
+          e.style.transform = 'scaleY(' + vu + ')';
+          e.style.opacity = vu > 0 ? 1 - sor : 0;
+        });
+      }
+    };
+  };
+
+  /* eau_montee : file de gouttes rondes qui monte le long d'un axe en ralentissant, attachée à un arbre qui se balance.
+     La distance parcourue D(t) est intégrée une fois (table), chaque goutte j est née quand D = j * ecart : tout reste fonction de t.
+     o = { x, yBas, yHaut, pied {x,y}, d (px), t0 (naissance), feuilles (1re goutte en haut), gravite, difficile, sortie {t0, d}, fin } */
+  A.creerEau = function (parent, o) {
+    var cont = A.el('div', 'position:absolute;left:0;top:0;width:' + A.L + 'px;height:' + A.H + 'px;pointer-events:none;transform-origin:' + o.pied.x + 'px ' + o.pied.y + 'px;', parent);
+    var BLEU = '#22C0E3', ecart = 0.11, v0 = 1 / (o.feuilles - o.t0), pas = 1 / 240, tmax = o.fin + 1, N = Math.ceil(tmax / pas) + 1;
+    var D = new Array(N), k;
+    D[0] = 0;
+    for (k = 1; k < N; k++) {
+      var tt = k * pas, m = 1 - 0.75 * lisse(A.prog(tt, o.gravite, 0.4)) - 0.21 * lisse(A.prog(tt, o.difficile, 0.3));
+      D[k] = D[k - 1] + (tt > o.t0 ? v0 * m * pas : 0);
+    }
+    function dist(t) { var f = A.clamp(t / pas, 0, N - 1), i = Math.floor(f); return i >= N - 1 ? D[N - 1] : D[i] + (D[i + 1] - D[i]) * (f - i); }
+    function quand(cible) { for (var i = 0; i < N; i++) if (D[i] >= cible) return i * pas; return 1e9; }
+    var M = Math.ceil(D[N - 1] / ecart) + 1, gouttes = [];
+    function rond(taille) {
+      return A.el('div', 'position:absolute;left:0;top:0;width:' + taille + 'px;height:' + taille + 'px;margin:' + (-taille / 2) + 'px 0 0 ' + (-taille / 2) + 'px;border-radius:50%;background:' + BLEU + ';opacity:0;', cont);
+    }
+    for (var j = 0; j < M; j++) {
+      var g = { j: j, el: rond(o.d), ta: quand(1 + j * ecart), eclats: [] };
+      for (var c = 0; c < 3; c++) g.eclats.push(rond(o.d * 0.55));
+      gouttes.push(g);
+    }
+    var DIR = [[-16, 6], [0, -9], [16, 6]];
+    return {
+      /* rot : rotation (degrés) de l'arbre à cet instant, pour que la file le suive */
+      maj: function (t, rot) {
+        cont.style.transform = 'rotate(' + rot + 'deg)';
+        var Dt = dist(t), b = lisse(A.prog(t, o.difficile, 0.25)), sor = F.entree3(A.prog(t, o.sortie.t0, o.sortie.d));
+        var retour = 0.01 * A.H * Math.sin(Math.PI * A.prog(t, o.gravite, 0.5));
+        var tremble = lisse(A.prog(t, o.difficile, 0.2));
+        gouttes.forEach(function (g) {
+          var pos = Dt - g.j * ecart, vu = pos > 0 && pos < 1;
+          if (!vu) { g.el.style.opacity = 0; } else {
+            var p2 = 1 - (1 - pos) * (1 - 0.3 * b), tw = tremble * A.clamp((pos - 0.55) / 0.3, 0, 1);
+            var x = o.x + 3 * Math.sin(TAU * t * 8 + g.j * 1.7) * tw;
+            var y = o.yBas - (o.yBas - o.yHaut) * p2 + retour * (1 - pos * 0.5) + 1.5 * Math.sin(TAU * t * 10 + g.j) * tw - sor * 80;
+            var fin = A.clamp((1 - pos) / 0.07, 0, 1), deb = A.clamp(pos / 0.04, 0, 1);
+            g.el.style.opacity = Math.min(fin, deb) * (1 - sor);
+            g.el.style.transform = 'translate(' + x + 'px,' + y + 'px) scale(' + (0.5 + 0.5 * fin) + ')';
+          }
+          /* la goutte arrivée dans le feuillage s'étale en trois petites gouttes */
+          var q = A.prog(t, g.ta, 0.4);
+          g.eclats.forEach(function (e, c) {
+            if (q <= 0 || q >= 1) { e.style.opacity = 0; return; }
+            var u = F.sortie3(q);
+            e.style.opacity = (1 - q) * (1 - sor);
+            e.style.transform = 'translate(' + (o.x + DIR[c][0] * u) + 'px,' + (o.yHaut + DIR[c][1] * u) + 'px) scale(' + (1 - 0.5 * u) + ')';
+          });
+        });
+      }
+    };
+  };
 })();

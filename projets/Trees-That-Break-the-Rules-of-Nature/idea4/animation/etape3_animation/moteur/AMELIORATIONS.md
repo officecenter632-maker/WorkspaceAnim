@@ -23,3 +23,19 @@ Ce fichier est relu a la fin par l'utilisateur et une autre IA pour decider quoi
 - **Utilisation** : `A.creerPlafond(code, { x1, x2, y, t0, d, allume, sortie: { t0, d } })` puis `.maj(t)`
 - **Compatible avec les autres idées** : oui (ajout seul)
 - **Commit** : voir le commit « Animation : beat 1 »
+
+### 2026-12-19 - regle_hauteur (tige en segments qui pousse, s'éclaire, s'assombrit)
+- **Fichier / fonction** : `elements.js`, `Anim.creerRegle`
+- **Pourquoi** : le moteur n'avait aucune règle graduée ; le beat 2 de l'idée 4 en a besoin.
+- **Ce qui change** : ajout d'une fonction (plus des petits utilitaires internes `lisse`, `melange`) ; rien d'existant n'est modifié.
+- **Utilisation** : `A.creerRegle(code, { x, yBas, yHaut, n, w, t0, d, eclaire: { t0, d }, lourd: { t0, d }, sortie: { t0, d } })` puis `.maj(t)`
+- **Compatible avec les autres idées** : oui (ajout seul)
+- **Commit** : voir le commit « Animation : beat 2 »
+
+### 2026-12-19 - eau_montee (file de gouttes qui monte en ralentissant, attachée à un arbre)
+- **Fichier / fonction** : `elements.js`, `Anim.creerEau`
+- **Pourquoi** : le beat 2 de l'idée 4 a besoin d'une file de gouttes qui monte le long du tronc, ralentit et s'arrête presque.
+- **Ce qui change** : ajout d'une fonction. La distance parcourue est intégrée une fois dans une table, donc tout reste fonction du temps `t` (le curseur peut aller n'importe où).
+- **Utilisation** : `A.creerEau(monde, { x, yBas, yHaut, pied, d, t0, feuilles, gravite, difficile, sortie: { t0, d }, fin })` puis `.maj(t, rotationArbre)`
+- **Compatible avec les autres idées** : oui (ajout seul)
+- **Commit** : voir le commit « Animation : beat 2 »

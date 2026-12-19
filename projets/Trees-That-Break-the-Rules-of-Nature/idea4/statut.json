@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 3.3,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Hyperion is flirting with a ceiling that physics sets for every tree.",
    "scenario": "Hyperion, un séquoia géant, se dresse dans la forêt ; un plafond invisible se dessine au-dessus de sa cime.",
    "gestes": [
@@ -46,10 +46,65 @@
    "n": 2,
    "debut": 3.3,
    "fin": 9.0,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Why? Water has to climb from the roots to the topmost leaves, against gravity, and every extra foot makes it tougher.",
    "scenario": "L'eau monte des racines jusqu'aux feuilles du haut ; un repère gradué à côté de l'arbre montre que chaque pied de plus rend la montée plus dure.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 4.39,
+     "mot": "climb",
+     "qui": "regle_hauteur",
+     "quoi": "la règle pousse du sol jusqu'à la hauteur de la cime"
+    },
+    {
+     "t": 5.2,
+     "mot": "roots",
+     "qui": "racines_coupe_sol",
+     "quoi": "un volet descend depuis la ligne du sol et découvre les racines"
+    },
+    {
+     "t": 5.2,
+     "mot": "roots",
+     "qui": "eau_montee",
+     "quoi": "les gouttes sortent de la racine centrale et montent le long du tronc"
+    },
+    {
+     "t": 6.29,
+     "mot": "leaves",
+     "qui": "eau_montee",
+     "quoi": "la première goutte atteint le feuillage et s'étale en trois petites gouttes"
+    },
+    {
+     "t": 6.29,
+     "mot": "leaves",
+     "qui": "hyperion",
+     "quoi": "la cime frémit de ±1°, trois allers-retours qui s'amortissent"
+    },
+    {
+     "t": 6.83,
+     "mot": "gravity",
+     "qui": "eau_montee",
+     "quoi": "la file ralentit nettement, chaque goutte retombe un peu"
+    },
+    {
+     "t": 7.91,
+     "mot": "foot",
+     "qui": "regle_hauteur",
+     "quoi": "le segment du haut s'éclaire puis chaque segment en dessous, de haut en bas"
+    },
+    {
+     "t": 8.73,
+     "mot": "tougher",
+     "qui": "regle_hauteur",
+     "quoi": "toute la règle s'assombrit"
+    },
+    {
+     "t": 8.73,
+     "mot": "tougher",
+     "qui": "eau_montee",
+     "quoi": "les gouttes du haut presque s'arrêtent et tremblent, celles du bas se resserrent"
+    }
+   ],
    "reference": {
     "candidat": 1,
     "frame": "t000046000.webp"
