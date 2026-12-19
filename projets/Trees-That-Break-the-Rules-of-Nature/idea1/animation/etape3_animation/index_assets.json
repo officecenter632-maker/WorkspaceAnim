@@ -13,7 +13,7 @@
     }
   },
   "sequoia_geant": {
-    "etat": "fait",
+    "etat": "a_faire",
     "ordre": [
       "tronc",
       "cime"

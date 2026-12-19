@@ -94,7 +94,12 @@
   ],
   "acceptation": {
     "nappes_brume": "ok",
-    "sequoia_geant": "ok (tronc au sommet arrondi, cime avec talon qui recouvre le tronc)",
+    "sequoia_geant": {
+      "verdict": "refuse",
+      "date": "2026-12-19",
+      "defaut": "sommet du tronc ~3x plus large que la flèche de la cime (marche à la jointure) ; cime en sapin trapu non naturelle",
+      "action": "regénération, prompt renforcé"
+    },
     "decor_cote_brume": "ok",
     "decor_foret_sequoias": "ok"
   }
