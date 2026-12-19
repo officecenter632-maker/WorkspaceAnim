@@ -35,7 +35,7 @@
     "D5 : statue_liberte est générée sur fond magenta #FF00FF."
   ],
   "acceptation": {
-    "decor_clairiere": "refuse : grand arbre rond au centre alors que la zone centrale doit être dégagée (principe 8) ; à regénérer",
+    "decor_clairiere": "ok : régénéré, zone centrale dégagée, collines, conifères sur les bords, sol brun",
     "arbre_hyperion": "ok",
     "statue_liberte": "ok",
     "decor_aube": "ok"
