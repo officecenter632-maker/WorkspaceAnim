@@ -62,7 +62,7 @@ Instants des mots clés :
 - Beat 3 : « cutoff » 9,82 s, « 400 » 10,64 s, « 425 » 11,19 s, « Past » 11,74 s, « growing » 13,93 s.
 
 Remarques de mise en place :
-- Aucun élément en code ne couvre un visage ni un pied : il n'y a aucun personnage. Le texte « 400 to 425 feet » est à x 67 %, y 13 %, hauteur 4 % de l'écran (au-dessus du minimum de 2,5 %), à droite de la cime et hors du feuillage.
+- Aucun élément en code ne couvre un visage ni un pied : il n'y a aucun personnage. Le texte « 400 to 425 feet » est aligné à gauche dès x 66 %, y 13 %, hauteur 4 % de l'écran (au-dessus du minimum de 2,5 %), à droite de la barre, hors du feuillage et hors de la bande translucide (x 36 à 64 %).
 - Les gouttes d'eau sont attachées à Hyperion (elles suivent son balancement). La règle et la barre sont attachées à la scène.
 - Éléments à séparer après génération : aucun (une image par asset). Le fond uni #FF00FF est retiré à l'étape 3.
 - Les racines doivent tomber sous le pied du tronc (x 48 %) : calage fin à l'étape 3.
@@ -75,7 +75,7 @@ Remarques de mise en place :
 | plafond_physique | 1 | ligne pointillée et bande de verre | aucune | N1 · c02 · t213000 | blanc #FDFDFB, trait de 1 % de la hauteur, bouts droits, sans ombre | se dessine au mot « ceiling », s'éclaire au mot « physics » | y 11 %, de x 15 % à x 85 %, devant l'arbre |
 | regle_hauteur | 2 | règle graduée verticale | aucune (segments sans chiffres) | N1 · c01 · t046000 | lime #9FBB01, tige étroite en segments réguliers, sans ombre | pousse au mot « climb », s'éclaire de haut en bas au mot « foot », s'assombrit au mot « tougher » | x 62 %, de y 81 % à y 15 % |
 | eau_montee | 2 | file de gouttes rondes | aucune | N1 · c02 · t213000 | bleu #22C0E3, ronds pleins de 1,2 % de la hauteur, sans contour | sort des racines au mot « roots », atteint les feuilles au mot « leaves », ralentit aux mots « gravity » et « tougher » | axe du tronc, x 48 %, de y 88 % à y 18 % |
-| barre_mesure | 3 | crochet vertical gradué et bande | « 400 to 425 feet » | N1 · c02 · t213000 | blanc #FDFDFB, trait de 1 %, repère au milieu, texte en gras blanc, police sans empattement | se dessine au mot « cutoff », repères aux mots « 400 » et « 425 », éclats aux mots « Past » et « growing » | x 64 %, de y 81 % à y 11 % ; texte x 67 %, y 13 % |
+| barre_mesure | 3 | crochet vertical gradué et bande | « 400 to 425 feet » | N1 · c02 · t213000 | blanc #FDFDFB, trait de 1 %, repère au milieu, texte en gras blanc, police sans empattement | se dessine au mot « cutoff », repères aux mots « 400 » et « 425 », éclats aux mots « Past » et « growing » | x 64 %, de y 81 % à y 11 % ; bande de x 36 % à x 64 % ; texte aligné à gauche dès x 66 %, y 13 % |
 | transition_1_2 | 1 → 2 | coupe franche, décor continu | aucune | N1 · c07 · t246500 | aucun style repris | éléments du beat 1 en fondu, éléments du beat 2 en entrée | plein écran |
 | transition_2_3 | 2 → 3 | coupe franche, décor continu | aucune | N1 · c07 · t246500 | aucun style repris | éléments du beat 2 en sortie, éléments du beat 3 en entrée | plein écran |
 
@@ -89,6 +89,8 @@ Le rendu de la police des textes (« 400 to 425 feet ») reprend l'allure grasse
 - D4 : l'arbre est à l'échelle 400 pieds = cime à y 15 % ; la limite de 425 pieds est à y 11 %. Hyperion mesure environ 380 pieds mais ce chiffre n'est pas dans l'idée, il n'est pas affiché ; l'écran montre l'arbre qui s'arrête sous la bande, comme le dit le scénario.
 - D5 : les racines sont un asset à part (racines_coupe_sol), généré avec la frame de troncs comme référence de style, parce qu'aucune frame ne montre de racines.
 - D6 : les gouttes d'eau, la règle et la barre sont faites en code ; l'eau n'est pas un asset parce qu'elle est géométrique.
+
+- D7 : la poussée de caméra est continue sur les trois beats (105 % → 106 % → 107,5 % → 109 %) ; la cime d'Hyperion a une hauteur de repos à y 15 % (400 pieds) et ne dépasse jamais le bas de la bande de mesure à l'arrêt.
 
 ## À vérifier à l'étape 3
 

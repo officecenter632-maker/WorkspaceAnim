@@ -18,7 +18,7 @@
             "decor_foret"
           ],
           "declencheur": "beat 1, « Hyperion » (0,00 s)",
-          "description": "poussée lente du groupe décor + Hyperion + éléments attachés : le groupe grossit en bloc de 105 % à 108 % autour du pied de l'arbre (pivot de caméra à y = 560), sans jamais zoomer le décor seul"
+          "description": "poussée lente du groupe décor + Hyperion + éléments attachés : le groupe grossit en bloc de 105 % à 106 % autour du pied de l'arbre (pivot de caméra à y = 560), sans jamais zoomer le décor seul"
         },
         {
           "id": "poussee_beat2",
@@ -26,7 +26,7 @@
             "decor_foret"
           ],
           "declencheur": "beat 2, « Water » (3,57 s)",
-          "description": "la poussée reprend depuis 105 % jusqu'à 108 % pendant tout le beat, en bloc avec l'arbre et les racines, sans saut au changement de beat"
+          "description": "la poussée reprend là où le beat 1 s'est arrêté, de 106 % à 107,5 % pendant tout le beat, en bloc avec l'arbre et les racines, sans saut au changement de beat"
         },
         {
           "id": "poussee_beat3",
@@ -34,7 +34,7 @@
             "decor_foret"
           ],
           "declencheur": "beat 3, « Scientists » (9,00 s)",
-          "description": "la poussée reprend depuis 105 % jusqu'à 107 % pendant tout le beat, en bloc avec l'arbre, la barre de mesure reste calée sur la cime"
+          "description": "la poussée reprend là où le beat 2 s'est arrêté, de 107,5 % à 109 % pendant tout le beat, en bloc avec l'arbre, la barre de mesure reste calée sur la cime"
         }
       ],
       "sortie": "reste à l'écran jusqu'à la fin du beat 3"
@@ -59,7 +59,7 @@
             "hyperion"
           ],
           "declencheur": "beat 1, « ceiling » (1,38 s)",
-          "description": "l'arbre s'étire vers le haut depuis le pied du tronc d'environ 3 % de sa hauteur, la cime monte jusqu'à presque toucher la ligne du plafond, puis se tient là avec un petit rebond vers le bas"
+          "description": "l'arbre s'étire vers le haut depuis le pied du tronc d'environ 3 % de sa hauteur, la cime monte jusqu'à presque toucher la ligne du plafond (y 11 %), puis redescend avec un petit rebond et se pose à sa hauteur de repos, cime à y 15 %"
         },
         {
           "id": "frisson_cime",
@@ -75,7 +75,7 @@
             "hyperion"
           ],
           "declencheur": "beat 3, « cutoff » (9,82 s)",
-          "description": "l'arbre s'étire une dernière fois de 1,5 % de sa hauteur et la cime s'arrête net au bas de la bande de mesure ; l'arbre se tasse de 1 % vers le bas avec un rebond, puis reste à cette hauteur jusqu'à la fin du beat"
+          "description": "l'arbre s'étire de 1,5 % de sa hauteur, puis se tasse avec un rebond ; la cime s'arrête net au bas de la bande de mesure (y 15 %), sans entrer dans la bande, et reste à cette hauteur jusqu'à la fin du beat"
         },
         {
           "id": "tressaille_bloque",

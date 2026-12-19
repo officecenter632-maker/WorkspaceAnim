@@ -1,11 +1,39 @@
 {
   "idee": 4,
   "passe_1": {
-    "faite": false,
+    "faite": true,
     "angle": "contenu : listing face au speech et aux frames",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "pieces.json",
+        "changement": "poussée de caméra : 105→106 %, puis 106→107,5 %, puis 107,5→109 %",
+        "raison": "le beat 2 repartait à 105 % alors que le beat 1 finissait à 108 % : saut au changement de beat"
+      },
+      {
+        "fichier": "pieces.json",
+        "changement": "hyperion : la cime redescend à y 15 % après le geste du beat 1 ; au beat 3 elle se pose au bas de la bande sans y entrer",
+        "raison": "la cime restait à ~13 % puis ~12 %, donc dans la bande 11-15 % ; le scénario dit que l'arbre s'arrête sous la limite"
+      },
+      {
+        "fichier": "assets.json",
+        "changement": "racines_coupe_sol : bande de 24 % → 19 % du bas de l'image",
+        "raison": "la table de mise en place place la ligne du sol à 81 %, donc la bande fait 19 %"
+      },
+      {
+        "fichier": "elements_code.json et Liste_assets.md",
+        "changement": "texte « 400 to 425 feet » aligné à gauche dès x 66 % ; bande translucide limitée à x 36-64 %",
+        "raison": "le texte centré à x 67 % chevauchait la barre (x 64 %) et le texte blanc aurait été posé sur la bande blanche translucide"
+      },
+      {
+        "fichier": "Liste_assets.md",
+        "changement": "décision D7 ajoutée",
+        "raison": "consigner la poussée continue et la hauteur de repos de la cime"
+      }
+    ],
+    "non_verifie": [
+      "rendu des images générées (elles n'existent pas encore)"
+    ]
   },
   "passe_2": {
     "faite": false,
