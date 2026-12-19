@@ -1,0 +1,23 @@
+{
+  "decor_foret": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_foret": "decors/decor_foret.svg"
+    }
+  },
+  "hyperion": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "hyperion": "assets/hyperion/hyperion.svg"
+    }
+  },
+  "general_sherman": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "general_sherman": "assets/general_sherman/general_sherman.svg"
+    }
+  }
+}
