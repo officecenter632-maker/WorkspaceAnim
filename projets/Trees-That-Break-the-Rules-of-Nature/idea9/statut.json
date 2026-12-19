@@ -1,0 +1,23 @@
+{
+ "etapes": { "speech": "fait", "assets": "", "images": "", "detourage": "" },
+ "beats": [
+  { "n": 1, "debut": 0.0, "fin": 4.0, "etat": "a_faire",
+    "speech": "Weigh General Sherman's trunk alone and you'd get close to 1,400 tons,",
+    "scenario": "Grand plan du General Sherman dans la forêt de séquoias, avec de petits personnages à son pied pour l'échelle, et une carte de statistique qui annonce le poids du tronc.",
+    "gestes": [ { "t": 3.3, "mot": "1,400", "qui": "carte de statistique du poids", "quoi": "le nombre défile jusqu'à 1,400 tons" } ],
+    "reference": { "candidat": 5, "frame": "t000114000.webp" },
+    "assets": [] },
+  { "n": 2, "debut": 4.0, "fin": 6.0, "etat": "a_faire",
+    "speech": "about three fully loaded jumbo jets.",
+    "scenario": "Trois avions jumbo jets chargés alignés à côté de l'arbre pour montrer la masse équivalente, sur le modèle de la comparaison de masses d'un grand décor.",
+    "gestes": [ { "t": 5.7, "mot": "jets", "qui": "trois jumbo jets", "quoi": "le troisième avion arrive et complète la comparaison" } ],
+    "reference": { "candidat": 6, "frame": "t000192500.webp" },
+    "assets": [] },
+  { "n": 3, "debut": 6.0, "fin": 9.7, "etat": "a_faire",
+    "speech": "And the tree is believed to be some 2,200 years old.",
+    "scenario": "Retour sur l'arbre entier, avec des chercheurs qui l'observent de loin et une carte d'âge estimé à 2,200 ans.",
+    "gestes": [ { "t": 8.7, "mot": "2,200", "qui": "carte d'âge", "quoi": "le nombre défile jusqu'à 2,200 years" } ],
+    "reference": { "candidat": 5, "frame": "t000121500.webp" },
+    "assets": [] }
+ ]
+}
