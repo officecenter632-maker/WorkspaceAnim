@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 1.8,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Fog blankets the Northern California shoreline.",
    "scenario": "Une côte noyée dans la brume, vue de la mer, avec un brouillard qui avance sur l'eau.",
    "gestes": [
@@ -46,7 +46,7 @@
    "n": 2,
    "debut": 1.8,
    "fin": 4.8,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "The coast redwoods growing there often tower beyond 300 feet.",
    "scenario": "Une forêt de grands conifères dans la brume, avec un repère de hauteur à 300 pieds.",
    "gestes": [

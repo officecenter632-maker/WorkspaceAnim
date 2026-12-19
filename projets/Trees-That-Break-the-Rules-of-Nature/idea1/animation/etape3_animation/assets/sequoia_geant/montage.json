@@ -1,0 +1,5 @@
+{
+  "_note": "Tronc et cime sont deja cadres comme sur la planche : decalage (dx, dy) qui pose le pivot de la cime (talon) sur le haut du tronc, a l'echelle d'origine. L'echelle de la cime (0,414) et l'etirement du tronc sont dans la scene du beat 2.",
+  "tronc": {"dx": 0, "dy": 0},
+  "cime": {"dx": -566, "dy": -450}
+}
