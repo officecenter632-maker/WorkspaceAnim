@@ -16,7 +16,7 @@
   /* arbre : pied a (62 %, 88 %) ; hauteur du tronc 38 % au debut, 61 % a pleine hauteur ; cime = 21 % de l'ecran, posee sur le haut du tronc */
   var PIED_X = 0.62 * L, PIED_Y = 0.88 * H;
   var HAUT_NATIF = 780;                              /* hauteur du tronc dans l'image (de y 80 a y 862) */
-  var SX = 0.72, SY0 = (0.38 * H) / HAUT_NATIF, SYF = SX; /* etirement vertical : seul sy change */
+  var SX = 1.8, SY0 = (0.38 * H) / HAUT_NATIF, SYF = 0.72; /* tronc large (~13 % de l'ecran a la base) pour lire un geant ; etirement vertical : seul sy change */
   var CIME = 0.414;
   var JX = PS.cime.x + MC.dx, JY = PS.cime.y + MC.dy;     /* jonction cime / tronc dans l'image d'origine (532, 90) */
   /* regle : x 9 %, du sol (88 %) a 300 pieds (16 %) */
@@ -62,7 +62,7 @@
       var jx = PIED_X, jy = PIED_Y - (PS.tronc.y - JY) * sy;
       var amp = 0.6 + 0.6 * F.sortie3(A.prog(g, 3.9, 0.3));
       var rot = amp * Math.sin(TAU * g / 3.4);
-      cime.style.transform = 'translate(' + (jx - PS.cime.x) + 'px,' + (jy - PS.cime.y) + 'px) rotate(' + rot + 'deg) scale(' + CIME + ')';
+      cime.style.transform = 'translate(' + (jx - PS.cime.x) + 'px,' + (jy - PS.cime.y) + 'px) rotate(' + rot + 'deg) scale(' + (CIME * 0.8) + ',' + CIME + ')';
 
       /* regle : se remplit de bas en haut a « 300 » (4,2 s), atteint le haut a « feet » (4,5 s) */
       var rem = F.sortie3(A.prog(g, 4.2, 0.3));
