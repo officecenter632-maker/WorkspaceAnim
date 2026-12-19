@@ -40,11 +40,12 @@
  "decisions_fermees": [
   "D1 : naturaliste_1 et naturaliste_2 sont réutilisés au beat 2 sans génération de plus (même forme, mêmes pièces).",
   "D2 : titan_hyperion accepté malgré la copie entière du Titan sur la planche (ignorée au détourage, aucun défaut d'articulation), pour ne pas perdre une génération.",
-  "D5 remplacée (19/12) : naturalistes en deux images _corps (10 pièces, membres en 2 segments) et _visage (4 pièces), principe 18"
+  "D5 remplacée (19/12) : naturalistes en deux images _corps (10 pièces, membres en 2 segments) et _visage (4 pièces), principe 18",
+  "v3 (19/12) : corps des deux naturalistes refusés ; prompts renforcés (f)-(i), images supprimées, régénération v4"
  ],
  "acceptation": {
-  "naturaliste_1": "ok : bras à bout supérieur arrondi, manche continue, torse (gilet) sans manches, jambes une par pièce",
   "titan_hyperion": "ok : pièces présentes (corps, tête sans traits, yeux, bouches), peau continue sous les traits, aucun membre animé ; la copie entière du Titan à gauche de la planche n'est pas une pièce et est ignorée au détourage",
-  "naturaliste_2": "ok (régénération) : une jambe par pièce, haut de jambe et épaules arrondis, torse (gilet) sans manches, 10 pièces séparées, peau continue sous les traits"
+  "naturaliste_1_corps": "refuse (v3) : haut des cuisses presque plat (pas de demi-cercle), cuisses dessinées comme des shorts entiers à encoche, genou trop étroit (environ un tiers du short)",
+  "naturaliste_2_corps": "refuse (v3) : personnage entier assemblé et tête en double sur la planche, un seul short à deux jambes au lieu de deux cuisses séparées"
  }
 }
