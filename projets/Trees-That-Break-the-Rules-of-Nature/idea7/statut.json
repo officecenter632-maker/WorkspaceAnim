@@ -10,10 +10,35 @@
    "n": 1,
    "debut": 0.0,
    "fin": 4.5,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Giant sequoias of the high Sierra Nevada lose the height contest to redwoods,",
    "scenario": "Montagnes de la Sierra Nevada, un séquoia géant au premier plan ; à côté, un redwood côtier un peu plus haut.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 0.35,
+     "mot": "sequoias",
+     "qui": "sequoia_geant",
+     "quoi": "le séquoia s'incline de 2° puis revient"
+    },
+    {
+     "t": 0.35,
+     "mot": "sequoias",
+     "qui": "etiquette_sequoia",
+     "quoi": "l'étiquette « Giant sequoia » apparaît en pop"
+    },
+    {
+     "t": 3.12,
+     "mot": "height",
+     "qui": "redwood_cotier",
+     "quoi": "le redwood s'étire de 100 % à 104 % en hauteur"
+    },
+    {
+     "t": 4.15,
+     "mot": "redwoods",
+     "qui": "etiquette_redwood",
+     "quoi": "l'étiquette « Redwood » apparaît en pop"
+    }
+   ],
    "reference": {
     "candidat": 2,
     "frame": "t005017000.webp"
