@@ -5,5 +5,12 @@
     "pieces": {
       "arbre_hyperion": "assets/arbre_hyperion/arbre_hyperion.svg"
     }
+  },
+  "statue_liberte": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "statue_liberte": "assets/statue_liberte/statue_liberte.svg"
+    }
   }
 }
