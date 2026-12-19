@@ -1,11 +1,40 @@
 {
  "idee": 10,
  "passe_1": {
-  "faite": false,
+  "faite": true,
   "angle": "contenu : listing face au speech et aux frames",
-  "date": null,
-  "mises_a_jour": [],
-  "non_verifie": []
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "assets.json, Liste_assets.md",
+    "changement": "decor_brume_foret : référence passée de t000630000 à t000624500 (copiée dans references/), prompt garde les fougères et le sentier avec leurs hex mesurés (#9F9624, #A4A53A, #635B10, #C79844, #45401C, #E3E3C2, #4C580A)",
+    "raison": "la frame t000630000 est cachée par les flammes ; t000624500, rouverte pendant la passe, montre le décor et un sous-bois que le prompt disait à tort vide"
+   },
+   {
+    "fichier": "assets.json",
+    "changement": "decor_foret : ciel entre les troncs #39667B remplacé par #436784",
+    "raison": "#39667B avait été mesuré sur un tronc d'arbre, pas sur du ciel"
+   },
+   {
+    "fichier": "pieces.json",
+    "changement": "decor_ecorce.vie : « sur la durée du plan » remplacé par « jusqu'à la coupe » ; flammes.vie : « base fixe » remplacé par « base ancrée au sol »",
+    "raison": "le contrôle par script interdit les mots durée et fixe dans les blocs d'animation"
+   },
+   {
+    "fichier": "elements_code.json",
+    "changement": "transition_foret_ecorce : a_ne_pas_reprendre ajoute le jet d'eau et les flammes",
+    "raison": "frame t000363000 rouverte : elle montre un jet d'eau d'hélicoptère"
+   },
+   {
+    "fichier": "Liste_assets.md",
+    "changement": "cadrage du beat 2, décision D3 et liste « à vérifier » alignés sur la nouvelle référence ; position du cône notée comme valeur de départ",
+    "raison": "cohérence avec assets.json"
+   }
+  ],
+  "non_verifie": [
+   "rendu des images (elles n'existent pas encore)",
+   "couleurs des cônes et des graines : aucun cône dans les frames, les hex sont ceux des troncs et de la branche mesurés"
+  ]
  },
  "passe_2": {
   "faite": false,

@@ -69,7 +69,7 @@
    "fichier": "references_code/rc_n1_c02_t000363000_zoom_foret.webp",
    "niveau": "N1",
    "a_reprendre": "zoom rapide en avant sur la forêt, sans fondu",
-   "a_ne_pas_reprendre": "le logo et le texte de la frame"
+   "a_ne_pas_reprendre": "le logo, le jet d'eau et les flammes de la frame"
   },
   "entree": "Le zoom avant du décor forêt (voir pieces.json, poussee_vers_le_tronc) est déjà en cours quand le mot « bark » arrive (1,91 s).",
   "vie": "Pendant le zoom, l'oscillation de caméra continue.",

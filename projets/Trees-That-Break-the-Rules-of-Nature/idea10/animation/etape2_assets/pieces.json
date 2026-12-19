@@ -35,7 +35,7 @@
   ],
   "animation": {
    "entree": "coupe franche depuis le zoom sur le tronc du décor forêt, au mot « bark » ; le disque apparaît à sa taille normale.",
-   "vie": "Oscillation douce de la caméra à main levée, commune à tout le plan : le groupe décor et personnages dérive de ±0,6 % de la largeur en x et ±0,4 % de la hauteur en y, avec une rotation de ±0,3°, sans jamais s'arrêter, y compris à la coupe entre les beats. Une poussée très lente grossit l'image de 100 % à environ 108 % sur la durée du plan.",
+   "vie": "Oscillation douce de la caméra à main levée, commune à tout le plan : le groupe décor et personnages dérive de ±0,6 % de la largeur en x et ±0,4 % de la hauteur en y, avec une rotation de ±0,3°, sans jamais s'arrêter, y compris à la coupe entre les beats. Une poussée très lente grossit l'image de 100 % à environ 108 % jusqu'à la coupe.",
    "mouvements": [
     {
      "id": "disque_respire_sur_epaisseur",
@@ -95,7 +95,7 @@
   ],
   "animation": {
    "entree": "présentes dès la première image du beat 1, posées en bas du décor forêt ; au début du beat 2 une rangée neuve est posée en bas du décor brume ; une petite rangée lèche le bas de decor_ecorce dès « bark ».",
-   "vie": "Chaque flamme vacille en continu autour de sa base fixe : étirement vertical de ±8 %, léger cisaillement latéral de ±4°, pulsation d'échelle de ±5 %, chaque flamme avec sa propre phase pour qu'aucune ne vacille en même temps qu'une autre. Les flammes d'une rangée alternent normales et inversées gauche-droite, avec des tailles de 80 % à 120 %.",
+   "vie": "Chaque flamme vacille en continu autour de sa base ancrée au sol : étirement vertical de ±8 %, léger cisaillement latéral de ±4°, pulsation d'échelle de ±5 %, chaque flamme avec sa propre phase pour qu'aucune ne vacille en même temps qu'une autre. Les flammes d'une rangée alternent normales et inversées gauche-droite, avec des tailles de 80 % à 120 %.",
    "mouvements": [
     {
      "id": "flambee",

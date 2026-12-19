@@ -7,7 +7,7 @@ Candidats utilisés pour les références d'assets : **02** (frames 347–387 s,
 |---|---|---|---|---|---|---|
 | decor_foret | 1 | la forêt de conifères du candidat 02, sans feu ni personnages, sapins remplacés par des séquoias géants | THÉMATIQUE | aucun par pièce ; le groupe décor + flammes zoome vers le tronc central | c02 · t000365000 | non : plein cadre 16:9, fond : aucun |
 | decor_ecorce | 1 | le tronc de la frame c02 t000367000 (style seulement) : coupe d'un tronc, couronne d'écorce épaisse | THÉMATIQUE | aucun ; poussée lente | c02 · t000367000 (style) | non : plein cadre 16:9, fond : aucun |
-| decor_brume_foret | 2 | la forêt brumeuse et la branche de conifère du candidat 01, sans flammes | STRUCTUREL | aucun ; respiration lente | c01 · t000630000 | non : plein cadre 16:9, fond : aucun |
+| decor_brume_foret | 2 | la forêt brumeuse, la branche de conifère et le sous-bois (fougères, sentier) du candidat 01, sans flammes | STRUCTUREL | aucun ; respiration lente | c01 · t000624500 | non : plein cadre 16:9, fond : aucun |
 | flammes | 1, 2 | les flammes du candidat 02 (forme) et du candidat 01 (couleurs) : 3 flammes détachées | STRUCTUREL | vacille ; 3 pièces : flamme_grande, flamme_moyenne, flamme_fine | c02 · t000367000 + c01 · t000630000 | oui : #0000FF |
 | cone_graines | 2 | rien dans les frames (branche de conifère du candidat 01 pour le style) : 4 petits éléments, cône fermé, cône ouvert, 2 graines | THÉMATIQUE | balancement, ouverture, chute ; 4 éléments séparés | c01 · t000630000 (style) | oui : #0000FF |
 
@@ -77,7 +77,7 @@ Le film commence sur le premier plan sans transition et s'arrête sur le dernier
 ## Décisions fermées
 - **D1** : les décors sont générés sans feu et les flammes sont des pièces séparées, pour qu'elles vacillent (un feu peint dans un décor serait immobile).
 - **D2** : aucune frame ne montre d'écorce ; elle est montrée par une coupe de tronc (couronne d'écorce épaisse autour d'un cœur de bois pâle), la plus lisible pour « plus d'un pied d'épaisseur ». Les couleurs d'écorce viennent des troncs mesurés sur c02 t000365000 et c01 t000630000.
-- **D3** : beat 2 sur le décor brumeux du candidat 01 (branche de conifère visible pour accrocher le cône), pas sur la forêt du candidat 02 ; les deux décors ont des palettes différentes mais la coupe franche les sépare.
+- **D3** : beat 2 sur le décor brumeux du candidat 01 (frame t000624500, la plus nette ; la frame t000630000 est cachée par les flammes) avec une branche de conifère visible pour accrocher le cône, pas sur la forêt du candidat 02 ; les deux décors ont des palettes différentes mais la coupe franche les sépare.
 - **D4** : fond #0000FF pour les deux planches détourées (calcul ci-dessus).
 - **D5** : ouverture et fermeture en coupe franche ; transitions du film en coupe franche.
 - **D6** : le texte de l'étiquette reprend les mots du speech (« MORE THAN A FOOT »), aucun chiffre ajouté.
@@ -87,4 +87,4 @@ Le film commence sur le premier plan sans transition et s'arrête sur le dernier
 - Que decor_foret montre bien des séquoias (la référence montre des épicéas) et un tronc central net.
 - Que la couronne d'écorce de decor_ecorce fait environ 38 % du rayon et que le disque est centré (l'accolade est placée d'après l'image réelle, mesurée à l'étape 3).
 - Que cone_ouvert a la même taille et la même tige que cone_ferme.
-- Que decor_brume_foret n'a aucune flamme et que sa branche est en haut à droite.
+- Que decor_brume_foret n'a aucune flamme, que sa branche est en haut à droite et que le sous-bois du bas reste calme ; la position exacte du cône sur la branche est mesurée sur l'image générée à l'étape 3 (x 74 %, y 22 % est une valeur de départ).
