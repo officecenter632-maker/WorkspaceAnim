@@ -1,0 +1,9 @@
+{
+ "_note": "Planche -> titan assemble. Tete posee sur le cou du corps ; yeux et bouches de la planche sont trop grands pour le visage, ils sont reduits (s).",
+ "corps": {"dx": 0, "dy": 0},
+ "tete": {"dx": -540, "dy": -324},
+ "oeil_g": {"dx": -505.5, "dy": -702, "s": 0.55},
+ "oeil_d": {"dx": -574.5, "dy": -702, "s": 0.55},
+ "bouche_neutre": {"dx": -540.5, "dy": -703, "s": 0.5},
+ "bouche_parle": {"dx": -542, "dy": -788, "s": 0.5}
+}

@@ -1,0 +1,47 @@
+{
+ "_note": "Planche -> personnage assemble. Cou dans le col du gilet, epaules dans les emmanchures, jambes remontees sous la ceinture. s = echelle autour du pivot : yeux et bouches de la planche sont trop grands pour le visage, ils sont reduits a 0.5.",
+ "torse": {
+  "dx": 0,
+  "dy": 0
+ },
+ "tete": {
+  "dx": 343,
+  "dy": -177
+ },
+ "jambe_g": {
+  "dx": 293,
+  "dy": -101
+ },
+ "jambe_d": {
+  "dx": -794,
+  "dy": 319
+ },
+ "bras_g": {
+  "dx": -403.5,
+  "dy": 26
+ },
+ "bras_d": {
+  "dx": -470.4,
+  "dy": 24
+ },
+ "oeil_g": {
+  "dx": 4.5,
+  "dy": -674,
+  "s": 0.5
+ },
+ "oeil_d": {
+  "dx": -159,
+  "dy": -674,
+  "s": 0.5
+ },
+ "bouche_neutre": {
+  "dx": -458.5,
+  "dy": -625.5,
+  "s": 0.5
+ },
+ "bouche_ouverte": {
+  "dx": -768.5,
+  "dy": -614,
+  "s": 0.5
+ }
+}
