@@ -34,7 +34,7 @@
    "n": 2,
    "debut": 3.8,
    "fin": 9.8,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Its base measures over 36 feet across, and its trunk holds about 52,500 cubic feet of wood.",
    "scenario": "Le plan serre sur la base du tronc : une cote montre sa largeur de plus de 36 feet, puis une fiche affiche le volume de bois du tronc.",
    "gestes": [
@@ -63,7 +63,7 @@
    "n": 3,
    "debut": 9.8,
    "fin": 13.2,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "By volume, no other single-stem tree on Earth is bigger.",
    "scenario": "Le plan s'élargit sur l'arbre entier et une fiche de record annonce le plus grand arbre à tronc unique de la Terre en volume.",
    "gestes": [
