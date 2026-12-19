@@ -1,0 +1,49 @@
+{
+  "idee": 6,
+  "passe_1": {
+    "faite": false,
+    "angle": "contenu : listing face au speech et aux frames",
+    "date": null,
+    "mises_a_jour": [],
+    "non_verifie": []
+  },
+  "passe_2": {
+    "faite": false,
+    "angle": "simulation beat par beat et technique",
+    "date": null,
+    "mises_a_jour": [],
+    "non_verifie": []
+  },
+  "decisions_fermees": [
+    {
+      "id": "D1",
+      "decision": "le décor et les deux arbres du beat 1 sont réutilisés au beat 2 (plan serré en code), aucune génération de plus",
+      "raison": "même scène, le gros plan est un zoom du groupe (2.5 ter, règle 2)"
+    },
+    {
+      "id": "D2",
+      "decision": "transition beat 1 → 2 en coupe franche",
+      "raison": "c'est ce que montre la frame de référence c05 t004802000 → t004802500"
+    },
+    {
+      "id": "D3",
+      "decision": "fond magenta #FF00FF pour les deux arbres",
+      "raison": "le feuillage #89C43A (jaune-vert saturé) et le vert profond #009576 excluent #00FF00 ; aucun magenta ni rose vif dans les arbres (le plus proche est #B18871, teinte 21°)"
+    },
+    {
+      "id": "D4",
+      "decision": "chaque arbre est une image unique (pas de pièces détachées)",
+      "raison": "ils bougent d'un seul bloc (balancement autour de la base, grossissement)"
+    },
+    {
+      "id": "D5",
+      "decision": "l'étiquette « Hyperion » est affichée au mot « Hyperion » (beat 1, 4,15 s) puis de nouveau au beat 2 (6,89 s)",
+      "raison": "un affichage au mot du speech ; le nom n'est dit qu'en fin de beat 1"
+    },
+    {
+      "id": "D6",
+      "decision": "le texte affiché est « about 100 feet » (chiffres) pour « a hundred feet » du speech",
+      "raison": "le speech dit une valeur exacte ; aucun chiffre de recherches.md n'est affiché (275 ft et 380 ft restent hors écran)"
+    }
+  ]
+}

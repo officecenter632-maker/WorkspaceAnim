@@ -1,0 +1,84 @@
+{
+  "decor_foret": {
+    "fond": null,
+    "pieces": [
+      {
+        "id": "decor_foret",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, sous les deux arbres",
+      "vie": "poussée de caméra lente et continue sur le groupe décor et arbres (+5 % d'échelle jusqu'à la fin du beat 1), avec l'oscillation de caméra continue du film ; le décor ne glisse jamais seul par rapport aux arbres",
+      "mouvements": [],
+      "sortie": "reste à l'écran jusqu'à la fin du film ; à la coupe du beat 1 au beat 2 il passe en bloc, avec les arbres, au plan serré (transition_beat1_2)"
+    }
+  },
+  "hyperion": {
+    "fond": "#FF00FF",
+    "pieces": [
+      {
+        "id": "hyperion",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, devant le décor, à gauche de General Sherman",
+      "vie": "balancement continu et très doux autour de la base du tronc, d'environ ±0,8° (gauche et droite = côtés de l'image), plus ample en haut qu'en bas",
+      "mouvements": [
+        {
+          "id": "salut_hyperion",
+          "pieces": [
+            "hyperion"
+          ],
+          "declencheur": "beat 1, « Hyperion » (4,15 s)",
+          "description": "l'arbre penche autour de la base d'environ 1,5° vers la droite de l'image, tenu un instant, puis revient à la verticale ; l'étiquette « Hyperion » apparaît au même mot"
+        },
+        {
+          "id": "fine_hyperion",
+          "pieces": [
+            "hyperion"
+          ],
+          "declencheur": "beat 2, « slender » (7,57 s)",
+          "description": "après la coupe, l'arbre penche autour de la base d'environ 1,5° vers la gauche de l'image, puis revient à la verticale, pour souligner sa minceur"
+        }
+      ],
+      "sortie": "à la coupe du beat 1 au beat 2 il passe au plan serré avec le groupe, reste visible à gauche de l'écran, coupé en partie par le bord gauche, jusqu'à la fin du film"
+    }
+  },
+  "general_sherman": {
+    "fond": "#FF00FF",
+    "pieces": [
+      {
+        "id": "general_sherman",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, devant le décor et devant Hyperion, à droite",
+      "vie": "respiration lente de l'ensemble : échelle verticale +0,5 % autour de la base du tronc, balancement de la couronne presque imperceptible d'environ ±0,3° autour de la base",
+      "mouvements": [
+        {
+          "id": "nom_sherman",
+          "pieces": [
+            "general_sherman"
+          ],
+          "declencheur": "beat 1, « Sherman » (1,38 s)",
+          "description": "l'arbre grossit d'environ 2 % autour du centre de sa base (le sol reste en place), puis revient à sa taille ; l'étiquette « General Sherman » apparaît au même mot"
+        },
+        {
+          "id": "enorme_sherman",
+          "pieces": [
+            "general_sherman"
+          ],
+          "declencheur": "beat 2, « enormous » (6,21 s)",
+          "description": "le tronc grossit d'environ 4 % autour du centre de sa base et reste à cette taille jusqu'à la fin ; la valeur est à ajuster à l'étape 3"
+        }
+      ],
+      "sortie": "à la coupe du beat 1 au beat 2 il passe au plan serré avec le groupe, son tronc occupe environ la moitié de la largeur de l'écran, jusqu'à la fin du film"
+    }
+  }
+}

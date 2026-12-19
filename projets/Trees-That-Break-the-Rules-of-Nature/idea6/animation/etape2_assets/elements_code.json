@@ -1,0 +1,90 @@
+{
+  "_convention": "Instants = début du beat + rang du mot (le premier mot a le rang 0) × durée du beat ÷ nombre de mots. Gauche et droite = côtés de l'image. Aucune durée n'est écrite : l'animateur les calcule.",
+  "etiquette_hyperion": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c05_t004781500_carte_titre.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte blanche #FBFDFA à coins légèrement arrondis avec ombre douce très légère, texte gras sans empattement #292D29, une seule ligne",
+      "a_ne_pas_reprendre": "le texte « №14 Titanoboa », le logo de la chaîne, les puces et toute donnée de la frame"
+    },
+    "entree": "la carte apparaît au mot « Hyperion » du beat 1, par un fondu avec un léger glissement vers le haut",
+    "vie": "flottaison verticale très légère de ±0,4 % de la hauteur de l'écran",
+    "mouvements": [
+      {
+        "id": "apparait_beat1",
+        "declencheur": "beat 1, « Hyperion » (4,15 s)",
+        "description": "carte « Hyperion » posée à gauche de l'arbre, centre à x 26 %, y 42 % ; le texte s'écrit d'un bloc"
+      },
+      {
+        "id": "apparait_beat2",
+        "declencheur": "beat 2, « Hyperion » (6,89 s)",
+        "description": "après la coupe, la carte « Hyperion » réapparaît à droite du tronc fin, centre à x 20 %, y 45 %, par un fondu avec un léger glissement vers le haut"
+      }
+    ],
+    "sortie": "disparaît par un fondu à la coupe du beat 1 au beat 2, puis reste jusqu'à la fin du film"
+  },
+  "etiquette_sherman": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c05_t004781500_carte_titre.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte blanche #FBFDFA à coins légèrement arrondis avec ombre douce très légère, texte gras sans empattement #292D29, une seule ligne",
+      "a_ne_pas_reprendre": "le texte « №14 Titanoboa », le logo de la chaîne, les puces et toute donnée de la frame"
+    },
+    "entree": "la carte apparaît au mot « Sherman » du beat 1, par un fondu avec un léger glissement vers le haut",
+    "vie": "flottaison verticale très légère de ±0,4 % de la hauteur de l'écran",
+    "mouvements": [
+      {
+        "id": "apparait_beat1",
+        "declencheur": "beat 1, « Sherman » (1,38 s)",
+        "description": "carte « General Sherman » posée sur le tronc de l'arbre, attachée à lui (suit la respiration de l'arbre), centre à x 63 %, y 72 %"
+      }
+    ],
+    "sortie": "disparaît par un fondu à la coupe du beat 1 au beat 2"
+  },
+  "ecart_hauteur": {
+    "reference_style": {
+      "fichier": "references_code/rc_n2_c03_t000048000_repere_vertical.webp",
+      "niveau": "N2",
+      "a_reprendre": "repère vertical fin, droit, en aplat sans ombre, avec une bulle blanche à coins arrondis et texte gras sombre ; palette de la scène (trait #292D29, carte #FBFDFA)",
+      "a_ne_pas_reprendre": "les pandas, la bulle « Wow! », la couleur jaune-vert #9EB702 du repère, tout texte de la frame"
+    },
+    "entree": "deux traits horizontaux en pointillés se tracent depuis le sommet de chaque arbre vers la droite, puis la flèche verticale à deux pointes se dessine de haut en bas entre eux",
+    "vie": "la flèche pulse très légèrement en épaisseur (±8 %) tant qu'elle est à l'écran",
+    "mouvements": [
+      {
+        "id": "trace_ecart",
+        "declencheur": "beat 1, « hundred » (2,77 s)",
+        "description": "trait en pointillés partant du sommet d'Hyperion (y 5 %) et trait partant du sommet de General Sherman (y 27 %), tous deux vers x 86 % ; la flèche verticale à deux pointes se dessine de haut en bas à x 86 % entre les deux traits, épaisseur 0,6 % de la largeur de l'écran, couleur #292D29"
+      },
+      {
+        "id": "texte_ecart",
+        "declencheur": "beat 1, « feet » (3,12 s)",
+        "description": "carte blanche « about 100 feet » centrée à x 76 %, y 16 %, texte posé d'un bloc, taille du texte 4 % de la hauteur de l'écran"
+      },
+      {
+        "id": "pulse_ecart",
+        "declencheur": "beat 1, « shorter » (3,46 s)",
+        "description": "la flèche grossit d'environ 10 % en épaisseur puis revient à sa taille"
+      }
+    ],
+    "sortie": "disparaît d'un coup à la coupe du beat 1 au beat 2"
+  },
+  "transition_beat1_2": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c05_t004802500_plan_serre_apres_coupe.webp",
+      "niveau": "N1",
+      "a_reprendre": "coupe franche d'un plan large vers un plan serré du même décor (frame précédente : references_code/rc_n1_c05_t004802000_plan_large_avant_coupe.webp), sans fondu ni volet",
+      "a_ne_pas_reprendre": "le serpent, la carte de texte, tout contenu de ces frames"
+    },
+    "entree": "coupe franche à l'instant 4,50 s, au début du beat 2",
+    "vie": "le plan serré garde la poussée lente et l'oscillation continue de caméra",
+    "mouvements": [
+      {
+        "id": "coupe_plan_serre",
+        "declencheur": "beat 1 → 2, 4,5 s",
+        "description": "le groupe décor et arbres passe d'un coup à l'échelle ×2,8, centré sur x 56 %, y 70 % de l'image large, de sorte que le tronc de General Sherman occupe environ la moitié de la largeur de l'écran et que Hyperion reste visible, fin, au bord gauche ; tous les éléments en code du beat 1 disparaissent à la même image ; valeurs à ajuster à l'étape 3"
+      }
+    ],
+    "sortie": "le plan serré reste jusqu'à la fin du film"
+  }
+}
