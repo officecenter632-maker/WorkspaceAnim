@@ -1,0 +1,66 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 3.97,
+   "etat": "a_faire",
+   "speech": "Hyperion, the tallest known tree on Earth, rises 380 feet in Redwood National Park.",
+   "scenario": "Un séquoia côtier gigantesque domine une forêt brumeuse de Redwood National Park, plus haut que tous les arbres autour.",
+   "gestes": [],
+   "reference": {
+    "candidat": 6,
+    "frame": "t000001500.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 2,
+   "debut": 3.97,
+   "fin": 8.78,
+   "etat": "a_faire",
+   "speech": "Its whereabouts stayed unannounced, but hikers tracked it down and wore away the ground around its roots.",
+   "scenario": "Des randonneurs s'enfoncent hors sentier dans la forêt et piétinent le sol autour de la base de l'arbre.",
+   "gestes": [],
+   "reference": {
+    "candidat": 4,
+    "frame": "t000125500.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 3,
+   "debut": 8.78,
+   "fin": 11.33,
+   "etat": "a_faire",
+   "speech": "By 2022, officials had sealed off the entire zone.",
+   "scenario": "La zone est bouclée : barrière et panneau d'interdiction autour de l'arbre.",
+   "gestes": [],
+   "reference": {
+    "candidat": 6,
+    "frame": "t000006500.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 4,
+   "debut": 11.33,
+   "fin": 15.3,
+   "etat": "a_faire",
+   "speech": "Step inside today, and the penalty can reach $5,000 plus six months in jail.",
+   "scenario": "L'amende maximale et la peine maximale s'affichent à l'écran, l'entrée de la zone fermée en arrière-plan.",
+   "gestes": [],
+   "reference": {
+    "candidat": 9,
+    "frame": "t000588500.webp"
+   },
+   "assets": []
+  }
+ ]
+}
