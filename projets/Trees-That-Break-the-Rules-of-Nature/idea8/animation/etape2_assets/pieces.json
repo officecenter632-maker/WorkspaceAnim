@@ -1,0 +1,101 @@
+{
+  "decor_foret_large": {
+    "fond": null,
+    "pieces": [
+      {
+        "id": "decor_foret_large",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1 ; revient en coupe franche au début du beat 3 (9,8 s)",
+      "vie": "oscillation douce de la caméra à main levée sur tout le plan ; le halo du soleil pulse en continu (échelle ±3 %)",
+      "mouvements": [
+        {
+          "id": "bascule_vers_le_haut",
+          "pieces": [
+            "decor_foret_large"
+          ],
+          "declencheur": "beat 1, « climbs » (2,42 s)",
+          "description": "le décor suit l'arbre en bloc : la caméra bascule vers le haut, le groupe décor et arbre descend ensemble d'environ 6 % de la hauteur de l'écran, puis tient"
+        },
+        {
+          "id": "plan_qui_s_elargit",
+          "pieces": [
+            "decor_foret_large"
+          ],
+          "declencheur": "beat 3, « By » (9,8 s)",
+          "description": "le plan s'élargit : le groupe décor et arbre dézoome en bloc autour du pied de l'arbre, de l'échelle 1,15 à l'échelle 1,05, puis tient"
+        }
+      ],
+      "sortie": "remplacé par une coupe franche à 3,8 s (début du beat 2) ; reste jusqu'à la fin du film au beat 3"
+    }
+  },
+  "arbre_sherman": {
+    "fond": "#FF00FF",
+    "pieces": [
+      {
+        "id": "arbre_sherman",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, en bas de plan, cime coupée par le haut de l'écran ; revient en coupe franche au début du beat 3",
+      "vie": "la cime se balance en continu autour du pied de l'arbre, de ±0,7° ; le tronc ne bouge pas à sa base",
+      "mouvements": [
+        {
+          "id": "monte_a_la_cime",
+          "pieces": [
+            "arbre_sherman"
+          ],
+          "declencheur": "beat 1, « climbs » (2,42 s)",
+          "description": "le décor et l'arbre descendent ensemble de 6 % de la hauteur de l'écran (la caméra remonte le long du tronc) : la cime, d'abord coupée par le haut de l'écran, apparaît en entier"
+        },
+        {
+          "id": "grandit_au_mot_bigger",
+          "pieces": [
+            "arbre_sherman"
+          ],
+          "declencheur": "beat 3, « bigger » (12,86 s)",
+          "description": "l'arbre grandit de 3 % d'échelle en gardant son pied sur le sol, avec un petit rebond à l'arrivée, puis tient ; le décor ne bouge pas"
+        }
+      ],
+      "sortie": "disparaît avec le décor à la coupe franche de 3,8 s ; reste jusqu'à la fin du film au beat 3"
+    }
+  },
+  "decor_base_tronc": {
+    "fond": null,
+    "pieces": [
+      {
+        "id": "decor_base_tronc",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "apparaît par coupe franche à 3,8 s (début du beat 2), en gros plan sur le pied du tronc",
+      "vie": "oscillation douce de la caméra à main levée ; poussée lente et continue vers le tronc (échelle 1,0 à 1,06 sur tout le beat)",
+      "mouvements": [
+        {
+          "id": "se_cale_sur_36",
+          "pieces": [
+            "decor_base_tronc"
+          ],
+          "declencheur": "beat 2, « 36 » (5,21 s)",
+          "description": "la caméra se stabilise sur le pied du tronc : la poussée lente ralentit presque jusqu'à l'arrêt pour que la cote de largeur se lise bien"
+        },
+        {
+          "id": "recule_pour_le_volume",
+          "pieces": [
+            "decor_base_tronc"
+          ],
+          "declencheur": "beat 2, « 52,500 » (8,04 s)",
+          "description": "la poussée repart et le tronc glisse de 2 % de la hauteur de l'écran vers le bas, comme pour montrer toute la masse du tronc, puis tient"
+        }
+      ],
+      "sortie": "remplacé par une coupe franche à 9,8 s (début du beat 3)"
+    }
+  }
+}

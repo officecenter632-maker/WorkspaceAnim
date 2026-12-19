@@ -1,0 +1,39 @@
+{
+  "type": "imgen",
+  "projet": "Idée 8 : assets",
+  "dossier": "projets/Trees-That-Break-the-Rules-of-Nature/idea8/animation/etape2_assets/generes",
+  "taches": [
+    {
+      "id": "decor_foret_large",
+      "titre": "Décor : forêt en plan large, sans arbre principal",
+      "prompt": "Image pleine de bord à bord, sans fond uni, sans cadre : un décor complet. Format 16:9 paysage (1920x1080). CONSERVER de la référence : le style graphique (aplats, formes arrondies, buissons arrondis, petits arbres à canopée arrondie sur tronc brun, soleil rond avec halo, colline) et la palette. RETIRER de la référence : le grand arbre central, le rhinocéros, l'éléphant, les palmiers et tout animal : la scène est vide, sans arbre principal. DESCRIPTION : un paysage de forêt en plan large, de jour. Ciel et fond uni crème #ECDDA2. Une colline moutarde #DDB656 occupe la moitié basse du fond. Un soleil rond orange #E39539 avec un halo #E1C87C en haut à droite (centre à environ 86 % de la largeur et 12 % de la hauteur), accompagné d'un nuage allongé blanc. Quelques petits arbres lointains à canopée arrondie vert #97A035 avec des pastilles claires #C0C254, sur troncs bruns #8E674D, répartis à gauche (entre 3 % et 40 % de la largeur) et tout à droite (entre 84 % et 98 %), hauteur maximale 35 % de l'image ; des buissons arrondis olive #A2AC42 devant eux. Une bande d'herbe olive #A2AC42 commence à 88 % de la hauteur de l'image et descend jusqu'à 94 %, puis une bande de sol brun #90664D de 94 % à 100 %. ZONE À LAISSER DÉGAGÉE : entre 48 % et 76 % de la largeur, aucun arbre, aucun buisson haut, seulement la colline, le ciel et l'herbe, car un grand arbre sera posé là plus tard avec son pied à 62 % de la largeur sur la ligne d'herbe. Style : illustration vectorielle plate en aplats nets, formes géométriques arrondies, pas de dégradé, pas d'ombre portée, pas de contour noir, comme la référence. Interdits : aucun texte, aucune lettre, aucun chiffre dans l'image ; aucun logo, aucun badge, aucun bandeau ; aucune personne, aucun personnage, aucun animal ; aucune ressemblance avec une œuvre ou une marque réelle ; aucune image animée, une seule image fixe, immobile, sans flou de mouvement.",
+      "references": [
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea8/animation/etape2_assets/references/c06_t005019500.webp"
+      ],
+      "depend_de": [],
+      "desactive": false
+    },
+    {
+      "id": "arbre_sherman",
+      "titre": "Séquoia géant General Sherman, entier",
+      "prompt": "Fond uni #FF00FF (magenta), aplat parfait, aucun dégradé, aucune ombre, aucun sol, aucune herbe, l'arbre entier avec de la marge ; la couleur #FF00FF n'apparaît nulle part dans l'arbre, même approchée. Format grande image 16:9 paysage (1920x1080). CONSERVER de la référence : le style des arbres (canopées en pastilles arrondies vert #97A035 avec reflets clairs #C0C254, tronc brun #8E674D avec texture de petits rectangles brun foncé #7F584A) et la palette. REMPLACER : l'arbre de la référence par un séquoia géant isolé, vu de profil strict, sans animal ni autre arbre. DESCRIPTION : un seul séquoia géant, très haut et très massif, parfaitement vertical et centré horizontalement dans l'image. Il occupe 92 % de la hauteur de l'image : le sommet est à 4 % du haut, le pied à 96 % (4 % de marge sous le pied, le pied s'arrête net, sans sol). Le tronc est un grand fût droit, légèrement conique, avec un pied évasé à la base (racines épaisses) ; la largeur du pied est d'environ 13 % de la hauteur de l'arbre, un fût fin et très élancé en haut. Le tronc est couvert de la texture verticale de rectangles brun foncé #7F584A sur fond brun #8E674D (comme la référence). Aucune branche dans les deux tiers du bas. Dans le tiers du haut seulement, quelques branches brunes courtes et horizontales portent des touffes arrondies en forme de pastilles vert #97A035 avec des reflets clairs #C0C254, formant une cime arrondie dont la largeur totale est d'environ 22 % de la hauteur de l'arbre. COULEURS : fond crème #ECDDA2, colline moutarde #DDB656, herbe olive #A2AC42, sol brun #90664D, tronc brun #8E674D, texture de tronc brun foncé #7F584A, feuillage vert #97A035, reflets de feuillage vert clair #C0C254, soleil orange #E39539, halo du soleil #E1C87C. Les couleurs sont celles de la référence. Style : illustration vectorielle plate en aplats nets, formes géométriques arrondies, pas de dégradé, pas d'ombre portée, pas de contour noir, comme la référence. Pose : l'arbre est immobile, entier, d'un seul bloc. Une seule pièce, aucun autre objet dans l'image. Interdits : aucun texte, aucune lettre, aucun chiffre dans l'image ; aucun logo, aucun badge, aucun bandeau ; aucune personne, aucun personnage, aucun animal ; aucune ressemblance avec une œuvre ou une marque réelle ; aucune image animée, une seule image fixe, immobile, sans flou de mouvement.",
+      "references": [
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea8/animation/etape2_assets/references/c06_t005035000.webp",
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea8/animation/etape2_assets/references/c06_t005019500.webp"
+      ],
+      "depend_de": [],
+      "desactive": false
+    },
+    {
+      "id": "decor_base_tronc",
+      "titre": "Décor : pied du tronc du séquoia en gros plan",
+      "prompt": "Image pleine de bord à bord, sans fond uni, sans cadre : un décor complet. Format 16:9 paysage (1920x1080). RÉFÉRENCES : la première référence (forêt avec de gros troncs au pied évasé, à gauche) ne sert que pour la composition d'un gros tronc dont on voit le pied évasé et les racines ; ignorer ses personnages, ses animaux, ses étiquettes orange et son texte, et ne pas reprendre ses couleurs ni son rendu avec dégradés. La deuxième référence (séquoias en aplats) donne le style graphique exact (aplats, formes arrondies, tronc brun à texture de petits rectangles) et la palette. DESCRIPTION : gros plan sur le pied d'un séquoia géant, de profil, sans personne ni animal. Le tronc monte du bas jusqu'en haut de l'image et la dépasse. Il est décalé vers la droite : à la hauteur de 72 % de l'image il occupe de 44 % à 90 % de la largeur (pied très évasé, racines épaisses qui s'étalent sur l'herbe), et plus haut il s'affine pour occuper de 50 % à 86 % de la largeur au bord supérieur. Les bords gauche et droit du tronc sont nets et bien visibles. Le tronc est brun #8E674D avec une texture verticale de petits rectangles brun foncé #7F584A, quelques sillons verticaux plus longs, sans détail fin. À gauche du tronc (de 0 % à 42 % de la largeur), la zone est calme : fond crème #ECDDA2, une colline moutarde #DDB656 basse, quelques silhouettes de petits arbres lointains vert #97A035 et de buissons olive #A2AC42, rien de chargé. Le sol : une bande d'herbe olive #A2AC42 de 84 % à 92 % de la hauteur, puis une bande de sol brun #90664D de 92 % à 100 %. COULEURS : fond crème #ECDDA2, colline moutarde #DDB656, herbe olive #A2AC42, sol brun #90664D, tronc brun #8E674D, texture de tronc brun foncé #7F584A, feuillage vert #97A035, reflets de feuillage vert clair #C0C254, soleil orange #E39539, halo du soleil #E1C87C. Style : illustration vectorielle plate en aplats nets, formes géométriques arrondies, pas de dégradé, pas d'ombre portée, pas de contour noir, comme la référence. Pose : immobile, une seule image fixe. Interdits : aucun texte, aucune lettre, aucun chiffre dans l'image ; aucun logo, aucun badge, aucun bandeau ; aucune personne, aucun personnage, aucun animal ; aucune ressemblance avec une œuvre ou une marque réelle ; aucune image animée, une seule image fixe, immobile, sans flou de mouvement.",
+      "references": [
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea8/animation/etape2_assets/references/c01_t000127000.webp",
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea8/animation/etape2_assets/references/c06_t005035000.webp"
+      ],
+      "depend_de": [],
+      "desactive": false
+    }
+  ]
+}

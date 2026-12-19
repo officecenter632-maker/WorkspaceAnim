@@ -1,0 +1,25 @@
+{
+  "idee": 8,
+  "passe_1": {
+    "faite": false,
+    "angle": "contenu : listing face au speech et aux frames",
+    "date": null,
+    "mises_a_jour": [],
+    "non_verifie": []
+  },
+  "passe_2": {
+    "faite": false,
+    "angle": "simulation beat par beat et technique",
+    "date": null,
+    "mises_a_jour": [],
+    "non_verifie": []
+  },
+  "decisions_fermees": [
+    "D1 : le décor de forêt et l'arbre entier sont réutilisés au beat 3 sans génération de plus ; le beat 2 a son propre décor de gros plan.",
+    "D2 : les deux transitions sont des coupes franches (comme la coupe vue dans le candidat 06 entre les frames 5032500 et 5033000), la caméra oscille sans saut.",
+    "D3 : fond magenta #FF00FF pour l'arbre : son feuillage est vert (#97A035, #C0C254), ce qui exclut le vert ; aucune couleur proche du magenta dans l'arbre.",
+    "D4 : l'arbre est un seul bloc (aucune partie mobile par rapport à une autre : le balancement et la montée sont faits en bloc), donc aucune pièce détachée ; il n'y a aucun personnage, donc aucun visage.",
+    "D5 : aucun texte dans les images ; les mots affichés viennent du speech (Height, roughly, 275, over 36 feet, Wood volume, about 52,500 cubic feet, Largest single-stem tree on Earth, by volume).",
+    "D6 : cadrage commun du beat 1 et du beat 3 : le pied de l'arbre est à 62 % de la largeur du décor, sur la ligne d'herbe à 88 % de sa hauteur ; la caméra zoome autour de ce point (échelle 1,31 au début du beat 1, 1,05 au beat 3) pour que le bord du décor ne soit jamais visible."
+  ]
+}

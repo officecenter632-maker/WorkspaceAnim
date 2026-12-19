@@ -1,0 +1,139 @@
+{
+  "_convention": "Un bloc par élément en code et par transition. Aucune durée n'est écrite : l'animateur (étape 3) les calcule. Gauche et droite sont les côtés de l'image.",
+  "cote_hauteur": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c01_t000127000_etiquettes.webp",
+      "niveau": "N1",
+      "a_reprendre": "orange #D28F0B des étiquettes, formes simples à coins droits, aplat sans ombre",
+      "a_ne_pas_reprendre": "les textes, les valeurs et la forme en rectangle des étiquettes : ici c'est un trait avec deux repères"
+    },
+    "entree": "apparaît après la bascule de la caméra : le trait se dessine du pied de l'arbre vers la cime, au mot « roughly »",
+    "vie": "les deux repères du bout palpitent en continu (échelle ±4 %) ; le trait reste collé au tronc quand la caméra oscille",
+    "mouvements": [
+      {
+        "id": "trace_de_bas_en_haut",
+        "declencheur": "beat 1, « roughly » (2,76 s)",
+        "description": "le trait vertical orange #D28F0B (épaisseur 0,5 % de la hauteur de l'écran) se dessine du pied de l'arbre (y 94 %) vers la cime (y 4 %), à x 51 % de l'écran, avec un repère horizontal court à chaque bout ; il se termine quand le nombre de la fiche atteint 275"
+      }
+    ],
+    "sortie": "disparaît à la coupe franche de 3,8 s (début du beat 2)"
+  },
+  "fiche_hauteur": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c06_t005022000_fiche.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte blanche à coins arrondis posée contre le bord gauche de l'écran, texte noir #0C0F0E en gras, police sans empattement arrondie, ombre légère sous la carte",
+      "a_ne_pas_reprendre": "le logo de la chaîne, tout texte et tout chiffre de la frame, la puce « • » de la frame"
+    },
+    "entree": "la carte glisse depuis le bord gauche de l'écran vers sa place au mot « 275 »",
+    "vie": "la carte flotte en continu d'environ 0,4 % de la hauteur de l'écran vers le haut et le bas",
+    "mouvements": [
+      {
+        "id": "compte_jusqu_a_275",
+        "declencheur": "beat 1, « 275 » (3,11 s)",
+        "description": "le nombre dans la carte défile de 0 jusqu'à 275, le texte final lit « Height: roughly 275 feet » ; le mot « roughly » est écrit en plus petit à gauche du nombre ; le nombre est en gras, plus grand que les mots autour ; il se fige sur 275"
+      }
+    ],
+    "sortie": "disparaît à la coupe franche de 3,8 s"
+  },
+  "cote_largeur": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c01_t000127000_etiquettes.webp",
+      "niveau": "N1",
+      "a_reprendre": "étiquette orange #D28F0B avec texte crème #FDF7D1 en gras, coins droits, aplat sans ombre",
+      "a_ne_pas_reprendre": "le texte, les valeurs « 440 lbs » et « HEIGHT », les rectangles empilés à gauche"
+    },
+    "entree": "le trait de cote se dessine depuis le milieu du tronc vers les deux bords au mot « 36 »",
+    "vie": "les deux flèches du bout palpitent en continu (échelle ±4 %) ; le trait reste collé au tronc quand la caméra oscille",
+    "mouvements": [
+      {
+        "id": "trace_la_largeur",
+        "declencheur": "beat 2, « 36 » (5,21 s)",
+        "description": "un trait horizontal crème #FDF7D1 (épaisseur 0,5 % de la hauteur de l'écran) avec une pointe de flèche à chaque bout s'étire depuis le centre du tronc vers les deux bords gauche et droit du pied du tronc, à la hauteur de 72 % de l'écran ; ensuite l'étiquette orange #D28F0B centrée au-dessus du trait, avec le texte crème « over 36 feet », apparaît en grossissant de 0 à sa taille, avec un petit rebond"
+      }
+    ],
+    "sortie": "disparaît à la coupe franche de 9,8 s (début du beat 3)"
+  },
+  "fiche_volume": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c06_t005022000_fiche.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte blanche à coins arrondis posée contre le bord gauche de l'écran, texte noir #0C0F0E en gras, police sans empattement arrondie, ombre légère sous la carte",
+      "a_ne_pas_reprendre": "le logo de la chaîne, tout texte et tout chiffre de la frame, la puce « • » de la frame"
+    },
+    "entree": "la carte glisse depuis le bord gauche de l'écran vers sa place au mot « 52,500 »",
+    "vie": "la carte flotte en continu d'environ 0,4 % de la hauteur de l'écran vers le haut et le bas",
+    "mouvements": [
+      {
+        "id": "compte_jusqu_a_52500",
+        "declencheur": "beat 2, « 52,500 » (8,04 s)",
+        "description": "la carte affiche deux lignes : « Wood volume: » puis « about 52,500 cubic feet » ; le nombre de la deuxième ligne défile de 0 jusqu'à 52,500 (virgule des milliers) et se fige ; « cubic feet » est écrit à la suite du nombre"
+      }
+    ],
+    "sortie": "disparaît à la coupe franche de 9,8 s"
+  },
+  "fiche_record": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c09_t005131000_fiche.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte blanche #FCFFFC à coins arrondis, texte noir en gras, grande carte en haut de l'écran",
+      "a_ne_pas_reprendre": "le texte « Heigth: 16 feet (5 meters) », la puce, la place à droite (ici la carte est à gauche)"
+    },
+    "entree": "la carte glisse depuis le bord gauche de l'écran vers sa place au mot « volume »",
+    "vie": "la carte flotte en continu d'environ 0,4 % de la hauteur de l'écran vers le haut et le bas",
+    "mouvements": [
+      {
+        "id": "affiche_le_record",
+        "declencheur": "beat 3, « volume » (10,14 s)",
+        "description": "la carte affiche en gras « Largest single-stem tree on Earth » sur deux lignes, avec dessous en plus petit « by volume », écrit lettre par lettre de gauche à droite"
+      },
+      {
+        "id": "souligne_single_stem",
+        "declencheur": "beat 3, « single-stem » (11,16 s)",
+        "description": "un trait orange #D28F0B (épaisseur 0,4 % de la hauteur de l'écran) se dessine de gauche à droite sous les mots « single-stem » dans la carte, puis reste"
+      },
+      {
+        "id": "tampon_bigger",
+        "declencheur": "beat 3, « bigger » (12,86 s)",
+        "description": "la carte grossit de 4 % depuis son coin haut gauche puis revient à sa taille avec un petit rebond ; le trait reste en place"
+      }
+    ],
+    "sortie": "reste jusqu'à la fin du film"
+  },
+  "transition_1_2": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c06_t005032500_avant_coupe.webp",
+      "niveau": "N1",
+      "a_reprendre": "coupe franche d'un plan large à un plan serré, sans fondu ni volet (comme l'enchaînement avec la frame apres_coupe)",
+      "a_ne_pas_reprendre": "les personnages et animaux de ces frames"
+    },
+    "entree": "coupe franche à 3,8 s : le plan large de la forêt est remplacé par le gros plan du pied du tronc ; la caméra continue d'osciller sans saut",
+    "vie": "sans objet : instantanée, la caméra oscille avant, pendant et après",
+    "mouvements": [
+      {
+        "id": "coupe_vers_la_base",
+        "declencheur": "beat 1 → 2, 3,8 s",
+        "description": "à 3,8 s l'image passe d'un coup du décor forêt avec l'arbre au décor du pied du tronc ; toutes les fiches du beat 1 disparaissent en même temps"
+      }
+    ],
+    "sortie": "sans objet"
+  },
+  "transition_2_3": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c06_t005033000_apres_coupe.webp",
+      "niveau": "N1",
+      "a_reprendre": "coupe franche d'un plan à un autre, sans fondu ni volet",
+      "a_ne_pas_reprendre": "les personnages et animaux de cette frame"
+    },
+    "entree": "coupe franche à 9,8 s : le gros plan du pied du tronc est remplacé par le plan large de la forêt avec l'arbre entier ; la caméra continue d'osciller sans saut",
+    "vie": "sans objet : instantanée, la caméra oscille avant, pendant et après",
+    "mouvements": [
+      {
+        "id": "coupe_vers_l_arbre_entier",
+        "declencheur": "beat 2 → 3, 9,8 s",
+        "description": "à 9,8 s l'image passe d'un coup du décor du pied du tronc au décor forêt avec l'arbre entier ; la cote et la fiche du beat 2 disparaissent en même temps"
+      }
+    ],
+    "sortie": "sans objet"
+  }
+}
