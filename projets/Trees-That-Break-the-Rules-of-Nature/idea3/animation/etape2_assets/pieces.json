@@ -1,0 +1,118 @@
+{
+ "decor_clairiere": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_clairiere",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image du beat 1",
+   "vie": "oscillation continue de la caméra ; dérive lente du décor en bloc vers la gauche d'environ 1 % de la largeur sur les beats 1 et 2",
+   "mouvements": [
+    {
+     "id": "derive_decor",
+     "pieces": [
+      "decor_clairiere"
+     ],
+     "declencheur": "beat 1, début du plan (0,00 s)",
+     "description": "le décor dérive lentement en bloc vers la gauche, d'environ 1 % de la largeur, et poursuit ce mouvement au beat 2 avec ce qui est posé dessus"
+    }
+   ],
+   "sortie": "coupe franche à la transition du beat 2 → 3"
+  }
+ },
+ "arbre_hyperion": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "arbre_hyperion",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image à 60 % de sa hauteur, base posée au sol",
+   "vie": "balancement léger de la cime d'environ ±0,6° autour de la base",
+   "mouvements": [
+    {
+     "id": "pousse",
+     "pieces": [
+      "arbre_hyperion"
+     ],
+     "declencheur": "beat 1, « Hyperion » (0,33 s)",
+     "description": "l'arbre s'étire vers le haut d'un seul bloc, base posée au sol sans bouger, de 60 % à 100 % de sa hauteur, puis reste tenu avec un petit rebond à l'arrivée"
+    },
+    {
+     "id": "balance_cime",
+     "pieces": [
+      "arbre_hyperion"
+     ],
+     "declencheur": "beat 1, « tall » (2,67 s)",
+     "description": "la cime balance d'environ 2° vers la droite de l'image puis revient, autour de la base, comme sous l'effet du vent"
+    },
+    {
+     "id": "grandit",
+     "pieces": [
+      "arbre_hyperion"
+     ],
+     "declencheur": "beat 3, « growing » (9,48 s)",
+     "description": "l'arbre s'étire vers le haut d'un seul bloc, base posée au sol sans bouger, de 85 % à 100 % de sa hauteur, avec un petit rebond à l'arrivée"
+    }
+   ],
+   "sortie": "disparaît à la coupe franche entre les beats, et réapparaît au début des beats 2 et 3 avec le même asset ; reste jusqu'à la fin du beat 3"
+  }
+ },
+ "statue_liberte": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "statue_liberte",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "monte depuis le bas de l'écran au mot « Statue » (3,34 s)",
+   "vie": "léger gonflement continu de 1,00 à 1,02 de la taille, autour du bas du piédestal",
+   "mouvements": [
+    {
+     "id": "monte_statue",
+     "pieces": [
+      "statue_liberte"
+     ],
+     "declencheur": "beat 2, « Statue » (3,34 s)",
+     "description": "la statue monte d'un seul bloc depuis sous le bord bas de l'écran jusqu'à sa place, le bas du piédestal sur la ligne de sol, avec un petit rebond à l'arrivée"
+    }
+   ],
+   "sortie": "disparaît à la coupe franche de la transition vers le beat 3"
+  }
+ },
+ "decor_aube": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_aube",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la coupe franche du beat 2 → 3",
+   "vie": "oscillation continue de la caméra ; dérive lente du décor en bloc vers la droite d'environ 1 % de la largeur",
+   "mouvements": [
+    {
+     "id": "derive_decor",
+     "pieces": [
+      "decor_aube"
+     ],
+     "declencheur": "beat 3, début du plan (7,80 s)",
+     "description": "le décor dérive lentement en bloc vers la droite, d'environ 1 % de la largeur, pendant tout le beat, avec l'arbre posé dessus"
+    }
+   ],
+   "sortie": "reste jusqu'à la fin du film"
+  }
+ }
+}

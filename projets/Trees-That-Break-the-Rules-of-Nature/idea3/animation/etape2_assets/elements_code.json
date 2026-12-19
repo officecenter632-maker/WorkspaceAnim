@@ -1,0 +1,129 @@
+{
+ "_convention": "gauche et droite = côtés de l'image ; aucune durée écrite (l'animateur les calcule à partir des instants du speech) ; instants = début du beat + rang du mot × temps par mot",
+ "carton_nom_hyperion": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c05_t000115000_carton_donnees.webp",
+   "niveau": "N1",
+   "a_reprendre": "carton blanc #F8F8FC à coins arrondis, texte sombre #000007 en gras aligné à gauche",
+   "a_ne_pas_reprendre": "le texte de la frame, les chiffres et le logo de la chaîne"
+  },
+  "entree": "tombe d'en haut au mot « Hyperion » (0,33 s)",
+  "vie": "flottaison verticale douce d'environ ±0,5 % de la hauteur",
+  "mouvements": [
+   {
+    "id": "texte_nom",
+    "declencheur": "beat 1, « Hyperion » (0,33 s)",
+    "description": "le mot « Hyperion » s'écrit lettre par lettre de gauche à droite pendant la chute du carton"
+   }
+  ],
+  "sortie": "disparaît à la coupe franche de la transition vers le beat 2"
+ },
+ "carton_hauteur_380": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c05_t000115000_carton_donnees.webp",
+   "niveau": "N1",
+   "a_reprendre": "carton blanc #F8F8FC à coins arrondis, texte sombre #000007 en gras aligné à gauche",
+   "a_ne_pas_reprendre": "le texte de la frame, les chiffres et le logo de la chaîne"
+  },
+  "entree": "glisse depuis la droite au mot « 380 » (2,00 s)",
+  "vie": "flottaison verticale douce d'environ ±0,5 % de la hauteur",
+  "mouvements": [
+   {
+    "id": "texte_hauteur",
+    "declencheur": "beat 1, « 380 » (2,00 s)",
+    "description": "le texte « 380 feet » s'écrit lettre par lettre de gauche à droite pendant que le carton glisse en place, et il est complet à la fin du mot « feet »"
+   }
+  ],
+  "sortie": "disparaît à la coupe franche de la transition vers le beat 2"
+ },
+ "ligne_niveau_arbre": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t000159500_cote_mesure.webp",
+   "niveau": "N1",
+   "a_reprendre": "cote verticale : trait sombre fin avec flèche à chaque bout, traits d'appel clairs, texte sombre gras tourné le long du trait",
+   "a_ne_pas_reprendre": "le texte et les chiffres de la frame, le logo de la chaîne"
+  },
+  "entree": "se trace de la cime de l'arbre vers la gauche au mot « tops » (5,74 s)",
+  "vie": "léger scintillement de l'opacité d'environ ±5 %",
+  "mouvements": [
+   {
+    "id": "trace_niveau",
+    "declencheur": "beat 2, « tops » (5,74 s)",
+    "description": "un trait fin horizontal sombre se dessine depuis la cime de l'arbre vers la gauche jusqu'au-dessus de la statue, sans texte, pour montrer que la statue reste sous ce niveau"
+   }
+  ],
+  "sortie": "disparaît à la coupe franche de la transition vers le beat 3"
+ },
+ "cote_statue": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t000159500_cote_mesure.webp",
+   "niveau": "N1",
+   "a_reprendre": "cote verticale : trait sombre fin avec flèche à chaque bout, traits d'appel clairs, texte sombre gras tourné le long du trait",
+   "a_ne_pas_reprendre": "le texte et les chiffres de la frame, le logo de la chaîne"
+  },
+  "entree": "se trace de bas en haut au mot « 305 » (7,11 s)",
+  "vie": "léger scintillement de l'opacité d'environ ±5 %",
+  "mouvements": [
+   {
+    "id": "trace_cote",
+    "declencheur": "beat 2, « 305 » (7,11 s)",
+    "description": "le trait vertical se dessine du bas du piédestal jusqu'à la pointe de la flamme, une flèche à chaque bout, puis le texte « 305 feet » apparaît tourné le long du trait"
+   }
+  ],
+  "sortie": "disparaît à la coupe franche de la transition vers le beat 3"
+ },
+ "carton_age": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c05_t000115000_carton_donnees.webp",
+   "niveau": "N1",
+   "a_reprendre": "carton blanc #F8F8FC à coins arrondis, texte sombre #000007 en gras aligné à gauche",
+   "a_ne_pas_reprendre": "le texte de la frame, les chiffres et le logo de la chaîne"
+  },
+  "entree": "tombe d'en haut au mot « 600 » (10,15 s)",
+  "vie": "flottaison verticale douce d'environ ±0,5 % de la hauteur",
+  "mouvements": [
+   {
+    "id": "texte_age",
+    "declencheur": "beat 3, « 600 » (10,15 s)",
+    "description": "le texte « 600 to 800 years » s'écrit lettre par lettre de gauche à droite pendant la chute du carton, et il est complet à la fin du mot « years »"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin du beat 3"
+ },
+ "transition_1_2": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t000153500_coupe_franche.webp",
+   "niveau": "N1",
+   "a_reprendre": "changement de plan net, sans effet, entre deux décors",
+   "a_ne_pas_reprendre": "le contenu des plans de la frame"
+  },
+  "entree": "coupe à 3,00 s, au début du mot « The »",
+  "vie": "aucune (coupe franche)",
+  "mouvements": [
+   {
+    "id": "coupe_1_2",
+    "declencheur": "beat 1 → 2, 3,00 s",
+    "description": "le plan du beat 1 est remplacé net par le plan du beat 2, sans fondu ni glissement, et les cartons du beat 1 disparaissent avec lui"
+   }
+  ],
+  "sortie": "terminée dès que le plan du beat 2 est affiché"
+ },
+ "transition_2_3": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t000153500_coupe_franche.webp",
+   "niveau": "N1",
+   "a_reprendre": "changement de plan net, sans effet, entre deux décors",
+   "a_ne_pas_reprendre": "le contenu des plans de la frame"
+  },
+  "entree": "coupe à 7,80 s, au début du mot « Experts »",
+  "vie": "aucune (coupe franche)",
+  "mouvements": [
+   {
+    "id": "coupe_2_3",
+    "declencheur": "beat 2 → 3, 7,80 s",
+    "description": "le plan du beat 2 est remplacé net par le plan du beat 3, sans fondu ni glissement, et les éléments du beat 2 disparaissent avec lui"
+   }
+  ],
+  "sortie": "terminée dès que le plan du beat 3 est affiché"
+ }
+}

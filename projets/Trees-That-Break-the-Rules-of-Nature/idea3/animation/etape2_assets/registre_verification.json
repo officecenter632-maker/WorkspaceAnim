@@ -1,0 +1,18 @@
+{
+ "idee": 3,
+ "passe_1": {
+  "faite": false,
+  "angle": "contrôle automatique : outils/check_etape2.py",
+  "date": null,
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "passe_2": {
+  "faite": false,
+  "angle": "relecture ciblée beat par beat",
+  "date": null,
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "decisions_fermees": []
+}

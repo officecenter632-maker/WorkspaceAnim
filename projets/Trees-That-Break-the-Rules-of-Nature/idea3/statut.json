@@ -12,13 +12,35 @@
    "fin": 3.0,
    "etat": "a_faire",
    "speech": "Meet Hyperion, a coast redwood roughly 380 feet tall.",
-   "scenario": "",
-   "gestes": [],
+   "scenario": "Dans une clairière, un séquoia géant s'élève jusqu'en haut de l'écran ; un carton donne son nom, Hyperion, puis un carton donne sa hauteur, 380 feet.",
+   "gestes": [
+    {
+     "t": 0.33,
+     "mot": "Hyperion",
+     "qui": "arbre_hyperion",
+     "quoi": "l'arbre s'étire vers le haut"
+    },
+    {
+     "t": 0.33,
+     "mot": "Hyperion",
+     "qui": "carton_nom_hyperion",
+     "quoi": "le carton tombe, le texte s'écrit"
+    },
+    {
+     "t": 2.0,
+     "mot": "380",
+     "qui": "carton_hauteur_380",
+     "quoi": "le carton glisse depuis la droite"
+    }
+   ],
    "reference": {
     "candidat": 7,
-    "frame": ""
+    "frame": "t005019000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_clairiere",
+    "arbre_hyperion"
+   ]
   },
   {
    "n": 2,
@@ -26,13 +48,36 @@
    "fin": 7.8,
    "etat": "a_faire",
    "speech": "The Statue of Liberty, pedestal and torch included, tops out at only 305 feet.",
-   "scenario": "",
-   "gestes": [],
+   "scenario": "À côté du séquoia, la Statue de la Liberté est plus petite ; un trait de niveau part de la cime de l'arbre, une cote verticale affiche 305 feet.",
+   "gestes": [
+    {
+     "t": 3.34,
+     "mot": "Statue",
+     "qui": "statue_liberte",
+     "quoi": "la statue monte du bas de l'écran"
+    },
+    {
+     "t": 5.74,
+     "mot": "tops",
+     "qui": "ligne_niveau_arbre",
+     "quoi": "le trait part de la cime vers la gauche"
+    },
+    {
+     "t": 7.11,
+     "mot": "305",
+     "qui": "cote_statue",
+     "quoi": "la cote se trace de bas en haut, le texte apparaît"
+    }
+   ],
    "reference": {
     "candidat": 2,
-    "frame": ""
+    "frame": "t000161500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_clairiere",
+    "arbre_hyperion",
+    "statue_liberte"
+   ]
   },
   {
    "n": 3,
@@ -40,13 +85,29 @@
    "fin": 11.5,
    "etat": "a_faire",
    "speech": "Experts estimate it has been growing for 600 to 800 years.",
-   "scenario": "",
-   "gestes": [],
+   "scenario": "Sur une rive à l'aube, le séquoia géant grandit encore ; un carton affiche l'âge estimé, 600 to 800 years.",
+   "gestes": [
+    {
+     "t": 9.48,
+     "mot": "growing",
+     "qui": "arbre_hyperion",
+     "quoi": "l'arbre grandit d'un bloc"
+    },
+    {
+     "t": 10.15,
+     "mot": "600",
+     "qui": "carton_age",
+     "quoi": "le carton tombe, le texte s'écrit"
+    }
+   ],
    "reference": {
     "candidat": 5,
-    "frame": ""
+    "frame": "t000115000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_aube",
+    "arbre_hyperion"
+   ]
   }
  ]
 }
