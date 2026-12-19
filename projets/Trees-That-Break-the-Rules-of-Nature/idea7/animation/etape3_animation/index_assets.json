@@ -12,5 +12,12 @@
     "pieces": {
       "sequoia_geant": "assets/sequoia_geant/sequoia_geant.svg"
     }
+  },
+  "redwood_cotier": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "redwood_cotier": "assets/redwood_cotier/redwood_cotier.svg"
+    }
   }
 }
