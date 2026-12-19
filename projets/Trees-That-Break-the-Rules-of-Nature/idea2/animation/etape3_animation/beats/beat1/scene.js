@@ -16,9 +16,9 @@
       var PL = 'position:absolute;left:0;top:0;width:' + A.L + 'px;height:' + A.H + 'px;';
       c2 = A.el('div', PL, bloc); c1 = A.el('div', PL, bloc);
       n2 = A.creerNaturaliste(c2, { asset: 'naturaliste_2', ancre: { x: 605, y: 810 }, hauteurSource: 946,
-        place: { x: 0.36, y: 0.88, h: 0.58 }, phase: 2.1, clignement: { periode: 3.4, phase: 1.7 } });
+        place: { x: 0.24, y: 0.88, h: 0.58 }, phase: 2.1, periodeMarche: 1.28, repos: { bras_g: 8.6, bras_d: -9.7 }, clignement: { periode: 3.4, phase: 1.7 } });
       n1 = A.creerNaturaliste(c1, { asset: 'naturaliste_1', ancre: { x: 794, y: 770 }, hauteurSource: 977,
-        place: { x: 0.52, y: 0.90, h: 0.62 }, phase: 0, clignement: { periode: 3.0, phase: 0.4 } });
+        place: { x: 0.40, y: 0.90, h: 0.62 }, phase: 0, periodeMarche: 1.4, repos: { bras_g: 5.9, bras_d: -9.0 }, clignement: { periode: 3.0, phase: 0.4 } });
       /* couche code : calendrier (x 9 %, y 12 %, hauteur 15 %) puis bandeau (x 55 %, y 8 %, hauteur 7 %) */
       calendrier = A.creerCalendrier(code, { cx: 0.09 * A.L, cy: 0.12 * A.H, h: 0.15 * A.H, texte: '2006',
         t0: 0.32, d: 0.7, sortie: { t0: T_TRANS, d: D_TRANS } });
@@ -30,14 +30,12 @@
       /* poussée lente : 105 % -> 108 % sur le beat (la caméra oscille en plus, sans saut) */
       A.camera(t, 1.05 + 0.03 * A.clamp(t / 4.1, 0, 1));
       A.transitionVerticale(bloc, t, T_TRANS, D_TRANS, 'sortie');
-      /* marche vers la droite : les deux naturalistes avancent d'environ 9 % de la largeur sur le beat ; ils marchent déjà à l'ouverture */
-      var av = A.clamp(t / 4.1, 0, 1);
-      c1.style.transform = 'translateX(' + (0.09 * A.L * (av - 0.5)) + 'px)';
-      c2.style.transform = 'translateX(' + (0.09 * A.L * (av - 0.5)) + 'px)';
-      /* « trekked » (1,26 s) : la marche s'affirme (amplitude 0,75 -> 1) ; « Redwood » (3,15 s) : la tête de naturaliste_2 se lève un peu et sa bouche s'ouvre */
-      var marche = 0.75 + 0.25 * A.clamp((t - 1.26) / 0.4, 0, 1);
-      n1.maj(t, { marche: marche, tete: -2 * A.clamp((t - 3.15) / 0.4, 0, 1) });
-      n2.maj(t, { marche: marche, tete: A.geste(t, 3.0, 0.4, 0, -10), bouche: t >= 3.15 && t < 3.8 ? 1 : 0 });
+      /* marche vers la droite à vitesse constante (95 px/s), réglée sur la longueur du pas pour que les pieds ne glissent pas */
+      var dx = 95 * t;
+      c1.style.transform = 'translateX(' + dx + 'px)'; c2.style.transform = 'translateX(' + dx + 'px)';
+      /* « Redwood » (3,15 s) : la tête de naturaliste_2 se lève un peu et sa bouche s'ouvre ; naturaliste_1 lève à peine la tête */
+      n1.maj(t, { marche: 1, tete: -2 * A.clamp((t - 3.15) / 0.4, 0, 1) });
+      n2.maj(t, { marche: 1, tete: A.geste(t, 3.0, 0.4, 0, -10), bouche: t >= 3.15 && t < 3.8 ? 1 : 0 });
       calendrier.maj(t); bandeau.maj(t);
     }
   });

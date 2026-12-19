@@ -43,18 +43,23 @@
          bras_g, bras_d (deg ajoutés, négatif = lève le bras vers l'avant), bouche (0 fermée .. 1 ouverte), regard {x,y} en px de planche */
       maj: function (t, e) {
         e = e || {};
-        var k = e.marche || 0, cyc = TAU * t / 1.0 + ph;
+        var k = e.marche || 0, c = TAU * t / (cfg.periodeMarche || 1.4) + ph;
         var resp = 1 + 0.01 * Math.sin(TAU * t / 3.6 + ph);
-        /* marche : jambes en opposition (±15°), bras en contre-balancement (±14°), rebond du corps de 1,5 % de la hauteur */
-        var bond = -Math.abs(Math.sin(cyc / 2)) * 0.015 * hSrc * k;
+        /* marche : les jambes balancent en opposition (±8°) autour de la hanche ; la jambe qui avance se lève un peu (le pied ne traîne pas) ;
+           le corps est le plus haut quand les jambes sont droites et le plus bas quand elles sont écartées ; il penche de 2,5° vers l'avant.
+           La vitesse de déplacement est réglée par la scène pour que le pied posé ne glisse pas (pas = 2 x longueur de jambe x sin 8°). */
+        var A_J = 8 * k, lift = 16, bond = -Math.abs(Math.cos(c)) * 0.012 * hSrc * k;
+        var avG = Math.max(0, -Math.cos(c)), avD = Math.max(0, Math.cos(c));
         sway.style.transform = 'translate(0,' + bond + 'px) rotate(' + (1 * Math.sin(TAU * t / 5.5 + ph * 1.7)) + 'deg)';
-        jg.style.transform = 'rotate(' + (15 * k * Math.sin(cyc)) + 'deg)';
-        jd.style.transform = 'rotate(' + (-15 * k * Math.sin(cyc)) + 'deg)';
-        haut.style.transform = 'scale(1,' + resp + ') rotate(' + (e.torse || 0) + 'deg)';
-        var repos = 1.6 * Math.sin(TAU * t / 4.1 + ph + 1);
-        bg.style.transform = 'rotate(' + ((e.bras_g || 0) + (-14 * k * Math.sin(cyc)) + (1 - k) * repos) + 'deg)';
-        bd.style.transform = 'rotate(' + ((e.bras_d || 0) + (14 * k * Math.sin(cyc)) + (1 - k) * repos * -1) + 'deg)';
-        tete.style.transform = 'rotate(' + ((e.tete || 0) + 1.2 * Math.sin(TAU * t / 3.6 + ph - 0.7) + 1.5 * k * Math.sin(cyc * 2)) + 'deg)';
+        jg.style.transform = 'translate(0,' + (-lift * k * avG) + 'px) rotate(' + (A_J * Math.sin(c)) + 'deg)';
+        jd.style.transform = 'translate(0,' + (-lift * k * avD) + 'px) rotate(' + (-A_J * Math.sin(c)) + 'deg)';
+        haut.style.transform = 'scale(1,' + resp + ') rotate(' + ((e.torse || 0) + 2.5 * k) + 'deg)';
+        /* bras : au repos ils pendent à la verticale du corps (les pièces sont dessinées légèrement écartées en V : on les redresse de repos_g / repos_d),
+           puis ils se balancent en opposition aux jambes (±9°) */
+        var repos = 1.2 * Math.sin(TAU * t / 4.1 + ph + 1);
+        bg.style.transform = 'rotate(' + ((cfg.repos ? cfg.repos.bras_g : 0) + (e.bras_g || 0) - 9 * k * Math.sin(c) + (1 - k) * repos) + 'deg)';
+        bd.style.transform = 'rotate(' + ((cfg.repos ? cfg.repos.bras_d : 0) + (e.bras_d || 0) + 9 * k * Math.sin(c) - (1 - k) * repos) + 'deg)';
+        tete.style.transform = 'rotate(' + ((e.tete || 0) - 2.5 * k + 1.2 * Math.sin(TAU * t / 3.6 + ph - 0.7) + 1.2 * k * Math.sin(c * 2)) + 'deg)';
         /* visage : clignement régulier (yeux écrasés vers leur centre) et bouche (échange de pièces) */
         var sy = 1 - 0.9 * A.clignement(t, cli.periode, cli.phase);
         var rx = (e.regard && e.regard.x) || 0, ry = (e.regard && e.regard.y) || 0;
