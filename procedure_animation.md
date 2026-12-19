@@ -26,7 +26,7 @@ ideaN/scenario_candidats/
 1. **L'idée d'origine fait foi.** Le speech parle de CETTE idée : mêmes affirmations, même angle, même conclusion. On ne dévie pas, même légèrement, vers le sujet d'un candidat.
 2. **Les scénarios candidats sont un guide, pas une source.** Ils servent à ne pas écrire le scénario de zéro : ils donnent un squelette (structure, rythme) et indiquent quelles images existent déjà. Le **style d'écriture** ne vient pas d'eux : il vient de la vidéo de référence du projet (1.6), pour que les 77 idées aient la même voix.
 3. **En cas de conflit, l'idée gagne.** Si un candidat aborde un point que l'idée ne contient pas, on n'en tient pas compte. Si l'idée contient un point que le candidat ne couvre pas, on l'écrit quand même.
-4. **On ne recopie pas** les phrases des candidats.
+4. **On ne recopie pas** les phrases des candidats, **ni celles de l'idée.** Le speech est une **réécriture** de l'idée dans le style de la vidéo de référence : le fond est gardé (affirmations, chiffres, noms, lieux, ordre logique), la formulation est refaite avec d'autres mots, un autre rythme et d'autres tournures. Le texte de `idea.json` n'est jamais collé tel quel dans le speech, même s'il est court et déjà complet.
 5. **On peut enrichir l'idée par des recherches.** Un speech complet dit forcément des choses que l'idée ne contient pas directement (explications, exemples, chiffres). On les cherche, on les vérifie et on les cite, mais elles servent toujours l'idée : elles la précisent ou l'illustrent, elles ne la remplacent pas.
 6. **L'agent décide seul.** Il choisit les candidats et écrit le speech dans le même mouvement, sans s'arrêter pour demander. Ses choix importants sont notés dans « Décisions prises ».
 7. **L'agent tranche lui-même tout ce qu'il peut trancher, à toutes les étapes.** Il ne pose pas de question à l'utilisateur quand il peut décider seul (réutilisation d'un asset, type de transition, couleur de fond, amplitude d'un mouvement, nom de fichier, ordre de travail, passer à l'étape suivante). Il choisit l'option la plus raisonnable, l'inscrit dans le registre (« décisions fermées ») avec sa raison, puis continue. Il ne demande JAMAIS « veux-tu que je continue ? » ni « confirmes-tu ? » : il continue. L'utilisateur corrige après coup s'il n'est pas d'accord. Une question n'est permise que pour une information qu'il est impossible de deviner ou de trouver (accès, mot de passe, choix purement personnel), et alors une seule question, jamais une liste. Exceptions : la validation de la disposition d'un personnage (3.2) et la règle 8 ci-dessous ne se discutent pas.
@@ -163,6 +163,8 @@ Lire les sous-titres de la vidéo de référence du projet (`projets/<projet>/re
 3. S'appuyer sur les faits retenus en 1.5 pour développer les points minces.
 4. Soigner les transitions pour que le texte se lise d'un seul tenant.
 5. La langue est celle de `idea.json`.
+6. **Réécrire, ne pas recopier.** Chaque phrase du speech est reformulée : on garde le sens, les chiffres, les noms propres et les lieux exacts, on change les mots, la construction et le rythme pour suivre le style de la vidéo de référence (1.6). Une phrase de l'idée recopiée mot pour mot est une erreur, même si le reste du speech est reformulé.
+7. **Atteindre la longueur en reformulant, pas en ajoutant.** Le plancher et le plafond de mots (1.3) se respectent en choisissant la formulation (tournure plus développée ou plus ramassée, connecteurs, verbes plus imagés), sur les **mêmes points** que l'idée. Il est interdit d'atteindre le plancher en laissant la phrase de l'idée intacte et en lui collant devant ou derrière une accroche, une chute ou une phrase de plus. Un fait nouveau n'entre que par la recherche (1.5), avec sa source. Une idée courte donne un speech court : la longueur reste proche de celle de l'idée, dans la marge de 1.3.
 
 #### 1.8 Découper en beats
 
@@ -222,6 +224,7 @@ Mots maximum : NNN (115 %) | Mots minimum : NNN (85 %) | Mots obtenus : NNN | Du
 #### 1.10 Vérifications avant de passer à l'étape 2
 
 - [ ] Tous les points de l'idée sont présents et le sens n'a pas changé.
+- [ ] **Aucune phrase de l'idée n'est recopiée mot pour mot** : le speech est une réécriture dans le style de la vidéo de référence (1.7, points 6 et 7), sans phrase d'accroche ou de chute collée au texte de l'idée pour atteindre le plancher.
 - [ ] Le plan du scénario existe et le speech le suit.
 - [ ] Le nombre de mots est entre le plancher et le plafond (durée cible × débit, de 85 % à 115 %) et la durée du speech est à ± 15 % de la durée cible (durée de l'idée d'origine si le champ est absent).
 - [ ] Chaque information ajoutée vient de la recherche (1.5), sert un point de l'idée et figure dans « Informations ajoutées et sources ».
@@ -588,6 +591,7 @@ Idée 1 : (D1) la famille revient au beat 4 devant la porte avec les assets du b
 42. **Réécrire le moteur au lieu de copier `moteur_commun/`, ou améliorer le moteur sans le noter dans `AMELIORATIONS.md`** : on refait 6 fois le même travail, et les améliorations se perdent. Installer avec `installer_moteur.py`, modifier la copie seulement, noter chaque modification (principe 13).
 43. **Utiliser un ancien asset sans le repasser au test d'acceptation** : le travailleur de bureau, généré avant la règle des bras en deux pièces, avait des bras d'une seule manche coudée (coupés au poignet), des jambes et une chaise tournées à gauche alors que la tête et l'ordinateur regardaient à droite, et une chaise deux fois trop petite. Il a fallu le regénérer. Revérifier tout asset antérieur à une règle (principe 14) et dire sens, bras et proportions dans le prompt (2.4 point 9).
 37. **Réparer au lieu de regénérer** (déplacer des formes, ajouter un recouvrement, reconstruire les bras en vectoriel, décaler le montage pour cacher un défaut de forme) : le défaut revient dans l'animation. Interdit.
+44. **Un speech qui recopie la phrase de l'idée et lui ajoute une phrase** pour atteindre le plancher de mots : c'est une copie augmentée, pas une réécriture. Reformuler toute la phrase dans le style de la vidéo de référence, sur les mêmes points (1.7, points 6 et 7).
 
 ### 2.11 bis Passe globale : identifier les assets communs entre idées
 
