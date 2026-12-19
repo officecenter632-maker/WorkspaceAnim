@@ -52,10 +52,47 @@
    "n": 2,
    "debut": 3.97,
    "fin": 8.78,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Its whereabouts stayed unannounced, but hikers tracked it down and wore away the ground around its roots.",
    "scenario": "Des randonneurs s'enfoncent hors sentier dans la forêt et piétinent le sol autour de la base de l'arbre.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 3.97,
+     "mot": "Its",
+     "qui": "iris_1_2",
+     "quoi": "un cercle net grandit depuis le pied de l'arbre en 1,1 s ; dedans, la scène du beat 2, dehors la fin du beat 1 dont les étiquettes s'effacent"
+    },
+    {
+     "t": 3.97,
+     "mot": "Its",
+     "qui": "randonneur_1 + randonneur_2",
+     "quoi": "ils entrent par la gauche en marchant (jambes levées en alternance, bras en balancier) et avancent vers le pied de l'arbre"
+    },
+    {
+     "t": 5.67,
+     "mot": "tracked",
+     "qui": "randonneur_1 + randonneur_2",
+     "quoi": "la tête s'incline de 10° vers l'avant, bouche ouverte de surprise, puis retour à la bouche neutre"
+    },
+    {
+     "t": 6.8,
+     "mot": "wore",
+     "qui": "randonneur_1 + randonneur_2",
+     "quoi": "arrêt au pied de l'arbre et piétinement sur place, torse qui s'écrase, tête qui rebondit"
+    },
+    {
+     "t": 6.8,
+     "mot": "wore",
+     "qui": "sol_pietine",
+     "quoi": "la tache de terre s'étale vers la gauche et la droite depuis le pied de l'arbre"
+    },
+    {
+     "t": 7.65,
+     "mot": "ground",
+     "qui": "randonneur_1 + randonneur_2",
+     "quoi": "la tête plonge de 15° vers le sol piétiné et y reste"
+    }
+   ],
    "reference": {
     "candidat": 4,
     "frame": "t000121000.webp"
