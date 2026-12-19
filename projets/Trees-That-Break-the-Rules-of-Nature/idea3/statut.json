@@ -1,0 +1,52 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 3.0,
+   "etat": "a_faire",
+   "speech": "Meet Hyperion, a coast redwood roughly 380 feet tall.",
+   "scenario": "",
+   "gestes": [],
+   "reference": {
+    "candidat": 7,
+    "frame": ""
+   },
+   "assets": []
+  },
+  {
+   "n": 2,
+   "debut": 3.0,
+   "fin": 7.8,
+   "etat": "a_faire",
+   "speech": "The Statue of Liberty, pedestal and torch included, tops out at only 305 feet.",
+   "scenario": "",
+   "gestes": [],
+   "reference": {
+    "candidat": 2,
+    "frame": ""
+   },
+   "assets": []
+  },
+  {
+   "n": 3,
+   "debut": 7.8,
+   "fin": 11.5,
+   "etat": "a_faire",
+   "speech": "Experts estimate it has been growing for 600 to 800 years.",
+   "scenario": "",
+   "gestes": [],
+   "reference": {
+    "candidat": 5,
+    "frame": ""
+   },
+   "assets": []
+  }
+ ]
+}
