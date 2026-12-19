@@ -1,0 +1,17 @@
+{
+ "etapes": { "speech": "fait", "assets": "", "images": "", "detourage": "" },
+ "beats": [
+  { "n": 1, "debut": 0.0, "fin": 4.5, "etat": "a_faire",
+    "speech": "Height isn't bulk. General Sherman is about a hundred feet shorter than Hyperion,",
+    "scenario": "Deux arbres l'un à côté de l'autre : Hyperion, très haut et fin, et General Sherman, nettement plus court, dont l'écart de hauteur est mis en évidence.",
+    "gestes": [],
+    "reference": { "candidat": 5, "frame": "t004790500.webp" },
+    "assets": [] },
+  { "n": 2, "debut": 4.5, "fin": 8.6, "etat": "a_faire",
+    "speech": "yet its trunk is so enormous that Hyperion looks slender beside it.",
+    "scenario": "Gros plan sur le tronc massif de General Sherman qui remplit l'écran ; Hyperion à côté paraît étroit.",
+    "gestes": [],
+    "reference": { "candidat": 8, "frame": "t004971000.webp" },
+    "assets": [] }
+ ]
+}
