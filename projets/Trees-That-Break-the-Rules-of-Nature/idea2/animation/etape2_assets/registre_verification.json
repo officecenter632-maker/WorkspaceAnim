@@ -44,12 +44,13 @@
   "v3 (19/12) : corps des deux naturalistes refusés ; prompts renforcés (f)-(i), images supprimées, régénération v4",
   "v4 (19/12) : corps naturaliste_1 accepté (generes/naturaliste_1_corps.png) ; corps naturaliste_2 refusé, prompt renforcé (j)-(l), régénération v5",
   "v5 (19/12) : visage naturaliste_1 accepté ; corps naturaliste_2 refusé une 5e fois, prompt réécrit sur la planche naturaliste_1_corps (référence principale)",
-  "Montage naturaliste_1 (19/12) : pivots sur les centres des demi-cercles voisins ; tête derrière le col, bras proche devant le torse ; yeux (s 0,13) et bouches (s 0,11) réduits ; cuisses remontées de 25 px pour recouvrir le bas du torse. Vérifié par le contrôleur lui-même, pas de validation utilisateur (consigne du 19/12)"
+  "Montage naturaliste_1 (19/12) : pivots sur les centres des demi-cercles voisins ; tête derrière le col, bras proche devant le torse ; yeux (s 0,13) et bouches (s 0,11) réduits ; cuisses remontées de 25 px pour recouvrir le bas du torse. Vérifié par le contrôleur lui-même, pas de validation utilisateur (consigne du 19/12)",
+  "v6 (19/12) : corps naturaliste_2 accepté (generes/naturaliste_2_corps.png)"
  ],
  "acceptation": {
   "titan_hyperion": "ok : pièces présentes (corps, tête sans traits, yeux, bouches), peau continue sous les traits, aucun membre animé ; la copie entière du Titan à gauche de la planche n'est pas une pièce et est ignorée au détourage",
   "naturaliste_1_corps": "ok (v4) : 10 pièces séparées ; hauts de bras et avant-bras de même largeur avec vrais demi-cercles ; deux cuisses (tubes de short) arrondies en haut ; genou environ 57 % de la cuisse ; torse sans manches ; tête sans traits ; aucun doublon. Détails notés : cravate et boucle de ceinture sur le torse (sans effet sur les articulations)",
-  "naturaliste_2_corps": "refuse (v4) : haut de bras (environ 92 px) plus large que l'avant-bras (environ 60 px) ; cuisses trop courtes ; un short entier à deux jambes dessiné en plus sur la planche ; 3e sortie tardive de la v4 aussi refusée (tête collée au torse, haut de bras 60 px contre avant-bras 50 px, cuisses trapues, couleurs délavées) ; prompt renforcé (m) ; v5 refusée : haut de bras (90 px) plus large que l'avant-bras (58 px), cuisses en forme de jupes larges au dessus presque plat ; v6 : générée à partir de la planche acceptée du naturaliste 1 comme référence principale",
+  "naturaliste_2_corps": "ok (v6, calquée sur la planche du naturaliste 1) : 10 pièces séparées en grille ; hauts de bras et avant-bras de même largeur (environ 100 px) avec vrais demi-cercles ; deux cuisses (tubes arrondis en haut) ; genou environ 59 % de la cuisse ; torse sans manches (encolure en V : la tête sera montée devant le torse) ; aucun doublon, couleurs saturées. v1 à v5 refusées.",
   "naturaliste_1_visage": "ok : 4 pièces séparées (deux yeux ronds, bouche neutre, bouche ouverte), aplats nets, aucune autre forme ; yeux plus grands que le visage de la planche du corps : échelle à fixer au montage"
  }
 }
