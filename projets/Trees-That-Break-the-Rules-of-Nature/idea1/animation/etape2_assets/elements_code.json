@@ -1,0 +1,80 @@
+{
+  "_convention": "gauche et droite = côtés de l'image ; instants = début du beat + rang du mot × durée par mot (0,3 s par mot dans les deux beats) ; aucune durée écrite : l'animateur les calcule",
+  "etiquette_lieu": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c09_t000374000_carte_etiquette.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte blanche #FBFEFC à coins arrondis, texte sombre #27301B en gras, police sans empattement, carte posée dans le haut de l'écran",
+      "a_ne_pas_reprendre": "le logo de la chaîne, le texte « YEARLY AVERAGE » et le nombre de la frame"
+    },
+    "entree": "apparaît au mot « Northern » : la carte s'ouvre d'abord, puis le texte « Northern California » s'écrit lettre par lettre",
+    "vie": "flottaison verticale de 3 px, en continu, tant que la carte est à l'écran",
+    "mouvements": [
+      {
+        "id": "ecrit_le_lieu",
+        "declencheur": "beat 1, « Northern » (0,9 s)",
+        "description": "la carte blanche grandit depuis son bord gauche, puis les lettres de « Northern California » s'écrivent de gauche à droite jusqu'à la fin de « California » (1,5 s)"
+      }
+    ],
+    "sortie": "disparaît à la coupe franche de 1,8 s, avec le reste du beat 1"
+  },
+  "repere_hauteur": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c06_t000042000_regle_graduee.webp",
+      "niveau": "N1",
+      "a_reprendre": "règle verticale mince jaune-vert #9BB21B avec graduations régulières, posée au sol et montant vers le haut",
+      "a_ne_pas_reprendre": "le panda, le décor, les bulles et le texte de la frame"
+    },
+    "entree": "apparaît au mot « 300 » : la règle se remplit de bas en haut depuis le sol",
+    "vie": "pulsation lente de l'opacité de la règle, de 85 % à 100 %, en continu",
+    "mouvements": [
+      {
+        "id": "remplit_la_regle",
+        "declencheur": "beat 2, « 300 » (4,2 s)",
+        "description": "la règle (6 graduations, une tous les 50 pieds, sans chiffres) se remplit de bas en haut depuis le sol (y 88 %) jusqu'au niveau de 300 pieds (y 16 %), à x 9 %"
+      },
+      {
+        "id": "trace_la_ligne",
+        "declencheur": "beat 2, « feet » (4,5 s)",
+        "description": "un trait pointillé fin se dessine de gauche à droite depuis le haut de la règle (x 9 %) jusqu'au bord droit de l'image (x 95 %), à y 16 %, au-dessus de la mi-hauteur de la cime, ce qui montre l'arbre qui dépasse le repère"
+      }
+    ],
+    "sortie": "reste jusqu'à la fin du beat 2, dernier beat de l'idée"
+  },
+  "etiquette_300_feet": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c09_t000374000_carte_etiquette.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte blanche #FBFEFC à coins arrondis, texte sombre #27301B en gras, même police que l'étiquette du lieu",
+      "a_ne_pas_reprendre": "le logo de la chaîne, le texte et le nombre de la frame"
+    },
+    "entree": "apparaît au mot « feet » : la carte jaillit au bout du trait pointillé, à gauche, au-dessus du trait",
+    "vie": "flottaison verticale de 3 px, en continu, tant que la carte est à l'écran",
+    "mouvements": [
+      {
+        "id": "affiche_300_feet",
+        "declencheur": "beat 2, « feet » (4,5 s)",
+        "description": "la carte passe de l'échelle 0 à l'échelle 1,08 puis revient à 1,0 en rebond, ancrée par son bord bas gauche au point (x 14 %, y 15 %) ; le texte « 300 feet » est déjà écrit en entier, il suit la carte"
+      }
+    ],
+    "sortie": "reste jusqu'à la fin du beat 2, dernier beat de l'idée ; attachée au repère de hauteur (parent : repere_hauteur)"
+  },
+  "transition_1_2": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c06_t000041000_coupe_franche.webp",
+      "niveau": "N1",
+      "a_reprendre": "coupe franche d'une scène à l'autre, sans fondu ni volet ; la frame rc_n1_c06_t000040000_avant_coupe.webp montre la scène d'avant",
+      "a_ne_pas_reprendre": "les personnages, les décors et le texte des deux frames"
+    },
+    "entree": "à l'instant du changement de beat, l'image du beat 1 est remplacée d'un coup par l'image du beat 2",
+    "vie": "l'oscillation de caméra continue de part et d'autre de la coupe, sans saut ni redémarrage",
+    "mouvements": [
+      {
+        "id": "coupe_franche",
+        "declencheur": "beat 1 → 2, 1,8 s",
+        "description": "remplacement net de tout le beat 1 (décor, nappes, étiquette du lieu) par tout le beat 2, sans fondu ni volet"
+      }
+    ],
+    "sortie": "la coupe se fait en un instant ; rien n'est à retirer ensuite"
+  }
+}

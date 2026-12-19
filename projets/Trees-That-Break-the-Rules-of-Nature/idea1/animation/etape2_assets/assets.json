@@ -1,0 +1,47 @@
+{
+  "type": "imgen",
+  "projet": "Idée 1 : assets",
+  "dossier": "projets/Trees-That-Break-the-Rules-of-Nature/idea1/animation/etape2_assets/generes",
+  "taches": [
+    {
+      "id": "decor_cote_brume",
+      "titre": "Décor : côte brumeuse du nord de la Californie",
+      "prompt": "Image pleine de bord à bord, sans fond uni, format 16:9 paysage (1920x1080). Conserver de l'image de référence : le cadrage à hauteur de mer, la mer au premier plan qui occupe le tiers bas de l'image, la longue ligne de côte basse vers 58 % de la hauteur, le grand ciel clair au-dessus et la lumière douce d'un soleil bas dans la brume. Remplacer : la forteresse-prison sur son île devient une côte sauvage du nord de la Californie vue de loin : une pointe de falaise basse en roche rouge-brun couronnée de grands conifères sombres, et à gauche une deuxième pointe boisée plus lointaine et plus pâle. Aucun bâtiment, aucun bateau, aucun pont, aucune personne, aucun oiseau, aucun soleil dessiné, aucun reflet de soleil, aucune brume et aucun nuage dessinés : le ciel est un grand aplat clair (la brume est ajoutée à part). Couleurs mesurées sur la référence : ciel haut #F3C9B8, ciel à l'horizon #FCDCCC, mer lointaine #DA9477, mer moyenne #CF7756, mer proche #A44A34, bande sombre du bas #6F2E2A, roche de la falaise #B36655. Couleurs mesurées sur une forêt brumeuse du même film : conifères sombres de la pointe proche #3D3930, conifères de la pointe lointaine #5A5447. Style : dessin vectoriel à plat, aplats de couleur nets, formes simples, mer en 4 bandes horizontales aux bords nets, aucun dégradé, aucune ombre portée, aucun flou. Image immobile, sans flou de mouvement. Interdits : aucun texte, aucune lettre, aucun chiffre dans l'image ; aucun logo ni badge ni bandeau ; aucune ressemblance avec une personne réelle ; ne reprendre ni le logo ni le texte de l'image de référence.",
+      "references": [
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea1/animation/etape2_assets/references/ref_c04_t000055000_cote_brume.webp"
+      ],
+      "depend_de": [],
+      "desactive": false
+    },
+    {
+      "id": "nappes_brume",
+      "titre": "Trois nappes de brume",
+      "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage. Conserver de l'image de référence : la forme de nuage plat blanc aux bords arrondis, avec une forme intérieure plus claire. Remplacer : le nuage devient une nappe de brume très allongée. Dessiner exactement 3 nappes de brume séparées, empilées de haut en bas : nappe_1 en haut, nappe_2 au milieu, nappe_3 en bas. Aucune ne touche une autre ni le bord de l'image, toutes à la même échelle. Chaque nappe est une bande horizontale très large (environ 90 % de la largeur de l'image) et basse (environ 14 % de la hauteur de l'image), au bord du dessus fait de bosses arrondies douces, au bord du dessous presque plat et légèrement ondulé, avec les deux extrémités arrondies et effilées, jamais coupées à plat. Les trois nappes ont des bosses différentes. Couleurs mesurées sur la référence : aplat blanc #F3FAFC pour la nappe, fine bande intérieure #D3E3ED le long du bord du dessous. Aucune autre couleur, aucun vert dans les nappes. Style : aplats nets, aucun dégradé, aucune ombre portée, aucune transparence. Images immobiles, sans flou de mouvement. Interdits : aucun texte, aucune lettre, aucun chiffre dans l'image ; aucun logo ni badge ni bandeau ; aucune ressemblance avec une personne réelle ; ne reprendre ni le logo ni le texte de l'image de référence.",
+      "references": [
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea1/animation/etape2_assets/references/ref_c09_t000387000_nuage_plat.webp"
+      ],
+      "depend_de": [],
+      "desactive": false
+    },
+    {
+      "id": "decor_foret_sequoias",
+      "titre": "Décor : forêt de séquoias dans la brume",
+      "prompt": "Image pleine de bord à bord, sans fond uni, format 16:9 paysage (1920x1080). Conserver de l'image de référence : le style de dessin vectoriel à plat, les grands arbres sombres de face sur un ciel pâle, le sol brun-gris en bas, l'ambiance de forêt dans la brume. Remplacer : les conifères pointus deviennent une forêt de séquoias côtiers vue de face, à hauteur d'homme : huit à dix troncs très hauts, droits et larges, qui montent hors du haut de l'image sans qu'aucune cime ne soit visible, à des distances différentes (les plus proches larges et nets, les plus lointains plus fins et éclaircis vers la couleur de la brume). Le sol de la forêt est brun, avec des fougères vertes basses, la ligne du sol à 88 % de la hauteur de l'image. Laisser libre une bande verticale entre 54 % et 70 % de la largeur de l'image : aucun tronc proche dans cette bande, seulement de très pâles troncs lointains presque fondus dans la brume (un grand arbre séparé y sera posé). Aucun personnage, aucun animal, aucun feu, aucune fumée, aucune nappe de brume dessinée (la brume est ajoutée à part). Couleurs mesurées sur les références : troncs proches #753316, ciel et brume #D4EDF2 en haut et #CAE0E5 derrière les troncs lointains, sol #5A5447, fougères #2A5C2B et ombres des fougères #193B18. Les troncs lointains sont des éclaircissements progressifs de #753316 vers #CAE0E5. Style : aplats nets, formes simples, aucun dégradé, aucune ombre portée, aucun flou. Image immobile. Interdits : aucun texte, aucune lettre, aucun chiffre dans l'image ; aucun logo ni badge ni bandeau ; aucune ressemblance avec une personne réelle ; ne reprendre ni le logo ni le texte de l'image de référence.",
+      "references": [
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea1/animation/etape2_assets/references/ref_c09_t000380000_coniferes_brume.webp"
+      ],
+      "depend_de": [],
+      "desactive": false
+    },
+    {
+      "id": "sequoia_geant",
+      "titre": "Séquoia côtier géant (tronc et cime)",
+      "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage. Conserver de l'image de référence : le style de dessin vectoriel à plat, le tronc brun et le feuillage vert sombre en aplats. Remplacer : le conifère de la référence devient un séquoia côtier géant, très haut et très droit. Aucune flamme, aucun personnage, aucun décor. Dessiner exactement 2 pièces séparées, sans qu'aucune ne touche l'autre ni le bord de l'image, à la même échelle : le tronc à gauche et la cime à droite. Gauche et droite sont ceux de l'image. Pièce 1, le tronc : un grand fût droit sans aucune branche, épaté à la base, qui s'affine doucement vers le haut ; hauteur environ 80 % de la hauteur de l'image ; épaisseur à la base environ 9 % de la hauteur de l'image, et au sommet environ un tiers de cette épaisseur ; le sommet du tronc se termine par un bout entièrement arrondi (convexe), jamais coupé à plat. Pièce 2, la cime : une flèche centrale brune étroite, de la même largeur que le sommet du tronc, entourée de 6 à 8 étages de branches vertes retombantes, de plus en plus larges vers le bas ; hauteur de la cime environ 28 % de la hauteur de l'image, largeur environ 18 % de la hauteur de l'image ; la flèche se prolonge d'environ 5 % de la hauteur de l'image sous le premier étage de branches, et ce prolongement finit par un bout entièrement arrondi, de la même largeur que le sommet du tronc, pour entrer dans le tronc sans laisser de vide quand la cime tourne ; aucun bord droit à la jointure. Couleurs mesurées sur la référence : tronc #753316 en un seul aplat, avec 3 à 4 longs sillons verticaux fins dessinés en #3D3930 (brun sombre mesuré sur une forêt brumeuse du même film) ; feuillage vert principal #2A5C2B, étages d'ombre #193B18, touches très sombres #0F270F. Style : aplats nets, aucun dégradé, aucune ombre portée. Pose : arbre immobile et droit, sans flou de mouvement. Interdits : aucun texte, aucune lettre, aucun chiffre dans l'image ; aucun logo ni badge ni bandeau ; aucune ressemblance avec une personne réelle ; ne reprendre ni le logo ni le texte de l'image de référence.",
+      "references": [
+        "projets/Trees-That-Break-the-Rules-of-Nature/idea1/animation/etape2_assets/references/ref_c09_t000368000_conifere_tronc.webp"
+      ],
+      "depend_de": [],
+      "desactive": false
+    }
+  ]
+}

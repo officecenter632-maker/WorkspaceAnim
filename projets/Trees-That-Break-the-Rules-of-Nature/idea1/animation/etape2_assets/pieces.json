@@ -1,0 +1,161 @@
+{
+  "decor_cote_brume": {
+    "fond": null,
+    "pieces": [
+      {
+        "id": "decor",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, après l'ouverture en coupe franche",
+      "vie": "poussée de caméra lente en bloc avec les nappes de brume posées dessus, plus l'oscillation de caméra commune",
+      "mouvements": [
+        {
+          "id": "pousse_camera",
+          "pieces": [
+            "decor"
+          ],
+          "declencheur": "beat 1, « Fog » (0,0 s)",
+          "description": "le décor avance en bloc avec les nappes posées dessus : échelle de 105 % au début du beat à 108 % à la fin, pivot à y = 560 ; les éléments en code ne zooment pas"
+        },
+        {
+          "id": "serre_sur_la_cote",
+          "pieces": [
+            "decor"
+          ],
+          "declencheur": "beat 1, « shoreline » (1,5 s)",
+          "description": "la poussée gagne un point d'échelle de plus, centrée sur la pointe boisée (x 50 %, y 55 %), tenue jusqu'au changement de beat"
+        }
+      ],
+      "sortie": "remplacé par le décor du beat 2 à la coupe de 1,8 s"
+    }
+  },
+  "nappes_brume": {
+    "fond": "#00FF00",
+    "pieces": [
+      {
+        "id": "nappe_1",
+        "parent": null,
+        "articulation": null
+      },
+      {
+        "id": "nappe_2",
+        "parent": null,
+        "articulation": null
+      },
+      {
+        "id": "nappe_3",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "beat 1 : les trois nappes arrivent par les bords de l'écran au mot « blankets » ; beat 2 : présentes dès la première image, avec le décor de la forêt",
+      "vie": "dérive horizontale lente et continue de chaque nappe, chacune dans un sens et à une vitesse différents, avec une montée et une descente de 6 px ; les nappes suivent la poussée de caméra du décor sur lequel elles sont posées",
+      "mouvements": [
+        {
+          "id": "glissent_et_couvrent",
+          "pieces": [
+            "nappe_1",
+            "nappe_2",
+            "nappe_3"
+          ],
+          "declencheur": "beat 1, « blankets » (0,3 s)",
+          "description": "nappe_1 entre par le bord gauche, nappe_2 par le bord droit, nappe_3 par le bord gauche ; elles glissent vers le centre jusqu'à couvrir le bas de la côte, étagées de la ligne d'horizon (y 56 %) vers le bas de l'écran (y 66 % puis 78 %), la nappe de devant allant un peu plus loin que les autres"
+        },
+        {
+          "id": "avance_devant",
+          "pieces": [
+            "nappe_3"
+          ],
+          "declencheur": "beat 1, « shoreline » (1,5 s)",
+          "description": "nappe_3 avance de 6 % de la largeur d'écran vers la droite et recouvre le pied de la pointe boisée, tenue jusqu'au changement de beat"
+        },
+        {
+          "id": "s_ecartent",
+          "pieces": [
+            "nappe_1",
+            "nappe_2"
+          ],
+          "declencheur": "beat 2, « tower » (3,6 s)",
+          "description": "nappe_1 glisse vers la gauche et nappe_2 vers la droite, chacune de 18 % de la largeur d'écran, ce qui dégage le tronc et la cime du grand arbre ; nappe_3 reste en bas, devant le pied de l'arbre, et continue sa dérive"
+        }
+      ],
+      "sortie": "beat 1 : remplacées par les nappes du beat 2 à la coupe de 1,8 s ; beat 2 : restent jusqu'à la fin du beat"
+    }
+  },
+  "decor_foret_sequoias": {
+    "fond": null,
+    "pieces": [
+      {
+        "id": "decor",
+        "parent": null,
+        "articulation": null
+      }
+    ],
+    "animation": {
+      "entree": "apparaît à la coupe franche de 1,8 s, présent dès la première image du beat 2",
+      "vie": "poussée de caméra lente en bloc avec le grand arbre et les nappes de brume posés dessus, plus l'oscillation de caméra commune",
+      "mouvements": [
+        {
+          "id": "pousse_camera",
+          "pieces": [
+            "decor"
+          ],
+          "declencheur": "beat 2, « The » (1,8 s)",
+          "description": "le décor avance en bloc avec le grand arbre et les nappes : échelle de 105 % au début du beat à 109 % à la fin, pivot à y = 560 ; les éléments en code ne zooment pas"
+        },
+        {
+          "id": "accentue_la_poussee",
+          "pieces": [
+            "decor"
+          ],
+          "declencheur": "beat 2, « beyond » (3,9 s)",
+          "description": "la poussée gagne un point d'échelle de plus, centrée sur la cime du grand arbre (x 62 %, y 18 %), tenue jusqu'à la fin du beat"
+        }
+      ],
+      "sortie": "reste jusqu'à la fin du beat 2, dernier beat de l'idée"
+    }
+  },
+  "sequoia_geant": {
+    "fond": "#FF00FF",
+    "pieces": [
+      {
+        "id": "tronc",
+        "parent": null,
+        "articulation": null
+      },
+      {
+        "id": "cime",
+        "parent": "tronc",
+        "articulation": "sommet du tronc"
+      }
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 2, le tronc raccourci (échelle verticale de 0,62, pied ancré au sol à y 88 %) et la cime posée au sommet du tronc raccourci",
+      "vie": "balancement très léger de la cime autour de son pied (rotation de 0,6° de part et d'autre, période de 5 s), le tronc respire d'un demi pour cent en échelle horizontale",
+      "mouvements": [
+        {
+          "id": "grandit",
+          "pieces": [
+            "tronc",
+            "cime"
+          ],
+          "declencheur": "beat 2, « tower » (3,6 s)",
+          "description": "le tronc s'étire vers le haut, pied ancré au sol, de l'échelle verticale 0,62 à 1,0 ; la cime reste à taille réelle et suit le sommet du tronc ; l'arbre dépasse alors les troncs du décor et se tient à sa pleine hauteur"
+        },
+        {
+          "id": "depasse_le_repere",
+          "pieces": [
+            "cime"
+          ],
+          "declencheur": "beat 2, « beyond » (3,9 s)",
+          "description": "la cime se balance de 1,2° vers la droite de l'image puis revient, l'arbre tenu à sa pleine hauteur, sommet au-dessus du niveau du repère de 300 pieds (y 16 %)"
+        }
+      ],
+      "sortie": "reste jusqu'à la fin du beat 2, dernier beat de l'idée"
+    }
+  }
+}
