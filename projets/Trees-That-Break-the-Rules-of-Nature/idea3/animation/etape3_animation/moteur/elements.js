@@ -153,4 +153,27 @@
       }
     };
   };
+
+  /* eau_ondulee : fait onduler l'eau d'un décor SVG fixe. L'image du décor est recopiée en bandes horizontales (de yHaut au bas de l'écran),
+     chaque bande glisse latéralement (sinusoïde, période et phase propres) : les reflets semblent bouger, sans hasard (fonction de t).
+     o = { src, yHaut (px), bandes (6), amp (px, 7), periode (s, 4.2) }
+     À poser dans le monde, juste après l'image du décor et avant les objets posés dessus.
+     Ajout de l'idée (compatible : n'existe pas dans le moteur commun). */
+  A.creerEau = function (parent, o) {
+    var n = o.bandes || 6, amp = o.amp === undefined ? 7 : o.amp, per = o.periode || 4.2, h = (A.H - o.yHaut) / n, bandes = [];
+    for (var i = 0; i < n; i++) {
+      var y0 = o.yHaut + i * h, haut = Math.round(y0), bas = Math.round(A.H - (y0 + h) - 0);
+      var b = A.el('img', 'position:absolute;left:0;top:0;width:' + A.L + 'px;height:' + A.H + 'px;pointer-events:none;clip-path:inset(' + haut + 'px 0 ' + Math.max(0, bas) + 'px 0);', parent);
+      b.src = o.src; b.draggable = false; bandes.push(b);
+    }
+    return {
+      maj: function (t) {
+        for (var i = 0; i < n; i++) {
+          var k = 0.6 + 0.4 * (i + 1) / n;   /* plus fort vers le premier plan */
+          var dx = amp * k * (0.65 * Math.sin(TAU * t / (per + 0.37 * i) + 1.3 * i) + 0.35 * Math.sin(TAU * t / (per * 0.6 + 0.2 * i) + 2.1 * i));
+          bandes[i].style.transform = 'translateX(' + dx.toFixed(2) + 'px)';
+        }
+      }
+    };
+  };
 })();

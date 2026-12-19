@@ -33,3 +33,11 @@ Ce fichier est relu a la fin par l'utilisateur et une autre IA pour decider quoi
 - **Utilisation** : `A.creerNiveau(monde, { x1: 1132, x2: 234, y: 113, t0: 5.74, d: 0.9 })` ; `A.creerCote(monde, { x: 267, yBas: 866, yHaut: 264, appelBas: { x: 430 }, appelHaut: { x: 480 }, texte: '305 feet', t0: 7.11, d: 0.45, texteT0: 7.5, texteD: 0.25 })`, puis `.maj(t)`. Ils se posent dans le monde (pas dans la couche code) quand ils mesurent un objet du décor, pour rester alignés avec lui pendant l'oscillation de la caméra.
 - **Compatible avec les autres idées** : oui (ajout seul).
 - **Commit** : (voir le commit « Animation : beat 2 »)
+
+### 2026-12-19 - eau ondulée (beat 3)
+- **Fichier / fonction** : `elements.js`, `Anim.creerEau`
+- **Pourquoi** : l'eau du décor de l'aube est dans une image fixe ; elle doit avoir un peu de mouvement.
+- **Ce qui change** : ajout d'une fonction (rien d'existant modifié) : l'image du décor est recopiée en bandes horizontales sous la ligne d'eau, chaque bande glisse latéralement de quelques pixels (sinusoïdes de périodes différentes, fonction de t, sans hasard).
+- **Utilisation** : `eau = A.creerEau(bloc, { src: 'decors/decor_aube.svg', yHaut: 0.62 * A.H, bandes: 6, amp: 7, periode: 4.2 })` après l'image du décor, puis `eau.maj(t)`.
+- **Compatible avec les autres idées** : oui (ajout seul).
+- **Commit** : (voir le commit « Beat 3 : eau animée »)
