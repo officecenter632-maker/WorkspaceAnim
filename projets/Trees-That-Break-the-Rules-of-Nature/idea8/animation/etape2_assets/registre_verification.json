@@ -55,6 +55,11 @@
         "fichier": "contrôle par script",
         "changement": "quatre champs présents partout, aucune durée, aucun « fixe », « immobile » ou « ou », 13 instants recalculés à 0,02 s près, références existantes, ids uniques, JSON valides",
         "raison": "partie technique de la passe 2"
+      },
+      {
+        "fichier": "assets.json (arbre_sherman, decor_base_tronc)",
+        "changement": "arbre_sherman : liste de couleurs limitée à celles de l'arbre (le fond crème, la colline et le soleil retirés) ; decor_base_tronc : soleil retiré de la liste de couleurs",
+        "raison": "contradiction dans le prompt : des couleurs de décor demandées sur un asset détouré sur fond #FF00FF (2.11, piège 7), et un soleil cité dans un décor qui n'en a pas ; relu mot à mot, aucune autre contradiction"
       }
     ],
     "non_verifie": [
