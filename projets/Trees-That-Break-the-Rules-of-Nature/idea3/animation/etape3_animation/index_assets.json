@@ -1,0 +1,9 @@
+{
+  "arbre_hyperion": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "arbre_hyperion": "assets/arbre_hyperion/arbre_hyperion.svg"
+    }
+  }
+}
