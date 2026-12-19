@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 1.8,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Fog blankets the Northern California shoreline.",
    "scenario": "Une côte noyée dans la brume, vue de la mer, avec un brouillard qui avance sur l'eau.",
    "gestes": [

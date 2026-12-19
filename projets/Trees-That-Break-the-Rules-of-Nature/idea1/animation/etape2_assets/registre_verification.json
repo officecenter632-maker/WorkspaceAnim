@@ -97,8 +97,8 @@
     "sequoia_geant": {
       "verdict": "refuse",
       "date": "2026-12-19",
-      "defaut": "sommet du tronc ~3x plus large que la flèche de la cime (marche à la jointure) ; cime en sapin trapu non naturelle",
-      "action": "regénération, prompt renforcé"
+      "defaut": "2e refus : cime en sapin de Noël large (~390 px au lieu de ~150 px), aucune tige ne dépasse sous le dernier étage (pas de recouvrement à la jointure), sommet du tronc ~60 px contre ~30 px pour la pointe de la cime, aplats texturés",
+      "action": "regénération, prompt renforcé une 2e fois"
     },
     "decor_cote_brume": "ok",
     "decor_foret_sequoias": "ok"
