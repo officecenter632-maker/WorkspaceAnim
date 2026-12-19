@@ -39,7 +39,7 @@
     "description": "Les mots « MORE THAN » puis « A FOOT » apparaissent lettre par lettre dans la carte, de gauche à droite, au rythme de la voix."
    }
   ],
-  "sortie": "glisse vers le bord gauche à la coupe franche du début du beat 2."
+  "sortie": "disparaît avec le décor à la coupe franche du début du beat 2, sans glisser (la coupe dure une image)."
  },
  "ondes_chaleur": {
   "reference_style": {

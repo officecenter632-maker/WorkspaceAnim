@@ -37,10 +37,44 @@
   ]
  },
  "passe_2": {
-  "faite": false,
+  "faite": true,
   "angle": "simulation beat par beat et technique",
-  "date": null,
-  "mises_a_jour": [],
-  "non_verifie": []
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "pieces.json, Liste_assets.md",
+    "changement": "decor_ecorce ne zoome plus (poussée de 100 % à 108 % retirée) ; l'accolade suit son oscillation de caméra",
+    "raison": "simulation à 2,86 s : le disque aurait grossi de 3 % sous l'accolade, qui ne zoome pas, et l'aurait décalée"
+   },
+   {
+    "fichier": "pieces.json, Liste_assets.md",
+    "changement": "decor_brume_foret : respiration 100 % → 103 % retirée, montée de chaleur de 100 % à 110 %",
+    "raison": "deux mouvements d'échelle de la même pièce au même instant (5,41 s)"
+   },
+   {
+    "fichier": "elements_code.json",
+    "changement": "etiquette_epaisseur.sortie : disparaît à la coupe, ne glisse plus",
+    "raison": "une coupe franche dure une image, un glissement est impossible"
+   },
+   {
+    "fichier": "pieces.json, Liste_assets.md",
+    "changement": "cone_graines.sortie reformulée (graines qui n'ont pas fini leur chute à la fin du film) ; graines en couche 4, au-dessus des lignes de chaleur (couche 3), hauteur 3 %",
+    "raison": "la dernière graine part à 7,95 s et n'a que 0,32 s ; recouvrement voulu entre graines et lignes de chaleur ; la graine fait 25 % du cône"
+   },
+   {
+    "fichier": "assets.json",
+    "changement": "flammes : « rounded flat base » → « rounded bottom edge » ; cone_graines : orientation naturelle suspendue demandée, graine à 25 % du cône, « laid out upright » retiré",
+    "raison": "contradictions de formulation relevées à la relecture mot à mot des prompts"
+   },
+   {
+    "fichier": "(contrôle par script)",
+    "changement": "quatre champs présents partout, aucune durée, aucun « fixe », aucun « ou », 10 instants recalculés à 0,02 s près, JSON valides, ids uniques, références existantes",
+    "raison": "contrôle technique de la passe 2 : aucune erreur"
+   }
+  ],
+  "non_verifie": [
+   "rendu des images (elles n'existent pas encore)",
+   "positions de l'accolade et du cône, à mesurer sur les images générées à l'étape 3"
+  ]
  }
 }

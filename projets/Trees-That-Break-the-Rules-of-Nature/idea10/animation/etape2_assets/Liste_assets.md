@@ -6,8 +6,8 @@ Candidats utilisés pour les références d'assets : **02** (frames 347–387 s,
 | id | Beats | Remplace (frame de référence) | Nature | Mouvements / pièces | Référence | Détourage / fond |
 |---|---|---|---|---|---|---|
 | decor_foret | 1 | la forêt de conifères du candidat 02, sans feu ni personnages, sapins remplacés par des séquoias géants | THÉMATIQUE | aucun par pièce ; le groupe décor + flammes zoome vers le tronc central | c02 · t000365000 | non : plein cadre 16:9, fond : aucun |
-| decor_ecorce | 1 | le tronc de la frame c02 t000367000 (style seulement) : coupe d'un tronc, couronne d'écorce épaisse | THÉMATIQUE | aucun ; poussée lente | c02 · t000367000 (style) | non : plein cadre 16:9, fond : aucun |
-| decor_brume_foret | 2 | la forêt brumeuse, la branche de conifère et le sous-bois (fougères, sentier) du candidat 01, sans flammes | STRUCTUREL | aucun ; respiration lente | c01 · t000624500 | non : plein cadre 16:9, fond : aucun |
+| decor_ecorce | 1 | le tronc de la frame c02 t000367000 (style seulement) : coupe d'un tronc, couronne d'écorce épaisse | THÉMATIQUE | aucun ; sans zoom (l'accolade doit rester alignée) | c02 · t000367000 (style) | non : plein cadre 16:9, fond : aucun |
+| decor_brume_foret | 2 | la forêt brumeuse, la branche de conifère et le sous-bois (fougères, sentier) du candidat 01, sans flammes | STRUCTUREL | aucun ; monte avec la chaleur au beat 2 | c01 · t000624500 | non : plein cadre 16:9, fond : aucun |
 | flammes | 1, 2 | les flammes du candidat 02 (forme) et du candidat 01 (couleurs) : 3 flammes détachées | STRUCTUREL | vacille ; 3 pièces : flamme_grande, flamme_moyenne, flamme_fine | c02 · t000367000 + c01 · t000630000 | oui : #0000FF |
 | cone_graines | 2 | rien dans les frames (branche de conifère du candidat 01 pour le style) : 4 petits éléments, cône fermé, cône ouvert, 2 graines | THÉMATIQUE | balancement, ouverture, chute ; 4 éléments séparés | c01 · t000630000 (style) | oui : #0000FF |
 
@@ -41,7 +41,7 @@ Les instants sont calculés : début du beat + rang du mot (à partir de 0) × d
 |---|---|---|---|---|---|
 | decor_foret | 0,0 | plein cadre | 100 % | 0 | zoom du groupe (décor + flammes) vers le tronc central de 1,27 s à 1,91 s |
 | flammes (grande, moyenne, fine, grande inversée) | 0,0 ; gonflent à 1,27 (« fire ») | x 14 %, 38 %, 60 %, 84 % ; base à y 77 % | hauteur 30 %, 22 %, 30 %, 28 % | 1 | posées sur le sol, de part et d'autre du tronc central ; vacillent |
-| decor_ecorce | 1,91 (« bark ») | plein cadre, disque centré x 50 %, y 48 % | 100 % → 108 % | 0 | disque de diamètre 72 % de la hauteur ; couronne d'écorce épaisse de 38 % du rayon |
+| decor_ecorce | 1,91 (« bark ») | plein cadre, disque centré x 50 %, y 48 % | 100 % | 0 | disque de diamètre 72 % de la hauteur ; couronne d'écorce épaisse de 38 % du rayon |
 | flammes (moyenne, grande inversée) | 1,91 | x 18 % et 82 % ; base à y 100 % (bord bas) | hauteur 20 % et 22 % | 1 | lèchent le bas de l'écran, hors du disque (x 29,7–70,3 %) |
 | accolade_ecorce | 2,86 (« more than a foot ») ; insiste à 4,13 (« thick ») | y 48 %, x 29,7–37,4 % | épaisseur 1 % | 5 | sur la couronne d'écorce |
 | etiquette_epaisseur | 2,86 (« more than a foot ») | x 6–26 %, y 22–37 % | carte 15 % de hauteur ; texte 4 % | 5 | au-dessus de l'accolade, ne couvre pas le disque (bord du disque à x 32,5 % à y 30 %) |
@@ -52,11 +52,11 @@ Beat 1 → 2 : transition **transition_beat1_beat2** à 4,45 s.
 **Cadrage** : plein cadre 16:9, un seul plan ; la forêt dans la brume, la branche de conifère en haut à droite, le feu en bas de l'écran.
 | quoi | instant (s) | x, y | taille | couche | note |
 |---|---|---|---|---|---|
-| decor_brume_foret | 4,45 | plein cadre | 103 % | 0 | montée de caméra du groupe (décor + flammes + cône + graines) à 5,41 (« heat ») |
+| decor_brume_foret | 4,45 | plein cadre | 100 % → 110 % à partir de 5,41 | 0 | montée de caméra du groupe (décor + flammes + cône + graines) à 5,41 (« heat ») |
 | flammes (5 : grande, moyenne, fine, moyenne inversée, grande inversée) | 4,45 ; grandissent de 20 % à 5,41 (« heat ») | x 8 %, 28 %, 50 %, 72 %, 92 % ; base à y 100 % | hauteur 26 %, 20 %, 30 %, 22 %, 28 % | 1 | tiers bas de l'écran réservé aux flammes |
 | cone_ferme | 4,45 | tige accrochée à la branche, x 74 %, y 22 % | hauteur 12 % | 2 | se balance ; frissonne à 5,72 (« helps ») |
 | cone_ouvert | 7,00 (« open ») | même tige, même place que cone_ferme | hauteur 12 % | 2 | prend la place de cone_ferme |
-| graine_a, graine_b (6 graines) | 7,31 (« freeing ») ; dernières à 7,95 (« seeds ») | départ sous le cône x 74 %, y 34 % ; arrivée y 62 % | hauteur 2 % chacune | 2 | tombent devant la brume et s'effacent avant les flammes |
+| graine_a, graine_b (6 graines) | 7,31 (« freeing ») ; dernières à 7,95 (« seeds ») | départ sous le cône x 74 %, y 34 % ; arrivée y 62 % | hauteur 3 % chacune | 4 | tombent devant les lignes de chaleur (couche 4 > 3) et s'effacent avant les flammes |
 | ondes_chaleur | 5,41 (« heat ») ; huit lignes à 6,68 (« cones ») | bande x 45–80 %, y 40–70 % | lignes de 12 % de hauteur | 3 | montent sous le cône, ne le couvrent pas |
 
 **Beat le plus court : 3,82 s**, tous les gestes tiennent dans l'ordre des mots (chaleur, cône qui chauffe, ouverture, graines).
@@ -71,6 +71,7 @@ Le film commence sur le premier plan sans transition et s'arrête sur le dernier
 - `cone_graines` : 4 éléments (cone_ferme, cone_ouvert, graine_a, graine_b) ; la tige de cone_ferme et celle de cone_ouvert doivent être alignées au montage (même point d'accroche).
 
 ## Objets attachés à une pièce mobile
+- L'accolade suit l'oscillation de caméra de decor_ecorce, mais pas de zoom (il n'y en a pas).
 - Le cône (ferme puis ouvert) est accroché à la branche du décor : il zoome et dérive avec le groupe décor au beat 2.
 - Les flammes sont posées sur le sol du décor : elles zooment avec lui. L'accolade, l'étiquette et les ondes de chaleur ne zooment pas.
 
