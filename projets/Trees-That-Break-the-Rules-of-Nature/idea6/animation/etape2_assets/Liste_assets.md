@@ -66,3 +66,4 @@ Niveaux de recherche pour ecart_hauteur : N1 (candidats 05 et 08) ne montre aucu
 - decor_foret : les zones cachées derrière le sujet de la référence sont inventées par le modèle ; vérifier qu'aucun arbre ni objet n'apparaît.
 - hyperion et general_sherman : vérifier le rapport de largeur du tronc (Sherman nettement plus épais) et que le magenta n'apparaît pas dans l'arbre.
 - Amplitudes des mouvements (balancement, grossissement, zoom ×2,8) : valeurs de départ, à ajuster à l'étape 3.
+- D5 (étape 3) : retrait des traits de contour violets restés du fond magenta dans les SVG de hyperion (12) et general_sherman (3) ; ce sont des liserés de fond, pas des formes de l'arbre.

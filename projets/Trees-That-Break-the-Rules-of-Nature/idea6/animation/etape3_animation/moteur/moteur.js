@@ -16,12 +16,15 @@
     },
     /* Caméra : oscillation continue, fonction du temps global (jamais figée, aucun saut entre deux beats), plus un zoom éventuel (poussée).
        Marge d'échelle >= 1,05 pour qu'aucun bord n'apparaisse. S'applique au groupe décor + personnages, pas aux éléments en code. */
-    camera: function (t, zoom) {
+    camera: function (t, zoom, centre) {
       var T = 2 * Math.PI;
       var dx = 9 * Math.sin(T * t / 4.1) + 3 * Math.sin(T * t / 2.3 + 1.0);
       var dy = 7 * Math.sin(T * t / 5.3 + 0.7) + 2.5 * Math.sin(T * t / 3.1 + 2.0);
       var rot = 0.35 * Math.sin(T * t / 6.7 + 0.4);
-      Anim.monde.style.transform = 'translate(' + dx + 'px,' + dy + 'px) rotate(' + rot + 'deg) scale(' + (zoom || 1.05) + ')';
+      /* centre (facultatif) : point du monde {x, y} ramené au milieu de l'écran, pour un plan serré décentré (voir AMELIORATIONS.md) */
+      var cadre = centre ? 'translate(0px,' + (H / 2 - 560) + 'px) ' : '';
+      var recentre = centre ? ' translate(' + (836 - centre.x) + 'px,' + (560 - centre.y) + 'px)' : '';
+      Anim.monde.style.transform = 'translate(' + dx + 'px,' + dy + 'px) ' + cadre + 'rotate(' + rot + 'deg) scale(' + (zoom || 1.05) + ')' + recentre;
     },
     el: function (tag, css, parent) {
       var e = document.createElement(tag);
