@@ -1,0 +1,23 @@
+{
+  "decor_foret_dense": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_foret_dense": "decors/decor_foret_dense.svg"
+    }
+  },
+  "decor_vallee_sequoias": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_vallee_sequoias": "decors/decor_vallee_sequoias.svg"
+    }
+  },
+  "arbre_hyperion": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "arbre_hyperion": "assets/arbre_hyperion/arbre_hyperion.svg"
+    }
+  }
+}
