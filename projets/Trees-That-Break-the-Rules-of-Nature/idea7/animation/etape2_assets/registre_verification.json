@@ -68,10 +68,34 @@
     ]
   },
   "passe_2": {
-    "faite": false,
+    "faite": true,
     "angle": "simulation beat par beat et technique",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "pieces.json",
+        "changement": "recadrage_sherman : zoom 1,18 autour du point (50 % de la largeur, 95 % de la hauteur) au lieu du centre de l'écran",
+        "raison": "autour du centre, le pied du séquoia passait de y 95 % à y 103 % et sortait de l'écran, ce qui contredisait « pied vers y 95 % après recadrage » de Liste_assets.md"
+      },
+      {
+        "fichier": "elements_code.json",
+        "changement": "transition_beat_2_3 (coupe_recadree) : même point d'origine du zoom",
+        "raison": "cohérence avec pieces.json ; avec cette origine le décor couvre encore tout l'écran après le décalage de 5 %"
+      },
+      {
+        "fichier": "Liste_assets.md",
+        "changement": "ligne de mise en place du beat 3 : origine du zoom ajoutée",
+        "raison": "cohérence avec les deux fichiers JSON"
+      },
+      {
+        "fichier": "pieces.json",
+        "changement": "redwood_cotier · recule : « 96 % de sa taille du moment (104 % de départ, soit 77,9 % de hauteur d'écran) »",
+        "raison": "ambiguïté : 96 % de la taille de départ aurait donné 74,9 % et non 77,9 % comme dans Liste_assets.md"
+      }
+    ],
+    "non_verifie": [
+      "rendu réel des images (elles n'existent pas encore) : proportions des arbres, absence d'arbre et d'animal dans le décor, absence de #FF00FF dans les arbres",
+      "valeurs d'amplitude et durées des gestes : à régler à l'étape 3"
+    ]
   }
 }

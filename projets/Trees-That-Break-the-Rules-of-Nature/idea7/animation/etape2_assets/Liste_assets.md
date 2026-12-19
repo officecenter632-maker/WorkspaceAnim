@@ -72,7 +72,7 @@ Instants calculés par script (convention en tête de fichier). Positions en % d
 | 2 | redwood_cotier | 5,90 s (« sheer ») | pied de x 76 % à x 79 % | de 81 % à 78 % de hauteur (104 % puis 96 %, soit 81,1 % puis 77,9 %) | 1 |
 | 2 | etiquette_sequoia | 5,20 s | monte de y 23,8 % à y 14,2 % | inchangée | 3 |
 | 2 | etiquette_redwood | 5,90 s | descend de y 6,7 % à y 9,7 % et passe à x 79 % | inchangée | 3 |
-| 3 | transition_beat_2_3 | 6,60 s | coupe franche | échelle 1,18, décalage + 5 % | tout l'écran |
+| 3 | transition_beat_2_3 | 6,60 s | coupe franche | échelle 1,18 autour du point (50 % de la largeur, 95 % de la hauteur), décalage + 5 % | tout l'écran |
 | 3 | sequoia_geant | 6,60 s | pied vers x 53 %, y 95 % après recadrage | hauteur environ 87 % | 2 |
 | 3 | carte_nom_arbre | 7,98 s (« General ») | x 0 à 27 %, y 7 à 17 % | 27 % × 10 % | 3 |
 | 3 | carte_volume | 9,02 s (« roughly ») | x 0 à 27 %, y 19 à 30 % | 27 % × 11 % | 3 |

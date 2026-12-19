@@ -1,7 +1,7 @@
 {
  "etapes": {
   "speech": "fait",
-  "assets": "",
+  "assets": "fait",
   "images": "",
   "detourage": ""
  },
@@ -18,7 +18,11 @@
     "candidat": 2,
     "frame": "t005017000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_sierra",
+    "sequoia_geant",
+    "redwood_cotier"
+   ]
   },
   {
    "n": 2,
@@ -32,7 +36,11 @@
     "candidat": 2,
     "frame": "t005021000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_sierra",
+    "sequoia_geant",
+    "redwood_cotier"
+   ]
   },
   {
    "n": 3,
@@ -46,7 +54,10 @@
     "candidat": 4,
     "frame": "t000120500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_sierra",
+    "sequoia_geant"
+   ]
   }
  ]
 }

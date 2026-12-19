@@ -81,7 +81,7 @@
     "entree": "coupe franche sans fondu au début du beat 3, plan recadré plus serré sur le séquoia",
     "vie": "l'oscillation de caméra continue sans arrêt ni saut à travers la coupe",
     "mouvements": [
-      {"id": "coupe_recadree", "declencheur": "beat 2 → 3, 6,6 s", "description": "à l'instant de la coupe le décor et le séquoia passent d'un coup à l'échelle 1,18 décalée de 5 % de la largeur vers la droite de l'image ; le redwood et les deux étiquettes disparaissent du plan à cet instant"}
+      {"id": "coupe_recadree", "declencheur": "beat 2 → 3, 6,6 s", "description": "à l'instant de la coupe le décor et le séquoia passent d'un coup à l'échelle 1,18 autour du point situé à 50 % de la largeur et 95 % de la hauteur de l'écran (le pied de l'arbre reste à y 95 %), décalée de 5 % de la largeur vers la droite de l'image ; le redwood et les deux étiquettes disparaissent du plan à cet instant"}
     ],
     "sortie": "le plan recadré tient jusqu'à la fin du film"
   }

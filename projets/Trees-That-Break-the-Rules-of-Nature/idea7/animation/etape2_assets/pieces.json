@@ -8,7 +8,7 @@
       "entree": "présent dès la première image du beat 1, plein cadre, derrière tout le reste",
       "vie": "l'image dérive très lentement de 0,5 % de la largeur vers la gauche de l'image puis revient, en boucle continue, en plus de l'oscillation de caméra ; elle est posée en permanence légèrement agrandie pour qu'aucun bord n'apparaisse (agrandissement de départ 1,04, à ajuster à l'étape 3)",
       "mouvements": [
-        {"id": "recadrage_sherman", "pieces": ["decor"], "declencheur": "beat 2 → 3, 6,6 s", "description": "coupe franche avec recadrage : le décor zoome en bloc, avec le séquoia posé devant lui, de 1,00 à 1,18 autour du centre de l'écran et se décale de 5 % de la largeur vers la droite de l'image, de sorte que le séquoia arrive vers 53 % de la largeur ; le redwood est retiré du plan ; le recadrage tient jusqu'à la fin du beat 3"}
+        {"id": "recadrage_sherman", "pieces": ["decor"], "declencheur": "beat 2 → 3, 6,6 s", "description": "coupe franche avec recadrage : le décor zoome en bloc, avec le séquoia posé devant lui, de 1,00 à 1,18 (de son échelle du moment) autour du point situé à 50 % de la largeur et 95 % de la hauteur de l'écran, ce qui garde le pied de l'arbre et la bande de sol à leur place, et se décale de 5 % de la largeur vers la droite de l'image, de sorte que le séquoia arrive vers 53 % de la largeur ; le redwood est retiré du plan ; le recadrage tient jusqu'à la fin du beat 3"}
       ],
       "sortie": "reste jusqu'à la fin du film"
     }
@@ -41,7 +41,7 @@
       "vie": "balancement de 0,8° de chaque côté autour du centre de son pied, plus vif que celui du séquoia, en continu",
       "mouvements": [
         {"id": "se_dresse", "pieces": ["arbre"], "declencheur": "beat 1, « height » (3,12 s)", "description": "l'arbre s'étire de 100 % à 104 % de hauteur autour du centre de son pied, la largeur ne change pas, l'étiquette posée sur lui le suit ; la hauteur de 104 % est tenue"},
-        {"id": "recule", "pieces": ["arbre"], "declencheur": "beat 2, « sheer » (5,90 s)", "description": "l'arbre rétrécit à 96 % de sa taille autour du centre de son pied et glisse de 3 % de la largeur vers la droite de l'image ; l'étiquette posée sur lui le suit"}
+        {"id": "recule", "pieces": ["arbre"], "declencheur": "beat 2, « sheer » (5,90 s)", "description": "l'arbre rétrécit à 96 % de sa taille du moment (104 % de départ, soit 77,9 % de hauteur d'écran) autour du centre de son pied et glisse de 3 % de la largeur vers la droite de l'image ; l'étiquette posée sur lui le suit"}
       ],
       "sortie": "retiré du plan à la coupe du beat 2 → 3 (6,6 s)"
     }
