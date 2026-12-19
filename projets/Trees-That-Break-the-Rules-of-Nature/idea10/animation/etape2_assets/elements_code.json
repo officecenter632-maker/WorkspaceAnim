@@ -1,0 +1,103 @@
+{
+ "_convention": "Éléments faits en code (aucune génération). Même structure que pieces.json : entree, vie, mouvements, sortie. Aucune durée écrite (l'animateur les calcule). Gauche et droite = côtés de l'image. Les éléments en code ne zooment pas avec le décor : ils restent à leur taille et à leur place. Les amplitudes sont des valeurs de départ, à ajuster à l'étape 3. Chaque élément a un champ reference_style. Chemins relatifs à etape2_assets/.",
+ "accolade_ecorce": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t000357000_carte_graphique.webp",
+   "niveau": "N1",
+   "a_reprendre": "flèche rouge à pointe pleine, trait épais et net, aplat sans ombre",
+   "a_ne_pas_reprendre": "le texte, les chiffres, le graphique et le logo de la frame"
+  },
+  "entree": "L'accolade se dessine sur la couronne d'écorce, du bord extérieur du disque vers le bois, au mot « more than a foot » (2,86 s).",
+  "vie": "Les deux extrémités de l'accolade pulsent doucement (échelle ±4 %), lentement, en continu.",
+  "mouvements": [
+   {
+    "id": "trace_accolade",
+    "declencheur": "beat 1, « more than a foot » (2,86 s)",
+    "description": "Le trait se dessine du bord extérieur de l'écorce vers le cœur de bois, le long du rayon horizontal côté gauche du disque, avec une pointe de flèche à chaque bout ; le trait est rouge #E41205, épais d'environ 1 % de la hauteur de l'écran."
+   },
+   {
+    "id": "accolade_insiste",
+    "declencheur": "beat 1, « thick » (4,13 s)",
+    "description": "Au mot « thick », l'accolade s'épaissit à environ 1,5 % de la hauteur de l'écran puis revient à son épaisseur, avec un rebond."
+   }
+  ],
+  "sortie": "disparaît avec la coupe franche au début du beat 2."
+ },
+ "etiquette_epaisseur": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t000357000_carte_graphique.webp",
+   "niveau": "N1",
+   "a_reprendre": "carte blanche #FAFDF8 à coins carrés légèrement arrondis, fin bord, texte sombre #242624 en gras et capitales centré",
+   "a_ne_pas_reprendre": "le logo, le graphique, les chiffres 300 % et 1970-2015 et le texte « FOREST FIRES »"
+  },
+  "entree": "La carte glisse depuis le bord gauche de l'écran jusqu'à sa place et se pose avec un très léger rebond, au mot « more than a foot » (2,86 s). Texte affiché en toutes lettres : « MORE THAN A FOOT » sur deux lignes (« MORE THAN » puis « A FOOT »).",
+  "vie": "La carte flotte : montée et descente verticale d'environ 0,5 % de la hauteur de l'écran, en continu, lente.",
+  "mouvements": [
+   {
+    "id": "mots_apparaissent",
+    "declencheur": "beat 1, « more than a foot » (2,86 s)",
+    "description": "Les mots « MORE THAN » puis « A FOOT » apparaissent lettre par lettre dans la carte, de gauche à droite, au rythme de la voix."
+   }
+  ],
+  "sortie": "glisse vers le bord gauche à la coupe franche du début du beat 2."
+ },
+ "ondes_chaleur": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c01_t000630000_flammes.webp",
+   "niveau": "N1",
+   "a_reprendre": "langues de flamme courbées en S, aplats jaune #FBFD00 et orange #F83704, sans contour",
+   "a_ne_pas_reprendre": "les flammes elles-mêmes et le décor de la frame"
+  },
+  "entree": "Au mot « heat » (5,41 s), cinq lignes ondulées jaune #FBFD00 se détachent du haut de la rangée de flammes et montent.",
+  "vie": "Les lignes montent en continu et se renouvellent par le bas : chacune ondule de gauche à droite de ±1,5 % de la largeur en montant, devient transparente à mesure qu'elle monte et disparaît avant d'atteindre le haut de l'écran.",
+  "mouvements": [
+   {
+    "id": "chaleur_vers_la_cime",
+    "declencheur": "beat 2, « heat » (5,41 s)",
+    "description": "Les lignes montent de la rangée de flammes vers le cône (haut droite de l'écran), et leur bande se décale progressivement vers la droite jusqu'à passer sous le cône ; elles restent sous le cône sans le recouvrir."
+   },
+   {
+    "id": "chaleur_intense",
+    "declencheur": "beat 2, « cones » (6,68 s)",
+    "description": "Au mot « cones », les lignes passent de cinq à huit et montent un peu plus vite autour du cône."
+   }
+  ],
+  "sortie": "s'arrêtent avec le film à la fin du beat 2."
+ },
+ "transition_foret_ecorce": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c02_t000363000_zoom_foret.webp",
+   "niveau": "N1",
+   "a_reprendre": "zoom rapide en avant sur la forêt, sans fondu",
+   "a_ne_pas_reprendre": "le logo et le texte de la frame"
+  },
+  "entree": "Le zoom avant du décor forêt (voir pieces.json, poussee_vers_le_tronc) est déjà en cours quand le mot « bark » arrive (1,91 s).",
+  "vie": "Pendant le zoom, l'oscillation de caméra continue.",
+  "mouvements": [
+   {
+    "id": "coupe_sur_l_ecorce",
+    "declencheur": "beat 1, « bark » (1,91 s)",
+    "description": "Au mot « bark », coupe franche, sans fondu, du décor forêt au décor écorce ; l'oscillation de caméra ne saute pas à la coupe."
+   }
+  ],
+  "sortie": "sans objet, la transition dure une image."
+ },
+ "transition_beat1_beat2": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c01_t000624500_coupe_feu.webp",
+   "niveau": "N1",
+   "a_reprendre": "coupe franche sur un plan de feu, sans effet",
+   "a_ne_pas_reprendre": "le contenu de la frame"
+  },
+  "entree": "coupe franche à la fin du beat 1, sans fondu ni volet.",
+  "vie": "L'oscillation de caméra continue sans saut.",
+  "mouvements": [
+   {
+    "id": "coupe_beat_1_2",
+    "declencheur": "beat 1 → 2, 4,45 s",
+    "description": "À 4,45 s l'écran passe d'un coup du décor écorce au décor forêt brumeuse ; l'accolade et l'étiquette sortent, les flammes de la nouvelle rangée sont déjà posées."
+   }
+  ],
+  "sortie": "sans objet, la transition dure une image."
+ }
+}

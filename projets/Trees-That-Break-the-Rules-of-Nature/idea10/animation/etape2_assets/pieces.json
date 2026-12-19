@@ -1,0 +1,181 @@
+{
+ "decor_foret": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_foret",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image du beat 1, plein cadre.",
+   "vie": "Oscillation douce de la caméra à main levée, commune à tout le plan : le groupe décor et personnages dérive de ±0,6 % de la largeur en x et ±0,4 % de la hauteur en y, avec une rotation de ±0,3°, sans jamais s'arrêter, y compris à la coupe entre les beats. Les cimes ondulent très légèrement : le groupe se décale d'environ 0,3 % de la largeur en alternance gauche-droite, lentement.",
+   "mouvements": [
+    {
+     "id": "poussee_vers_le_tronc",
+     "pieces": [
+      "decor_foret"
+     ],
+     "declencheur": "beat 1, « fire » (1,27 s)",
+     "description": "Le décor avec les flammes posées dessus grossit en bloc vers le grand tronc du centre de l'image, de 100 % à environ 220 %, centre du zoom sur le tronc central ; les flammes zooment avec lui. Le zoom se poursuit jusqu'à la coupe sur l'écorce."
+    }
+   ],
+   "sortie": "remplacé par decor_ecorce en coupe franche au mot « bark »."
+  }
+ },
+ "decor_ecorce": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_ecorce",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "coupe franche depuis le zoom sur le tronc du décor forêt, au mot « bark » ; le disque apparaît à sa taille normale.",
+   "vie": "Oscillation douce de la caméra à main levée, commune à tout le plan : le groupe décor et personnages dérive de ±0,6 % de la largeur en x et ±0,4 % de la hauteur en y, avec une rotation de ±0,3°, sans jamais s'arrêter, y compris à la coupe entre les beats. Une poussée très lente grossit l'image de 100 % à environ 108 % sur la durée du plan.",
+   "mouvements": [
+    {
+     "id": "disque_respire_sur_epaisseur",
+     "pieces": [
+      "decor_ecorce"
+     ],
+     "declencheur": "beat 1, « more than a foot » (2,86 s)",
+     "description": "Au mot « more than a foot », le décor ne bouge pas de plus que sa poussée lente ; l'accolade et l'étiquette en code s'ajoutent par-dessus (elles ne zooment pas avec lui)."
+    }
+   ],
+   "sortie": "remplacé en coupe franche par decor_brume_foret au début du beat 2."
+  }
+ },
+ "decor_brume_foret": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_brume_foret",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "coupe franche au début du beat 2, plein cadre.",
+   "vie": "Oscillation douce de la caméra à main levée, commune à tout le plan : le groupe décor et personnages dérive de ±0,6 % de la largeur en x et ±0,4 % de la hauteur en y, avec une rotation de ±0,3°, sans jamais s'arrêter, y compris à la coupe entre les beats. La brume respire : le décor grossit de 100 % à 103 % puis revient, très lentement, en boucle.",
+   "mouvements": [
+    {
+     "id": "montee_chaleur",
+     "pieces": [
+      "decor_brume_foret"
+     ],
+     "declencheur": "beat 2, « heat » (5,41 s)",
+     "description": "Au mot « heat », le décor, avec les flammes, le cône et les graines posés dessus, grossit en bloc de 103 % à environ 112 % en glissant vers le haut de 2 % de la hauteur, comme un regard qui suit la chaleur vers la cime."
+    }
+   ],
+   "sortie": "s'arrête avec le film à la fin du beat 2."
+  }
+ },
+ "flammes": {
+  "fond": "#0000FF",
+  "pieces": [
+   {
+    "id": "flamme_grande",
+    "parent": null,
+    "articulation": "base au sol"
+   },
+   {
+    "id": "flamme_moyenne",
+    "parent": null,
+    "articulation": "base au sol"
+   },
+   {
+    "id": "flamme_fine",
+    "parent": null,
+    "articulation": "base au sol"
+   }
+  ],
+  "animation": {
+   "entree": "présentes dès la première image du beat 1, posées en bas du décor forêt ; au début du beat 2 une rangée neuve est posée en bas du décor brume ; une petite rangée lèche le bas de decor_ecorce dès « bark ».",
+   "vie": "Chaque flamme vacille en continu autour de sa base fixe : étirement vertical de ±8 %, léger cisaillement latéral de ±4°, pulsation d'échelle de ±5 %, chaque flamme avec sa propre phase pour qu'aucune ne vacille en même temps qu'une autre. Les flammes d'une rangée alternent normales et inversées gauche-droite, avec des tailles de 80 % à 120 %.",
+   "mouvements": [
+    {
+     "id": "flambee",
+     "pieces": [
+      "flamme_grande",
+      "flamme_moyenne",
+      "flamme_fine"
+     ],
+     "declencheur": "beat 1, « fire » (1,27 s)",
+     "description": "Au mot « fire », toutes les flammes visibles grandissent d'environ 15 % en hauteur depuis leur base, puis retombent à leur taille de vie, avec un rebond."
+    },
+    {
+     "id": "flambee_chaleur",
+     "pieces": [
+      "flamme_grande",
+      "flamme_moyenne"
+     ],
+     "declencheur": "beat 2, « heat » (5,41 s)",
+     "description": "Au mot « heat », la rangée du beat 2 grandit d'environ 20 % en hauteur depuis la base et reste à cette hauteur plus haute pendant tout le reste du beat, en continuant de vaciller."
+    }
+   ],
+   "sortie": "les flammes du beat 1 partent avec leur décor à la coupe ; celles du beat 2 restent jusqu'à la fin du film."
+  }
+ },
+ "cone_graines": {
+  "fond": "#0000FF",
+  "pieces": [
+   {
+    "id": "cone_ferme",
+    "parent": null,
+    "articulation": "tige, accrochée à la branche"
+   },
+   {
+    "id": "cone_ouvert",
+    "parent": null,
+    "articulation": "tige, accrochée à la branche"
+   },
+   {
+    "id": "graine_a",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "graine_b",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "cone_ferme est présent dès le début du beat 2, accroché à la branche de conifère en haut à droite du décor, par sa tige ; cone_ouvert et les graines sont cachés.",
+   "vie": "cone_ferme se balance en continu autour de sa tige : pendule de ±3°, lent ; la branche ne bouge pas.",
+   "mouvements": [
+    {
+     "id": "cone_frissonne",
+     "pieces": [
+      "cone_ferme"
+     ],
+     "declencheur": "beat 2, « helps » (5,72 s)",
+     "description": "Au mot « helps », le pendule du cône s'amplifie à ±8° pendant quelques oscillations, comme s'il chauffait, puis le cône reste à ±5° jusqu'à l'ouverture."
+    },
+    {
+     "id": "cone_s_ouvre",
+     "pieces": [
+      "cone_ferme",
+      "cone_ouvert"
+     ],
+     "declencheur": "beat 2, « open » (7,00 s)",
+     "description": "Au mot « open », cone_ferme s'efface en fondu pendant que cone_ouvert, posé exactement au même endroit sur la même tige, apparaît en fondu avec un très léger grossissement de 100 % à 106 % ; le balancement continue sur cone_ouvert à ±3°."
+    },
+    {
+     "id": "graines_tombent",
+     "pieces": [
+      "graine_a",
+      "graine_b"
+     ],
+     "declencheur": "beat 2, « freeing » (7,31 s)",
+     "description": "Au mot « freeing », six graines (trois graine_a, trois graine_b, orientations et tailles de 80 % à 120 % variées) se détachent de l'ouverture du bas de cone_ouvert, l'une après l'autre dans l'ordre des mots « freeing the seeds » ; chacune descend en oscillant de gauche à droite de ±2 % de la largeur et tourne lentement sur elle-même, avec une dérive de 3 % de la largeur vers la gauche de l'image."
+    }
+   ],
+   "sortie": "les graines s'effacent en fondu avant d'atteindre la rangée de flammes, à environ 62 % de la hauteur de l'écran ; le cône reste jusqu'à la fin du film."
+  }
+ }
+}

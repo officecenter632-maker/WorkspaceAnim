@@ -13,12 +13,35 @@
    "etat": "a_faire",
    "speech": "Sequoias are made for fire. Their bark can be more than a foot thick,",
    "scenario": "Forêt de séquoias géants avec des flammes qui lèchent la base des troncs, puis plan serré sur l'écorce très épaisse.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 1.27,
+     "mot": "fire",
+     "qui": "flammes",
+     "quoi": "grandissent de 15 % puis retombent"
+    },
+    {
+     "t": 1.91,
+     "mot": "bark",
+     "qui": "transition_foret_ecorce",
+     "quoi": "coupe sur l'écorce après le zoom"
+    },
+    {
+     "t": 2.86,
+     "mot": "more than a foot",
+     "qui": "accolade_ecorce, etiquette_epaisseur",
+     "quoi": "l'accolade se dessine, l'étiquette arrive"
+    }
+   ],
    "reference": {
     "candidat": 2,
     "frame": "t000365000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret",
+    "decor_ecorce",
+    "flammes"
+   ]
   },
   {
    "n": 2,
@@ -27,12 +50,35 @@
    "etat": "a_faire",
    "speech": "and a blaze's heat helps coax the cones open, freeing the seeds.",
    "scenario": "La chaleur d'un feu monte vers la cime, un cône s'ouvre et les graines tombent.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 5.41,
+     "mot": "heat",
+     "qui": "ondes_chaleur",
+     "quoi": "lignes de chaleur montent vers le cône"
+    },
+    {
+     "t": 7.0,
+     "mot": "open",
+     "qui": "cone_ferme, cone_ouvert",
+     "quoi": "le cône s'ouvre"
+    },
+    {
+     "t": 7.31,
+     "mot": "freeing",
+     "qui": "graine_a, graine_b",
+     "quoi": "les graines tombent"
+    }
+   ],
    "reference": {
     "candidat": 1,
     "frame": "t000630000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_brume_foret",
+    "flammes",
+    "cone_graines"
+   ]
   }
  ]
 }
