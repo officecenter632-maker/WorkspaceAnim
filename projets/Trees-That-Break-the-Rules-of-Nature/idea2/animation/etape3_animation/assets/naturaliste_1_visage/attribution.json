@@ -1,0 +1,42 @@
+{
+ "ordre": [
+  "oeil_g",
+  "oeil_d",
+  "bouche_neutre",
+  "bouche_ouverte"
+ ],
+ "pieces": {
+  "oeil_g": [
+   1,
+   3
+  ],
+  "oeil_d": [
+   2,
+   4
+  ],
+  "bouche_ouverte": [
+   5
+  ],
+  "bouche_neutre": [
+   6
+  ]
+ },
+ "pivots": {
+  "oeil_g": [
+   522,
+   316
+  ],
+  "oeil_d": [
+   1149,
+   316
+  ],
+  "bouche_neutre": [
+   522,
+   644
+  ],
+  "bouche_ouverte": [
+   1149,
+   644
+  ]
+ }
+}
