@@ -6,6 +6,14 @@
 > Un agent ne touche jamais au dossier d'un autre projet.
 
 
+## Démarrage rapide (à suivre avant tout, pour ne pas perdre de temps)
+
+1. **Identité git, une fois** : `git config user.name Claude && git config user.email claude@anthropic.com`. Sans cela, un `pull --rebase` reste bloqué en plein milieu.
+2. **Clone partiel, pas le dépôt entier** (il contient des milliers de fichiers) : `git clone --depth 1 --filter=blob:none --sparse <url> && cd WorkspaceAnim && git sparse-checkout set outils projets/<projet>/ideaN`. Les fichiers à la racine (dont cette procédure) sont inclus. Le jeton passe par un en-tête (`git -c http.extraheader="Authorization: Basic <base64 de x-access-token:JETON>" ...`) : il n'est ni affiché ni écrit dans `.git/config`.
+3. **Ne lire que la section de l'étape en cours** (étape 1 : « Étape 1 » ; étape 2 : « Étape 2 » jusqu'à 2.12 ; étape 3 : « Étape 3 »). Cette procédure est longue : ne pas la relire en entier à chaque session. Les principes (« Principe directeur ») se lisent une fois.
+4. **Pousser sans conflit** : d'autres agents poussent sur `main` en même temps. Avant chaque push : `git pull --rebase origin main`, puis `git push origin main`. On ne modifie que le dossier de son idée.
+5. **Écrire tous les fichiers d'un bloc en un seul appel** (script ou plusieurs `create_file` d'affilée), puis lancer le contrôle automatique de 2.10 au lieu de réécrire des vérifications à la main.
+
 Une idée du JSON devient une animation en plusieurs étapes. Chaque étape produit un fichier qui sert d'entrée à la suivante. On avance idée par idée, en commençant par l'idée 1.
 
 ## Données de départ
@@ -521,6 +529,7 @@ Une fois les fichiers de 2.8 produits, l'agent **ne passe pas à l'étape 3**. I
 - **Chaque passe corrige tout de suite** ce qu'elle trouve, dans les fichiers, et **note chaque mise à jour dans le registre** (fichier, changement, raison). Une passe qui ne trouve rien l'écrit (« aucune mise à jour ») : ce n'est pas une raison de la bâcler.
 - **Ordre strict.** La passe 2 commence seulement quand la passe 1 est à `true`. Une passe passe à `true` seulement quand toutes ses corrections sont faites et sauvegardées. Une correction faite pendant la passe 2 est revérifiée aussitôt (relire la partie modifiée et les fichiers liés) et notée.
 - **Un fichier, un bloc ou une fiche ajouté après une passe n'est couvert par aucune passe.** Il est vérifié avec les mêmes contrôles (angle de la passe 1 et de la passe 2) et le registre le dit, ligne par ligne, dans `mises_a_jour` (« revérification animation : ... ») ; sinon la passe concernée repasse à `false`. Un fichier non vérifié est noté dans `non_verifie`.
+- **Contrôle automatique (obligatoire, gain de temps).** La partie technique de la passe 2 (JSON valides, `id` uniques, chemins, cohérence entre fichiers, blocs d'animation complets, mots interdits, recalcul de chaque instant « mot (T s) ») est faite par `python3 outils/check_etape2.py projets/<projet>/ideaN`. L'agent ne réécrit pas ces contrôles : il lance le script, corrige chaque ERREUR, relance jusqu'à `OK` et note le résultat dans le registre. Le script ne remplace pas la relecture du contenu (passe 1), la simulation beat par beat, la relecture mot à mot des prompts ni les pièges de 2.11.
 - **Commit et push après chaque passe**, avec le message « Idée N : vérification passe X ».
 - **L'étape 3 ne commence que si `passe_1` et `passe_2` sont à `true`.**
 
