@@ -1,18 +1,37 @@
 {
  "idee": 3,
  "passe_1": {
-  "faite": false,
+  "faite": true,
   "angle": "contrôle automatique : outils/check_etape2.py",
-  "date": null,
-  "mises_a_jour": [],
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   "aucune mise à jour"
+  ],
   "non_verifie": []
  },
  "passe_2": {
-  "faite": false,
+  "faite": true,
   "angle": "relecture ciblée beat par beat",
-  "date": null,
-  "mises_a_jour": [],
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "assets.json",
+    "changement": "hex ajouté aux séquoias lointains de decor_aube (#788C3C) et aux conifères de decor_clairiere (#8C9834)",
+    "raison": "chaque couleur nommée dans un prompt a son hex (2.7, point 4)"
+   },
+   {
+    "fichier": "pieces.json",
+    "changement": "champ sortie de arbre_hyperion reformulé",
+    "raison": "phrase ambiguë entre les beats"
+   }
+  ],
   "non_verifie": []
  },
- "decisions_fermees": []
+ "decisions_fermees": [
+  "D1 : arbre_hyperion sert aux trois beats sans génération de plus.",
+  "D2 : les deux transitions sont des coupes franches.",
+  "D3 : aucun personnage n'est montré ; « Experts » est porté par le carton d'âge.",
+  "D4 : decor_clairiere sert aux beats 1 et 2 sans génération de plus.",
+  "D5 : statue_liberte est générée sur fond magenta #FF00FF."
+ ]
 }

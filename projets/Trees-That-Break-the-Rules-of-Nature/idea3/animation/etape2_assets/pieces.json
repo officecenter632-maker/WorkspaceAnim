@@ -62,7 +62,7 @@
      "description": "l'arbre s'étire vers le haut d'un seul bloc, base posée au sol sans bouger, de 85 % à 100 % de sa hauteur, avec un petit rebond à l'arrivée"
     }
    ],
-   "sortie": "disparaît à la coupe franche entre les beats, et réapparaît au début des beats 2 et 3 avec le même asset ; reste jusqu'à la fin du beat 3"
+   "sortie": "disparaît à chaque coupe franche et revient avec le plan suivant ; reste jusqu'à la fin du beat 3"
   }
  },
  "statue_liberte": {
