@@ -73,5 +73,24 @@
       "bouche_neutre": "assets/naturaliste_2/bouche_neutre.svg",
       "bouche_ouverte": "assets/naturaliste_2/bouche_ouverte.svg"
     }
+  },
+  "titan_hyperion": {
+    "etat": "fait",
+    "ordre": [
+      "corps",
+      "tete",
+      "oeil_g",
+      "oeil_d",
+      "bouche_neutre",
+      "bouche_parle"
+    ],
+    "pieces": {
+      "corps": "assets/titan_hyperion/corps.svg",
+      "tete": "assets/titan_hyperion/tete.svg",
+      "oeil_g": "assets/titan_hyperion/oeil_g.svg",
+      "oeil_d": "assets/titan_hyperion/oeil_d.svg",
+      "bouche_neutre": "assets/titan_hyperion/bouche_neutre.svg",
+      "bouche_parle": "assets/titan_hyperion/bouche_parle.svg"
+    }
   }
 }
