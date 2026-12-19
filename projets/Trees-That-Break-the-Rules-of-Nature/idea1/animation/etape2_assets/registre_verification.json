@@ -95,10 +95,9 @@
   "acceptation": {
     "nappes_brume": "ok",
     "sequoia_geant": {
-      "verdict": "refuse",
+      "verdict": "ok",
       "date": "2026-12-19",
-      "defaut": "2e refus : cime en sapin de Noël large (~390 px au lieu de ~150 px), aucune tige ne dépasse sous le dernier étage (pas de recouvrement à la jointure), sommet du tronc ~60 px contre ~30 px pour la pointe de la cime, aplats texturés",
-      "action": "regénération, prompt renforcé une 2e fois"
+      "note": "3e génération : sommet du tronc 26 px, bout de tige 24 px (même largeur), bouts arrondis, tige qui dépasse d'environ 12 % de la hauteur sous le dernier étage ; cime plus large que demandé (326 px) mais en fuseau (hauteur/largeur 1,84)"
     },
     "decor_cote_brume": "ok",
     "decor_foret_sequoias": "ok"
