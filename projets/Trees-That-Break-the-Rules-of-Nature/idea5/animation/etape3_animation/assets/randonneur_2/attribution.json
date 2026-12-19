@@ -1,0 +1,118 @@
+{
+ "ordre": [
+  "jambe_g",
+  "jambe_d",
+  "torse",
+  "tete",
+  "bras_g",
+  "bras_d",
+  "oeil_g",
+  "oeil_d",
+  "bouche_neutre",
+  "bouche_ouverte"
+ ],
+ "pieces": {
+  "jambe_g": [
+   12,
+   13,
+   14,
+   15,
+   32,
+   34,
+   35,
+   37,
+   39
+  ],
+  "jambe_d": [
+   8,
+   9,
+   10,
+   11,
+   31,
+   33,
+   36,
+   38,
+   40
+  ],
+  "torse": [
+   2,
+   3,
+   4,
+   5,
+   22,
+   25,
+   26,
+   27,
+   28
+  ],
+  "tete": [
+   1,
+   16,
+   17
+  ],
+  "bras_g": [
+   6,
+   23,
+   29
+  ],
+  "bras_d": [
+   7,
+   24,
+   30
+  ],
+  "oeil_g": [
+   18
+  ],
+  "oeil_d": [
+   19
+  ],
+  "bouche_neutre": [
+   21
+  ],
+  "bouche_ouverte": [
+   20
+  ]
+ },
+ "pivots": {
+  "jambe_g": [
+   640,
+   625
+  ],
+  "jambe_d": [
+   995,
+   625
+  ],
+  "torse": [
+   583,
+   545
+  ],
+  "tete": [
+   590,
+   255
+  ],
+  "bras_g": [
+   900,
+   340
+  ],
+  "bras_d": [
+   1085,
+   340
+  ],
+  "oeil_g": [
+   839,
+   157
+  ],
+  "oeil_d": [
+   913,
+   157
+  ],
+  "bouche_neutre": [
+   1046,
+   158
+  ],
+  "bouche_ouverte": [
+   1194,
+   166
+  ]
+ }
+}
