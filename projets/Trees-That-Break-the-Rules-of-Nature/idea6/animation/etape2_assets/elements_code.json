@@ -1,5 +1,5 @@
 {
-  "_convention": "Instants = début du beat + rang du mot (le premier mot a le rang 0) × durée du beat ÷ nombre de mots. Gauche et droite = côtés de l'image. Aucune durée n'est écrite : l'animateur les calcule.",
+  "_convention": "Instants = début du beat + rang du mot (le premier mot a le rang 0) × temps du beat ÷ nombre de mots. Gauche et droite = côtés de l'image. Aucun temps de mouvement n'est écrit : l'animateur les calcule.",
   "etiquette_hyperion": {
     "reference_style": {
       "fichier": "references_code/rc_n1_c05_t004781500_carte_titre.webp",
@@ -18,7 +18,7 @@
       {
         "id": "apparait_beat2",
         "declencheur": "beat 2, « Hyperion » (6,89 s)",
-        "description": "après la coupe, la carte « Hyperion » réapparaît à droite du tronc fin, centre à x 20 %, y 45 %, par un fondu avec un léger glissement vers le haut"
+        "description": "après la coupe, la carte « Hyperion » réapparaît à droite du tronc fin, centre à x 29 %, y 45 %, à droite du tronc fin sans le recouvrir, par un fondu avec un léger glissement vers le haut"
       }
     ],
     "sortie": "disparaît par un fondu à la coupe du beat 1 au beat 2, puis reste jusqu'à la fin du film"
@@ -59,7 +59,7 @@
       {
         "id": "texte_ecart",
         "declencheur": "beat 1, « feet » (3,12 s)",
-        "description": "carte blanche « about 100 feet » centrée à x 76 %, y 16 %, texte posé d'un bloc, taille du texte 4 % de la hauteur de l'écran"
+        "description": "carte blanche « about 100 feet » centrée à x 72 %, y 16 %, à gauche de la flèche sans la toucher, texte posé d'un bloc, taille du texte 4 % de la hauteur de l'écran"
       },
       {
         "id": "pulse_ecart",
@@ -82,7 +82,7 @@
       {
         "id": "coupe_plan_serre",
         "declencheur": "beat 1 → 2, 4,5 s",
-        "description": "le groupe décor et arbres passe d'un coup à l'échelle ×2,8, centré sur x 56 %, y 70 % de l'image large, de sorte que le tronc de General Sherman occupe environ la moitié de la largeur de l'écran et que Hyperion reste visible, fin, au bord gauche ; tous les éléments en code du beat 1 disparaissent à la même image ; valeurs à ajuster à l'étape 3"
+        "description": "le groupe décor et arbres passe d'un coup à l'échelle ×2,8, centré sur x 52 %, y 70 % de l'image large, de sorte que le tronc de General Sherman occupe environ deux cinquièmes de la largeur de l'écran, à droite (de x 62 % au bord droit), et que Hyperion reste entièrement visible, fin, à gauche (centre x 16 %) ; tous les éléments en code du beat 1 disparaissent à la même image ; valeurs à ajuster à l'étape 3"
       }
     ],
     "sortie": "le plan serré reste jusqu'à la fin du film"

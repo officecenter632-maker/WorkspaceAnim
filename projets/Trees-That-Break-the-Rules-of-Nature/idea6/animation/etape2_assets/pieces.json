@@ -11,7 +11,16 @@
     "animation": {
       "entree": "présent dès la première image du beat 1, sous les deux arbres",
       "vie": "poussée de caméra lente et continue sur le groupe décor et arbres (+5 % d'échelle jusqu'à la fin du beat 1), avec l'oscillation de caméra continue du film ; le décor ne glisse jamais seul par rapport aux arbres",
-      "mouvements": [],
+      "mouvements": [
+        {
+          "id": "plan_serre_groupe",
+          "pieces": [
+            "decor_foret"
+          ],
+          "declencheur": "beat 2, « yet » (4,50 s)",
+          "description": "à la coupe, le décor passe en bloc, avec les deux arbres posés devant, du plan large au plan serré ×2,8 centré sur x 52 %, y 70 % ; il ne zoome jamais seul ; valeur à ajuster à l'étape 3"
+        }
+      ],
       "sortie": "reste à l'écran jusqu'à la fin du film ; à la coupe du beat 1 au beat 2 il passe en bloc, avec les arbres, au plan serré (transition_beat1_2)"
     }
   },
@@ -34,7 +43,7 @@
             "hyperion"
           ],
           "declencheur": "beat 1, « Hyperion » (4,15 s)",
-          "description": "l'arbre penche autour de la base d'environ 1,5° vers la droite de l'image, tenu un instant, puis revient à la verticale ; l'étiquette « Hyperion » apparaît au même mot"
+          "description": "l'arbre penche autour de la base d'environ 1,5° vers la droite de l'image et reste penché jusqu'à la coupe ; il reprend la verticale à la coupe, sans transition ; l'étiquette « Hyperion » apparaît au même mot"
         },
         {
           "id": "fine_hyperion",
@@ -45,7 +54,7 @@
           "description": "après la coupe, l'arbre penche autour de la base d'environ 1,5° vers la gauche de l'image, puis revient à la verticale, pour souligner sa minceur"
         }
       ],
-      "sortie": "à la coupe du beat 1 au beat 2 il passe au plan serré avec le groupe, reste visible à gauche de l'écran, coupé en partie par le bord gauche, jusqu'à la fin du film"
+      "sortie": "à la coupe du beat 1 au beat 2 il passe au plan serré avec le groupe, reste entièrement visible à gauche de l'écran (centre x 16 %), jusqu'à la fin du film"
     }
   },
   "general_sherman": {
@@ -78,7 +87,7 @@
           "description": "le tronc grossit d'environ 4 % autour du centre de sa base et reste à cette taille jusqu'à la fin ; la valeur est à ajuster à l'étape 3"
         }
       ],
-      "sortie": "à la coupe du beat 1 au beat 2 il passe au plan serré avec le groupe, son tronc occupe environ la moitié de la largeur de l'écran, jusqu'à la fin du film"
+      "sortie": "à la coupe du beat 1 au beat 2 il passe au plan serré avec le groupe, son tronc occupe environ deux cinquièmes de la largeur de l'écran, à droite, jusqu'à la fin du film"
     }
   }
 }

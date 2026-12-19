@@ -1,11 +1,44 @@
 {
   "idee": 6,
   "passe_1": {
-    "faite": false,
+    "faite": true,
     "angle": "contenu : listing face au speech et aux frames",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "pieces.json",
+        "changement": "decor_foret : ajout du mouvement plan_serre_groupe (beat 2, « yet », 4,50 s)",
+        "raison": "le bloc mouvements était vide (signalé par outils/check_etape2.py)"
+      },
+      {
+        "fichier": "elements_code.json",
+        "changement": "_convention : mot « durée » remplacé",
+        "raison": "mot interdit dans les blocs d'animation"
+      },
+      {
+        "fichier": "assets.json",
+        "changement": "general_sherman : tronc à 2/5 de la hauteur au lieu de 1/3, couronne 0,7 fois la hauteur ; hyperion : couronne 1/8 de la hauteur ; interdits complétés (crocodile, points blancs de la référence c08)",
+        "raison": "à ×2,8 un tronc à 1/3 ne donne pas deux cinquièmes de l'écran ; les largeurs de couronne n'étaient pas fixées"
+      },
+      {
+        "fichier": "pieces.json, elements_code.json, Liste_assets.md",
+        "changement": "plan serré centré sur x 52 % (au lieu de 56 %), tronc de Sherman à environ deux cinquièmes de la largeur, Hyperion entièrement visible à gauche",
+        "raison": "à x 56 % Hyperion sortait à moitié de l'écran"
+      },
+      {
+        "fichier": "elements_code.json, Liste_assets.md",
+        "changement": "carte « about 100 feet » déplacée à x 72 % ; étiquette Hyperion du beat 2 déplacée à x 29 %",
+        "raison": "la carte touchait la flèche (x 86 %) ; l'étiquette recouvrait le tronc fin après le zoom"
+      },
+      {
+        "fichier": "pieces.json",
+        "changement": "salut_hyperion : l'arbre reste penché jusqu'à la coupe et reprend la verticale à la coupe",
+        "raison": "le retour prévu après 4,15 s tombait après la coupe de 4,50 s"
+      }
+    ],
+    "non_verifie": [
+      "rendu des images (elles n'existent pas encore)"
+    ]
   },
   "passe_2": {
     "faite": false,
