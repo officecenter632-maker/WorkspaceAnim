@@ -1,0 +1,38 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 1.8,
+   "etat": "a_faire",
+   "speech": "Fog blankets the Northern California shoreline.",
+   "scenario": "Une côte noyée dans la brume, vue de la mer, avec un brouillard qui avance sur l'eau.",
+   "gestes": [],
+   "reference": {
+    "candidat": 4,
+    "frame": "t000055000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 2,
+   "debut": 1.8,
+   "fin": 4.8,
+   "etat": "a_faire",
+   "speech": "The coast redwoods growing there often tower beyond 300 feet.",
+   "scenario": "Une forêt de grands conifères dans la brume, avec un repère de hauteur à 300 pieds.",
+   "gestes": [],
+   "reference": {
+    "candidat": 9,
+    "frame": "t000380000.webp"
+   },
+   "assets": []
+  }
+ ]
+}
