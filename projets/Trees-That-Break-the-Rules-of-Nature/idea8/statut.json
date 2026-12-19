@@ -1,0 +1,79 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 3.8,
+   "etat": "a_faire",
+   "speech": "General Sherman is a giant sequoia that climbs roughly 275 feet.",
+   "scenario": "Grande scène de forêt en aplats : le séquoia géant General Sherman occupe le cadre, du sol à la cime, et une fiche de chiffres affiche sa hauteur.",
+   "gestes": [
+    {
+     "t": 3.1,
+     "mot": "275",
+     "qui": "fiche hauteur",
+     "quoi": "la fiche apparaît et le nombre défile jusqu'à 275 feet"
+    }
+   ],
+   "reference": {
+    "candidat": 6,
+    "frame": "t005019500.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 2,
+   "debut": 3.8,
+   "fin": 9.8,
+   "etat": "a_faire",
+   "speech": "Its base measures over 36 feet across, and its trunk holds about 52,500 cubic feet of wood.",
+   "scenario": "Le plan serre sur la base du tronc : une cote montre sa largeur de plus de 36 feet, puis une fiche affiche le volume de bois du tronc.",
+   "gestes": [
+    {
+     "t": 5.2,
+     "mot": "36",
+     "qui": "cote largeur base",
+     "quoi": "une cote horizontale se trace sur la base du tronc avec 36 feet"
+    },
+    {
+     "t": 8.0,
+     "mot": "52,500",
+     "qui": "fiche volume",
+     "quoi": "la fiche apparaît et le nombre défile jusqu'à 52,500 cubic feet"
+    }
+   ],
+   "reference": {
+    "candidat": 1,
+    "frame": "t000127000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 3,
+   "debut": 9.8,
+   "fin": 13.2,
+   "etat": "a_faire",
+   "speech": "By volume, no other single-stem tree on Earth is bigger.",
+   "scenario": "Le plan s'élargit sur l'arbre entier et une fiche de record annonce le plus grand arbre à tronc unique de la Terre en volume.",
+   "gestes": [
+    {
+     "t": 10.1,
+     "mot": "volume",
+     "qui": "fiche record",
+     "quoi": "la fiche de record apparaît sur l'arbre"
+    }
+   ],
+   "reference": {
+    "candidat": 9,
+    "frame": "t005131000.webp"
+   },
+   "assets": []
+  }
+ ]
+}
