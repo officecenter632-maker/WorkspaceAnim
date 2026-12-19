@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 3.8,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "General Sherman is a giant sequoia that climbs roughly 275 feet.",
    "scenario": "Grande scène de forêt en aplats : le séquoia géant General Sherman occupe le cadre, du sol à la cime, et une fiche de chiffres affiche sa hauteur.",
    "gestes": [
