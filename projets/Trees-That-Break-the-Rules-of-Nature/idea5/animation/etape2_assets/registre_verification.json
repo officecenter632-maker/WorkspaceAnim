@@ -48,18 +48,15 @@
  },
  "acceptation": {
   "randonneur_1": {
-   "verdict": "refuse",
-   "defauts": [
-    "torse avec bosses d'épaule arrondies colorées et poches de sac qui dépassent"
-   ],
-   "note": "génération 2"
+   "verdict": "ok",
+   "note": "génération 4 ; le sac à dos est une pièce séparée supplémentaire (derrière le torse), à ajouter à pieces.json au détourage"
   },
   "randonneur_2": {
    "verdict": "refuse",
    "defauts": [
-    "torse avec ovale de peau et volume de sac qui dépasse à l'emmanchure gauche"
+    "personnage assemblé complet dessiné à gauche et tête en double"
    ],
-   "note": "génération 3"
+   "note": "génération 4"
   },
   "arbre_hyperion": {
    "verdict": "ok"
