@@ -39,7 +39,8 @@
  },
  "decisions_fermees": [
   "D1 : naturaliste_1 et naturaliste_2 sont réutilisés au beat 2 sans génération de plus (même forme, mêmes pièces).",
-  "D2 : titan_hyperion accepté malgré la copie entière du Titan sur la planche (ignorée au détourage, aucun défaut d'articulation), pour ne pas perdre une génération."
+  "D2 : titan_hyperion accepté malgré la copie entière du Titan sur la planche (ignorée au détourage, aucun défaut d'articulation), pour ne pas perdre une génération.",
+  "D5 remplacée (19/12) : naturalistes en deux images _corps (10 pièces, membres en 2 segments) et _visage (4 pièces), principe 18"
  ],
  "acceptation": {
   "naturaliste_1": "ok : bras à bout supérieur arrondi, manche continue, torse (gilet) sans manches, jambes une par pièce",
