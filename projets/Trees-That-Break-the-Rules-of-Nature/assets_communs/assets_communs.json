@@ -1,0 +1,56 @@
+{
+ "terminee": true,
+ "portee": "idées 1 à 10",
+ "communs": [
+  {
+   "id": "hyperion_geant",
+   "description": "Hyperion, séquoia côtier géant isolé, vu de face, très haut et étroit",
+   "proprietaire": {
+    "idee": 2,
+    "asset": "arbre_hyperion"
+   },
+   "reprises": [
+    {
+     "idee": 3,
+     "asset": "arbre_hyperion",
+     "variation": "la palette (écorce brune #90644C, houppier vert olive #8C9834) et le style à aplats ocre de l'idée"
+    },
+    {
+     "idee": 4,
+     "asset": "hyperion",
+     "variation": "le tronc plus étroit (environ 1 de large pour 14 de haut), la couronne en cône arrondi qui commence à mi-hauteur et la palette de l'idée"
+    },
+    {
+     "idee": 5,
+     "asset": "arbre_hyperion",
+     "variation": "le pied évasé à gros contreforts, les branches courtes et horizontales surtout en haut, et la palette (écorce #5D322B, feuillage #4E4C07)"
+    },
+    {
+     "idee": 6,
+     "asset": "hyperion",
+     "variation": "le tronc encore plus fin (largeur de base environ 1/25 de la hauteur), la palette (écorce #543C31) et le style à coins francs de l'idée"
+    }
+   ]
+  },
+  {
+   "id": "general_sherman_geant",
+   "description": "General Sherman, séquoia géant massif, vu de face, tronc colossal",
+   "proprietaire": {
+    "idee": 6,
+    "asset": "general_sherman"
+   },
+   "reprises": [
+    {
+     "idee": 7,
+     "asset": "sequoia_geant",
+     "variation": "la silhouette trapue (largeur totale 0,8 fois la hauteur, tronc de 0,38 fois la hauteur) et la palette de l'idée"
+    },
+    {
+     "idee": 8,
+     "asset": "arbre_sherman",
+     "variation": "la palette (tronc brun #8E674D, canopées vert #97A035) et le style à canopées en pastilles arrondies de l'idée"
+    }
+   ]
+  }
+ ]
+}

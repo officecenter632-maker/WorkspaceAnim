@@ -53,7 +53,11 @@
     "projets/Trees-That-Break-the-Rules-of-Nature/idea2/animation/etape2_assets/references/ref_c03_t000171000.webp"
    ],
    "depend_de": [],
-   "desactive": false
+   "desactive": false,
+   "commun": {
+    "role": "proprietaire",
+    "id": "hyperion_geant"
+   }
   },
   {
    "id": "titan_hyperion",

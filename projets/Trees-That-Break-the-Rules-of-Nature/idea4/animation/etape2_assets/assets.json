@@ -1,37 +1,44 @@
 {
-  "type": "imgen",
-  "projet": "Idée 4 : assets",
-  "dossier": "projets/Trees-That-Break-the-Rules-of-Nature/idea4/animation/etape2_assets/generes",
-  "taches": [
-    {
-      "id": "decor_foret",
-      "titre": "Décor : forêt calme, centre dégagé",
-      "prompt": "Image pleine de bord à bord, sans fond uni, au format 16:9 paysage (1920x1080). Conserver de l'image de référence : le style de forêt de dessin animé, les masses de feuillage arrondies empilées en couches, le fond de forêt très sombre en haut, les troncs bruns fins, la colline d'herbe au premier plan. Remplacer : la référence montre des arbres avec des visages et une bulle de dialogue, il n'en faut aucun ici : AUCUN visage sur les arbres (ni yeux, ni bouche, ni croix), aucune bulle, aucun texte. Décor : une forêt calme et large, sans aucun personnage ni animal. L'espace central, de 30 % à 70 % de la largeur de l'image, est dégagé du sol jusqu'en haut : il ne contient qu'un fond de forêt lointaine, sombre et uni, parce qu'un arbre géant sera posé devant. Les arbres de chaque côté sont petits et éloignés : leur cime ne monte pas au-dessus de 45 % de la hauteur de l'image en partant du haut. La ligne du sol, c'est-à-dire le haut de la prairie, est à 81 % de la hauteur en partant du haut ; sous cette ligne l'herbe continue jusqu'en bas de l'image, sans rien d'autre, sans chemin, sans racines apparentes. Couleurs mesurées sur la référence : fond de forêt sombre #003A30, feuillage clair #81C43D, feuillage moyen #5CA949, feuillage foncé #408933, herbe claire #71AA23, herbe sombre #3F7420, troncs bruns #8A5D3A. Pose : tout est immobile, sans flou de mouvement. Style : illustration vectorielle plate, aplats nets, aucun dégradé, aucune ombre portée, aucun flou. Aucun texte, aucune lettre, aucun chiffre dans l'image. Ne pas reprendre le logo de la chaîne, les badges, les bandeaux, les bulles de dialogue ni le texte de la référence. Aucun logo réel, aucune ressemblance avec une personne réelle.",
-      "references": [
-        "projets/Trees-That-Break-the-Rules-of-Nature/idea4/animation/etape2_assets/references/ref_c07_t000238000.webp"
-      ],
-      "depend_de": [],
-      "desactive": false
-    },
-    {
-      "id": "hyperion",
-      "titre": "Hyperion : séquoia géant entier",
-      "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, l'arbre entier avec de la marge sur les côtés et en haut. Grande image 16:9 paysage. Conserver de l'image de référence : le style des arbres, feuillage en masses arrondies empilées, tronc brun plat. Remplacer : au lieu des petits arbres à visage de la référence, dessiner UN SEUL arbre géant, un séquoia, entier du pied à la cime, centré, vu de face, tronc droit et très haut. Le tronc est étroit par rapport à sa hauteur (environ 1 de large pour 14 de haut), légèrement évasé à la base, sans branche dans sa moitié basse. Les branches commencent à mi-hauteur et portent des masses de feuillage arrondies qui forment une couronne étroite en forme de cône arrondi, avec une cime arrondie en haut. L'arbre occupe 88 % de la hauteur de l'image : la cime à 6 % du haut, le pied du tronc à 94 % du haut. Le pied du tronc se termine par un bord horizontal droit (il sera planté dans le sol du décor) : aucune racine dessinée, aucun sol. AUCUN visage : ni yeux, ni bouche, ni sourcils, ni croix. Un seul arbre, pas de petits arbres autour. Couleurs mesurées sur la référence : tronc #8A5D3A, ombre du tronc #443B16, feuillage clair #81C43D, feuillage moyen #5CA949, feuillage foncé #408933. La couleur #FF00FF n'apparaît nulle part dans l'arbre, même approchée. Pose : immobile, sans flou de mouvement. Style : illustration vectorielle plate, aplats nets, aucun dégradé, aucune ombre portée, aucun flou. Aucun texte, aucune lettre, aucun chiffre dans l'image. Ne pas reprendre le logo de la chaîne, les badges, les bandeaux, les bulles de dialogue ni le texte de la référence. Aucun logo réel, aucune ressemblance avec une personne réelle.",
-      "references": [
-        "projets/Trees-That-Break-the-Rules-of-Nature/idea4/animation/etape2_assets/references/ref_c07_t000242500.webp"
-      ],
-      "depend_de": [],
-      "desactive": false
-    },
-    {
-      "id": "racines_coupe_sol",
-      "titre": "Racines : coupe de sol sous l'arbre",
-      "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, les racines entières avec de la marge à l'intérieur de la bande. Grande image 16:9 paysage. Conserver de l'image de référence : le style plat et les bruns des troncs. Remplacer : la référence ne montre aucune racine, dessiner une coupe de sol vue de côté, comme une tranche de terre : une bande large qui occupe toute la largeur de l'image, de bord gauche à bord droit, et les 19 % du bas de l'image ; au-dessus de la bande, rien que le fond uni #FF00FF. Le bord supérieur de la bande est une ligne droite horizontale. Dans la bande, le système de racines d'un séquoia géant : une grosse racine centrale qui part du milieu du bord supérieur, là où le tronc sera planté, puis des racines épaisses qui s'étalent en éventail vers le bas et vers les côtés et se ramifient en racines plus fines, aux bouts arrondis. Les racines ne touchent ni le bord gauche ni le bord droit de la bande. Le bas de la bande est un bord droit horizontal. Couleurs mesurées sur la référence : terre #443B16, racines #8A5D3A. La couleur #FF00FF n'apparaît nulle part dans la bande, même approchée. Pose : immobile, sans flou de mouvement. Style : illustration vectorielle plate, aplats nets, aucun dégradé, aucune ombre portée, aucun flou. Aucun texte, aucune lettre, aucun chiffre dans l'image. Ne pas reprendre le logo de la chaîne, les badges, les bandeaux, les bulles de dialogue ni le texte de la référence. Aucun logo réel, aucune ressemblance avec une personne réelle.",
-      "references": [
-        "projets/Trees-That-Break-the-Rules-of-Nature/idea4/animation/etape2_assets/references/ref_c07_t000238000.webp"
-      ],
-      "depend_de": [],
-      "desactive": false
-    }
-  ]
+ "type": "imgen",
+ "projet": "Idée 4 : assets",
+ "dossier": "projets/Trees-That-Break-the-Rules-of-Nature/idea4/animation/etape2_assets/generes",
+ "taches": [
+  {
+   "id": "decor_foret",
+   "titre": "Décor : forêt calme, centre dégagé",
+   "prompt": "Image pleine de bord à bord, sans fond uni, au format 16:9 paysage (1920x1080). Conserver de l'image de référence : le style de forêt de dessin animé, les masses de feuillage arrondies empilées en couches, le fond de forêt très sombre en haut, les troncs bruns fins, la colline d'herbe au premier plan. Remplacer : la référence montre des arbres avec des visages et une bulle de dialogue, il n'en faut aucun ici : AUCUN visage sur les arbres (ni yeux, ni bouche, ni croix), aucune bulle, aucun texte. Décor : une forêt calme et large, sans aucun personnage ni animal. L'espace central, de 30 % à 70 % de la largeur de l'image, est dégagé du sol jusqu'en haut : il ne contient qu'un fond de forêt lointaine, sombre et uni, parce qu'un arbre géant sera posé devant. Les arbres de chaque côté sont petits et éloignés : leur cime ne monte pas au-dessus de 45 % de la hauteur de l'image en partant du haut. La ligne du sol, c'est-à-dire le haut de la prairie, est à 81 % de la hauteur en partant du haut ; sous cette ligne l'herbe continue jusqu'en bas de l'image, sans rien d'autre, sans chemin, sans racines apparentes. Couleurs mesurées sur la référence : fond de forêt sombre #003A30, feuillage clair #81C43D, feuillage moyen #5CA949, feuillage foncé #408933, herbe claire #71AA23, herbe sombre #3F7420, troncs bruns #8A5D3A. Pose : tout est immobile, sans flou de mouvement. Style : illustration vectorielle plate, aplats nets, aucun dégradé, aucune ombre portée, aucun flou. Aucun texte, aucune lettre, aucun chiffre dans l'image. Ne pas reprendre le logo de la chaîne, les badges, les bandeaux, les bulles de dialogue ni le texte de la référence. Aucun logo réel, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea4/animation/etape2_assets/references/ref_c07_t000238000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "hyperion",
+   "titre": "Hyperion : séquoia géant entier",
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, l'arbre entier avec de la marge sur les côtés et en haut. Grande image 16:9 paysage. Conserver de l'image de référence : le style des arbres, feuillage en masses arrondies empilées, tronc brun plat. Remplacer : au lieu des petits arbres à visage de la référence, dessiner UN SEUL arbre géant, un séquoia, entier du pied à la cime, centré, vu de face, tronc droit et très haut. Le tronc est étroit par rapport à sa hauteur (environ 1 de large pour 14 de haut), légèrement évasé à la base, sans branche dans sa moitié basse. Les branches commencent à mi-hauteur et portent des masses de feuillage arrondies qui forment une couronne étroite en forme de cône arrondi, avec une cime arrondie en haut. L'arbre occupe 88 % de la hauteur de l'image : la cime à 6 % du haut, le pied du tronc à 94 % du haut. Le pied du tronc se termine par un bord horizontal droit (il sera planté dans le sol du décor) : aucune racine dessinée, aucun sol. AUCUN visage : ni yeux, ni bouche, ni sourcils, ni croix. Un seul arbre, pas de petits arbres autour. Couleurs mesurées sur la référence : tronc #8A5D3A, ombre du tronc #443B16, feuillage clair #81C43D, feuillage moyen #5CA949, feuillage foncé #408933. La couleur #FF00FF n'apparaît nulle part dans l'arbre, même approchée. Pose : immobile, sans flou de mouvement. Style : illustration vectorielle plate, aplats nets, aucun dégradé, aucune ombre portée, aucun flou. Aucun texte, aucune lettre, aucun chiffre dans l'image. Ne pas reprendre le logo de la chaîne, les badges, les bandeaux, les bulles de dialogue ni le texte de la référence. Aucun logo réel, aucune ressemblance avec une personne réelle. Même sujet que l'image de référence commune : mêmes proportions, mêmes détails reconnaissables ; seuls changent le tronc plus étroit (environ 1 de large pour 14 de haut), la couronne en cône arrondi qui commence à mi-hauteur et la palette de l'idée. La première référence jointe est l'image commune de cet arbre ; les autres références ne servent qu'au style.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea4/animation/etape2_assets/references/ref_c07_t000242500.webp"
+   ],
+   "depend_de": [
+    "idea2:arbre_hyperion"
+   ],
+   "desactive": false,
+   "commun": {
+    "asset": "hyperion_geant",
+    "proprietaire": "idea2",
+    "variation": "le tronc plus étroit (environ 1 de large pour 14 de haut), la couronne en cône arrondi qui commence à mi-hauteur et la palette de l'idée"
+   }
+  },
+  {
+   "id": "racines_coupe_sol",
+   "titre": "Racines : coupe de sol sous l'arbre",
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, les racines entières avec de la marge à l'intérieur de la bande. Grande image 16:9 paysage. Conserver de l'image de référence : le style plat et les bruns des troncs. Remplacer : la référence ne montre aucune racine, dessiner une coupe de sol vue de côté, comme une tranche de terre : une bande large qui occupe toute la largeur de l'image, de bord gauche à bord droit, et les 19 % du bas de l'image ; au-dessus de la bande, rien que le fond uni #FF00FF. Le bord supérieur de la bande est une ligne droite horizontale. Dans la bande, le système de racines d'un séquoia géant : une grosse racine centrale qui part du milieu du bord supérieur, là où le tronc sera planté, puis des racines épaisses qui s'étalent en éventail vers le bas et vers les côtés et se ramifient en racines plus fines, aux bouts arrondis. Les racines ne touchent ni le bord gauche ni le bord droit de la bande. Le bas de la bande est un bord droit horizontal. Couleurs mesurées sur la référence : terre #443B16, racines #8A5D3A. La couleur #FF00FF n'apparaît nulle part dans la bande, même approchée. Pose : immobile, sans flou de mouvement. Style : illustration vectorielle plate, aplats nets, aucun dégradé, aucune ombre portée, aucun flou. Aucun texte, aucune lettre, aucun chiffre dans l'image. Ne pas reprendre le logo de la chaîne, les badges, les bandeaux, les bulles de dialogue ni le texte de la référence. Aucun logo réel, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea4/animation/etape2_assets/references/ref_c07_t000238000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  }
+ ]
 }

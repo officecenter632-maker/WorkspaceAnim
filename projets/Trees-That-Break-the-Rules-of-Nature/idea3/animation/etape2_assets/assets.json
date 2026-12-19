@@ -16,12 +16,19 @@
   {
    "id": "arbre_hyperion",
    "titre": "Arbre : Hyperion, séquoia côtier géant (beats 1, 2 et 3)",
-   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage, l'arbre entier, centré, occupant environ 92 % de la hauteur de l'image. Conserver de la référence le style : formes massives en aplats superposés (la bête géante est faite de grands aplats arrondis), formes simples, houppiers ronds en masses vertes, sans ombre portée. Remplacer : l'animal géant devient un séquoia côtier géant, isolé, vu de face : tronc droit, très haut, mince et légèrement conique, base évasée avec de gros contreforts, écorce brune #90644C avec des bandes verticales plus sombres de la même teinte, branches seulement dans le tiers supérieur, houppier vert #8C9834 en grandes masses arrondies avec des reflets #A0AC40 et #C0C054, cime nette. Aucun animal, aucun personnage. Pose : symétrique, sans flou. Pièce unique : l'arbre entier d'un seul bloc, sans sol ni herbe ni racine détachée ni ombre. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image ; aucune ressemblance avec une personne réelle ; ne pas reprendre le logo de la chaîne ni le texte de la référence.",
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage, l'arbre entier, centré, occupant environ 92 % de la hauteur de l'image. Conserver de la référence le style : formes massives en aplats superposés (la bête géante est faite de grands aplats arrondis), formes simples, houppiers ronds en masses vertes, sans ombre portée. Remplacer : l'animal géant devient un séquoia côtier géant, isolé, vu de face : tronc droit, très haut, mince et légèrement conique, base évasée avec de gros contreforts, écorce brune #90644C avec des bandes verticales plus sombres de la même teinte, branches seulement dans le tiers supérieur, houppier vert #8C9834 en grandes masses arrondies avec des reflets #A0AC40 et #C0C054, cime nette. Aucun animal, aucun personnage. Pose : symétrique, sans flou. Pièce unique : l'arbre entier d'un seul bloc, sans sol ni herbe ni racine détachée ni ombre. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre dans l'image ; aucune ressemblance avec une personne réelle ; ne pas reprendre le logo de la chaîne ni le texte de la référence. Même sujet que l'image de référence commune : mêmes proportions, mêmes détails reconnaissables ; seuls changent la palette (écorce brune #90644C, houppier vert olive #8C9834) et le style à aplats ocre de l'idée. La première référence jointe est l'image commune de cet arbre ; les autres références ne servent qu'au style.",
    "references": [
     "projets/Trees-That-Break-the-Rules-of-Nature/idea3/animation/etape2_assets/references/ref_c07_t005037000.webp"
    ],
-   "depend_de": [],
-   "desactive": false
+   "depend_de": [
+    "idea2:arbre_hyperion"
+   ],
+   "desactive": false,
+   "commun": {
+    "asset": "hyperion_geant",
+    "proprietaire": "idea2",
+    "variation": "la palette (écorce brune #90644C, houppier vert olive #8C9834) et le style à aplats ocre de l'idée"
+   }
   },
   {
    "id": "statue_liberte",

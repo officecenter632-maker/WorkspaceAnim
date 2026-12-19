@@ -1,0 +1,254 @@
+{
+ "groupes_faits": [
+  1
+ ],
+ "portee": "idées 1 à 10 seulement (l'utilisateur limite la passe aux 10 idées dont l'étape 2 est faite)",
+ "assets": [
+  {
+   "id": "i1_decor_cote_brume",
+   "idee": 1,
+   "asset": "decor_cote_brume",
+   "description": "côte brumeuse du nord de",
+   "idees_reprises": []
+  },
+  {
+   "id": "i1_nappes_brume",
+   "idee": 1,
+   "asset": "nappes_brume",
+   "description": "Trois nappes de brume",
+   "idees_reprises": []
+  },
+  {
+   "id": "i1_decor_foret_sequoias",
+   "idee": 1,
+   "asset": "decor_foret_sequoias",
+   "description": "forêt de séquoias dans la",
+   "idees_reprises": []
+  },
+  {
+   "id": "i1_sequoia_geant",
+   "idee": 1,
+   "asset": "sequoia_geant",
+   "description": "Séquoia côtier géant (tronc et",
+   "idees_reprises": []
+  },
+  {
+   "id": "i2_decor_foret_dense",
+   "idee": 2,
+   "asset": "decor_foret_dense",
+   "description": "forêt de séquoias dans une",
+   "idees_reprises": []
+  },
+  {
+   "id": "i2_naturaliste_1",
+   "idee": 2,
+   "asset": "naturaliste_1",
+   "description": "Naturaliste 1 en pièces détachées",
+   "idees_reprises": []
+  },
+  {
+   "id": "i2_naturaliste_2",
+   "idee": 2,
+   "asset": "naturaliste_2",
+   "description": "Naturaliste 2 en pièces détachées",
+   "idees_reprises": []
+  },
+  {
+   "id": "i2_decor_vallee_sequoias",
+   "idee": 2,
+   "asset": "decor_vallee_sequoias",
+   "description": "vallée de séquoias à l'aube",
+   "idees_reprises": []
+  },
+  {
+   "id": "hyperion_geant",
+   "idee": 2,
+   "asset": "arbre_hyperion",
+   "description": "Hyperion, séquoia côtier géant isolé, vu de face, très haut et étroit",
+   "idees_reprises": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "i2_titan_hyperion",
+   "idee": 2,
+   "asset": "titan_hyperion",
+   "description": "Titan Hyperion assis, en pièces",
+   "idees_reprises": []
+  },
+  {
+   "id": "i3_decor_clairiere",
+   "idee": 3,
+   "asset": "decor_clairiere",
+   "description": "clairière de forêt, fond jaune",
+   "idees_reprises": []
+  },
+  {
+   "id": "i3_statue_liberte",
+   "idee": 3,
+   "asset": "statue_liberte",
+   "description": "Statue de la Liberté, du",
+   "idees_reprises": []
+  },
+  {
+   "id": "i3_decor_aube",
+   "idee": 3,
+   "asset": "decor_aube",
+   "description": "rive à l'aube sous un",
+   "idees_reprises": []
+  },
+  {
+   "id": "i4_decor_foret",
+   "idee": 4,
+   "asset": "decor_foret",
+   "description": "forêt calme, centre dégagé",
+   "idees_reprises": []
+  },
+  {
+   "id": "i4_racines_coupe_sol",
+   "idee": 4,
+   "asset": "racines_coupe_sol",
+   "description": "Racines : coupe de sol",
+   "idees_reprises": []
+  },
+  {
+   "id": "i5_decor_foret",
+   "idee": 5,
+   "asset": "decor_foret",
+   "description": "clairière de forêt de séquoias",
+   "idees_reprises": []
+  },
+  {
+   "id": "i5_randonneur_1",
+   "idee": 5,
+   "asset": "randonneur_1",
+   "description": "Randonneur 1 (pièces détachées)",
+   "idees_reprises": []
+  },
+  {
+   "id": "i5_randonneur_2",
+   "idee": 5,
+   "asset": "randonneur_2",
+   "description": "Randonneur 2 (pièces détachées)",
+   "idees_reprises": []
+  },
+  {
+   "id": "i5_objets_zone",
+   "idee": 5,
+   "asset": "objets_zone",
+   "description": "barrière, panneau vide, sol piétiné",
+   "idees_reprises": []
+  },
+  {
+   "id": "i6_decor_foret",
+   "idee": 6,
+   "asset": "decor_foret",
+   "description": "Décor de clairière de séquoias",
+   "idees_reprises": []
+  },
+  {
+   "id": "general_sherman_geant",
+   "idee": 6,
+   "asset": "general_sherman",
+   "description": "General Sherman, séquoia géant massif, vu de face, tronc colossal",
+   "idees_reprises": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "i7_decor_sierra",
+   "idee": 7,
+   "asset": "decor_sierra",
+   "description": "Décor des montagnes de la",
+   "idees_reprises": []
+  },
+  {
+   "id": "i7_redwood_cotier",
+   "idee": 7,
+   "asset": "redwood_cotier",
+   "description": "Redwood côtier, arbre entier haut",
+   "idees_reprises": []
+  },
+  {
+   "id": "i8_decor_foret_large",
+   "idee": 8,
+   "asset": "decor_foret_large",
+   "description": "forêt en plan large, sans",
+   "idees_reprises": []
+  },
+  {
+   "id": "i8_decor_base_tronc",
+   "idee": 8,
+   "asset": "decor_base_tronc",
+   "description": "pied du tronc du séquoia",
+   "idees_reprises": []
+  },
+  {
+   "id": "i9_decor_foret_sequoias",
+   "idee": 9,
+   "asset": "decor_foret_sequoias",
+   "description": "clairière de séquoias",
+   "idees_reprises": []
+  },
+  {
+   "id": "i9_arbre_general_sherman",
+   "idee": 9,
+   "asset": "arbre_general_sherman",
+   "description": "General Sherman, arbre entier",
+   "idees_reprises": []
+  },
+  {
+   "id": "i9_jumbo_jet",
+   "idee": 9,
+   "asset": "jumbo_jet",
+   "description": "Jumbo jet de profil",
+   "idees_reprises": []
+  },
+  {
+   "id": "i9_chercheurs",
+   "idee": 9,
+   "asset": "chercheurs",
+   "description": "Deux chercheurs et bouches ouvertes",
+   "idees_reprises": []
+  },
+  {
+   "id": "i10_decor_foret",
+   "idee": 10,
+   "asset": "decor_foret",
+   "description": "forêt de séquoias géants sans",
+   "idees_reprises": []
+  },
+  {
+   "id": "i10_decor_ecorce",
+   "idee": 10,
+   "asset": "decor_ecorce",
+   "description": "coupe d'un tronc de séquoia,",
+   "idees_reprises": []
+  },
+  {
+   "id": "i10_decor_brume_foret",
+   "idee": 10,
+   "asset": "decor_brume_foret",
+   "description": "forêt dans la brume, branche",
+   "idees_reprises": []
+  },
+  {
+   "id": "i10_flammes",
+   "idee": 10,
+   "asset": "flammes",
+   "description": "Flammes détachées (3 formes)",
+   "idees_reprises": []
+  },
+  {
+   "id": "i10_cone_graines",
+   "idee": 10,
+   "asset": "cone_graines",
+   "description": "Cône fermé, cône ouvert et",
+   "idees_reprises": []
+  }
+ ]
+}
