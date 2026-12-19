@@ -57,10 +57,9 @@
   "randonneur_2": {
    "verdict": "refuse",
    "defauts": [
-    "mains séparées des bras (bras coupés à plat au poignet)",
-    "torse avec bouts de manche aux épaules",
-    "haut des jambes coupé à plat à la hanche animée"
-   ]
+    "torse avec renflement orange (bout de manche) à l'épaule et ovale de peau à l'emmanchure"
+   ],
+   "note": "2e génération"
   },
   "arbre_hyperion": {
    "verdict": "ok"
