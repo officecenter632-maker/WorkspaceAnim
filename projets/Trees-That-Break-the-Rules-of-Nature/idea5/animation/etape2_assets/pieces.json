@@ -42,7 +42,7 @@
    }
   ],
   "animation": {
-   "entree": "présent dès la première image du beat 1, posé au centre du décor",
+   "entree": "présent dès la première image du beat 1, posé au centre du décor ; aux beats 2, 3 et 4 il reste en place dans le décor, sans autre geste que sa vie",
    "vie": "balancement très léger de la cime (rotation de 0,5° autour de la base) et frémissement du feuillage",
    "mouvements": [
     {
@@ -62,7 +62,7 @@
      "description": "il descend en bloc avec le décor de 10 % de l'écran, la cime entre dans le cadre"
     }
    ],
-   "sortie": "recouvert par l'iris vers le beat 2, revient dans le décor des beats 2 à 4 sans bouger, avec son balancement de vie"
+   "sortie": "recouvert par l'iris à chaque fin de beat, il reste visible dans le décor des beats 2 à 4 avec son balancement de vie"
   }
  },
  "randonneur_1": {
@@ -132,7 +132,7 @@
       "bras_d"
      ],
      "declencheur": "beat 2, « hikers » (5,38 s)",
-     "description": "marche vers la droite de l'image : jambes en ciseaux autour des hanches (environ 25° de chaque côté, en alternance), bras en balancier inverse des jambes (environ 20°), torse qui monte et descend de 1 % à chaque pas"
+     "description": "marche vers la droite de l'image : jambes en ciseaux autour des hanches (environ 25° de chaque côté, en alternance), bras en balancier inverse des jambes (environ 20°), torse qui monte et descend de 1 % à chaque pas; il avance jusqu'au pied de l'arbre, vers 40 % de la largeur de l'écran pour randonneur_1 et 46 % pour randonneur_2, devant l'arbre"
     },
     {
      "id": "cherche_et_trouve",
@@ -234,7 +234,7 @@
       "bras_d"
      ],
      "declencheur": "beat 2, « hikers » (5,38 s)",
-     "description": "marche vers la droite de l'image : jambes en ciseaux autour des hanches (environ 25° de chaque côté, en alternance), bras en balancier inverse des jambes (environ 20°), torse qui monte et descend de 1 % à chaque pas"
+     "description": "marche vers la droite de l'image : jambes en ciseaux autour des hanches (environ 25° de chaque côté, en alternance), bras en balancier inverse des jambes (environ 20°), torse qui monte et descend de 1 % à chaque pas; il avance jusqu'au pied de l'arbre, vers 40 % de la largeur de l'écran pour randonneur_1 et 46 % pour randonneur_2, devant l'arbre"
     },
     {
      "id": "cherche_et_trouve",

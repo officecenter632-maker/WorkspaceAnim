@@ -1,17 +1,49 @@
 {
  "idee": 5,
  "passe_1": {
-  "faite": false,
-  "angle": "contenu : listing face au speech et aux frames",
-  "date": null,
-  "mises_a_jour": [],
-  "non_verifie": []
+  "faite": true,
+  "angle": "contrôle automatique : outils/check_etape2.py",
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "assets.json",
+    "changement": "chemins des références et du dossier écrits depuis la racine du dépôt",
+    "raison": "le script de contrôle ne trouvait pas les références"
+   },
+   {
+    "fichier": "elements_code.json",
+    "changement": "« texte ou donnée » devient « texte et donnée »",
+    "raison": "avertissement du script sur le mot « ou »"
+   }
+  ],
+  "non_verifie": [
+   "rendu des images (elles ne sont pas encore générées)"
+  ]
  },
  "passe_2": {
-  "faite": false,
-  "angle": "simulation beat par beat et technique",
-  "date": null,
-  "mises_a_jour": [],
-  "non_verifie": []
+  "faite": true,
+  "angle": "relecture ciblée beat par beat",
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "pieces.json",
+    "changement": "arbre_hyperion : consigne d'entrée et de sortie pour les beats 2 à 4 ; la sortie disait « sans bouger » alors que la vie continue",
+    "raison": "contradiction entre vie et sortie ; règle : une consigne par beat"
+   },
+   {
+    "fichier": "pieces.json",
+    "changement": "randonneur_1 et randonneur_2 : la marche s'arrête au pied de l'arbre (40 % et 46 % de la largeur), devant l'arbre",
+    "raison": "le piétinement du mot « wore » doit avoir lieu au pied de l'arbre où apparaît sol_pietine"
+   },
+   {
+    "fichier": "Liste_assets.md",
+    "changement": "aucune mise à jour",
+    "raison": "cohérente avec speech_adapte.md : chaque donnée affichée (380 feet, 2022, $5,000, six months) est dans le speech ; aucun élément en code ne couvre un visage ; le beat 3 (2,55 s) tient ses gestes (amplitudes à ajuster à l'étape 3)"
+   }
+  ],
+  "non_verifie": [
+   "rendu des images (elles ne sont pas encore générées)",
+   "amplitudes des gestes : valeurs de départ, à ajuster à l'étape 3"
+  ]
  }
 }

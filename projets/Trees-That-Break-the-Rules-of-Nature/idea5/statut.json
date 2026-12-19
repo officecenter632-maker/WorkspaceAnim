@@ -1,7 +1,7 @@
 {
  "etapes": {
   "speech": "fait",
-  "assets": "",
+  "assets": "fait",
   "images": "",
   "detourage": ""
  },
@@ -18,7 +18,10 @@
     "candidat": 6,
     "frame": "t000001500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret",
+    "arbre_hyperion"
+   ]
   },
   {
    "n": 2,
@@ -30,9 +33,15 @@
    "gestes": [],
    "reference": {
     "candidat": 4,
-    "frame": "t000125500.webp"
+    "frame": "t000121000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret",
+    "arbre_hyperion",
+    "randonneur_1",
+    "randonneur_2",
+    "objets_zone"
+   ]
   },
   {
    "n": 3,
@@ -46,7 +55,11 @@
     "candidat": 6,
     "frame": "t000006500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret",
+    "arbre_hyperion",
+    "objets_zone"
+   ]
   },
   {
    "n": 4,
@@ -60,7 +73,11 @@
     "candidat": 9,
     "frame": "t000588500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret",
+    "arbre_hyperion",
+    "objets_zone"
+   ]
   }
  ]
 }
