@@ -11,7 +11,16 @@
   "animation": {
    "entree": "présent dès la première image",
    "vie": "oscillation continue de la caméra ; dérive lente du décor en bloc vers la gauche (environ 1,5 % de la largeur sur le beat) pour accompagner la marche vers la droite",
-   "mouvements": [],
+   "mouvements": [
+    {
+     "id": "derive_decor",
+     "pieces": [
+      "decor_foret_dense"
+     ],
+     "declencheur": "beat 1, début du plan (0,00 s)",
+     "description": "le décor dérive lentement en bloc vers la gauche, d'environ 1,5 % de la largeur sur le beat, pour accompagner la marche vers la droite"
+    }
+   ],
    "sortie": "glisse vers le bas avec la transition du beat 1 → 2"
   }
  },
@@ -280,7 +289,7 @@
       "arbre_hyperion"
      ],
      "declencheur": "beat 2, « taller » (5,39 s)",
-     "description": "l'arbre s'étire vers le haut d'un seul bloc, base fixe au sol, de 70 % à 100 % de sa hauteur, dépasse la cime des séquoias voisins puis reste tenu, avec un petit rebond à l'arrivée"
+     "description": "l'arbre s'étire vers le haut d'un seul bloc, base posée au sol sans bouger, de 70 % à 100 % de sa hauteur, dépasse la cime des séquoias voisins puis reste tenu, avec un petit rebond à l'arrivée"
     }
    ],
    "sortie": "disparaît avec le beat 2 à la coupe franche de la transition vers le beat 3"

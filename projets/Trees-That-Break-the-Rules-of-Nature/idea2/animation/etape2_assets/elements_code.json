@@ -1,5 +1,5 @@
 {
- "_convention": "gauche et droite = côtés de l'image ; aucune durée écrite (l'animateur les calcule à partir des instants du speech) ; instants = début du beat + rang du mot × durée par mot",
+ "_convention": "gauche et droite = côtés de l'image ; aucune durée écrite (l'animateur les calcule à partir des instants du speech) ; instants = début du beat + rang du mot × temps par mot",
  "calendrier_2006": {
   "reference_style": {
    "fichier": "references_code/rc_n1_c02_t002095500_calendrier_parc.webp",
@@ -117,7 +117,13 @@
   },
   "entree": "présent dès la coupe franche du beat 2 → 3",
   "vie": "oscillation continue de la caméra (le fond est plein cadre, jamais de bord visible)",
-  "mouvements": [],
+  "mouvements": [
+   {
+    "id": "oscillation_fond",
+    "declencheur": "beat 3, coupe franche (7,00 s)",
+    "description": "le fond plein cadre oscille légèrement avec la caméra, sans jamais montrer de bord"
+   }
+  ],
   "sortie": "reste jusqu'à la fin du film"
  },
  "transition_1_2": {

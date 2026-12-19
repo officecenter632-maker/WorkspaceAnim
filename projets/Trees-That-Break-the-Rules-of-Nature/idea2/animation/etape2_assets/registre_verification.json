@@ -1,18 +1,43 @@
 {
  "idee": 2,
  "passe_1": {
-  "faite": false,
-  "angle": "contenu : listing face au speech et aux frames",
-  "date": null,
-  "mises_a_jour": [],
+  "faite": true,
+  "angle": "contrôle automatique : outils/check_etape2.py",
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "pieces.json",
+    "changement": "mouvement derive_decor ajouté à decor_foret_dense",
+    "raison": "champ mouvements vide"
+   },
+   {
+    "fichier": "elements_code.json",
+    "changement": "mouvement oscillation_fond ajouté à fond_uni_beat3",
+    "raison": "champ mouvements vide"
+   },
+   {
+    "fichier": "pieces.json",
+    "changement": "« base fixe au sol » reformulé en « base posée au sol sans bouger »",
+    "raison": "mot interdit « fixe »"
+   },
+   {
+    "fichier": "elements_code.json",
+    "changement": "« durée par mot » remplacé par « temps par mot » dans _convention",
+    "raison": "mot interdit « durée »"
+   }
+  ],
   "non_verifie": []
  },
  "passe_2": {
-  "faite": false,
-  "angle": "simulation beat par beat et technique",
-  "date": null,
-  "mises_a_jour": [],
+  "faite": true,
+  "angle": "relecture ciblée beat par beat",
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   "aucune mise à jour"
+  ],
   "non_verifie": []
  },
- "decisions_fermees": []
+ "decisions_fermees": [
+  "D1 : naturaliste_1 et naturaliste_2 sont réutilisés au beat 2 sans génération de plus (même forme, mêmes pièces)."
+ ]
 }
