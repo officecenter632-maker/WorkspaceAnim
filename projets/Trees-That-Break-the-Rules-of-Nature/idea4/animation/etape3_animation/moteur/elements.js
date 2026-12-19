@@ -187,4 +187,40 @@
       }
     };
   };
+
+  /* --- Idée 4, beat 3 : barre de mesure (ajout, voir AMELIORATIONS.md) --- */
+  /* barre_mesure : crochet vertical blanc qui se dessine du bas vers le haut, deux repères (bas et haut de la bande), bande translucide qui se remplit,
+     texte en gras à droite. Se place dans le « monde » pour suivre le zoom de la caméra.
+     o = { x, yBas, y1 (repère du bas), y2 (repère du haut), bx1 (gauche de la bande), texte, tx (gauche du texte), ty (centre du texte), taille (px),
+           t0, d (dessin), t1 (repère bas + texte), t2 (repère haut + remplissage), pulses: [t, t, ...], tremble (instant), sortie {t0, d} } */
+  A.creerBarreMesure = function (parent, o) {
+    var BLANC = '253,253,251', ep = 0.01 * A.H, rep = 0.045 * A.H;
+    var cont = A.el('div', 'position:absolute;left:0;top:0;width:' + A.L + 'px;height:' + A.H + 'px;opacity:0;pointer-events:none;', parent);
+    var tige = A.el('div', 'position:absolute;left:' + (o.x - ep / 2) + 'px;top:' + o.y1 + 'px;width:' + ep + 'px;height:' + (o.yBas - o.y1) + 'px;background:#FDFDFB;transform-origin:50% 100%;', cont);
+    function repere(y) { return A.el('div', 'position:absolute;left:' + (o.x - rep) + 'px;top:' + (y - ep / 2) + 'px;width:' + (rep + ep / 2) + 'px;height:' + ep + 'px;background:#FDFDFB;transform-origin:100% 50%;opacity:0;', cont); }
+    var r1 = repere(o.y1), r2 = repere(o.y2);
+    var bande = A.el('div', 'position:absolute;left:' + o.bx1 + 'px;top:' + o.y2 + 'px;width:' + (o.x - o.bx1) + 'px;height:' + (o.y1 - o.y2) + 'px;background:rgba(' + BLANC + ',1);opacity:0;', cont);
+    var txt = A.el('div', 'position:absolute;left:' + o.tx + 'px;top:' + (o.ty - o.taille * 0.6) + 'px;height:' + (o.taille * 1.2) + 'px;line-height:' + (o.taille * 1.2) + 'px;font-size:' + o.taille + 'px;color:#FDFDFB;white-space:nowrap;opacity:0;transform-origin:0 50%;' + POLICE, cont);
+    txt.textContent = o.texte;
+    return {
+      maj: function (t) {
+        var p = F.sortie3(A.prog(t, o.t0, o.d)), a1 = F.sortie3(A.prog(t, o.t1, 0.25)), a2 = F.sortie3(A.prog(t, o.t2, 0.25));
+        var rempl = F.sortie3(A.prog(t, o.t2, 0.6)), sor = F.entree3(A.prog(t, o.sortie.t0, o.sortie.d));
+        tige.style.transform = 'scaleY(' + p + ')';
+        r1.style.opacity = a1; r1.style.transform = 'scaleX(' + a1 + ')';
+        r2.style.opacity = a2 * (0.9 + 0.1 * Math.sin(TAU * t / 1.7)); r2.style.transform = 'scaleX(' + a2 + ')';
+        /* bande : se remplit de bas en haut ; éclats (25 % -> 60 % -> 25 %) aux instants de o.pulses */
+        bande.style.clipPath = 'inset(' + (100 * (1 - rempl)) + '% 0 0 0)';
+        var op = 0.25 * (t >= o.t2 ? 1 : 0);
+        (o.pulses || []).forEach(function (tp) { op += 0.35 * Math.sin(Math.PI * A.clamp(A.prog(t, tp, 0.6), 0, 1)); });
+        bande.style.opacity = op;
+        /* texte : apparaît avec un petit rebond ; tressaille de 2 px vers le haut à o.tremble */
+        var e = A.prog(t, o.t1, 0.45), sc = e <= 0 ? 0.6 : 0.6 + 0.4 * F.rebond(e);
+        var tr = -2 * Math.sin(Math.PI * A.clamp(A.prog(t, o.tremble, 0.35), 0, 1));
+        txt.style.opacity = A.clamp(e * 3, 0, 1);
+        txt.style.transform = 'translateY(' + tr + 'px) scale(' + sc + ')';
+        cont.style.opacity = t < o.t0 ? 0 : 1 - sor;
+      }
+    };
+  };
 })();

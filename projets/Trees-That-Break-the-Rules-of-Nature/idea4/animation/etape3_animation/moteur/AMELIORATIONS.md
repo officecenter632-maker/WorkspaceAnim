@@ -39,3 +39,11 @@ Ce fichier est relu a la fin par l'utilisateur et une autre IA pour decider quoi
 - **Utilisation** : `A.creerEau(monde, { x, yBas, yHaut, pied, d, t0, feuilles, gravite, difficile, sortie: { t0, d }, fin })` puis `.maj(t, rotationArbre)`
 - **Compatible avec les autres idées** : oui (ajout seul)
 - **Commit** : voir le commit « Animation : beat 2 »
+
+### 2026-12-19 - barre_mesure (crochet gradué, bande translucide, texte, placés dans le monde)
+- **Fichier / fonction** : `elements.js`, `Anim.creerBarreMesure`
+- **Pourquoi** : le beat 3 de l'idée 4 a besoin d'une barre de mesure avec deux repères, une bande qui se remplit et un texte, qui suivent le zoom de la caméra.
+- **Ce qui change** : ajout d'une fonction ; rien d'existant n'est modifié.
+- **Utilisation** : `A.creerBarreMesure(monde, { x, yBas, y1, y2, bx1, texte, tx, ty, taille, t0, d, t1, t2, pulses: [t, t], tremble, sortie: { t0, d } })` puis `.maj(t)`
+- **Compatible avec les autres idées** : oui (ajout seul)
+- **Commit** : voir le commit « Animation : beat 3 »

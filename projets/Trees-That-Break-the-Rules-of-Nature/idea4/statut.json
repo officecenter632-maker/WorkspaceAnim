@@ -46,7 +46,7 @@
    "n": 2,
    "debut": 3.3,
    "fin": 9.0,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Why? Water has to climb from the roots to the topmost leaves, against gravity, and every extra foot makes it tougher.",
    "scenario": "L'eau monte des racines jusqu'aux feuilles du haut ; un repère gradué à côté de l'arbre montre que chaque pied de plus rend la montée plus dure.",
    "gestes": [
@@ -119,10 +119,53 @@
    "n": 3,
    "debut": 9.0,
    "fin": 14.2,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Scientists calculate the cutoff at around 400 to 425 feet. Past that, no tree is likely to keep growing.",
    "scenario": "Une barre de mesure verticale marque la limite de 400 à 425 pieds ; l'arbre s'arrête à ce niveau.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 9.82,
+     "mot": "cutoff",
+     "qui": "barre_mesure",
+     "quoi": "le crochet se dessine du bas vers le haut, de la ligne du sol jusqu'au niveau de la cime"
+    },
+    {
+     "t": 9.82,
+     "mot": "cutoff",
+     "qui": "hyperion",
+     "quoi": "l'arbre s'étire de 1,5 % puis se tasse avec un rebond et s'arrête au bas de la bande"
+    },
+    {
+     "t": 10.64,
+     "mot": "400",
+     "qui": "barre_mesure",
+     "quoi": "le repère du bas s'allume et le texte « 400 to 425 feet » apparaît avec un rebond"
+    },
+    {
+     "t": 11.19,
+     "mot": "425",
+     "qui": "barre_mesure",
+     "quoi": "le repère du haut se dessine, la bande se remplit de bas en haut"
+    },
+    {
+     "t": 11.74,
+     "mot": "Past",
+     "qui": "barre_mesure",
+     "quoi": "la bande s'éclaire une fois"
+    },
+    {
+     "t": 13.93,
+     "mot": "growing",
+     "qui": "barre_mesure",
+     "quoi": "la bande s'éclaire une seconde fois, le texte tressaille de 2 px"
+    },
+    {
+     "t": 13.93,
+     "mot": "growing",
+     "qui": "hyperion",
+     "quoi": "la cime tressaille vers le haut de 0,8 % sans pouvoir monter"
+    }
+   ],
    "reference": {
     "candidat": 2,
     "frame": "t000213000.webp"
