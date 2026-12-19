@@ -1,0 +1,40 @@
+{
+  "nappes_brume": {
+    "etat": "fait",
+    "ordre": [
+      "nappe_1",
+      "nappe_2",
+      "nappe_3"
+    ],
+    "pieces": {
+      "nappe_1": "assets/nappes_brume/nappe_1.svg",
+      "nappe_2": "assets/nappes_brume/nappe_2.svg",
+      "nappe_3": "assets/nappes_brume/nappe_3.svg"
+    }
+  },
+  "sequoia_geant": {
+    "etat": "fait",
+    "ordre": [
+      "tronc",
+      "cime"
+    ],
+    "pieces": {
+      "tronc": "assets/sequoia_geant/tronc.svg",
+      "cime": "assets/sequoia_geant/cime.svg"
+    }
+  },
+  "decor_cote_brume": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_cote_brume": "decors/decor_cote_brume.svg"
+    }
+  },
+  "decor_foret_sequoias": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_foret_sequoias": "decors/decor_foret_sequoias.svg"
+    }
+  }
+}
