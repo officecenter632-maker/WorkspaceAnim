@@ -1,0 +1,25 @@
+{
+ "idee": 9,
+ "passe_1": {
+  "faite": false,
+  "angle": "contenu : listing face au speech et aux frames",
+  "date": null,
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "passe_2": {
+  "faite": false,
+  "angle": "simulation beat par beat et technique",
+  "date": null,
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "decisions_fermees": [
+  "D1 : l'arbre, le décor et les chercheurs sont réutilisés dans les trois beats, aucune génération de plus ; le jet est généré une fois et posé trois fois dans le beat 2.",
+  "D2 : pas de transition graphique : le cadrage recule puis revient en continu sur le même décor (le décor et l'arbre sont du même plan de caméra).",
+  "D3 : fond magenta #FF00FF pour l'arbre et les chercheurs (aucun magenta dans leurs couleurs), fond vert #00FF00 pour le jet (blanc, vert-bleu sombre #014857, rouge #B23B2E, gris : aucun vert vif).",
+  "D4 : le décor est généré SANS le General Sherman, qui est un asset séparé : au beat 2 l'arbre doit pouvoir se déplacer avec le groupe et laisser la place aux avions.",
+  "D5 : les chercheurs sont deux blocs entiers avec deux variantes de bouche ouverte ; yeux et bouche fermée sont isolés à l'étape 3 par isoler_traits ; aucun sourcil dessiné dans la référence, donc aucun inventé.",
+  "D6 : l'échelle est exagérée pour la lisibilité (chercheurs 6 % de la hauteur de l'écran au pied de l'arbre) ; les avions sont dessinés à l'échelle comparable à l'arbre, en trois rangées de profondeur, nez vers la gauche."
+ ]
+}

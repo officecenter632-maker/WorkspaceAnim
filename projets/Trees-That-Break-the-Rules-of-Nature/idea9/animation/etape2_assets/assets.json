@@ -1,0 +1,48 @@
+{
+ "type": "imgen",
+ "projet": "Idée 9 : assets",
+ "dossier": "projets/Trees-That-Break-the-Rules-of-Nature/idea9/animation/etape2_assets/generes",
+ "taches": [
+  {
+   "id": "decor_foret_sequoias",
+   "titre": "Décor : clairière de séquoias",
+   "prompt": "Référence 1 : style de forêt. Référence 2 : cadrage large et sol. Image pleine de bord à bord, sans fond uni, format 16:9 paysage (1920x1080). Conserve de la référence 1 (la partie verte du trapèze) le style : forêt dense dessinée en aplats, grands troncs bruns, feuillage vert, sol d'herbe en bandes avec plaques de terre ; conserve de la référence 2 le cadrage large, le ciel doux et le sol en bandes horizontales. Ignore l'eau bleue, le trapèze, le crocodile et le titre blanc. Remplace la savane par une clairière de forêt de séquoias géants vue de face en plan large : au fond, une rangée de très hauts troncs droits brun-rouge entre lesquels on voit du feuillage et du ciel ; au premier plan, un sol plat en bandes d'herbe avec quelques plaques de terre, qui va jusqu'au bord bas de l'image ; sur les côtés gauche et droit, quelques fougères et buissons bas. Couleurs mesurées sur la référence : troncs clairs #775B28, troncs sombres #554322, feuillage clair #9AB359, feuillage sombre #41562C, herbe #A0AA55, herbe sombre et sol #77833A, ciel haut #E3D4B7, ciel bas #EECF9B. Zone dégagée : le tiers central et droit de l'image (de 40 % à 85 % de la largeur), du sol jusqu'au haut de l'image, ne contient aucun grand tronc ni aucun arbre au premier plan, seulement un fond lointain flou de feuillage et de ciel, car un arbre géant y sera ajouté ensuite ; ne dessine aucun arbre géant, aucun personnage, aucun avion, aucun animal. Style : illustration vectorielle plate en aplats nets, sans ombre portée, sans contour épais, sans texture photo, dégradés limités aux aplats de ciel très doux. Interdits : aucun texte, aucune lettre ni aucun chiffre dans l'image ; aucun logo, aucun badge, aucun bandeau, aucune carte ni étiquette ; ne pas reprendre le titre blanc, les cartes de statistiques ni le logo de la frame de référence ; aucune ressemblance avec une personne réelle ; image fixe, aucun flou de mouvement.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea9/animation/etape2_assets/references/c05_t000141000_foret.webp",
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea9/animation/etape2_assets/references/c05_t000114000_decor_large.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "arbre_general_sherman",
+   "titre": "General Sherman, arbre entier",
+   "prompt": "La référence sert au style des troncs et du feuillage seulement. Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, l'arbre entier avec de la marge sur les quatre côtés. Format : grande image 16:9 paysage, l'arbre centré et occupant 92 % de la hauteur de l'image. Conserve de la référence le style (aplats, troncs bruns, feuillage vert en masses arrondies) ; remplace la forêt de la référence par un seul arbre. Un seul séquoia géant, le General Sherman, vu de face, immobile : un énorme tronc droit en colonne, très épais et à peine plus étroit en haut qu'en bas, avec un évasement de racines à la base (la largeur du tronc à la base vaut environ 13 % de la hauteur de l'arbre), l'écorce dessinée en larges bandes verticales brun-rouge : bandes claires #775B28 et bandes sombres #554322 ; les premières grosses branches seulement au tiers supérieur du tronc, courtes et épaisses ; une couronne de feuillage relativement petite et irrégulière tout en haut (largeur de la couronne environ 30 % de la hauteur de l'arbre), feuillage vert clair #9AB359 et vert sombre #41562C. Aucun personnage, aucun sol, aucune herbe, aucun autre arbre, aucun ciel. La couleur de fond #FF00FF n'apparaît nulle part dans l'arbre, même approchée. Style : illustration vectorielle plate en aplats nets, sans ombre portée, sans contour épais, sans texture photo, dégradés limités aux aplats de ciel très doux. Interdits : aucun texte, aucune lettre ni aucun chiffre dans l'image ; aucun logo, aucun badge, aucun bandeau, aucune carte ni étiquette ; ne pas reprendre le titre blanc, les cartes de statistiques ni le logo de la frame de référence ; aucune ressemblance avec une personne réelle ; image fixe, aucun flou de mouvement.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea9/animation/etape2_assets/references/c05_t000141000_foret.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "jumbo_jet",
+   "titre": "Jumbo jet de profil",
+   "prompt": "La référence sert à la palette et au style en aplats seulement (ignore la mer, le sous-marin, le cargo, les poissons et le câble). Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, l'avion entier avec de la marge. Format : grande image 16:9 paysage, un seul avion centré. Conserve de la référence la palette et le dessin simple en aplats des grosses masses (coque sombre, quille rouge, sous-marin gris) ; remplace le cargo et le sous-marin par un seul avion de ligne gros-porteur de type jumbo jet, vu de profil, le nez tourné vers la GAUCHE de l'image : fuselage long avec la bosse caractéristique du pont supérieur derrière le cockpit, ailes vues de profil avec quatre réacteurs, grand empennage vertical, train d'atterrissage sorti avec ses roues (l'avion est posé au sol, pas de sol dessiné). Immobile, hélices et réacteurs à l'arrêt. Couleurs mesurées sur la référence : fuselage blanc #FEFFFA, bande basse et dessous du fuselage vert-bleu sombre #014857, dérive et bout des ailes rouge #B23B2E, réacteurs et train gris #525552, rangée de hublots minuscules bleu clair #70B8E8 sans aucune lettre. La couleur de fond #00FF00 n'apparaît nulle part dans l'avion, même approchée. Aucune compagnie réelle, aucune livrée réelle, aucun logo, aucun texte, aucun numéro. Style : illustration vectorielle plate en aplats nets, sans ombre portée, sans contour épais, sans texture photo, dégradés limités aux aplats de ciel très doux. Interdits : aucun texte, aucune lettre ni aucun chiffre dans l'image ; aucun logo, aucun badge, aucun bandeau, aucune carte ni étiquette ; ne pas reprendre le titre blanc, les cartes de statistiques ni le logo de la frame de référence ; aucune ressemblance avec une personne réelle ; image fixe, aucun flou de mouvement.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea9/animation/etape2_assets/references/c06_t000192500_masses.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "chercheurs",
+   "titre": "Deux chercheurs et bouches ouvertes",
+   "prompt": "La référence sert à la tenue et à la palette des deux chercheurs (ignore le décor, le soleil, la carte blanche et le crocodile). Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format : grande image 16:9 paysage. Conserve de la référence les deux chercheurs en blouse blanche (tenue, silhouette fine, style en aplats) ; ils sont minuscules dans la frame, redessine-les plus grands et plus détaillés mais avec les mêmes couleurs. Quatre éléments séparés, qui ne se touchent pas, à la même échelle, alignés de gauche à droite : (1) chercheur_1, un homme debout, entier d'un seul bloc, cheveux gris #AC938B, peau brune #594A44, blouse blanche #E7E6DD, pantalon et chaussures sombres #2E3D1B ; (2) chercheur_2, un homme debout, entier d'un seul bloc, cheveux noirs #291806, peau brune #573835, blouse blanche #EBE4D9, pantalon et chaussures sombres #2E3D1B ; (3) bouche_ouverte_1, une petite bouche ouverte de surprise pour chercheur_1 ; (4) bouche_ouverte_2, la même pour chercheur_2 ; chacune est un petit ovale sombre #3B1F1F, de la taille de la bouche d'un des chercheurs, sur fond uni, sans peau autour. Pose : les deux chercheurs debout, de trois quarts, le visage tourné vers la DROITE de l'image (ils regardent un arbre situé à droite), les mains vides et les bras le long du corps (aucun bloc-notes, aucun objet tenu), bras collés au torse. Les traits du visage (yeux, bouche fermée) sont des aplats nets, sans dégradé ; pas de sourcils dessinés ; la peau est continue autour des traits. La couleur de fond #FF00FF n'apparaît nulle part dans les personnages. Style : illustration vectorielle plate en aplats nets, sans ombre portée, sans contour épais, sans texture photo, dégradés limités aux aplats de ciel très doux. Interdits : aucun texte, aucune lettre ni aucun chiffre dans l'image ; aucun logo, aucun badge, aucun bandeau, aucune carte ni étiquette ; ne pas reprendre le titre blanc, les cartes de statistiques ni le logo de la frame de référence ; aucune ressemblance avec une personne réelle ; image fixe, aucun flou de mouvement.",
+   "references": [
+    "projets/Trees-That-Break-the-Rules-of-Nature/idea9/animation/etape2_assets/references/c05_t000121500_chercheurs.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  }
+ ]
+}

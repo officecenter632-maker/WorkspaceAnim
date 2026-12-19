@@ -1,0 +1,93 @@
+{
+ "_convention": "Un bloc par élément fait en code et par transition. Aucune durée : l'animateur la calcule d'après les instants du speech.",
+ "carte_poids": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c05_t000121500_carte_stat.webp",
+   "niveau": "N1",
+   "a_reprendre": "carte blanche #F6FAFD à coins droits, texte sombre en gras de police sans empattement arrondie, texte aligné à gauche, pas d'ombre, deux lignes (étiquette puis valeur)",
+   "a_ne_pas_reprendre": "le texte et les chiffres de la frame (Length, Weight, over two tons) et le logo"
+  },
+  "entree": "la carte glisse depuis le bord gauche de l'écran, à l'instant de « trunk » (1,00 s)",
+  "vie": "flottaison de 0,3 % de la hauteur de l'écran, en continu",
+  "mouvements": [
+   {
+    "id": "compte_tonnes",
+    "declencheur": "beat 1, « 1,400 » (3,33 s)",
+    "description": "le nombre de la seconde ligne défile de 0 jusqu'à 1,400 et s'arrête sur 1,400 à l'instant du mot ; l'unité tons reste affichée à droite du nombre"
+   }
+  ],
+  "sortie": "la carte glisse vers le bord gauche au passage au beat 2"
+ },
+ "carte_jets": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c06_t000194500_etiquette_poids.webp",
+   "niveau": "N1",
+   "a_reprendre": "étiquette blanche rectangulaire posée sur l'objet qu'elle décrit, texte sombre centré",
+   "a_ne_pas_reprendre": "le texte de la frame et la couleur du sous-marin"
+  },
+  "entree": "la carte glisse depuis le bord droit de l'écran, en haut à droite, à l'instant de « about » (4,00 s)",
+  "vie": "flottaison de 0,3 % de la hauteur de l'écran, en continu",
+  "mouvements": [
+   {
+    "id": "valeur_three",
+    "declencheur": "beat 2, « jets » (5,67 s)",
+    "description": "la seconde ligne apparaît lettre par lettre à partir de « about », en finissant par « three » à l'instant du mot, au moment où le troisième avion se pose"
+   }
+  ],
+  "sortie": "la carte glisse vers le bord droit au passage au beat 3"
+ },
+ "carte_age": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c05_t000121500_carte_stat.webp",
+   "niveau": "N1",
+   "a_reprendre": "carte blanche #F6FAFD à coins droits, texte sombre en gras de police sans empattement arrondie, texte aligné à gauche, pas d'ombre, deux lignes (étiquette puis valeur)",
+   "a_ne_pas_reprendre": "le texte et les chiffres de la frame et le logo"
+  },
+  "entree": "la carte glisse depuis le bord gauche de l'écran, à l'instant de « believed » (7,35 s)",
+  "vie": "flottaison de 0,3 % de la hauteur de l'écran, en continu",
+  "mouvements": [
+   {
+    "id": "compte_annees",
+    "declencheur": "beat 3, « 2,200 » (8,69 s)",
+    "description": "le nombre de la seconde ligne défile de 0 jusqu'à 2,200 et s'arrête sur 2,200 à l'instant du mot ; l'unité years reste affichée à droite du nombre"
+   }
+  ],
+  "sortie": "reste à l'écran jusqu'à la fin du film"
+ },
+ "transition_1_2": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c05_t000141000_transition_trapeze.webp",
+   "niveau": "N1",
+   "a_reprendre": "le principe d'un changement de plan sans fond de couleur uni : la scène reste la même et c'est le cadrage qui change",
+   "a_ne_pas_reprendre": "la fenêtre trapézoïdale, l'eau bleue à lignes blanches et le crocodile de la frame"
+  },
+  "entree": "à la frontière entre les beats 1 et 2, sans coupe : le groupe décor, arbre et chercheurs recule en bloc",
+  "vie": "l'oscillation de caméra continue pendant tout le recul, sans arrêt",
+  "mouvements": [
+   {
+    "id": "recul_camera",
+    "declencheur": "beat 1 → 2, 4,0 s",
+    "description": "échelle du groupe de 1,0 à 0,8 autour du bas de l'image, l'arbre glisse de 62 % à 30 % de la largeur ; les cartes quittent l'écran pendant ce recul"
+   }
+  ],
+  "sortie": "le plan du beat 2 reste en place jusqu'à la frontière suivante"
+ },
+ "transition_2_3": {
+  "reference_style": {
+   "fichier": "references_code/rc_n1_c05_t000141000_transition_trapeze.webp",
+   "niveau": "N1",
+   "a_reprendre": "le même principe : changement de cadrage dans une scène qui ne change pas",
+   "a_ne_pas_reprendre": "la fenêtre trapézoïdale, l'eau bleue et le crocodile"
+  },
+  "entree": "à la frontière entre les beats 2 et 3, sans coupe : le groupe revient vers l'avant",
+  "vie": "l'oscillation de caméra continue pendant tout le retour, sans arrêt",
+  "mouvements": [
+   {
+    "id": "retour_camera",
+    "declencheur": "beat 2 → 3, 6,0 s",
+    "description": "échelle du groupe de 0,8 à 1,0, l'arbre revient au centre à 62 % de la largeur ; les trois avions quittent l'écran par la droite et la carte des jets sort par la droite"
+   }
+  ],
+  "sortie": "le plan du beat 3 reste en place jusqu'à la fin du film"
+ }
+}

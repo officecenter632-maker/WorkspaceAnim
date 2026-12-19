@@ -1,0 +1,172 @@
+{
+ "decor_foret_sequoias": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_foret_sequoias",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image du beat 1, plein cadre",
+   "vie": "le feuillage lointain dérive très lentement de 0,5 % de la largeur de gauche à droite et revient, en continu, en plus de l'oscillation de caméra commune",
+   "mouvements": [
+    {
+     "id": "recul_du_groupe",
+     "pieces": [
+      "decor_foret_sequoias"
+     ],
+     "declencheur": "beat 1 → 2, 4,0 s",
+     "description": "le décor recule en bloc avec l'arbre, les chercheurs et les avions déjà posés dessus : échelle de 1,0 à 0,8 autour du bas de l'image, l'arbre se retrouve sur la gauche de l'écran (centre à 30 % de la largeur)"
+    },
+    {
+     "id": "retour_du_groupe",
+     "pieces": [
+      "decor_foret_sequoias"
+     ],
+     "declencheur": "beat 2 → 3, 6,0 s",
+     "description": "le groupe revient à l'échelle 1,0 et à sa position du beat 1 (arbre centré à 62 % de la largeur), pendant que les avions quittent le champ par la droite"
+    }
+   ],
+   "sortie": "reste à l'écran jusqu'à la fin du film"
+  }
+ },
+ "arbre_general_sherman": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "arbre_general_sherman",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image du beat 1, posé sur le sol du décor",
+   "vie": "balancement de la couronne : tout le bloc pivote de 0,3° autour de la base, aller-retour lent et continu, pieds fixes",
+   "mouvements": [
+    {
+     "id": "suit_le_recul",
+     "pieces": [
+      "arbre_general_sherman"
+     ],
+     "declencheur": "beat 1 → 2, 4,0 s",
+     "description": "suit le décor : même échelle 1,0 à 0,8 et même déplacement vers la gauche de l'écran, sans glisser sur le sol"
+    },
+    {
+     "id": "suit_le_retour",
+     "pieces": [
+      "arbre_general_sherman"
+     ],
+     "declencheur": "beat 2 → 3, 6,0 s",
+     "description": "suit le décor jusqu'à l'échelle 1,0 et la position centrale du beat 1"
+    }
+   ],
+   "sortie": "reste à l'écran jusqu'à la fin du film"
+  }
+ },
+ "jumbo_jet": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "jumbo_jet",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "trois exemplaires du même asset (réutilisé trois fois, une seule génération) ; chaque exemplaire entre par le bord droit de l'écran en roulant vers la gauche jusqu'à sa place",
+   "vie": "une fois posé, léger rebond de suspension de 0,3 % de la hauteur de l'écran, en continu, avec une phase différente par exemplaire",
+   "mouvements": [
+    {
+     "id": "arrivee_jet_1",
+     "pieces": [
+      "jumbo_jet"
+     ],
+     "declencheur": "beat 2, « three » (4,33 s)",
+     "description": "premier exemplaire, rangée du fond (taille 26 % de la largeur), roule depuis le bord droit vers la gauche jusqu'à son emplacement, freine avec un petit tangage du nez vers le bas"
+    },
+    {
+     "id": "arrivee_jet_2",
+     "pieces": [
+      "jumbo_jet"
+     ],
+     "declencheur": "beat 2, « loaded » (5,00 s)",
+     "description": "deuxième exemplaire, rangée du milieu (taille 29 %), même trajet et même freinage, il passe devant le premier"
+    },
+    {
+     "id": "arrivee_jet_3",
+     "pieces": [
+      "jumbo_jet"
+     ],
+     "declencheur": "beat 2, « jets » (5,67 s)",
+     "description": "troisième exemplaire, rangée de devant (taille 32 %), même trajet et même freinage ; il complète la comparaison, le trio reste en place"
+    }
+   ],
+   "sortie": "au retour sur l'arbre, les trois exemplaires roulent vers la droite et quittent l'écran dans l'ordre inverse de l'arrivée"
+  }
+ },
+ "chercheurs": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "chercheur_1",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "chercheur_2",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "bouche_ouverte_1",
+    "parent": "chercheur_1",
+    "articulation": "bouche"
+   },
+   {
+    "id": "bouche_ouverte_2",
+    "parent": "chercheur_2",
+    "articulation": "bouche"
+   }
+  ],
+  "animation": {
+   "entree": "présents dès la première image du beat 1, au pied de l'arbre",
+   "vie": "respiration en continu : chaque bloc gonfle de 1 % en hauteur ; clignement régulier, un par période, 3,0 s pour chercheur_1 (phase 0,0 s) et 3,4 s pour chercheur_2 (phase 1,1 s), les yeux isolés à l'étape 3 s'écrasent vers leur centre ; la tête de chaque bloc s'incline de 2° vers l'arbre et revient lentement, en continu",
+   "mouvements": [
+    {
+     "id": "stupeur_poids",
+     "pieces": [
+      "chercheur_1",
+      "chercheur_2",
+      "bouche_ouverte_1",
+      "bouche_ouverte_2"
+     ],
+     "declencheur": "beat 1, « 1,400 » (3,33 s)",
+     "description": "les deux blocs se penchent de 3° vers l'arrière autour des pieds, la bouche fermée est remplacée par la bouche ouverte de surprise sur chaque visage ; tenu, puis retour à la pose de départ et à la bouche fermée avant le beat 2"
+    },
+    {
+     "id": "stupeur_jets",
+     "pieces": [
+      "chercheur_2",
+      "bouche_ouverte_2"
+     ],
+     "declencheur": "beat 2, « jets » (5,67 s)",
+     "description": "chercheur_2 se penche de 2° vers l'arrière et passe à la bouche ouverte, chercheur_1 reste dans sa respiration ; retour à la pose de départ et à la bouche fermée avant le beat 3"
+    },
+    {
+     "id": "stupeur_age",
+     "pieces": [
+      "chercheur_1",
+      "chercheur_2",
+      "bouche_ouverte_1",
+      "bouche_ouverte_2"
+     ],
+     "declencheur": "beat 3, « 2,200 » (8,69 s)",
+     "description": "les deux blocs se penchent de 3° vers l'arrière autour des pieds avec la bouche ouverte de surprise ; tenu jusqu'à la fin du film"
+    }
+   ],
+   "sortie": "restent à l'écran jusqu'à la fin du film ; au recul du beat 2 ils suivent le décor en bloc"
+  }
+ }
+}
