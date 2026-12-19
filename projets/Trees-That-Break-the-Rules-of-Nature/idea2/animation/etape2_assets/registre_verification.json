@@ -47,6 +47,6 @@
  "acceptation": {
   "titan_hyperion": "ok : pièces présentes (corps, tête sans traits, yeux, bouches), peau continue sous les traits, aucun membre animé ; la copie entière du Titan à gauche de la planche n'est pas une pièce et est ignorée au détourage",
   "naturaliste_1_corps": "ok (v4) : 10 pièces séparées ; hauts de bras et avant-bras de même largeur avec vrais demi-cercles ; deux cuisses (tubes de short) arrondies en haut ; genou environ 57 % de la cuisse ; torse sans manches ; tête sans traits ; aucun doublon. Détails notés : cravate et boucle de ceinture sur le torse (sans effet sur les articulations)",
-  "naturaliste_2_corps": "refuse (v4) : haut de bras (environ 92 px) plus large que l'avant-bras (environ 60 px) ; cuisses trop courtes ; un short entier à deux jambes dessiné en plus sur la planche"
+  "naturaliste_2_corps": "refuse (v4) : haut de bras (environ 92 px) plus large que l'avant-bras (environ 60 px) ; cuisses trop courtes ; un short entier à deux jambes dessiné en plus sur la planche ; 3e sortie tardive de la v4 aussi refusée (tête collée au torse, haut de bras 60 px contre avant-bras 50 px, cuisses trapues, couleurs délavées) ; prompt renforcé (m)"
  }
 }
