@@ -19,5 +19,32 @@
     "pieces": {
       "jumbo_jet": "assets/jumbo_jet/jumbo_jet.svg"
     }
+  },
+  "chercheurs": {
+    "etat": "fait",
+    "ordre": [
+      "chercheur_1",
+      "chercheur_1_bouche",
+      "chercheur_1_oeil_d",
+      "chercheur_1_oeil_g",
+      "chercheur_2",
+      "chercheur_2_bouche",
+      "chercheur_2_oeil_d",
+      "chercheur_2_oeil_g",
+      "bouche_ouverte_1",
+      "bouche_ouverte_2"
+    ],
+    "pieces": {
+      "chercheur_1": "assets/chercheurs/chercheur_1.svg",
+      "chercheur_1_bouche": "assets/chercheurs/chercheur_1_bouche.svg",
+      "chercheur_1_oeil_d": "assets/chercheurs/chercheur_1_oeil_d.svg",
+      "chercheur_1_oeil_g": "assets/chercheurs/chercheur_1_oeil_g.svg",
+      "chercheur_2": "assets/chercheurs/chercheur_2.svg",
+      "chercheur_2_bouche": "assets/chercheurs/chercheur_2_bouche.svg",
+      "chercheur_2_oeil_d": "assets/chercheurs/chercheur_2_oeil_d.svg",
+      "chercheur_2_oeil_g": "assets/chercheurs/chercheur_2_oeil_g.svg",
+      "bouche_ouverte_1": "assets/chercheurs/bouche_ouverte_1.svg",
+      "bouche_ouverte_2": "assets/chercheurs/bouche_ouverte_2.svg"
+    }
   }
 }

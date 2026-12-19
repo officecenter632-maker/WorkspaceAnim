@@ -1,1 +1,44 @@
-{}
+{
+  "chercheurs": {
+    "chercheur_1": {
+      "x": 414,
+      "y": 788
+    },
+    "chercheur_2": {
+      "x": 730,
+      "y": 788
+    },
+    "bouche_ouverte_1": {
+      "x": 1138,
+      "y": 470
+    },
+    "bouche_ouverte_2": {
+      "x": 1372,
+      "y": 470
+    },
+    "chercheur_1_oeil_g": {
+      "x": 427,
+      "y": 214
+    },
+    "chercheur_1_oeil_d": {
+      "x": 450,
+      "y": 214
+    },
+    "chercheur_1_bouche": {
+      "x": 442,
+      "y": 250
+    },
+    "chercheur_2_oeil_g": {
+      "x": 741,
+      "y": 214
+    },
+    "chercheur_2_oeil_d": {
+      "x": 765,
+      "y": 214
+    },
+    "chercheur_2_bouche": {
+      "x": 756,
+      "y": 250
+    }
+  }
+}

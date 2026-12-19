@@ -1,0 +1,132 @@
+{
+ "ordre": [
+  "chercheur_1",
+  "chercheur_1_bouche",
+  "chercheur_1_oeil_d",
+  "chercheur_1_oeil_g",
+  "chercheur_2",
+  "chercheur_2_bouche",
+  "chercheur_2_oeil_d",
+  "chercheur_2_oeil_g",
+  "bouche_ouverte_1",
+  "bouche_ouverte_2"
+ ],
+ "pieces": {
+  "chercheur_1": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   22,
+   24,
+   33,
+   39,
+   40,
+   41,
+   43,
+   45,
+   48,
+   49
+  ],
+  "chercheur_2": [
+   11,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   23,
+   25,
+   32,
+   37,
+   38,
+   42,
+   44,
+   46,
+   47,
+   50
+  ],
+  "bouche_ouverte_1": [
+   34
+  ],
+  "bouche_ouverte_2": [
+   21,
+   35,
+   36
+  ],
+  "chercheur_1_oeil_g": [
+   26
+  ],
+  "chercheur_1_oeil_d": [
+   27
+  ],
+  "chercheur_1_bouche": [
+   2,
+   30
+  ],
+  "chercheur_2_oeil_g": [
+   28
+  ],
+  "chercheur_2_oeil_d": [
+   29
+  ],
+  "chercheur_2_bouche": [
+   12,
+   31
+  ]
+ },
+ "pivots": {
+  "chercheur_1": [
+   414,
+   788
+  ],
+  "chercheur_2": [
+   730,
+   788
+  ],
+  "bouche_ouverte_1": [
+   1138,
+   470
+  ],
+  "bouche_ouverte_2": [
+   1372,
+   470
+  ],
+  "chercheur_1_oeil_g": [
+   427,
+   214
+  ],
+  "chercheur_1_oeil_d": [
+   450,
+   214
+  ],
+  "chercheur_1_bouche": [
+   442,
+   250
+  ],
+  "chercheur_2_oeil_g": [
+   741,
+   214
+  ],
+  "chercheur_2_oeil_d": [
+   765,
+   214
+  ],
+  "chercheur_2_bouche": [
+   756,
+   250
+  ]
+ },
+ "notes": [
+  "blocs entiers : pivot aux pieds ; bouches ouvertes posees a droite de la planche, a recaler sur la bouche par montage.json",
+  "traits du visage isoles : oeil_g=28;oeil_d=29;bouche=12,31"
+ ]
+}
