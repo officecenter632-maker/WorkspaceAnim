@@ -36,10 +36,25 @@
     ]
   },
   "passe_2": {
-    "faite": false,
+    "faite": true,
     "angle": "simulation beat par beat et technique",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "assets.json",
+        "changement": "racines_coupe_sol : « chaque élément entier avec de la marge » remplacé par « les racines entières avec de la marge à l'intérieur de la bande »",
+        "raison": "contradiction : la bande touche les bords gauche, droit et bas de l'image"
+      },
+      {
+        "fichier": "(aucun autre)",
+        "changement": "simulation seconde par seconde des 3 beats, instants recalculés par script (18 instants cités, tous à 0,02 s près), JSON valides, ids uniques, références existantes, cohérence Liste_assets / assets / pieces / elements_code, aucun mot interdit, hex relus sur les frames (magenta absent des frames)",
+        "raison": "contrôle technique de la passe 2, rien d'autre à corriger ; revérification animation : les corrections de la passe 1 (poussée 105→109 %, cime à y 15 %, bande x 36-64 %, texte dès x 66 %) relues dans pieces.json, elements_code.json et Liste_assets.md, cohérentes entre elles"
+      }
+    ],
+    "non_verifie": [
+      "rendu des images générées (elles n'existent pas encore) : calage du pied de l'arbre sur la ligne du sol à 81 % et de la racine centrale sous le tronc, à faire à l'étape 3",
+      "les gestes du mot « tougher » (8,73 s) ne disposent que de 0,27 s avant la sortie du beat 2 : à juger au rendu à l'étape 3",
+      "#443B16 (terre des racines) ne couvre que 381 px de la frame c07 t238000 : couleur présente mais minoritaire"
+    ]
   }
 }
