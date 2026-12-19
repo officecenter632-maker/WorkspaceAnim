@@ -1,11 +1,30 @@
 {
   "idee": 8,
   "passe_1": {
-    "faite": false,
+    "faite": true,
     "angle": "contenu : listing face au speech et aux frames",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "assets.json (decor_foret_large)",
+        "changement": "le nuage blanc reçoit son hex mesuré #FCFFFC",
+        "raison": "chaque couleur nommée doit avoir un hex mesuré (2.7, point 4)"
+      },
+      {
+        "fichier": "assets.json (arbre_sherman)",
+        "changement": "le prompt dit d'ignorer le rhinocéros, l'éléphant, les palmiers, le soleil et le décor de la référence",
+        "raison": "la référence c06 · t005035000 montre un rhinocéros devant l'arbre (piège 25)"
+      },
+      {
+        "fichier": "references_code/rc_n1_c06_t005032500_avant_coupe.webp",
+        "changement": "frame rouverte et regardée pendant la passe ; elle montre la même carte blanche arrondie à texte noir que la référence de fiche, ce qui confirme le style repris",
+        "raison": "une frame non regardée ne peut pas être citée (2.1)"
+      }
+    ],
+    "non_verifie": [
+      "rendu des images (elles n'existent pas encore)",
+      "mesure exacte des bords du pied du tronc (à faire sur l'image générée, étape 3)"
+    ]
   },
   "passe_2": {
     "faite": false,
