@@ -59,6 +59,6 @@
   "decor_foret_sequoias": "ok : plein cadre, sans fond uni, sans texte, zone centrale dégagée",
   "arbre_general_sherman": "ok : arbre entier, base complète, fond magenta uni, sans texte",
   "jumbo_jet": "ok : avion entier, nez à gauche, fond vert uni, sans texte",
-  "chercheurs": "ok : deux blocs entiers de trois quarts vers la droite, peau continue sous les traits, deux bouches ouvertes séparées, aucun membre animé donc test des articulations sans objet"
+  "chercheurs": "refuse : bouches ouvertes trop grandes (66 x 44 px contre 32 x 8 px pour la bouche fermée, elles recouvrent le menton) ; regénération demandée"
  }
 }
