@@ -26,11 +26,26 @@
   ]
  },
  "passe_2": {
-  "faite": false,
+  "faite": true,
   "angle": "simulation beat par beat et technique",
-  "date": null,
-  "mises_a_jour": [],
-  "non_verifie": []
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "elements_code.json",
+    "changement": "transition_1_2 : ajout « le recul est terminé avant l'arrivée du premier avion (4,33 s) »",
+    "raison": "simulation du beat 2 : le recul commence à 4,00 s et le premier avion arrive à 4,33 s, l'ordre n'était pas écrit"
+   },
+   {
+    "fichier": "Liste_assets.md",
+    "changement": "mise en place : même contrainte notée pour le recul de caméra",
+    "raison": "cohérence avec elements_code.json"
+   }
+  ],
+  "controles_script": "JSON valides ; ids uniques et valides ; références existantes ; fond hex présent ; interdits présents dans chaque prompt ; quatre champs d'animation partout ; aucune durée, aucun fixe ou immobile, aucun « ou » ; instants recalculés à 0,02 s près (3,33 ; 4,33 ; 5,00 ; 5,67 ; 7,35 ; 8,69) ; chaque élément et chaque asset présent dans Liste_assets.md ; chiffres et mots affichés présents dans speech_adapte.md",
+  "simulation": "beat 1 : carte à 1,00 s, compteur fini à 3,33 s, chercheurs surpris à 3,33 s puis retour avant 4,00 s ; beat 2 : recul à 4,00 s, avions à 4,33, 5,00 et 5,67 s, carte en haut à droite sans toucher l'arbre ni les avions ; beat 3 : retour à 6,00 s, avions sortis à droite, carte d'âge à 7,35 s, compteur fini à 8,69 s",
+  "non_verifie": [
+   "le rendu des images générées (elles n'existent pas encore) : revérifier les 4 assets au test d'acceptation (2.4 point 7) à la réception des images"
+  ]
  },
  "decisions_fermees": [
   "D1 : l'arbre, le décor et les chercheurs sont réutilisés dans les trois beats, aucune génération de plus ; le jet est généré une fois et posé trois fois dans le beat 2.",

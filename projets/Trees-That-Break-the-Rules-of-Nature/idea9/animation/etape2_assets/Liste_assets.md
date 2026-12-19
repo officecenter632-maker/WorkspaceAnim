@@ -53,7 +53,7 @@ Instants : début du beat + (rang du mot - 1) × durée du beat ÷ nombre de mot
 | decor, arbre, chercheurs | 3 | 6,00 s | retour à l'échelle 1,0, arbre à x 62 % | arbre 96 % | 0 à 2 | mêmes positions qu'au beat 1 |
 | carte_age | 3 | 7,35 s (« believed ») | x 1 % à 38 %, y 2 % à 22 % | 20 % | 3 | même place que carte_poids |
 
-Taille minimale d'un texte : 4 % de la hauteur de l'écran (minimum exigé : 2,5 %). Beat 2 : le plus court (2,0 s), il contient trois arrivées d'avions (4,33 s, 5,00 s, 5,67 s) et le recul de caméra à 4,00 s ; l'animateur règle les durées pour que chaque avion ait fini de freiner avant l'arrivée du suivant.
+Taille minimale d'un texte : 4 % de la hauteur de l'écran (minimum exigé : 2,5 %). Beat 2 : le plus court (2,0 s), il contient trois arrivées d'avions (4,33 s, 5,00 s, 5,67 s) et le recul de caméra à 4,00 s ; l'animateur règle les durées pour que chaque avion ait fini de freiner avant l'arrivée du suivant. Le recul de caméra de 4,00 s doit être terminé avant l'arrivée du premier avion (4,33 s).
 Éléments à séparer après génération : les deux chercheurs et leurs deux bouches (une seule image, magenta). Les trois avions sont trois copies du même fichier. Texte d'accessoire : aucun. Objet parent : les cartes ne sont attachées à aucun objet ; les avions arrivent sur le sol du décor et suivent le groupe seulement pendant le recul de caméra.
 
 ## Éléments faits en code

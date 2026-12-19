@@ -67,7 +67,7 @@
    {
     "id": "recul_camera",
     "declencheur": "beat 1 → 2, 4,0 s",
-    "description": "échelle du groupe de 1,0 à 0,8 autour du bas de l'image, l'arbre glisse de 62 % à 30 % de la largeur ; les cartes quittent l'écran pendant ce recul"
+    "description": "échelle du groupe de 1,0 à 0,8 autour du bas de l'image, l'arbre glisse de 62 % à 30 % de la largeur ; les cartes quittent l'écran pendant ce recul ; le recul est terminé avant l'arrivée du premier avion (4,33 s)"
    }
   ],
   "sortie": "le plan du beat 2 reste en place jusqu'à la frontière suivante"
