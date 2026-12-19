@@ -1,0 +1,43 @@
+{
+ "_note": "Planche -> naturaliste assemblé en pose de repos. Le torse reste en place ; la tête se pose derrière le col (cou sous la chemise) ; les bras sont devant le torse (bras proche) ou derrière (bras éloigné). Chaque pivot d'articulation tombe sur le centre du demi-cercle voisin.",
+ "torse": {
+  "dx": 0,
+  "dy": 0
+ },
+ "tete": {
+  "dx": 368,
+  "dy": -310
+ },
+ "bras_g_haut": {
+  "dx": -423,
+  "dy": 23
+ },
+ "bras_g_bas": {
+  "dx": -816,
+  "dy": 259
+ },
+ "bras_d_haut": {
+  "dx": -330,
+  "dy": 23
+ },
+ "bras_d_bas": {
+  "dx": -744,
+  "dy": 259
+ },
+ "cuisse_g": {
+  "dx": 249,
+  "dy": -176
+ },
+ "cuisse_d": {
+  "dx": 64,
+  "dy": -174
+ },
+ "jambe_g_bas": {
+  "dx": -462,
+  "dy": 59
+ },
+ "jambe_d_bas": {
+  "dx": -648,
+  "dy": 59
+ }
+}

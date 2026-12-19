@@ -1,0 +1,23 @@
+{
+ "_note": "Yeux et bouches de la planche trop grands pour le visage : réduits autour de leur pivot (s) et posés sur le visage de la tête montée.",
+ "oeil_g": {
+  "dx": 129,
+  "dy": -326,
+  "s": 0.13
+ },
+ "oeil_d": {
+  "dx": -451,
+  "dy": -326,
+  "s": 0.13
+ },
+ "bouche_neutre": {
+  "dx": 161,
+  "dy": -589,
+  "s": 0.11
+ },
+ "bouche_ouverte": {
+  "dx": -466,
+  "dy": -589,
+  "s": 0.11
+ }
+}

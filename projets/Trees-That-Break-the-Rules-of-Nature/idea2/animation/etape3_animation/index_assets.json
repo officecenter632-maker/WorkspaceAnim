@@ -46,10 +46,10 @@
       "bras_d_bas",
       "jambe_d_bas",
       "cuisse_d",
-      "torse",
-      "tete",
       "jambe_g_bas",
       "cuisse_g",
+      "tete",
+      "torse",
       "bras_g_haut",
       "bras_g_bas"
     ],
@@ -58,10 +58,10 @@
       "bras_d_bas": "assets/naturaliste_1_corps/bras_d_bas.svg",
       "jambe_d_bas": "assets/naturaliste_1_corps/jambe_d_bas.svg",
       "cuisse_d": "assets/naturaliste_1_corps/cuisse_d.svg",
-      "torse": "assets/naturaliste_1_corps/torse.svg",
-      "tete": "assets/naturaliste_1_corps/tete.svg",
       "jambe_g_bas": "assets/naturaliste_1_corps/jambe_g_bas.svg",
       "cuisse_g": "assets/naturaliste_1_corps/cuisse_g.svg",
+      "tete": "assets/naturaliste_1_corps/tete.svg",
+      "torse": "assets/naturaliste_1_corps/torse.svg",
       "bras_g_haut": "assets/naturaliste_1_corps/bras_g_haut.svg",
       "bras_g_bas": "assets/naturaliste_1_corps/bras_g_bas.svg"
     }
