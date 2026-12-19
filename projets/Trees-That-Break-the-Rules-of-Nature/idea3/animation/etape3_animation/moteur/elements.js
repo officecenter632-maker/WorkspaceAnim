@@ -66,4 +66,35 @@
       }
     };
   };
+
+  /* carton : carte blanche à coins arrondis, texte sombre en gras qui s'écrit lettre par lettre.
+     o = { x, y (centre, px), h (hauteur px), texte, entree {t0,d,de:'haut'|'droite'|'gauche'}, ecriture {t0,d}, sortie {t0} (facultatif) }
+     Ajout de l'idée (compatible : n'existe pas dans le moteur commun 1.1). */
+  A.creerCarton = function (parent, o) {
+    var fs = Math.round(o.h * 0.56), padx = Math.round(o.h * 0.42);
+    var carte = A.el('div', 'position:absolute;left:0;top:0;height:' + o.h + 'px;box-sizing:border-box;padding:0 ' + padx + 'px;display:flex;align-items:center;background:#F8F8FC;border-radius:' + Math.round(o.h * 0.26) + 'px;color:#000007;white-space:nowrap;font-size:' + fs + 'px;letter-spacing:-0.5px;opacity:0;' + POLICE, parent);
+    var lettres = [];
+    for (var i = 0; i < o.texte.length; i++) {
+      var c = o.texte.charAt(i), sp = A.el('span', 'opacity:0;white-space:pre;', carte);
+      sp.textContent = c; lettres.push(sp);
+    }
+    var dim = null;
+    return {
+      maj: function (t) {
+        if (!dim) { dim = { w: carte.offsetWidth }; }
+        var e = F.rebond(A.prog(t, o.entree.t0, o.entree.d));
+        var gauche = o.x - dim.w / 2, haut = o.y - o.h / 2, dx = 0, dy = 0;
+        if (o.entree.de === 'haut') dy = -(haut + o.h + 30) * (1 - e);
+        else if (o.entree.de === 'droite') dx = (A.L - gauche + 30) * (1 - e);
+        else dx = -(gauche + dim.w + 30) * (1 - e);
+        var flotte = t > o.entree.t0 + o.entree.d ? 0.005 * A.H * Math.sin(TAU * (t - o.entree.t0) / 3.6) : 0;
+        var visible = t >= o.entree.t0 && (o.sortie === undefined || t < o.sortie.t0);
+        carte.style.opacity = visible ? 1 : 0;
+        carte.style.transform = 'translate(' + (gauche + dx) + 'px,' + (haut + dy + flotte) + 'px)';
+        carte.style.boxShadow = '0 ' + (8 + flotte) + 'px 24px rgba(0,0,0,.28)';
+        var n = o.texte.length, u = A.prog(t, o.ecriture.t0, o.ecriture.d) * n;
+        for (var i = 0; i < n; i++) lettres[i].style.opacity = i < Math.floor(u + 0.0001) ? 1 : 0;
+      }
+    };
+  };
 })();

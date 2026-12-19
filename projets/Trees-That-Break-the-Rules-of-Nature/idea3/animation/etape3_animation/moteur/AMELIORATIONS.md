@@ -16,4 +16,12 @@ Ce fichier est relu a la fin par l'utilisateur et une autre IA pour decider quoi
 
 ## Entrees
 
-(aucune pour l'instant)
+
+
+### 2026-12-19 - carton de texte (carte blanche, texte écrit lettre par lettre)
+- **Fichier / fonction** : `elements.js`, `Anim.creerCarton`
+- **Pourquoi** : le moteur commun n'a que le compteur et les pictogrammes ; les beats 1 et 3 de cette idée ont des cartons « Hyperion », « 380 feet », « 600 to 800 years ».
+- **Ce qui change** : ajout d'une fonction (rien d'existant modifié) : carte #F8F8FC à coins arrondis, texte #000007 en gras, entrée par le haut, la droite ou la gauche avec rebond, écriture lettre par lettre, flottaison de ±0,5 % de la hauteur.
+- **Utilisation** : `A.creerCarton(code, { x: 368, y: 113, h: 94, texte: 'Hyperion', entree: { t0: 0.33, d: 0.55, de: 'haut' }, ecriture: { t0: 0.33, d: 0.6 } })` puis `carton.maj(t)`.
+- **Compatible avec les autres idées** : oui (ajout seul).
+- **Commit** : (voir le commit « Animation : beat 1 »)

@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 3.0,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Meet Hyperion, a coast redwood roughly 380 feet tall.",
    "scenario": "Dans une clairière, un séquoia géant s'élève jusqu'en haut de l'écran ; un carton donne son nom, Hyperion, puis un carton donne sa hauteur, 380 feet.",
    "gestes": [
