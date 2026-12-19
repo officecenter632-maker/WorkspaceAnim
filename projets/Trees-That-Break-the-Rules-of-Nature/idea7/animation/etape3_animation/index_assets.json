@@ -1,0 +1,9 @@
+{
+  "decor_sierra": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_sierra": "decors/decor_sierra.svg"
+    }
+  }
+}
