@@ -119,7 +119,7 @@
    "n": 3,
    "debut": 9.0,
    "fin": 14.2,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Scientists calculate the cutoff at around 400 to 425 feet. Past that, no tree is likely to keep growing.",
    "scenario": "Une barre de mesure verticale marque la limite de 400 à 425 pieds ; l'arbre s'arrête à ce niveau.",
    "gestes": [
