@@ -44,7 +44,7 @@
       "a_ne_pas_reprendre": "le texte, les valeurs « 440 lbs » et « HEIGHT », les rectangles empilés à gauche"
     },
     "entree": "le trait de cote se dessine depuis le milieu du tronc vers les deux bords au mot « 36 »",
-    "vie": "les deux flèches du bout palpitent en continu (échelle ±4 %) ; le trait reste collé au tronc quand la caméra oscille",
+    "vie": "les deux flèches du bout palpitent en continu (échelle ±4 %) ; le trait et l'étiquette sont attachés au tronc : leurs bouts suivent les bords du pied du tronc pendant la poussée lente, l'oscillation de la caméra et le glissement vers le bas, sans que le trait ne zoome seul",
     "mouvements": [
       {
         "id": "trace_la_largeur",

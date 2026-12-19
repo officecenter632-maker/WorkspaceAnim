@@ -27,11 +27,41 @@
     ]
   },
   "passe_2": {
-    "faite": false,
+    "faite": true,
     "angle": "simulation beat par beat et technique",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "assets.json (decor_foret_large, decor_base_tronc)",
+        "changement": "« fond uni crème » remplacé par « aplat crème » pour le ciel",
+        "raison": "le prompt demandait « pleine de bord à bord, sans fond uni » : l'expression « fond uni » prêtait à contradiction (2.11, piège 7)"
+      },
+      {
+        "fichier": "pieces.json (decor_foret_large, plan_qui_s_elargit)",
+        "changement": "précision : le dézoom est terminé avant « bigger » (12,86 s)",
+        "raison": "simulation du beat 3 : le dézoom du groupe et le grandissement de l'arbre auraient pu se chevaucher sur la même pièce"
+      },
+      {
+        "fichier": "elements_code.json (cote_largeur)",
+        "changement": "la cote est attachée au tronc : ses bouts suivent les bords pendant la poussée, l'oscillation et le glissement de 8,04 s",
+        "raison": "simulation du beat 2 : le décor glisse de 2 % à « 52,500 » alors que la cote est encore affichée (objet parent, 2.5 bis)"
+      },
+      {
+        "fichier": "statut.json",
+        "changement": "étape assets à « fait » ; assets de chaque beat renseignés",
+        "raison": "fin de l'étape 2 après les deux passes"
+      },
+      {
+        "fichier": "contrôle par script",
+        "changement": "quatre champs présents partout, aucune durée, aucun « fixe », « immobile » ou « ou », 13 instants recalculés à 0,02 s près, références existantes, ids uniques, JSON valides",
+        "raison": "partie technique de la passe 2"
+      }
+    ],
+    "non_verifie": [
+      "rendu des images (n'existent pas encore)",
+      "bords exacts du pied du tronc et position réelle de la cote (mesurés à l'étape 3)",
+      "beat 1 très court : le nombre de la fiche a 0,69 s pour atteindre 275 ; durées réglées par l'animateur"
+    ]
   },
   "decisions_fermees": [
     "D1 : le décor de forêt et l'arbre entier sont réutilisés au beat 3 sans génération de plus ; le beat 2 a son propre décor de gros plan.",

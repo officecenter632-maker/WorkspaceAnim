@@ -1,7 +1,7 @@
 {
  "etapes": {
   "speech": "fait",
-  "assets": "",
+  "assets": "fait",
   "images": "",
   "detourage": ""
  },
@@ -25,7 +25,10 @@
     "candidat": 6,
     "frame": "t005019500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret_large",
+    "arbre_sherman"
+   ]
   },
   {
    "n": 2,
@@ -52,7 +55,9 @@
     "candidat": 1,
     "frame": "t000127000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_base_tronc"
+   ]
   },
   {
    "n": 3,
@@ -73,7 +78,10 @@
     "candidat": 9,
     "frame": "t005131000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_foret_large",
+    "arbre_sherman"
+   ]
   }
  ]
 }
