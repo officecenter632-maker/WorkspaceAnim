@@ -102,10 +102,59 @@
    "n": 3,
    "debut": 6.6,
    "fin": 11.1,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "The heavyweight champion is General Sherman, with roughly 52,500 cubic feet of wood.",
    "scenario": "General Sherman seul à l'écran, avec une carte de chiffres qui affiche le volume de bois.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 6.6,
+     "mot": "The",
+     "qui": "decor_sierra",
+     "quoi": "coupe franche recadrée à 1,18 autour du pied de l'arbre, décalée de 5 % vers la droite"
+    },
+    {
+     "t": 6.95,
+     "mot": "heavyweight",
+     "qui": "sequoia_geant",
+     "quoi": "le séquoia s'écrase de 2 % en hauteur puis revient avec un petit rebond"
+    },
+    {
+     "t": 7.98,
+     "mot": "General",
+     "qui": "carte_nom_arbre",
+     "quoi": "la carte « General Sherman » glisse depuis le bord gauche"
+    },
+    {
+     "t": 8.33,
+     "mot": "Sherman",
+     "qui": "carte_nom_arbre",
+     "quoi": "la carte grossit de 6 % puis revient"
+    },
+    {
+     "t": 9.02,
+     "mot": "roughly",
+     "qui": "carte_volume",
+     "quoi": "la carte du volume glisse depuis le bord gauche"
+    },
+    {
+     "t": 9.37,
+     "mot": "52,500",
+     "qui": "carte_volume",
+     "quoi": "le nombre défile de 0 à 52,500 et s'arrête sur « feet »"
+    },
+    {
+     "t": 10.75,
+     "mot": "wood",
+     "qui": "sequoia_geant",
+     "quoi": "la couronne balance de 3° à gauche puis à droite"
+    },
+    {
+     "t": 10.75,
+     "mot": "wood",
+     "qui": "carte_volume",
+     "quoi": "la carte grossit de 6 % puis revient"
+    }
+   ],
    "reference": {
     "candidat": 4,
     "frame": "t000120500.webp"
