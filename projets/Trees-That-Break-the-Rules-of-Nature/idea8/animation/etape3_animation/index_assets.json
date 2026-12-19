@@ -5,5 +5,12 @@
     "pieces": {
       "decor_foret_large": "decors/decor_foret_large.svg"
     }
+  },
+  "arbre_sherman": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "arbre_sherman": "assets/arbre_sherman/arbre_sherman.svg"
+    }
   }
 }

@@ -1,1 +1,1 @@
-window.DONNEES = {"index": {"decor_foret_large": {"etat": "fait", "fond_retire": false, "pieces": {"decor_foret_large": "decors/decor_foret_large.svg"}}}, "pivots": {}, "montage": {}};
+window.DONNEES = {"index": {"decor_foret_large": {"etat": "fait", "fond_retire": false, "pieces": {"decor_foret_large": "decors/decor_foret_large.svg"}}, "arbre_sherman": {"etat": "fait", "fond_retire": true, "pieces": {"arbre_sherman": "assets/arbre_sherman/arbre_sherman.svg"}}}, "pivots": {}, "montage": {}};
