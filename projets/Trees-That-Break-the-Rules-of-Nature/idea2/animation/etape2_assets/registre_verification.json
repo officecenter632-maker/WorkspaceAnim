@@ -44,6 +44,6 @@
  "acceptation": {
   "naturaliste_1": "ok : bras à bout supérieur arrondi, manche continue, torse (gilet) sans manches, jambes une par pièce",
   "titan_hyperion": "ok : pièces présentes (corps, tête sans traits, yeux, bouches), peau continue sous les traits, aucun membre animé ; la copie entière du Titan à gauche de la planche n'est pas une pièce et est ignorée au détourage",
-  "naturaliste_2": "refuse : chaque pièce jambe contient deux jambes (4 jambes au total)"
+  "naturaliste_2": "ok (régénération) : une jambe par pièce, haut de jambe et épaules arrondis, torse (gilet) sans manches, 10 pièces séparées, peau continue sous les traits"
  }
 }
