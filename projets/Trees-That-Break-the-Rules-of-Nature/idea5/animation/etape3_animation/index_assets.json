@@ -26,5 +26,61 @@
       "barriere": "assets/objets_zone/barriere.svg",
       "panneau": "assets/objets_zone/panneau.svg"
     }
+  },
+  "randonneur_1": {
+    "etat": "fait",
+    "ordre": [
+      "sac",
+      "jambe_g",
+      "jambe_d",
+      "torse",
+      "tete",
+      "bras_g",
+      "bras_d",
+      "oeil_g",
+      "oeil_d",
+      "bouche_neutre",
+      "bouche_ouverte"
+    ],
+    "pieces": {
+      "sac": "assets/randonneur_1/sac.svg",
+      "jambe_g": "assets/randonneur_1/jambe_g.svg",
+      "jambe_d": "assets/randonneur_1/jambe_d.svg",
+      "torse": "assets/randonneur_1/torse.svg",
+      "tete": "assets/randonneur_1/tete.svg",
+      "bras_g": "assets/randonneur_1/bras_g.svg",
+      "bras_d": "assets/randonneur_1/bras_d.svg",
+      "oeil_g": "assets/randonneur_1/oeil_g.svg",
+      "oeil_d": "assets/randonneur_1/oeil_d.svg",
+      "bouche_neutre": "assets/randonneur_1/bouche_neutre.svg",
+      "bouche_ouverte": "assets/randonneur_1/bouche_ouverte.svg"
+    }
+  },
+  "randonneur_2": {
+    "etat": "fait",
+    "ordre": [
+      "jambe_g",
+      "jambe_d",
+      "torse",
+      "tete",
+      "bras_g",
+      "bras_d",
+      "oeil_g",
+      "oeil_d",
+      "bouche_neutre",
+      "bouche_ouverte"
+    ],
+    "pieces": {
+      "jambe_g": "assets/randonneur_2/jambe_g.svg",
+      "jambe_d": "assets/randonneur_2/jambe_d.svg",
+      "torse": "assets/randonneur_2/torse.svg",
+      "tete": "assets/randonneur_2/tete.svg",
+      "bras_g": "assets/randonneur_2/bras_g.svg",
+      "bras_d": "assets/randonneur_2/bras_d.svg",
+      "oeil_g": "assets/randonneur_2/oeil_g.svg",
+      "oeil_d": "assets/randonneur_2/oeil_d.svg",
+      "bouche_neutre": "assets/randonneur_2/bouche_neutre.svg",
+      "bouche_ouverte": "assets/randonneur_2/bouche_ouverte.svg"
+    }
   }
 }

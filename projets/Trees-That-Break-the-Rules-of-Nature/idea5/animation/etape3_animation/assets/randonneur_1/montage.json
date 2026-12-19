@@ -1,0 +1,47 @@
+{
+ "_note": "Montage calcule : torse en place ; tete posee sur le col (peau du cou recouvre le col) ; bras en place dans les emmanchures, devant le torse ; jambes remontees sous le torse ; sac derriere le torse, decale vers l'arriere (gauche) ; yeux et bouches recales sur le visage.",
+ "torse": {
+  "dx": 0,
+  "dy": 0
+ },
+ "sac": {
+  "dx": -433,
+  "dy": 0
+ },
+ "tete": {
+  "dx": 795,
+  "dy": -336
+ },
+ "jambe_g": {
+  "dx": 145,
+  "dy": -130
+ },
+ "jambe_d": {
+  "dx": -40,
+  "dy": -130
+ },
+ "bras_g": {
+  "dx": 780,
+  "dy": -395
+ },
+ "bras_d": {
+  "dx": 695,
+  "dy": -400
+ },
+ "oeil_g": {
+  "dx": 517,
+  "dy": -307
+ },
+ "oeil_d": {
+  "dx": 438,
+  "dy": -307
+ },
+ "bouche_neutre": {
+  "dx": 493,
+  "dy": -343
+ },
+ "bouche_ouverte": {
+  "dx": 493,
+  "dy": -436
+ }
+}
