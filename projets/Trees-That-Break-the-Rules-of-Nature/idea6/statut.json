@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 4.5,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Height isn't bulk. General Sherman is about a hundred feet shorter than Hyperion,",
    "scenario": "Deux arbres l'un à côté de l'autre : Hyperion, très haut et fin, et General Sherman, nettement plus court, dont l'écart de hauteur est mis en évidence.",
    "gestes": [
