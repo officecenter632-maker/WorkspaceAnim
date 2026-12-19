@@ -132,7 +132,7 @@
   ],
   "animation": {
    "entree": "présents dès la première image du beat 1, au pied de l'arbre",
-   "vie": "respiration en continu : chaque bloc gonfle de 1 % en hauteur ; clignement régulier, un par période, 3,0 s pour chercheur_1 (phase 0,0 s) et 3,4 s pour chercheur_2 (phase 1,1 s), les yeux isolés à l'étape 3 s'écrasent vers leur centre ; la tête de chaque bloc s'incline de 2° vers l'arbre et revient lentement, en continu",
+   "vie": "respiration en continu : chaque bloc gonfle de 1 % en hauteur ; clignement régulier, un par période, 3,0 s pour chercheur_1 (phase 0,0 s) et 3,4 s pour chercheur_2 (phase 1,1 s), les yeux isolés à l'étape 3 s'écrasent vers leur centre ; chaque bloc s'incline de 1° vers l'arbre autour des pieds et revient lentement, en continu",
    "mouvements": [
     {
      "id": "stupeur_poids",

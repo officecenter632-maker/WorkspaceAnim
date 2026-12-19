@@ -1,11 +1,29 @@
 {
  "idee": 9,
  "passe_1": {
-  "faite": false,
+  "faite": true,
   "angle": "contenu : listing face au speech et aux frames",
-  "date": null,
-  "mises_a_jour": [],
-  "non_verifie": []
+  "date": "2026-12-19",
+  "mises_a_jour": [
+   {
+    "fichier": "assets.json",
+    "changement": "decor_foret_sequoias : troncs du fond limités à 0-38 % et 87-100 % de la largeur ; « flou » remplacé par « aplats clairs »",
+    "raison": "le prompt se contredisait (rangée de troncs sur toute la largeur et zone centrale dégagée ; flou et aplats nets)"
+   },
+   {
+    "fichier": "assets.json",
+    "changement": "jumbo_jet : « hélices et réacteurs » remplacé par « réacteurs »",
+    "raison": "un jumbo jet n'a pas d'hélices"
+   },
+   {
+    "fichier": "pieces.json",
+    "changement": "chercheurs, vie : « la tête de chaque bloc s'incline de 2° » remplacé par « chaque bloc s'incline de 1° autour des pieds »",
+    "raison": "les chercheurs sont des blocs entiers, sans pièce de tête"
+   }
+  ],
+  "non_verifie": [
+   "le rendu des images générées (elles n'existent pas encore)"
+  ]
  },
  "passe_2": {
   "faite": false,
