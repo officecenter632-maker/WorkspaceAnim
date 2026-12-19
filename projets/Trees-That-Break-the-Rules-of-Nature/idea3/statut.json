@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 3.0,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Meet Hyperion, a coast redwood roughly 380 feet tall.",
    "scenario": "Dans une clairière, un séquoia géant s'élève jusqu'en haut de l'écran ; un carton donne son nom, Hyperion, puis un carton donne sa hauteur, 380 feet.",
    "gestes": [
@@ -46,7 +46,7 @@
    "n": 2,
    "debut": 3.0,
    "fin": 7.8,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "The Statue of Liberty, pedestal and torch included, tops out at only 305 feet.",
    "scenario": "À côté du séquoia, la Statue de la Liberté est plus petite ; un trait de niveau part de la cime de l'arbre, une cote verticale affiche 305 feet.",
    "gestes": [

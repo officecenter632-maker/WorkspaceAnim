@@ -25,3 +25,11 @@ Ce fichier est relu a la fin par l'utilisateur et une autre IA pour decider quoi
 - **Utilisation** : `A.creerCarton(code, { x: 368, y: 113, h: 94, texte: 'Hyperion', entree: { t0: 0.33, d: 0.55, de: 'haut' }, ecriture: { t0: 0.33, d: 0.6 } })` puis `carton.maj(t)`.
 - **Compatible avec les autres idées** : oui (ajout seul).
 - **Commit** : (voir le commit « Animation : beat 1 »)
+
+### 2026-12-19 - trait de niveau et cote verticale (beat 2)
+- **Fichier / fonction** : `elements.js`, `Anim.creerNiveau` et `Anim.creerCote`
+- **Pourquoi** : le beat 2 compare la cime de l'arbre à la statue : un trait de niveau horizontal et une cote verticale « 305 feet » sont nécessaires ; le moteur commun n'a ni l'un ni l'autre.
+- **Ce qui change** : ajout de deux fonctions (rien d'existant modifié). `creerNiveau` : trait sombre qui se trace de x1 vers x2, pastille de départ, trait de fin, scintillement ±5 %. `creerCote` : trait vertical tracé de bas en haut, flèche à chaque bout, traits d'appel clairs, texte tourné dans une pastille claire, scintillement ±5 %.
+- **Utilisation** : `A.creerNiveau(monde, { x1: 1132, x2: 234, y: 113, t0: 5.74, d: 0.9 })` ; `A.creerCote(monde, { x: 267, yBas: 866, yHaut: 264, appelBas: { x: 430 }, appelHaut: { x: 480 }, texte: '305 feet', t0: 7.11, d: 0.45, texteT0: 7.5, texteD: 0.25 })`, puis `.maj(t)`. Ils se posent dans le monde (pas dans la couche code) quand ils mesurent un objet du décor, pour rester alignés avec lui pendant l'oscillation de la caméra.
+- **Compatible avec les autres idées** : oui (ajout seul).
+- **Commit** : (voir le commit « Animation : beat 2 »)

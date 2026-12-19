@@ -97,4 +97,60 @@
       }
     };
   };
+
+  /* trait_niveau : trait horizontal fin qui se trace de x1 vers x2 à la hauteur y (px), pastille au départ, léger scintillement.
+     o = { x1, x2, y, t0, d, sortie {t0} (facultatif) }
+     Ajout de l'idée (compatible : n'existe pas dans le moteur commun). */
+  var lisse = function (u) { return u * u * (3 - 2 * u); };
+  A.creerNiveau = function (parent, o) {
+    var svg = A.el('div', 'position:absolute;left:0;top:0;width:' + A.L + 'px;height:' + A.H + 'px;pointer-events:none;opacity:0;filter:drop-shadow(0 1px 2px rgba(248,248,252,.9));', parent);
+    svg.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="' + A.L + '" height="' + A.H + '" viewBox="0 0 ' + A.L + ' ' + A.H + '">' +
+      '<line x1="' + o.x1 + '" y1="' + o.y + '" x2="' + o.x1 + '" y2="' + o.y + '" stroke="#000007" stroke-width="4" stroke-linecap="round"/>' +
+      '<circle cx="' + o.x1 + '" cy="' + o.y + '" r="7" fill="#000007"/><line class="fin" x1="' + o.x1 + '" y1="' + (o.y - 14) + '" x2="' + o.x1 + '" y2="' + (o.y + 14) + '" stroke="#000007" stroke-width="4" stroke-linecap="round"/></svg>';
+    var ligne = svg.querySelector('line'), fin = svg.querySelector('.fin');
+    return {
+      maj: function (t) {
+        var u = lisse(A.prog(t, o.t0, o.d)), x = o.x1 + (o.x2 - o.x1) * u;
+        ligne.setAttribute('x2', x); fin.setAttribute('x1', x); fin.setAttribute('x2', x);
+        fin.style.opacity = u > 0.98 ? 1 : 0;
+        var vu = t >= o.t0 && (o.sortie === undefined || t < o.sortie.t0);
+        svg.style.opacity = vu ? 0.95 + 0.05 * Math.sin(TAU * (t - o.t0) / 1.7) : 0;
+      }
+    };
+  };
+
+  /* cote_verticale : trait vertical sombre avec une flèche à chaque bout, traits d'appel clairs, texte tourné dans une pastille claire.
+     o = { x, yBas, yHaut, appelBas {x}, appelHaut {x}, texte, t0, d (tracé de bas en haut), texteT0, texteD, sortie {t0} (facultatif) }
+     Ajout de l'idée (compatible : n'existe pas dans le moteur commun). */
+  A.creerCote = function (parent, o) {
+    var cadre = A.el('div', 'position:absolute;left:0;top:0;width:' + A.L + 'px;height:' + A.H + 'px;pointer-events:none;opacity:0;', parent);
+    var g = 18, w = 11;
+    cadre.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="' + A.L + '" height="' + A.H + '" viewBox="0 0 ' + A.L + ' ' + A.H + '">' +
+      '<g style="filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))" stroke="#F8F8FC" stroke-width="3" stroke-linecap="round">' +
+      '<line class="ab" x1="' + (o.x - 14) + '" y1="' + o.yBas + '" x2="' + o.appelBas.x + '" y2="' + o.yBas + '"/>' +
+      '<line class="ah" x1="' + (o.x - 14) + '" y1="' + o.yHaut + '" x2="' + o.appelHaut.x + '" y2="' + o.yHaut + '"/></g>' +
+      '<g style="filter:drop-shadow(0 0 2px rgba(248,248,252,.9))"><line class="v" x1="' + o.x + '" y1="' + o.yBas + '" x2="' + o.x + '" y2="' + o.yBas + '" stroke="#000007" stroke-width="4"/>' +
+      '<polygon class="fb" fill="#000007" points="' + o.x + ',' + o.yBas + ' ' + (o.x - w) + ',' + (o.yBas - g) + ' ' + (o.x + w) + ',' + (o.yBas - g) + '"/>' +
+      '<polygon class="fh" fill="#000007" points="0,0"/></g></svg>';
+    var v = cadre.querySelector('.v'), fh = cadre.querySelector('.fh'), ab = cadre.querySelector('.ab'), ah = cadre.querySelector('.ah');
+    var h = Math.round(0.052 * A.H);
+    var pastille = A.el('div', 'position:absolute;left:0;top:0;padding:4px 18px;background:#F8F8FC;border-radius:' + Math.round(h * 0.3) + 'px;color:#000007;white-space:nowrap;font-size:' + Math.round(h * 0.6) + 'px;line-height:' + h + 'px;opacity:0;box-shadow:0 4px 14px rgba(0,0,0,.28);' + POLICE, cadre);
+    pastille.textContent = o.texte;
+    var ym = (o.yBas + o.yHaut) / 2, dim = null;
+    return {
+      maj: function (t) {
+        var u = lisse(A.prog(t, o.t0, o.d)), y = o.yBas + (o.yHaut - o.yBas) * u;
+        v.setAttribute('y2', y);
+        fh.setAttribute('points', o.x + ',' + y + ' ' + (o.x - w) + ',' + (y + g) + ' ' + (o.x + w) + ',' + (y + g));
+        fh.style.opacity = u > 0.02 ? 1 : 0;
+        ab.style.opacity = A.clamp(u * 6, 0, 1); ah.style.opacity = A.clamp((u - 0.8) * 5, 0, 1);
+        if (!dim) dim = { w: pastille.offsetWidth, h: pastille.offsetHeight };
+        pastille.style.transform = 'translate(' + (o.x - dim.w / 2) + 'px,' + (ym - dim.h / 2) + 'px) rotate(-90deg)';
+        pastille.style.transformOrigin = dim.w / 2 + 'px ' + dim.h / 2 + 'px';
+        pastille.style.opacity = A.prog(t, o.texteT0, o.texteD);
+        var vu = t >= o.t0 && (o.sortie === undefined || t < o.sortie.t0);
+        cadre.style.opacity = vu ? 0.95 + 0.05 * Math.sin(TAU * (t - o.t0) / 1.7) : 0;
+      }
+    };
+  };
 })();
