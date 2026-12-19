@@ -1,0 +1,20 @@
+{
+  "idee": 7,
+  "decisions_fermees": [
+    {"id": "D1", "decision": "sequoia_geant réutilisé au beat 3 pour General Sherman, aucune génération de plus", "raison": "un seul arbre dans l'idée, un second asset serait un doublon"},
+    {"id": "D2", "decision": "décor unique pour les 3 beats, zoom en bloc au beat 3", "raison": "même plan de caméra pour le décor et les arbres, aucune génération de plus"},
+    {"id": "D3", "decision": "transition 1 → 2 sans coupe, transition 2 → 3 en coupe franche recadrée", "raison": "le geste « win » prolonge le plan ; la coupe recadrée est celle vue dans c02 (t005032500 → t005033000)"},
+    {"id": "D4", "decision": "fond de détourage magenta #FF00FF pour les deux arbres", "raison": "le vert est exclu par l'olive des cimes (#A5AC40), le magenta est le plus éloigné des couleurs mesurées"},
+    {"id": "D5", "decision": "cartes orange (style c04) au beat 3, étiquettes blanches (style c02) aux beats 1 et 2", "raison": "chaque élément reprend le style de la frame du même beat"},
+    {"id": "D6", "decision": "hauteurs des arbres non affichées", "raison": "absentes du speech, la hauteur est montrée par la forme"},
+    {"id": "D7", "decision": "arbres en un seul bloc, pas de pièces de visage", "raison": "aucun beat ne fait pivoter une partie d'arbre, aucun personnage"}
+  ],
+  "passe_1": {
+    "faite": false,
+    "angle": "contenu : listing face au speech et aux frames",
+    "date": null,
+    "mises_a_jour": [],
+    "non_verifie": []
+  },
+  "passe_2": {"faite": false, "angle": "simulation beat par beat et technique", "date": null, "mises_a_jour": [], "non_verifie": []}
+}

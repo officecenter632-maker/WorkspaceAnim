@@ -1,0 +1,49 @@
+{
+  "decor_sierra": {
+    "fond": null,
+    "pieces": [
+      {"id": "decor", "parent": null, "articulation": null}
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, plein cadre, derrière tout le reste",
+      "vie": "l'image dérive très lentement de 0,5 % de la largeur vers la gauche de l'image puis revient, en boucle continue, en plus de l'oscillation de caméra ; elle est posée en permanence légèrement agrandie pour qu'aucun bord n'apparaisse (agrandissement de départ 1,04, à ajuster à l'étape 3)",
+      "mouvements": [
+        {"id": "recadrage_sherman", "pieces": ["decor"], "declencheur": "beat 2 → 3, 6,6 s", "description": "coupe franche avec recadrage : le décor zoome en bloc, avec le séquoia posé devant lui, de 1,00 à 1,18 autour du centre de l'écran et se décale de 5 % de la largeur vers la droite de l'image, de sorte que le séquoia arrive vers 53 % de la largeur ; le redwood est retiré du plan ; le recadrage tient jusqu'à la fin du beat 3"}
+      ],
+      "sortie": "reste jusqu'à la fin du film"
+    }
+  },
+  "sequoia_geant": {
+    "fond": "#FF00FF",
+    "pieces": [
+      {"id": "arbre", "parent": null, "articulation": null}
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, au premier plan, centré vers 48 % de la largeur, devant le décor et devant le redwood",
+      "vie": "balancement lent de l'arbre entier de 1° de chaque côté autour du centre de son pied, en continu, avec une respiration d'échelle de 0,5 %",
+      "mouvements": [
+        {"id": "salut_couronne", "pieces": ["arbre"], "declencheur": "beat 1, « sequoias » (0,35 s)", "description": "l'arbre entier s'incline de 2° vers la droite de l'image autour du centre de son pied, puis revient à sa position de départ"},
+        {"id": "grossit_en_masse", "pieces": ["arbre"], "declencheur": "beat 2, « win » (5,20 s)", "description": "l'arbre entier grossit de 100 % à 115 % autour du centre de son pied, le tronc s'élargit avec le reste, l'étiquette posée sur lui le suit ; la taille de 115 % est tenue ensuite et la hauteur reste inférieure à celle du redwood"},
+        {"id": "rebond_masse", "pieces": ["arbre"], "declencheur": "beat 2, « mass » (6,25 s)", "description": "l'arbre entier rebondit : il monte à 118 % autour du centre de son pied puis retombe à 115 %, sans bouger de place"},
+        {"id": "choc_heavyweight", "pieces": ["arbre"], "declencheur": "beat 3, « heavyweight » (6,95 s)", "description": "l'arbre s'écrase de 2 % en hauteur en s'élargissant de 2 % autour du centre de son pied, puis revient à sa taille après un petit rebond ; il suit le recadrage du décor"},
+        {"id": "balance_wood", "pieces": ["arbre"], "declencheur": "beat 3, « wood » (10,75 s)", "description": "la couronne balance une fois de 3° vers la gauche de l'image puis de 3° vers la droite autour du centre du pied, puis reprend le balancement lent"}
+      ],
+      "sortie": "reste jusqu'à la fin du film"
+    }
+  },
+  "redwood_cotier": {
+    "fond": "#FF00FF",
+    "pieces": [
+      {"id": "arbre", "parent": null, "articulation": null}
+    ],
+    "animation": {
+      "entree": "présent dès la première image du beat 1, à droite du séquoia, centré vers 76 % de la largeur, derrière le séquoia, plus haut que lui",
+      "vie": "balancement de 0,8° de chaque côté autour du centre de son pied, plus vif que celui du séquoia, en continu",
+      "mouvements": [
+        {"id": "se_dresse", "pieces": ["arbre"], "declencheur": "beat 1, « height » (3,12 s)", "description": "l'arbre s'étire de 100 % à 104 % de hauteur autour du centre de son pied, la largeur ne change pas, l'étiquette posée sur lui le suit ; la hauteur de 104 % est tenue"},
+        {"id": "recule", "pieces": ["arbre"], "declencheur": "beat 2, « sheer » (5,90 s)", "description": "l'arbre rétrécit à 96 % de sa taille autour du centre de son pied et glisse de 3 % de la largeur vers la droite de l'image ; l'étiquette posée sur lui le suit"}
+      ],
+      "sortie": "retiré du plan à la coupe du beat 2 → 3 (6,6 s)"
+    }
+  }
+}

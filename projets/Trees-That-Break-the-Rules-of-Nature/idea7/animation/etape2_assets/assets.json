@@ -1,0 +1,31 @@
+{
+  "type": "imgen",
+  "projet": "Idée 7 : assets",
+  "dossier": "projets/Trees-That-Break-the-Rules-of-Nature/idea7/animation/etape2_assets/generes",
+  "taches": [
+    {
+      "id": "decor_sierra",
+      "titre": "Décor des montagnes de la Sierra Nevada (plein cadre)",
+      "prompt": "Image pleine de bord à bord, 16:9 paysage (1920x1080), sans fond uni. Décor de la haute Sierra Nevada en illustration plate vectorielle, vu de face, sans aucun arbre, sans aucun animal, sans personnage. Conserve de l'image de référence uniquement son style : grands aplats nets, formes géométriques simples, aucun contour, aucune ombre portée, aucun dégradé. Reprends aussi ses couleurs : ciel crème #ECDDA2, soleil orange #E39539 entouré d'un halo rond #E1C87C avec une barre de nuage blanc #FCFFFC posée à gauche du soleil, collines ocre #DDB656 avec leurs zones d'ombre #C99C47, touffes d'herbe basses #A2AC42 de chaque côté (hauteur maximale 6 % de l'image, jamais au centre), bande de sol crème #EED67C de 95 % à 97 % de la hauteur, bande de sol brun #90664D de 97 % à 100 % de la hauteur. Remplace la savane de la référence par des montagnes : deux chaînes de pics superposées, la chaîne de devant en ocre #DDB656 et la chaîne de derrière en ocre foncé #C99C47, trois ou quatre pics triangulaires simples au total, sommets coiffés de neige blanche #FCFFFC en aplats anguleux ; les pics occupent la zone de 45 % à 95 % de la hauteur. Soleil en haut à droite, centré à environ 90 % de la largeur et 20 % de la hauteur. Le centre et la moitié basse de l'image restent dégagés, sans objet, pour poser des arbres devant. Ignore dans la référence : le grand arbre, les palmiers, l'éléphant, l'animal clair, le cadre de texte. Image fixe, nette, sans flou de mouvement. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre, aucune ressemblance avec une personne réelle.",
+      "references": ["projets/Trees-That-Break-the-Rules-of-Nature/idea7/animation/etape2_assets/references/ref_c02_t005017000.webp"],
+      "depend_de": [],
+      "desactive": false
+    },
+    {
+      "id": "sequoia_geant",
+      "titre": "Séquoia géant, arbre entier massif",
+      "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, aucune herbe, l'arbre entier avec de la marge tout autour. Grande image 16:9 paysage, un seul arbre centré qui occupe presque toute la hauteur de l'image. Transforme l'arbre central de l'image de référence en un séquoia géant : tu conserves seulement le style de cet arbre (cimes en grands blocs arrondis avec de petits motifs en demi-lune, tronc brun texturé de petits rectangles verticaux plus sombres, aplats nets) et tu remplaces sa forme. Vu de face, immobile, sans flou de mouvement. Le séquoia géant est massif et trapu : largeur totale égale à 0,8 fois la hauteur totale ; le tronc, énorme, occupe les 40 % du bas de la hauteur et sa largeur fait 0,38 fois la hauteur totale, légèrement évasé vers le pied, le bas du tronc coupé à plat horizontalement pour être posé au sol ; la couronne est un amas dense de trois ou quatre grands blocs arrondis qui se chevauchent, bien plus larges que hauts. Couleurs mesurées sur la référence : cimes olive #A5AC40, blocs clairs #C0C254, zones sombres #97A035, tronc brun #90664D, rectangles d'écorce plus sombres #8C644C. Style : aplats, aucun contour, aucune ombre portée, aucun dégradé. L'image ne contient que cet arbre : ni animal, ni palmier, ni soleil, ni colline, ni autre arbre de la référence. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre, aucune ressemblance avec une personne réelle, la couleur #FF00FF n'apparaît nulle part dans l'arbre.",
+      "references": ["projets/Trees-That-Break-the-Rules-of-Nature/idea7/animation/etape2_assets/references/ref_c02_t005017000.webp"],
+      "depend_de": [],
+      "desactive": false
+    },
+    {
+      "id": "redwood_cotier",
+      "titre": "Redwood côtier, arbre entier haut et élancé",
+      "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, aucune herbe, l'arbre entier avec de la marge tout autour. Grande image 16:9 paysage, un seul arbre centré qui occupe presque toute la hauteur de l'image. Transforme l'arbre central de l'image de référence en un redwood côtier : tu conserves seulement le style de cet arbre (cimes en blocs arrondis avec de petits motifs en demi-lune, tronc texturé de petits rectangles verticaux plus sombres, aplats nets) et tu remplaces sa forme. Vu de face, immobile, sans flou de mouvement. Le redwood est très haut et élancé : largeur totale égale à 0,31 fois la hauteur totale ; le tronc, droit et étroit, occupe les 25 % du bas de la hauteur et sa largeur fait 0,08 fois la hauteur totale, le bas du tronc coupé à plat horizontalement pour être posé au sol ; la couronne est un cône étroit fait de cinq ou six blocs arrondis empilés, de plus en plus petits vers le sommet, qui s'étend sur les 75 % du haut de la hauteur. Couleurs mesurées sur la référence : blocs de la couronne vert sombre #68885C, petites demi-lunes olive #A5AC40, tronc brun #8C644C avec rectangles d'écorce plus sombres #90664D. Style : aplats, aucun contour, aucune ombre portée, aucun dégradé. L'image ne contient que cet arbre : ni animal, ni palmier, ni soleil, ni colline, ni autre arbre de la référence. Interdits : aucun logo, aucun badge, aucun bandeau, aucun texte, aucune lettre, aucun chiffre, aucune ressemblance avec une personne réelle, la couleur #FF00FF n'apparaît nulle part dans l'arbre.",
+      "references": ["projets/Trees-That-Break-the-Rules-of-Nature/idea7/animation/etape2_assets/references/ref_c02_t005017000.webp"],
+      "depend_de": [],
+      "desactive": false
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "_convention": "Gauche et droite = côtés de l'image. Instants = début du beat + rang du mot (le premier mot a le rang 0) × (durée du beat ÷ nombre de mots du beat). Aucune durée écrite : l'animateur les calcule. Position en % de l'écran (x, y du centre), hauteur de texte minimale 2,5 % de la hauteur de l'écran.",
+  "etiquette_sequoia": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c02_t005022000_etiquette_blanche.webp",
+      "niveau": "N1",
+      "a_reprendre": "boîte blanche #FCFCFC à coins légèrement arrondis, texte gras sombre #0D0E0D en police sans empattement arrondie, aplat sans bordure",
+      "a_ne_pas_reprendre": "le texte de la frame (longueur et poids), la liste à puces, la largeur de la boîte"
+    },
+    "entree": "apparaît en grandissant de 60 % à 100 % de sa taille avec un léger dépassement, juste au-dessus de la couronne du séquoia, sur le mot « sequoias » du beat 1",
+    "vie": "flotte doucement de 0,5 % de la hauteur de l'écran vers le haut puis vers le bas, en continu, en suivant l'arbre qui la porte",
+    "mouvements": [
+      {"id": "suit_croissance", "declencheur": "beat 2, « win » (5,20 s)", "description": "l'étiquette est attachée au séquoia et monte avec le sommet de sa couronne quand l'arbre grossit à 115 %, en gardant le même écart au-dessus du sommet"}
+    ],
+    "sortie": "retirée à la coupe du beat 2 → 3 (6,6 s), en même temps que le redwood"
+  },
+  "etiquette_redwood": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c02_t005022000_etiquette_blanche.webp",
+      "niveau": "N1",
+      "a_reprendre": "boîte blanche #FCFCFC à coins légèrement arrondis, texte gras sombre #0D0E0D en police sans empattement arrondie, aplat sans bordure",
+      "a_ne_pas_reprendre": "le texte de la frame (longueur et poids), la liste à puces, la largeur de la boîte"
+    },
+    "entree": "apparaît en grandissant de 60 % à 100 % de sa taille avec un léger dépassement, juste au-dessus du sommet du redwood, sur le mot « redwoods » du beat 1",
+    "vie": "flotte doucement de 0,5 % de la hauteur de l'écran vers le haut puis vers le bas, en continu, en suivant l'arbre qui la porte",
+    "mouvements": [
+      {"id": "suit_recul", "declencheur": "beat 2, « sheer » (5,90 s)", "description": "l'étiquette est attachée au redwood : elle descend de 3 % de la hauteur de l'écran et glisse de 3 % de la largeur vers la droite de l'image avec l'arbre qui rétrécit à 96 %"}
+    ],
+    "sortie": "retirée à la coupe du beat 2 → 3 (6,6 s), en même temps que le redwood"
+  },
+  "carte_nom_arbre": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c04_t000124500_cartes_orange.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte orange #D48C00 collée au bord gauche de l'écran, coins droits, petit titre en capitales blanches au-dessus d'une valeur en gras blanc plus grande, cartes empilées avec un petit écart",
+      "a_ne_pas_reprendre": "le logo, les valeurs de la frame (poids, taille, pelage) et leur texte"
+    },
+    "entree": "glisse depuis le bord gauche hors de l'écran jusqu'à sa place, collée au bord gauche, sur le mot « General » du beat 3",
+    "vie": "se décale de 0,4 % de la largeur vers la droite puis revient, en continu, en suivant le léger mouvement de la caméra",
+    "mouvements": [
+      {"id": "pulse_nom", "declencheur": "beat 3, « Sherman » (8,33 s)", "description": "la carte grossit de 100 % à 106 % autour de son centre puis revient à sa taille, pour appuyer le nom"}
+    ],
+    "sortie": "reste jusqu'à la fin du film"
+  },
+  "carte_volume": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c04_t000124500_cartes_orange.webp",
+      "niveau": "N1",
+      "a_reprendre": "carte orange #D48C00 collée au bord gauche de l'écran, coins droits, petit titre en capitales blanches au-dessus d'une valeur en gras blanc plus grande, empilée sous la carte du nom avec un petit écart",
+      "a_ne_pas_reprendre": "le logo, les valeurs de la frame (poids, taille, pelage) et leur texte"
+    },
+    "entree": "glisse depuis le bord gauche hors de l'écran jusqu'à sa place, sous la carte du nom, sur le mot « roughly » du beat 3 ; le nombre affiche 0 à son arrivée",
+    "vie": "se décale de 0,4 % de la largeur vers la droite puis revient, en continu, en suivant le léger mouvement de la caméra",
+    "mouvements": [
+      {"id": "compte_volume", "declencheur": "beat 3, « 52,500 » (9,37 s)", "description": "le nombre défile de 0 vers 52,500 avec séparateur de milliers, chiffres qui s'incrémentent vite au début et plus lentement à la fin, et s'arrête exactement sur 52,500 au mot « feet » (10,06 s) ; le texte « cubic feet » est déjà écrit à droite du nombre"},
+      {"id": "pulse_volume", "declencheur": "beat 3, « wood » (10,75 s)", "description": "la carte grossit de 100 % à 106 % autour de son centre avec un rebond puis revient à sa taille, pour appuyer le total"}
+    ],
+    "sortie": "reste jusqu'à la fin du film"
+  },
+  "transition_beat_1_2": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c02_t005021000_continuite.webp",
+      "niveau": "N1",
+      "a_reprendre": "même plan de caméra et même décor qui se prolongent sans coupe",
+      "a_ne_pas_reprendre": "les personnages et animaux de la frame"
+    },
+    "entree": "aucune coupe : le plan du beat 1 se prolonge dans le beat 2 avec le même décor et les mêmes arbres",
+    "vie": "l'oscillation de caméra continue sans arrêt ni saut à la frontière des deux beats",
+    "mouvements": [
+      {"id": "enchainement", "declencheur": "beat 1 → 2, 4,5 s", "description": "le séquoia commence à grossir au mot « win » du beat 2 sans coupe ; le décor, les deux étiquettes et le redwood restent à leur place jusqu'au geste suivant"}
+    ],
+    "sortie": "le plan se prolonge sans rien retirer"
+  },
+  "transition_beat_2_3": {
+    "reference_style": {
+      "fichier": "references_code/rc_n1_c02_t005033000_apres_coupe.webp",
+      "niveau": "N1",
+      "a_reprendre": "coupe franche sans fondu vers un plan recadré plus serré sur le sujet principal, avec le décor qui reste le même (frame d'avant la coupe : references_code/rc_n1_c02_t005032500_avant_coupe.webp)",
+      "a_ne_pas_reprendre": "l'animal, l'éléphant, le palmier et la bulle de texte de la frame"
+    },
+    "entree": "coupe franche sans fondu au début du beat 3, plan recadré plus serré sur le séquoia",
+    "vie": "l'oscillation de caméra continue sans arrêt ni saut à travers la coupe",
+    "mouvements": [
+      {"id": "coupe_recadree", "declencheur": "beat 2 → 3, 6,6 s", "description": "à l'instant de la coupe le décor et le séquoia passent d'un coup à l'échelle 1,18 décalée de 5 % de la largeur vers la droite de l'image ; le redwood et les deux étiquettes disparaissent du plan à cet instant"}
+    ],
+    "sortie": "le plan recadré tient jusqu'à la fin du film"
+  }
+}
