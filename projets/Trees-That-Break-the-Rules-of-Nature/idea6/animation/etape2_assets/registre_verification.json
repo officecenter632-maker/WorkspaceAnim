@@ -41,11 +41,35 @@
     ]
   },
   "passe_2": {
-    "faite": false,
+    "faite": true,
     "angle": "simulation beat par beat et technique",
-    "date": null,
-    "mises_a_jour": [],
-    "non_verifie": []
+    "date": "2026-12-19",
+    "mises_a_jour": [
+      {
+        "fichier": "assets.json",
+        "changement": "general_sherman : retrait de la comparaison « moins haut qu'un arbre très élancé »",
+        "raison": "relecture mot à mot : chaque génération part d'une conversation vierge, la comparaison avec un autre arbre n'a aucun sens pour le modèle"
+      },
+      {
+        "fichier": "Liste_assets.md",
+        "changement": "colonne mouvements de decor_foret : « passe en bloc au plan serré à la coupe du beat 2 »",
+        "raison": "cohérence avec le mouvement plan_serre_groupe ajouté dans pieces.json"
+      },
+      {
+        "fichier": "statut.json",
+        "changement": "etapes.assets = fait ; assets et gestes des beats 1 et 2 renseignés (8 gestes avec leurs instants)",
+        "raison": "fin de l'étape 2 ; les instants viennent de elements_code.json et pieces.json"
+      },
+      {
+        "fichier": "(contrôle)",
+        "changement": "python3 outils/check_etape2.py : OK (3 assets, 4 éléments en code, 11 instants recalculés)",
+        "raison": "contrôle technique automatique de 2.10"
+      }
+    ],
+    "non_verifie": [
+      "rendu des images (elles n'existent pas encore)",
+      "amplitudes des mouvements et zoom ×2,8 : valeurs de départ à ajuster à l'étape 3"
+    ]
   },
   "decisions_fermees": [
     {

@@ -1,17 +1,96 @@
 {
- "etapes": { "speech": "fait", "assets": "", "images": "", "detourage": "" },
+ "etapes": {
+  "speech": "fait",
+  "assets": "fait",
+  "images": "",
+  "detourage": ""
+ },
  "beats": [
-  { "n": 1, "debut": 0.0, "fin": 4.5, "etat": "a_faire",
-    "speech": "Height isn't bulk. General Sherman is about a hundred feet shorter than Hyperion,",
-    "scenario": "Deux arbres l'un à côté de l'autre : Hyperion, très haut et fin, et General Sherman, nettement plus court, dont l'écart de hauteur est mis en évidence.",
-    "gestes": [],
-    "reference": { "candidat": 5, "frame": "t004790500.webp" },
-    "assets": [] },
-  { "n": 2, "debut": 4.5, "fin": 8.6, "etat": "a_faire",
-    "speech": "yet its trunk is so enormous that Hyperion looks slender beside it.",
-    "scenario": "Gros plan sur le tronc massif de General Sherman qui remplit l'écran ; Hyperion à côté paraît étroit.",
-    "gestes": [],
-    "reference": { "candidat": 8, "frame": "t004971000.webp" },
-    "assets": [] }
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 4.5,
+   "etat": "a_faire",
+   "speech": "Height isn't bulk. General Sherman is about a hundred feet shorter than Hyperion,",
+   "scenario": "Deux arbres l'un à côté de l'autre : Hyperion, très haut et fin, et General Sherman, nettement plus court, dont l'écart de hauteur est mis en évidence.",
+   "gestes": [
+    {
+     "t": 1.38,
+     "mot": "Sherman",
+     "qui": "etiquette general sherman",
+     "quoi": "la carte « General Sherman » apparaît sur le tronc, l'arbre grossit de 2 %"
+    },
+    {
+     "t": 2.77,
+     "mot": "hundred",
+     "qui": "ecart hauteur",
+     "quoi": "deux pointillés depuis les cimes et flèche verticale qui se dessine entre elles"
+    },
+    {
+     "t": 3.12,
+     "mot": "feet",
+     "qui": "ecart hauteur",
+     "quoi": "la carte « about 100 feet » apparaît à gauche de la flèche"
+    },
+    {
+     "t": 4.15,
+     "mot": "Hyperion",
+     "qui": "etiquette hyperion",
+     "quoi": "la carte « Hyperion » apparaît, l'arbre penche de 1,5° vers la droite"
+    }
+   ],
+   "reference": {
+    "candidat": 5,
+    "frame": "t004790500.webp"
+   },
+   "assets": [
+    "decor_foret",
+    "hyperion",
+    "general_sherman"
+   ]
+  },
+  {
+   "n": 2,
+   "debut": 4.5,
+   "fin": 8.6,
+   "etat": "a_faire",
+   "speech": "yet its trunk is so enormous that Hyperion looks slender beside it.",
+   "scenario": "Gros plan sur le tronc massif de General Sherman qui remplit l'écran ; Hyperion à côté paraît étroit.",
+   "gestes": [
+    {
+     "t": 4.5,
+     "mot": "yet",
+     "qui": "transition",
+     "quoi": "coupe franche vers le plan serré ×2,8 sur le tronc de General Sherman"
+    },
+    {
+     "t": 6.21,
+     "mot": "enormous",
+     "qui": "general sherman",
+     "quoi": "le tronc grossit de 4 % autour de la base"
+    },
+    {
+     "t": 6.89,
+     "mot": "Hyperion",
+     "qui": "etiquette hyperion",
+     "quoi": "la carte « Hyperion » apparaît à droite du tronc fin"
+    },
+    {
+     "t": 7.58,
+     "mot": "slender",
+     "qui": "hyperion",
+     "quoi": "l'arbre penche de 1,5° vers la gauche puis revient"
+    }
+   ],
+   "reference": {
+    "candidat": 8,
+    "frame": "t004971000.webp"
+   },
+   "assets": [
+    "decor_foret",
+    "hyperion",
+    "general_sherman"
+   ]
+  }
  ]
 }
