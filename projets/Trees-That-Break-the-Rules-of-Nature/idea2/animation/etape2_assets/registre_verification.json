@@ -42,11 +42,13 @@
   "D2 : titan_hyperion accepté malgré la copie entière du Titan sur la planche (ignorée au détourage, aucun défaut d'articulation), pour ne pas perdre une génération.",
   "D5 remplacée (19/12) : naturalistes en deux images _corps (10 pièces, membres en 2 segments) et _visage (4 pièces), principe 18",
   "v3 (19/12) : corps des deux naturalistes refusés ; prompts renforcés (f)-(i), images supprimées, régénération v4",
-  "v4 (19/12) : corps naturaliste_1 accepté (generes/naturaliste_1_corps.png) ; corps naturaliste_2 refusé, prompt renforcé (j)-(l), régénération v5"
+  "v4 (19/12) : corps naturaliste_1 accepté (generes/naturaliste_1_corps.png) ; corps naturaliste_2 refusé, prompt renforcé (j)-(l), régénération v5",
+  "v5 (19/12) : visage naturaliste_1 accepté ; corps naturaliste_2 refusé une 5e fois, prompt réécrit sur la planche naturaliste_1_corps (référence principale)"
  ],
  "acceptation": {
   "titan_hyperion": "ok : pièces présentes (corps, tête sans traits, yeux, bouches), peau continue sous les traits, aucun membre animé ; la copie entière du Titan à gauche de la planche n'est pas une pièce et est ignorée au détourage",
   "naturaliste_1_corps": "ok (v4) : 10 pièces séparées ; hauts de bras et avant-bras de même largeur avec vrais demi-cercles ; deux cuisses (tubes de short) arrondies en haut ; genou environ 57 % de la cuisse ; torse sans manches ; tête sans traits ; aucun doublon. Détails notés : cravate et boucle de ceinture sur le torse (sans effet sur les articulations)",
-  "naturaliste_2_corps": "refuse (v4) : haut de bras (environ 92 px) plus large que l'avant-bras (environ 60 px) ; cuisses trop courtes ; un short entier à deux jambes dessiné en plus sur la planche ; 3e sortie tardive de la v4 aussi refusée (tête collée au torse, haut de bras 60 px contre avant-bras 50 px, cuisses trapues, couleurs délavées) ; prompt renforcé (m)"
+  "naturaliste_2_corps": "refuse (v4) : haut de bras (environ 92 px) plus large que l'avant-bras (environ 60 px) ; cuisses trop courtes ; un short entier à deux jambes dessiné en plus sur la planche ; 3e sortie tardive de la v4 aussi refusée (tête collée au torse, haut de bras 60 px contre avant-bras 50 px, cuisses trapues, couleurs délavées) ; prompt renforcé (m) ; v5 refusée : haut de bras (90 px) plus large que l'avant-bras (58 px), cuisses en forme de jupes larges au dessus presque plat ; v6 : générée à partir de la planche acceptée du naturaliste 1 comme référence principale",
+  "naturaliste_1_visage": "ok : 4 pièces séparées (deux yeux ronds, bouche neutre, bouche ouverte), aplats nets, aucune autre forme ; yeux plus grands que le visage de la planche du corps : échelle à fixer au montage"
  }
 }
