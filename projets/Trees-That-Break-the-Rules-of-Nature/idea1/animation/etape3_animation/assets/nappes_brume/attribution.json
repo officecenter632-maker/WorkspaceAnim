@@ -1,0 +1,3 @@
+{"ordre":["nappe_1","nappe_2","nappe_3"],
+ "pieces":{"nappe_1":[1,4,5],"nappe_2":[2,6,7],"nappe_3":[3,8,9]},
+ "pivots":{"nappe_1":[835,164],"nappe_2":[835,433],"nappe_3":[835,699]}}

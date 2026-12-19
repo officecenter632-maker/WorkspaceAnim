@@ -91,5 +91,11 @@
     "D6 : les couleurs du décor de côte sont celles mesurées sur la frame c04 (lumière chaude de soleil bas dans la brume), les conifères et le sol viennent des mesures sur c09",
     "D7 : le décor de la forêt demande le sol à y = 88 % (et non 70 % comme sur la frame c09) pour laisser la place à un arbre qui dépasse 300 pieds ; valeurs de mise en place à ajuster à l'étape 3",
     "D8 : une seule image de référence par génération ; la passe globale 2.11 bis n'est pas encore faite, donc aucun champ commun n'est ajouté à assets.json"
-  ]
+  ],
+  "acceptation": {
+    "nappes_brume": "ok",
+    "sequoia_geant": "ok (tronc au sommet arrondi, cime avec talon qui recouvre le tronc)",
+    "decor_cote_brume": "ok",
+    "decor_foret_sequoias": "ok"
+  }
 }
