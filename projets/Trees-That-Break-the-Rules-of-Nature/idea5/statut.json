@@ -2,7 +2,7 @@
  "etapes": {
   "speech": "fait",
   "assets": "fait",
-  "images": "fait",
+  "images": "",
   "detourage": ""
  },
  "beats": [
@@ -10,10 +10,35 @@
    "n": 1,
    "debut": 0.0,
    "fin": 3.97,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Hyperion, the tallest known tree on Earth, rises 380 feet in Redwood National Park.",
    "scenario": "Un séquoia côtier gigantesque domine une forêt brumeuse de Redwood National Park, plus haut que tous les arbres autour.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 0.0,
+     "mot": "Hyperion",
+     "qui": "arbre_hyperion",
+     "quoi": "l'arbre se dresse de 95 % à 100 % de sa taille, pied au sol, avec rebond"
+    },
+    {
+     "t": 1.99,
+     "mot": "rises",
+     "qui": "decor_foret + arbre_hyperion",
+     "quoi": "la caméra monte vers la cime : bascule en bloc avec dézoom 1,40 vers 1,05"
+    },
+    {
+     "t": 2.27,
+     "mot": "380",
+     "qui": "cote_hauteur",
+     "quoi": "flèche à double pointe dessinée du pied vers la cime, puis « 380 feet »"
+    },
+    {
+     "t": 3.12,
+     "mot": "Redwood",
+     "qui": "etiquette_lieu",
+     "quoi": "« REDWOOD NATIONAL PARK » écrit lettre par lettre, en haut à droite de l'arbre"
+    }
+   ],
    "reference": {
     "candidat": 6,
     "frame": "t000001500.webp"

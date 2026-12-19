@@ -74,3 +74,5 @@ Les chiffres affichés viennent du speech : 380 feet, 2022, $5,000, six months. 
 - Les couleurs de fond : #FF00FF pour l'arbre (feuillage vert), #00FF00 pour les randonneurs et les objets (aucun vert dans leurs couleurs).
 - Transition entre beats : iris (seule transition vue dans les frames retenues), centré au pied de l'arbre.
 - Les 4 frames provisoires du statut ont été remplacées pour le beat 2 (voir plus haut) ; les autres restent.
+
+Décisions étape 3, beat 1 (agent) : (D4) le décor ne fait que 941 px de haut, donc le basculement de 10 % vers la cime (« rises ») est accompagné d'un dézoom de 1,40 à 1,05, sans quoi un bord vide apparaîtrait ; (D5) etiquette_lieu placée en haut à droite de l'arbre (centre x = 1300 px) au lieu du centre, car centrée elle recouvrirait la cime ; (D6) pas de poussée de caméra en fin de beat 1 : elle couperait la cime ; (D7) cote_hauteur à x = 34 % (et non 36 %) pour rester à gauche du pied de l'arbre pendant le dézoom.
