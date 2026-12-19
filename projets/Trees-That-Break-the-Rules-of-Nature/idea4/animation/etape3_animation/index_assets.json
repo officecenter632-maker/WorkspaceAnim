@@ -1,0 +1,23 @@
+{
+  "decor_foret": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_foret": "decors/decor_foret.svg"
+    }
+  },
+  "hyperion": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "hyperion": "assets/hyperion/hyperion.svg"
+    }
+  },
+  "racines_coupe_sol": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "racines_coupe_sol": "assets/racines_coupe_sol/racines_coupe_sol.svg"
+    }
+  }
+}

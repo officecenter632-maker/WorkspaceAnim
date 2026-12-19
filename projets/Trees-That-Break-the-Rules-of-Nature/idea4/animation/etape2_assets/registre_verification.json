@@ -56,5 +56,10 @@
       "les gestes du mot « tougher » (8,73 s) ne disposent que de 0,27 s avant la sortie du beat 2 : à juger au rendu à l'étape 3",
       "#443B16 (terre des racines) ne couvre que 381 px de la frame c07 t238000 : couleur présente mais minoritaire"
     ]
+  },
+  "acceptation": {
+    "decor_foret": "ok : plein cadre, centre dégagé, aucun visage ni texte",
+    "hyperion": "ok : arbre entier, fond #FF00FF uni, aucun visage ni texte",
+    "racines_coupe_sol": "ok : bande de sol et racines, fond #FF00FF uni, aucun texte (fine ligne magenta sous la bande, à retirer au détourage)"
   }
 }
