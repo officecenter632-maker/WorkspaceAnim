@@ -12,5 +12,12 @@
     "pieces": {
       "statue_liberte": "assets/statue_liberte/statue_liberte.svg"
     }
+  },
+  "decor_aube": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_aube": "decors/decor_aube.svg"
+    }
   }
 }
