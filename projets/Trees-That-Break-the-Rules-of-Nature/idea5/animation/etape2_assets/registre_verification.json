@@ -45,5 +45,32 @@
    "rendu des images (elles ne sont pas encore générées)",
    "amplitudes des gestes : valeurs de départ, à ajuster à l'étape 3"
   ]
+ },
+ "acceptation": {
+  "randonneur_1": {
+   "verdict": "refuse",
+   "defauts": [
+    "haut des jambes coupé à plat (bord droit) à la hanche animée",
+    "personnage assemblé en plus, non demandé"
+   ]
+  },
+  "randonneur_2": {
+   "verdict": "refuse",
+   "defauts": [
+    "mains séparées des bras (bras coupés à plat au poignet)",
+    "torse avec bouts de manche aux épaules",
+    "haut des jambes coupé à plat à la hanche animée"
+   ]
+  },
+  "arbre_hyperion": {
+   "verdict": "ok"
+  },
+  "decor_foret": {
+   "verdict": "ok"
+  },
+  "objets_zone": {
+   "verdict": "ok",
+   "note": "trous du grillage gardés en clipPath evenodd ; quelques points parasites dans le grillage, hérités de l'image"
+  }
  }
 }
