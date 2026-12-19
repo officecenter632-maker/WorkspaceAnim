@@ -54,5 +54,11 @@
   "D4 : le décor est généré SANS le General Sherman, qui est un asset séparé : au beat 2 l'arbre doit pouvoir se déplacer avec le groupe et laisser la place aux avions.",
   "D5 : les chercheurs sont deux blocs entiers avec deux variantes de bouche ouverte ; yeux et bouche fermée sont isolés à l'étape 3 par isoler_traits ; aucun sourcil dessiné dans la référence, donc aucun inventé.",
   "D6 : l'échelle est exagérée pour la lisibilité (chercheurs 6 % de la hauteur de l'écran au pied de l'arbre) ; les avions sont dessinés à l'échelle comparable à l'arbre, en trois rangées de profondeur, nez vers la gauche."
- ]
+ ],
+ "acceptation": {
+  "decor_foret_sequoias": "ok : plein cadre, sans fond uni, sans texte, zone centrale dégagée",
+  "arbre_general_sherman": "ok : arbre entier, base complète, fond magenta uni, sans texte",
+  "jumbo_jet": "ok : avion entier, nez à gauche, fond vert uni, sans texte",
+  "chercheurs": "ok : deux blocs entiers de trois quarts vers la droite, peau continue sous les traits, deux bouches ouvertes séparées, aucun membre animé donc test des articulations sans objet"
+ }
 }
