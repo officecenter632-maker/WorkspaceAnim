@@ -50,16 +50,16 @@
   "randonneur_1": {
    "verdict": "refuse",
    "defauts": [
-    "haut des jambes coupé à plat (bord droit) à la hanche animée",
-    "personnage assemblé en plus, non demandé"
-   ]
+    "torse avec bosses d'épaule arrondies colorées et poches de sac qui dépassent"
+   ],
+   "note": "génération 2"
   },
   "randonneur_2": {
    "verdict": "refuse",
    "defauts": [
-    "torse avec renflement orange (bout de manche) à l'épaule et ovale de peau à l'emmanchure"
+    "torse avec ovale de peau et volume de sac qui dépasse à l'emmanchure gauche"
    ],
-   "note": "2e génération"
+   "note": "génération 3"
   },
   "arbre_hyperion": {
    "verdict": "ok"
