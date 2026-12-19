@@ -10,10 +10,29 @@
    "n": 1,
    "debut": 0.0,
    "fin": 3.3,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Hyperion is flirting with a ceiling that physics sets for every tree.",
    "scenario": "Hyperion, un séquoia géant, se dresse dans la forêt ; un plafond invisible se dessine au-dessus de sa cime.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 1.38,
+     "mot": "ceiling",
+     "qui": "plafond_physique",
+     "quoi": "la ligne pointillée se dessine de gauche à droite"
+    },
+    {
+     "t": 1.38,
+     "mot": "ceiling",
+     "qui": "hyperion",
+     "quoi": "l'arbre s'étire jusqu'à presque toucher la ligne, puis redescend avec un petit rebond"
+    },
+    {
+     "t": 1.93,
+     "mot": "physics",
+     "qui": "plafond_physique",
+     "quoi": "le trait devient plein avec un éclat, la bande de verre s'épaissit"
+    }
+   ],
    "reference": {
     "candidat": 7,
     "frame": "t000238000.webp"
