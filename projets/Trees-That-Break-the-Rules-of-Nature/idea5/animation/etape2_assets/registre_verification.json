@@ -52,11 +52,8 @@
    "note": "génération 4 ; le sac à dos est une pièce séparée supplémentaire (derrière le torse), à ajouter à pieces.json au détourage"
   },
   "randonneur_2": {
-   "verdict": "refuse",
-   "defauts": [
-    "personnage assemblé complet dessiné à gauche et tête en double"
-   ],
-   "note": "génération 4"
+   "verdict": "ok",
+   "note": "génération 5 ; pièces séparées, torse sans manches, bras en une pièce avec main et haut arrondi, jambes au haut arrondi ; le sac à dos est dessiné par ses bretelles sur le torse"
   },
   "arbre_hyperion": {
    "verdict": "ok"
