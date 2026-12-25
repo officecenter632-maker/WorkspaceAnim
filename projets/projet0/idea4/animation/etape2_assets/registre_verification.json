@@ -25,5 +25,11 @@
  "decisions_fermees": [
   "Passe globale 2.11 bis non faite : périmètre limité à idea4.",
   "Jambes générées en segments bien que cachées par la coque (principe 18)."
- ]
+ ],
+ "acceptation": {
+  "barque": "ok",
+  "tortue": "ok",
+  "mouette": "ok",
+  "naufrage_corps": "refuse : haut des cuisses coupé à plat à la hanche"
+ }
 }
