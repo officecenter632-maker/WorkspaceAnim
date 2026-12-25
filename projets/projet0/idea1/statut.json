@@ -54,7 +54,7 @@
    "n": 2,
    "debut": 2.5,
    "fin": 5.3,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Dinner was raw fish, your drinks fell from the sky,",
    "scenario": "Poisson cru à la main, nuage et pluie bue dans un gobelet.",
    "gestes": [
@@ -100,10 +100,35 @@
    "n": 3,
    "debut": 5.3,
    "fin": 7.8,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "and one seabird now knows every secret you've got.",
    "scenario": "Il se penche vers la mouette perchée et lui parle.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 5.45,
+     "mot": "and",
+     "qui": "naufrage_corps",
+     "quoi": "se penche vers la mouette, main près de la bouche"
+    },
+    {
+     "t": 6.2,
+     "mot": "now",
+     "qui": "bulle",
+     "quoi": "surgit, la mouette tend le cou pour écouter"
+    },
+    {
+     "t": 6.4,
+     "mot": "knows",
+     "qui": "bulle",
+     "quoi": "cœur, puis cadenas, puis point d'interrogation"
+    },
+    {
+     "t": 7.3,
+     "mot": "got.",
+     "qui": "mouette",
+     "quoi": "sursaute, bat des ailes, bec ouvert"
+    }
+   ],
    "reference": {
     "candidat": 2,
     "frame": "t001232000.webp"

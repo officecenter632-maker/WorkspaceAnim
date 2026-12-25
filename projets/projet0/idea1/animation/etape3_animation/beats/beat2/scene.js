@@ -21,19 +21,7 @@
     var poisson = objet('d', 'poisson', 673, 668, 0.68), gobelet = objet('g', 'gobelet', 508, 672, 0.62);
     var coque = image(bateau, 'barque', 'barque');
     poser(coque, 849, 470, 836, 690, 0.78);
-    /* mouette : corps et aile retournés pour regarder vers le naufragé */
-    var oiseau = A.el('div', PLEIN + 'transform-origin:1075px 606px', bateau);
-    var pos = A.el('div', PLEIN, oiseau); poser(pos, 850, 880, 1075, 606, 0.22);
-    var dos = A.el('div', PLEIN + 'transform-origin:0 0;transform:translate(1380px,0) scale(-1,1)', pos);
-    image(dos, 'mouette', 'corps');
-    var aile = A.el('div', PLEIN + 'transform-origin:640px 470px', dos);
-    poser(image(aile, 'mouette', 'aile'), 1223, 698, 420, 520, 0.85);
-    var cou = A.el('div', PLEIN + 'transform-origin:690px 340px', pos);
-    var tete = A.el('div', PLEIN + 'transform:translate(-435px,-30px)', cou);
-    image(tete, 'mouette', 'tete');
-    var bec = A.el('div', PLEIN + 'transform-origin:965px 158px', tete);
-    image(bec, 'mouette', 'bec_bas').style.transform = 'translate(-165px,-322px)';
-    image(tete, 'mouette', 'oeil').style.transform = 'translate(-300px,-50px)';
+    var mouette = A.creerMouette(bateau), oiseau = mouette.oiseau, aile = mouette.aile, cou = mouette.cou;
     /* pluie (code) et nuage */
     var svg = document.createElementNS(NS, 'svg');
     svg.setAttribute('viewBox', '0 0 1672 941'); svg.setAttribute('style', PLEIN); monde.appendChild(svg);
@@ -65,7 +53,7 @@
       aile.style.transform = 'rotate(' + (vol > 0.03 ? 45 + 45 * Math.sin(t * 34) : 0) + 'deg)';
       var guette = F.sortie3(A.prog(t, 3.5, 0.2)) * (1 - ciel);
       cou.style.transform = 'rotate(' + (-20 * guette + 3 * Math.sin(t * 5)) + 'deg)';
-      bec.style.transform = 'rotate(' + (t > 3.55 && t < 3.85 ? -16 * Math.abs(Math.sin(t * 20)) : 0) + 'deg)';
+      mouette.ouvrir(t > 3.55 && t < 3.85 ? 16 * Math.abs(Math.sin(t * 20)) : 0);
       var chute = A.prog(t, 3.85, 0.4);
       poser(nuage, pn.x, pn.y, mix(-200, 390, F.sortie3(chute)), 175 + 6 * Math.sin(t * 3), 0.62);
       var d = '', actif = A.prog(t, 4.1, 0.2);
