@@ -68,5 +68,22 @@
       "bras_d_haut": "assets/naufrage_corps/bras_d_haut.svg",
       "bras_d_bas": "assets/naufrage_corps/bras_d_bas.svg"
     }
+  },
+  "mouette": {
+    "etat": "fait",
+    "ordre": [
+      "corps",
+      "aile",
+      "tete",
+      "bec_bas",
+      "oeil"
+    ],
+    "pieces": {
+      "corps": "assets/mouette/corps.svg",
+      "aile": "assets/mouette/aile.svg",
+      "tete": "assets/mouette/tete.svg",
+      "bec_bas": "assets/mouette/bec_bas.svg",
+      "oeil": "assets/mouette/oeil.svg"
+    }
   }
 }
