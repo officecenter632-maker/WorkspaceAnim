@@ -19,6 +19,7 @@
  "decisions_fermees": [
   "D1 : passe globale 2.11 bis non attendue (demande de l'utilisateur d'enchaîner sur la seule idée 5)",
   "D2 : visage demandé après acceptation du corps, joint en référence",
-  "D3 : fond vert pour toutes les images détourées"
+  "D3 : fond vert pour toutes les images détourées",
+  "D4 : main_miroir accepté bien que l'avant-bras sorte par le bas de l'image : en gros plan ce bord reste hors écran (aucune articulation à cet endroit)"
  ]
 }
