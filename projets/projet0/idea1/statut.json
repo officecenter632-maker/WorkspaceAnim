@@ -100,7 +100,7 @@
    "n": 3,
    "debut": 5.3,
    "fin": 7.8,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "and one seabird now knows every secret you've got.",
    "scenario": "Il se penche vers la mouette perchée et lui parle.",
    "gestes": [
