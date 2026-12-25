@@ -24,6 +24,7 @@ window.Anim.creerNaufrage = function (parent, cfg) {
     bras[c] = [h, b];
   });
   return {
+    racine: racine, bras: bras,
     /* e : tete, torse, bgh, bgb, bdh, bdb (degrés), bouche (nom), sourcils (px, vers le haut), regard (px) */
     maj: function (t, e) {
       var sin = Math.sin;

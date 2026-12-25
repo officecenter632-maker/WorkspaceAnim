@@ -10,7 +10,7 @@
    "n": 1,
    "debut": 0.0,
    "fin": 2.5,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Four hundred days. Nothing but you and the ocean.",
    "scenario": "Le naufragé seul dans sa barque au milieu de l'océan, compteur de jours.",
    "gestes": [
@@ -54,10 +54,35 @@
    "n": 2,
    "debut": 2.5,
    "fin": 5.3,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Dinner was raw fish, your drinks fell from the sky,",
    "scenario": "Poisson cru à la main, nuage et pluie bue dans un gobelet.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 2.75,
+     "mot": "Dinner",
+     "qui": "mouette",
+     "quoi": "arrive en volant et se pose sur le coffre"
+    },
+    {
+     "t": 2.95,
+     "mot": "raw",
+     "qui": "poisson",
+     "quoi": "surgit dans sa main, levé avec dégoût"
+    },
+    {
+     "t": 3.85,
+     "mot": "drinks",
+     "qui": "nuage",
+     "quoi": "arrive et la pluie tombe"
+    },
+    {
+     "t": 4.15,
+     "mot": "fell",
+     "qui": "gobelet",
+     "quoi": "levé sous la pluie, il sourit"
+    }
+   ],
    "reference": {
     "candidat": 2,
     "frame": "t000376000.webp"
