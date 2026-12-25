@@ -145,7 +145,7 @@
    "n": 4,
    "debut": 7.8,
    "fin": 11.7,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Then you make it home, thinking: hey, forty grand is waiting in my account.",
    "scenario": "À la banque, sourire confiant, carte du solde à 40 000 $.",
    "gestes": [
@@ -194,10 +194,35 @@
    "n": 5,
    "debut": 11.7,
    "fin": 13.4,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Yeah... funny thing about that money.",
    "scenario": "Le sourire tombe, un point d'interrogation sur le solde.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 12.25,
+     "mot": "funny",
+     "qui": "naufrage_visage",
+     "quoi": "le sourire tombe, les billets disparaissent"
+    },
+    {
+     "t": 12.6,
+     "mot": "thing",
+     "qui": "naufrage_corps",
+     "quoi": "se gratte la tête"
+    },
+    {
+     "t": 12.75,
+     "mot": "about",
+     "qui": "point_interrogation",
+     "quoi": "surgit à côté du solde"
+    },
+    {
+     "t": 13.0,
+     "mot": "that",
+     "qui": "carte_solde",
+     "quoi": "vire au rouge : $ ???"
+    }
+   ],
    "reference": {
     "candidat": 5,
     "frame": "t000407500.webp"
