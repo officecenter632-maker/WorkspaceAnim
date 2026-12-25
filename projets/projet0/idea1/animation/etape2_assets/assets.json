@@ -21,7 +21,11 @@
     "projets/projet0/idea1/animation/etape2_assets/references/c02_t001232000.webp"
    ],
    "depend_de": [],
-   "desactive": false
+   "desactive": false,
+   "commun": {
+    "role": "proprietaire",
+    "id": "barque"
+   }
   },
   {
    "id": "naufrage_corps",
@@ -32,7 +36,11 @@
     "projets/projet0/idea1/animation/etape2_assets/references/c02_t001240000.webp"
    ],
    "depend_de": [],
-   "desactive": false
+   "desactive": false,
+   "commun": {
+    "role": "proprietaire",
+    "id": "naufrage_corps"
+   }
   },
   {
    "id": "naufrage_visage",
@@ -46,7 +54,11 @@
    "depend_de": [
     "naufrage_corps"
    ],
-   "desactive": false
+   "desactive": false,
+   "commun": {
+    "role": "proprietaire",
+    "id": "naufrage_visage"
+   }
   },
   {
    "id": "mouette",

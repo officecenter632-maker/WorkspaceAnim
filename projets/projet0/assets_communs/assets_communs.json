@@ -1,0 +1,96 @@
+{
+ "terminee": false,
+ "portee": "idées 1 à 5 (listes d'assets) ; idées 6 à 12 pas encore à l'étape 2",
+ "communs": [
+  {
+   "id": "naufrage_corps",
+   "description": "le naufragé (« you ») : peau #FCA484, cheveux et barbe #2A2F3B, jean bleu pétrole, pieds nus, corps en 10 pièces",
+   "proprietaire": {
+    "idee": 1,
+    "asset": "naufrage_corps"
+   },
+   "reprises": [
+    {
+     "idee": 2,
+     "asset": "pecheur_corps",
+     "variation": "avant le naufrage : rasé de près, tee-shirt brun, jean et chaussures"
+    },
+    {
+     "idee": 3,
+     "asset": "naufrage_corps",
+     "variation": "début de la dérive : torse nu, barbe encore courte, pas encore amaigri"
+    },
+    {
+     "idee": 4,
+     "asset": "naufrage_corps",
+     "variation": "quelques semaines plus tard : torse nu, barbe courte"
+    },
+    {
+     "idee": 5,
+     "asset": "naufrage_corps",
+     "variation": "plusieurs mois : amaigri, cheveux plus longs, barbe courte"
+    }
+   ]
+  },
+  {
+   "id": "naufrage_visage",
+   "description": "visage du naufragé : yeux, sourcils et bouches",
+   "proprietaire": {
+    "idee": 1,
+    "asset": "naufrage_visage"
+   },
+   "reprises": [
+    {
+     "idee": 2,
+     "asset": "pecheur_visage",
+     "variation": "même visage, expressions demandées par les beats de l'idée"
+    },
+    {
+     "idee": 3,
+     "asset": "naufrage_visage",
+     "variation": "même visage, expressions demandées par les beats de l'idée"
+    },
+    {
+     "idee": 4,
+     "asset": "naufrage_visage",
+     "variation": "même visage, expressions demandées par les beats de l'idée"
+    },
+    {
+     "idee": 5,
+     "asset": "naufrage_visage",
+     "variation": "même visage, expressions demandées par les beats de l'idée"
+    }
+   ]
+  },
+  {
+   "id": "barque",
+   "description": "barque blanche à liseré bleu, moteur arrière et coffre, vue de côté",
+   "proprietaire": {
+    "idee": 1,
+    "asset": "barque"
+   },
+   "reprises": [
+    {
+     "idee": 2,
+     "asset": "barque",
+     "variation": "avant la panne puis dans l'orage, sans chargement superflu"
+    },
+    {
+     "idee": 3,
+     "asset": "barque",
+     "variation": "cadrage et chargement de l'idée"
+    },
+    {
+     "idee": 4,
+     "asset": "barque",
+     "variation": "cadrage et chargement de l'idée"
+    },
+    {
+     "idee": 5,
+     "asset": "barque",
+     "variation": "barque nue, moteur visible"
+    }
+   ]
+  }
+ ]
+}

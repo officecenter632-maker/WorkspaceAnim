@@ -1,0 +1,128 @@
+{
+ "groupes_faits": [],
+ "note": "passe provisoire sur les idées 1 à 5",
+ "assets": [
+  {
+   "id": "naufrage_corps",
+   "idee": 1,
+   "asset": "naufrage_corps",
+   "description": "le naufragé (« you ») : peau #FCA484, cheveux et barbe #2A2F3B, jean bleu pétrole, pieds nus, corps en 10 pièces",
+   "idees_reprises": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "naufrage_visage",
+   "idee": 1,
+   "asset": "naufrage_visage",
+   "description": "visage du naufragé : yeux, sourcils et bouches",
+   "idees_reprises": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "barque",
+   "idee": 1,
+   "asset": "barque",
+   "description": "barque blanche à liseré bleu, moteur arrière et coffre, vue de côté",
+   "idees_reprises": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "idea1_decor_ocean",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea1_mouette",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea1_petits_objets",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea1_decor_banque",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea2_decor_ciel_calme",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea2_decor_ciel_orage",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea2_mer_calme",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea2_mer_orage",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea2_objets",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea2_cote_phare",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea3_decor_mer",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea3_pluie_et_bouteilles",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea4_decor_mer",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea4_tortue",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea4_mouette",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea4_petits_elements",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea5_decor_mer",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea5_cargo",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea5_tshirt",
+   "idees_reprises": []
+  },
+  {
+   "id": "idea5_main_miroir",
+   "idees_reprises": []
+  }
+ ],
+ "a_confirmer": [
+  "hamburger (idées 6 et 8, d'après le texte)",
+  "banque et carte du solde (idées 1, 9, 10)",
+  "ligne de pêche (idées 11 et 12)",
+  "le naufragé revient aux idées 6 à 12"
+ ]
+}

@@ -16,23 +16,39 @@
   {
    "id": "barque",
    "titre": "Barque vide de profil",
-   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Transforme l'image de référence : garde uniquement la barque, retire l'homme, le ciel et la mer. Une petite barque à moteur entière vue de profil, proue à droite, horizontale : coque blanche #FCFFFC, large bande bleue #265DBC le long du bord supérieur, deux fines lignes grises #DADDDA sur la coque, bord supérieur droit et continu. Posés au fond, dépassant du bord dans la moitié gauche : un caisson gris #DCDCDC à cadre bleu #2C5CBC, vide, et une petite glacière orange #EC4C1C. La moitié droite du bord est libre. La coque est haute (environ un tiers de sa longueur). Style dessin animé vectoriel plat : aplats nets, sans ombre portée, sans contour noir, comme l'image de référence. Aucun logo, aucun texte, aucune lettre ni aucun chiffre dans l'image. Aucune ressemblance avec une personne réelle.",
+   "prompt": "La PREMIÈRE image jointe est la référence commune du projet. Même sujet : mêmes proportions, mêmes détails reconnaissables ; seuls changent : cadrage et chargement de l'idée. Les images jointes suivantes sont les références décrites ci-dessous, dans le même ordre (la « première référence » du texte est la deuxième image jointe).\n\nFond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Transforme l'image de référence : garde uniquement la barque, retire l'homme, le ciel et la mer. Une petite barque à moteur entière vue de profil, proue à droite, horizontale : coque blanche #FCFFFC, large bande bleue #265DBC le long du bord supérieur, deux fines lignes grises #DADDDA sur la coque, bord supérieur droit et continu. Posés au fond, dépassant du bord dans la moitié gauche : un caisson gris #DCDCDC à cadre bleu #2C5CBC, vide, et une petite glacière orange #EC4C1C. La moitié droite du bord est libre. La coque est haute (environ un tiers de sa longueur). Style dessin animé vectoriel plat : aplats nets, sans ombre portée, sans contour noir, comme l'image de référence. Aucun logo, aucun texte, aucune lettre ni aucun chiffre dans l'image. Aucune ressemblance avec une personne réelle.",
    "references": [
+    "projets/projet0/idea1/animation/etape2_assets/generes/barque.png",
     "projets/projet0/idea4/animation/etape2_assets/references/c02_t000745500.webp"
    ],
-   "depend_de": [],
-   "desactive": false
+   "depend_de": [
+    "idea1:barque"
+   ],
+   "desactive": false,
+   "commun": {
+    "asset": "barque",
+    "proprietaire": "idea1",
+    "variation": "cadrage et chargement de l'idée"
+   }
   },
   {
    "id": "naufrage_corps",
    "titre": "Naufragé : pièces du corps",
-   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Planche de pièces détachées du même homme que les références (la première pour le corps et le short, la deuxième pour la tête et les cheveux), de trois quarts tourné vers la droite : adulte mince torse nu, peau #FCA484, cheveux courts noir bleuté #282E3D, short marron #70442C, pieds nus. Exactement 10 pièces séparées, à la même échelle, aucune ne touche une autre, en pose neutre, debout, rien dans les mains : 1) tête avec cheveux, oreille et cou, SANS yeux, SANS sourcils, SANS bouche, peau continue ; 2) torse nu avec le haut du short (taille), SANS bras et SANS cuisses, épaules nues coupées à l'emmanchure ; 3 et 4) haut du bras gauche et droit (côtés de l'image), de l'épaule au coude ; 5 et 6) avant-bras gauche et droit avec la main, du coude au bout des doigts ; 7 et 8) cuisses gauche et droite, avec la jambe du short, de la hanche au genou ; 9 et 10) bas de jambe gauche et droit avec le pied tourné vers la droite, du genou à la semelle. Chaque bras et chaque jambe est droit. À chaque articulation (épaule, coude, hanche, genou) les deux bouts sont entièrement arrondis en demi-cercle, de même largeur, avec une partie qui se prolonge sous la pièce voisine ; jamais coupé à plat, aucun bord droit à une articulation. Style dessin animé vectoriel plat : aplats nets, sans ombre portée, sans contour noir, comme l'image de référence. Aucun logo, aucun texte, aucune lettre ni aucun chiffre dans l'image. Aucune ressemblance avec une personne réelle. Très important pour les deux cuisses : le haut de chaque cuisse, à la hanche, est un grand demi-cercle bien bombé, en tissu marron du short, comme un dôme ; la ceinture du short appartient seulement au torse ; aucune cuisse ne se termine en haut par une ligne droite, même inclinée.",
+   "prompt": "La PREMIÈRE image jointe est la référence commune du projet. Même sujet : mêmes proportions, mêmes détails reconnaissables ; seuls changent : quelques semaines plus tard : torse nu, barbe courte. Les images jointes suivantes sont les références décrites ci-dessous, dans le même ordre (la « première référence » du texte est la deuxième image jointe).\n\nFond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Planche de pièces détachées du même homme que les références (la première pour le corps et le short, la deuxième pour la tête et les cheveux), de trois quarts tourné vers la droite : adulte mince torse nu, peau #FCA484, cheveux courts noir bleuté #282E3D, short marron #70442C, pieds nus. Exactement 10 pièces séparées, à la même échelle, aucune ne touche une autre, en pose neutre, debout, rien dans les mains : 1) tête avec cheveux, oreille et cou, SANS yeux, SANS sourcils, SANS bouche, peau continue ; 2) torse nu avec le haut du short (taille), SANS bras et SANS cuisses, épaules nues coupées à l'emmanchure ; 3 et 4) haut du bras gauche et droit (côtés de l'image), de l'épaule au coude ; 5 et 6) avant-bras gauche et droit avec la main, du coude au bout des doigts ; 7 et 8) cuisses gauche et droite, avec la jambe du short, de la hanche au genou ; 9 et 10) bas de jambe gauche et droit avec le pied tourné vers la droite, du genou à la semelle. Chaque bras et chaque jambe est droit. À chaque articulation (épaule, coude, hanche, genou) les deux bouts sont entièrement arrondis en demi-cercle, de même largeur, avec une partie qui se prolonge sous la pièce voisine ; jamais coupé à plat, aucun bord droit à une articulation. Style dessin animé vectoriel plat : aplats nets, sans ombre portée, sans contour noir, comme l'image de référence. Aucun logo, aucun texte, aucune lettre ni aucun chiffre dans l'image. Aucune ressemblance avec une personne réelle. Très important pour les deux cuisses : le haut de chaque cuisse, à la hanche, est un grand demi-cercle bien bombé, en tissu marron du short, comme un dôme ; la ceinture du short appartient seulement au torse ; aucune cuisse ne se termine en haut par une ligne droite, même inclinée.",
    "references": [
+    "projets/projet0/idea1/animation/etape2_assets/generes/naufrage_corps.png",
     "projets/projet0/idea4/animation/etape2_assets/references/c02_t000733000.webp",
     "projets/projet0/idea4/animation/etape2_assets/references/c02_t000745500.webp"
    ],
-   "depend_de": [],
-   "desactive": false
+   "depend_de": [
+    "idea1:naufrage_corps"
+   ],
+   "desactive": false,
+   "commun": {
+    "asset": "naufrage_corps",
+    "proprietaire": "idea1",
+    "variation": "quelques semaines plus tard : torse nu, barbe courte"
+   }
   },
   {
    "id": "tortue",
@@ -68,16 +84,23 @@
   {
    "id": "naufrage_visage",
    "titre": "Naufragé : pièces du visage",
-   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Pièces de visage de l'homme des références (la planche de son corps, jointe en première, donne l'échelle et le style), trois quarts vers la droite. 8 pièces séparées, aplats nets #282E3D, aucune ne touche une autre : œil gauche ouvert, œil droit ouvert (petits points ovales), sourcil gauche, sourcil droit, bouche neutre, bouche grande ouverte (intérieur #7A2E2A), bouche de dégoût en ligne tordue, bouche au sourire rêveur. Les quatre bouches ont la même largeur. Sans tête ni peau autour. Style dessin animé vectoriel plat : aplats nets, sans ombre portée, sans contour noir, comme l'image de référence. Aucun logo, aucun texte, aucune lettre ni aucun chiffre dans l'image. Aucune ressemblance avec une personne réelle. Très important : les quatre bouches (neutre, ouverte, dégoût, sourire) sont en rouge brun foncé #7A2E2A, bien contrasté sur une peau #FCA484, jamais couleur peau, rose clair ni saumon.",
+   "prompt": "La PREMIÈRE image jointe est la référence commune du projet. Même sujet : mêmes proportions, mêmes détails reconnaissables ; seuls changent : même visage, expressions demandées par les beats de l'idée. Les images jointes suivantes sont les références décrites ci-dessous, dans le même ordre (la « première référence » du texte est la deuxième image jointe).\n\nFond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Pièces de visage de l'homme des références (la planche de son corps, jointe en première, donne l'échelle et le style), trois quarts vers la droite. 8 pièces séparées, aplats nets #282E3D, aucune ne touche une autre : œil gauche ouvert, œil droit ouvert (petits points ovales), sourcil gauche, sourcil droit, bouche neutre, bouche grande ouverte (intérieur #7A2E2A), bouche de dégoût en ligne tordue, bouche au sourire rêveur. Les quatre bouches ont la même largeur. Sans tête ni peau autour. Style dessin animé vectoriel plat : aplats nets, sans ombre portée, sans contour noir, comme l'image de référence. Aucun logo, aucun texte, aucune lettre ni aucun chiffre dans l'image. Aucune ressemblance avec une personne réelle. Très important : les quatre bouches (neutre, ouverte, dégoût, sourire) sont en rouge brun foncé #7A2E2A, bien contrasté sur une peau #FCA484, jamais couleur peau, rose clair ni saumon.",
    "references": [
+    "projets/projet0/idea1/animation/etape2_assets/generes/naufrage_visage.png",
     "projets/projet0/idea4/animation/etape2_assets/generes/naufrage_corps.png",
     "projets/projet0/idea4/animation/etape2_assets/references/c02_t000733000.webp",
     "projets/projet0/idea4/animation/etape2_assets/references/c02_t000745500.webp"
    ],
    "depend_de": [
-    "naufrage_corps"
+    "naufrage_corps",
+    "idea1:naufrage_visage"
    ],
-   "desactive": false
+   "desactive": false,
+   "commun": {
+    "asset": "naufrage_visage",
+    "proprietaire": "idea1",
+    "variation": "même visage, expressions demandées par les beats de l'idée"
+   }
   }
  ]
 }
