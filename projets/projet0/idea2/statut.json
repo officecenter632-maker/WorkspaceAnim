@@ -1,0 +1,75 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 2.8,
+   "etat": "a_faire",
+   "speech": "You head out for an easy day of fishing.",
+   "scenario": "Ciel calme : le pêcheur part en barque, moteur en marche, ligne prête.",
+   "gestes": [],
+   "reference": {
+    "candidat": 1
+   },
+   "assets": []
+  },
+  {
+   "n": 2,
+   "debut": 2.8,
+   "fin": 5.3,
+   "etat": "a_faire",
+   "speech": "But a storm slams in, the motor quits,",
+   "scenario": "La tempête tombe sur la barque, les vagues montent, le moteur crache puis s'arrête.",
+   "gestes": [],
+   "reference": {
+    "candidat": 1
+   },
+   "assets": []
+  },
+  {
+   "n": 3,
+   "debut": 5.3,
+   "fin": 7.9,
+   "etat": "a_faire",
+   "speech": "the radio cuts out, and land just vanishes.",
+   "scenario": "Le pêcheur crie dans la radio qui s'éteint ; la côte disparaît derrière la pluie.",
+   "gestes": [],
+   "reference": {
+    "candidat": 2
+   },
+   "assets": []
+  },
+  {
+   "n": 4,
+   "debut": 7.9,
+   "fin": 10.4,
+   "etat": "a_faire",
+   "speech": "You've got no sail, not a single oar,",
+   "scenario": "Vue de la barque nue : ni mât, ni voile, ni rames ; il cherche autour de lui.",
+   "gestes": [],
+   "reference": {
+    "candidat": 2
+   },
+   "assets": []
+  },
+  {
+   "n": 5,
+   "debut": 10.4,
+   "fin": 12.9,
+   "etat": "a_faire",
+   "speech": "and no way to call in your position.",
+   "scenario": "Plan large : la barque minuscule seule sur l'océan, radio morte à la main.",
+   "gestes": [],
+   "reference": {
+    "candidat": 2
+   },
+   "assets": []
+  }
+ ]
+}
