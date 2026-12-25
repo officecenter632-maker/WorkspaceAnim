@@ -4,7 +4,7 @@
   A.beat({ debut: 0, fin: 2.5, queue: 0, monter: function (monde, code) {
     var PLEIN = 'position:absolute;left:0;top:0;width:1672px;height:941px;';
     function image(el, a, id) { var i = A.el('img', PLEIN, el); i.src = D.index[a].pieces[id]; i.alt = ''; return i; }
-    image(monde, 'decor_ocean', 'decor_ocean');
+    image(monde, 'decor_ocean', 'decor_ocean').style.background = 'linear-gradient(#47bdf0 43%,#1c99da 43%,#1c99da 60%,#0668bd 75%)';
     var bateau = A.el('div', PLEIN + 'transform-origin:836px 690px', monde);
     var homme = A.creerNaufrage(bateau, { x: 520, y: 650, s: 0.45, sansJambes: true });
     var coque = image(bateau, 'barque', 'barque');
