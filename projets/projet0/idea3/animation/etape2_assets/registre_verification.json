@@ -20,5 +20,8 @@
   "D1 : un seul décor, plan continu.",
   "D2 : fond vert #00FF00 pour les images à détourer.",
   "D3 : 2.11 bis non faite, consigne de rester dans l'idée 3."
- ]
+ ],
+ "acceptation": {
+  "naufrage_corps": "refuse : les deux hauts de bras sont pliés, avec un coude au milieu et un bout d'avant-bras"
+ }
 }
