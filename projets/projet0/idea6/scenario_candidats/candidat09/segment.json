@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.6252,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "To stay sane, you talk about home. The first thing you'll eat: a huge, juicy burger. Then a soft bed, a hot shower, and never looking at a fish again. You've got savings. You're going to be fine."
+  },
+  "video_id": "bxj8h9bOdpE",
+  "titre_video": "A Boy Ate Nothing But Junk Food! This Is What Happened To Him",
+  "url_video": "https://www.youtube.com/watch?v=bxj8h9bOdpE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=bxj8h9bOdpE&t=483s",
+  "dossier_drive": "fudev200/lexiax-bxj8h9bodpe-src",
+  "segment_id": 15,
+  "debut": 483.78,
+  "fin": 502.65,
+  "duree_s": 18.87,
+  "temps_estime": false,
+  "titre": "Conclusion: balance junk food, you won't go blind, and call to action",
+  "resume": "We should balance how much junk food we eat, but unless the diet is extremely limited you are not in danger of going blind. The narrator asks viewers which foods they refuse to eat and whether they know anyone with ARFID, and asks them to like, share and subscribe.",
+  "mots_cles": [
+    "junk food balance",
+    "not going blind",
+    "extremely limited diet",
+    "ARFID",
+    "foods you refuse to eat",
+    "comments",
+    "like and subscribe"
+  ],
+  "texte": "In the end, we should carefully balance how much junk food we eat, but unless you're eating such an extremely limited diet, you're not in danger of going blind anytime soon. Are there any foods you refuse to eat? Do you know anyone with ARFID? Let us know in the comments! And as always if you enjoyed this video don't forget to Like, Share, and Subscribe for more great content!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 38,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

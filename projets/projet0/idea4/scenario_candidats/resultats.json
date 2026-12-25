@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6946,
+      "video_id": "XgbbAKqo9fk",
+      "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+      "segment_id": 10,
+      "debut": 250.6,
+      "fin": 283.2,
+      "titre": "Food runs out and starvation begins",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6382,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 11,
+      "debut": 642.92,
+      "fin": 766.84,
+      "titre": "Surviving on turtles, small sharks and urine",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6292,
+      "video_id": "np1LNKQQHhY",
+      "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+      "segment_id": 12,
+      "debut": 522.08,
+      "fin": 562.53,
+      "titre": "Physical misery and the loss of the water tanks",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6272,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 12,
+      "debut": 766.84,
+      "fin": 835.76,
+      "titre": "Catching seabirds as the boat drifts from shore",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6206,
+      "video_id": "np1LNKQQHhY",
+      "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+      "segment_id": 8,
+      "debut": 332.37,
+      "fin": 384.89,
+      "titre": "Rationing, fishing, thirst, sharks and a missed ship",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6158,
+      "video_id": "o4YO_3-MIvA",
+      "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+      "segment_id": 12,
+      "debut": 464.68,
+      "fin": 511.1,
+      "titre": "Survival step three: food and collapsing food webs",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6035,
+      "video_id": "LfEUn8HtO5Y",
+      "titre_video": "Largest Snakes That Ever Lived",
+      "segment_id": 24,
+      "debut": 817.2,
+      "fin": 835.25,
+      "titre": "Titanoboa diet and buoyancy",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6015,
+      "video_id": "wSJ3zKQbDdU",
+      "titre_video": "I Ate One Meal a Day For 30 Days - Food Challenge",
+      "segment_id": 18,
+      "debut": 513.92,
+      "fin": 539.16,
+      "titre": "Doubting that ancient humans ate this way",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6012,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 214,
+      "debut": 10872.72,
+      "fin": 10964.17,
+      "titre": "Cannibalism considered; a prayer and burial at sea",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5999,
+      "video_id": "pEeAAyIFf8Y",
+      "titre_video": "How Poland is Becoming Europe's Next Military Superpower",
+      "segment_id": 10,
+      "debut": 408.82,
+      "fin": 488.86,
+      "titre": "1981 hunger protests and martial law",
+      "frames": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.505,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "bxj8h9bOdpE",
+  "titre_video": "A Boy Ate Nothing But Junk Food! This Is What Happened To Him",
+  "url_video": "https://www.youtube.com/watch?v=bxj8h9bOdpE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=bxj8h9bOdpE&t=352s",
+  "dossier_drive": "fudev200/lexiax-bxj8h9bodpe-src",
+  "segment_id": 12,
+  "debut": 352.28,
+  "fin": 388.86,
+  "duree_s": 36.58,
+  "temps_estime": false,
+  "titre": "Fast food did not cause the blindness: extreme restriction and processed foods did",
+  "resume": "Although the story is usually illustrated with fast food images, fast food did not harm the teenager and would probably have been healthier, aside from weight gain. The cause was an extremely narrow diet of highly processed foods, so ordinary fast food or processed food will not make you blind unless your diet is similarly limited.",
+  "mots_cles": [
+    "fast food",
+    "myth",
+    "restricted diet",
+    "processed foods",
+    "blindness risk",
+    "weight gain",
+    "narrow diet",
+    "misconception"
+  ],
+  "texte": "While this story is typically reported along with images of fast food, it's important to note that it was not fast food that harmed this teenager. In fact, fast food would've probably been healthier than what he was eating- aside from weight gain issues. Instead, it was the extremely restricted nature of his diet, helped along with the fact that not only was he eating a very narrow list of foods, but those foods happened to be extremely processed, which further reduced their nutritional value. What this means is that no, you yourself aren't going to go blind just from eating fast food or processed foods, and only run the risk if you too adopt such an aggressively limited diet.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 73,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

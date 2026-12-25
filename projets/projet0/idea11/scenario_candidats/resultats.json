@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But then you notice something. Your neighbors are panicking over empty shelves, and people have started to barter. They have no idea how to get by. You do. You can ration, catch dinner, and collect rain. For the first time, you're the richest person on the street."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6426,
+      "video_id": "xkfQSYvUzSw",
+      "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "segment_id": 66,
+      "debut": 4123.68,
+      "fin": 4195.96,
+      "titre": "Public pressure on billionaires to be generous",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6264,
+      "video_id": "xkfQSYvUzSw",
+      "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "segment_id": 43,
+      "debut": 2702.86,
+      "fin": 2754.0,
+      "titre": "Most millionaires are frugal",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6261,
+      "video_id": "NbdP4u8jBOY",
+      "titre_video": "Economy is Booming... Why You Will Never Feel Rich Again",
+      "segment_id": 25,
+      "debut": 864.8,
+      "fin": 891.21,
+      "titre": "Inheritance, cheaper towns and the age wealth gap",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6215,
+      "video_id": "AchryAfYegk",
+      "titre_video": "50 Insane Life Hacks You Need To Try Today to Improve Your Life",
+      "segment_id": 23,
+      "debut": 572.72,
+      "fin": 614.4,
+      "titre": "Hack 29: Make money from things and skills",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6174,
+      "video_id": "xkfQSYvUzSw",
+      "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "segment_id": 69,
+      "debut": 4292.53,
+      "fin": 4335.53,
+      "titre": "Billionaires still worry about money",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.617,
+      "video_id": "xkfQSYvUzSw",
+      "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "segment_id": 60,
+      "debut": 3736.28,
+      "fin": 3792.0,
+      "titre": "Wealth changes the people around you",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6125,
+      "video_id": "xkfQSYvUzSw",
+      "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "segment_id": 44,
+      "debut": 2754.0,
+      "fin": 2814.84,
+      "titre": "How millionaires use their time and money",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6097,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 7,
+      "debut": 241.2,
+      "fin": 266.8,
+      "titre": "Liquidity and the emergency fund are rational",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6096,
+      "video_id": "BYa9DBB71CM",
+      "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+      "segment_id": 6,
+      "debut": 182.47,
+      "fin": 204.56,
+      "titre": "Reddit user: six-figure job, still no house",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.6083,
+      "video_id": "NbdP4u8jBOY",
+      "titre_video": "Economy is Booming... Why You Will Never Feel Rich Again",
+      "segment_id": 5,
+      "debut": 119.44,
+      "fin": 145.52,
+      "titre": "Two earners to afford what one used to",
+      "frames": true
+    }
+  ]
+}

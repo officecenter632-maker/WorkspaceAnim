@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.5718,
+  "idee_recherchee": {
+    "numero": 7,
+    "id": 7,
+    "texte": "Then, on day four hundred, you see land. You throw yourself into the waves and drag your body onto the sand. Your ankles are swollen, your beard is wild, and your legs barely remember how to walk. But you made it."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=1260s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 21,
+  "debut": 1260.92,
+  "fin": 1309.68,
+  "duree_s": 48.76,
+  "temps_estime": false,
+  "titre": "Land at last: reaching Ebon in the Marshall Islands",
+  "resume": "After fifteen lunar cycles, Alvarenga spots land, abandons the skiff and swims to shore on January 30, 2014. He has drifted from Costa Azul to Ebon, a tiny islet in the Marshall Islands of about 700 people, over 6,500 miles.",
+  "mots_cles": [
+    "land",
+    "Ebon",
+    "Marshall Islands",
+    "January 30 2014",
+    "swimming to shore",
+    "fifteen lunar cycles",
+    "6,500 miles",
+    "rescue"
+  ],
+  "texte": "By the time he counted his fifteenth lunar cycle, Alvarenga spotted something in the distance that he’d been hoping to see for the last four hundred and thirty-eight days: land. Getting closer, he frantically abandoned the skiff he’d been trapped on for over a year and started to swim towards the island in the distance. Battling icy waves of salt water, he forced his arms to move, summoning what little strength he had left to carry himself to shore. On January 30, 2014, José Salvador Alvarenga reached land. He’d drifted from Costa Azul to Ebon, a tiny, desolate islet in a remote corner of the Marshall Islands. It had a population of only seven hundred people, none of them speaking a word of Spanish, and only one phone on the entire island. Over four hundred and thirty days and more than six and a half thousand miles later, he was on terra firma again, but his struggle wasn’t over.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 98,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

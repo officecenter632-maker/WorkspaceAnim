@@ -1,0 +1,42 @@
+{
+  "rang": 9,
+  "score": 0.5889,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "UMryoM03Nec",
+  "titre_video": "How To Survive Nuclear Explosion",
+  "url_video": "https://www.youtube.com/watch?v=UMryoM03Nec",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=UMryoM03Nec&t=512s",
+  "dossier_drive": "fudev200/lexiax-umryom03nec-src",
+  "segment_id": 18,
+  "debut": 512.86,
+  "fin": 559.98,
+  "duree_s": 47.12,
+  "temps_estime": false,
+  "titre": "Emergency supplies: water, food and MREs",
+  "resume": "Sheltering in place requires preparation, and the US government recommends at least a few days of food and water. Water matters most, since you can last about a month without food but only three days without water, at one gallon per person per day; non-perishable food like canned and dehydrated goods and military MREs are good rations.",
+  "mots_cles": [
+    "emergency supplies",
+    "water one gallon per day",
+    "three days without water",
+    "non-perishable food",
+    "canned goods",
+    "dehydrated food",
+    "MRE",
+    "meal-ready-to-eat",
+    "emergency preparedness"
+  ],
+  "texte": "Shelter in place for as long as you can, which means that you need to be prepared for an emergency so you're able to do so. The US government recommends having at least a few days worth of food and water. Water, as you likely know, is far more important than food- while you can survive around a month without food, you can only go three days without drinking water. So keep an emergency stash on hand, remembering that the average human needs one gallon of water per day. Non-perishable foods can help you weather the immediate aftermath of a nuclear attack. Things like canned goods, dehydrated foods, and even pickled items can last a long time and make for great emergency rations. You can easily buy military MREs, or meal-ready-to-eat, online, and two of those contain more than enough calories to keep you going for a day- though these specialized meals are so energy rich that a single one is enough for the average adult human.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 94,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

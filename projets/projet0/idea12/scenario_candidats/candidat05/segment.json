@@ -1,0 +1,38 @@
+{
+  "rang": 5,
+  "score": 0.5874,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "DF7CnmTrGfA",
+  "titre_video": "Dumb Reason The US Lost A $1.4 Billion Aircraft",
+  "url_video": "https://www.youtube.com/watch?v=DF7CnmTrGfA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DF7CnmTrGfA&t=495s",
+  "dossier_drive": "fudev200/lexiax-df7cnmtrgfa-src",
+  "segment_id": 20,
+  "debut": 495.08,
+  "fin": 514.62,
+  "duree_s": 19.54,
+  "temps_estime": false,
+  "titre": "Closing remarks and video recommendations",
+  "resume": "The narrator jokes about the pain of losing $1.4 billion of taxpayer money at once. Viewers are invited to click another video, with a promise that the channel's videos are not a disaster like the B-2's fateful day.",
+  "mots_cles": [
+    "outro",
+    "taxpayer money",
+    "$1.4 billion",
+    "recommended videos",
+    "call to action"
+  ],
+  "texte": "If the thought of losing $1.4 billion dollars in a single go makes you wince as hard as it does us, maybe we can help take your mind off this massive loss of taxpayer money with this great video over here, or maybe you prefer this other one instead! Either way, click one now, because unlike that B-2 on that fateful day, we guarantee you our video's aren't a complete disaster!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 39,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

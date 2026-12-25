@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "nom": "projet0",
+  "date": "2026-12-25 10:27:04",
+  "nb_idees": 12,
+  "top": 10,
+  "modele": "BAAI/bge-base-en-v1.5",
+  "avertissements": []
+}

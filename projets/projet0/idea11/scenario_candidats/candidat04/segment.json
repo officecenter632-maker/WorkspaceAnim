@@ -1,0 +1,42 @@
+{
+  "rang": 4,
+  "score": 0.6215,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But then you notice something. Your neighbors are panicking over empty shelves, and people have started to barter. They have no idea how to get by. You do. You can ration, catch dinner, and collect rain. For the first time, you're the richest person on the street."
+  },
+  "video_id": "AchryAfYegk",
+  "titre_video": "50 Insane Life Hacks You Need To Try Today to Improve Your Life",
+  "url_video": "https://www.youtube.com/watch?v=AchryAfYegk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AchryAfYegk&t=572s",
+  "dossier_drive": "fudev300/lexiax-achryafyegk-src",
+  "segment_id": 23,
+  "debut": 572.72,
+  "fin": 614.4,
+  "duree_s": 41.68,
+  "temps_estime": false,
+  "titre": "Hack 29: Make money from things and skills",
+  "resume": "Sell unwanted items online or at a yard sale, and use the sharing economy to rent a spare room on Airbnb, a bike or a car through Zipcar. Skills and hobbies can earn money through Etsy or freelancing on Upwork.",
+  "mots_cles": [
+    "make money",
+    "side income",
+    "yard sale",
+    "Airbnb",
+    "car sharing",
+    "Etsy",
+    "Upwork",
+    "freelancing",
+    "sharing economy"
+  ],
+  "texte": "29. Why limit yourself to money-saving hacks when you could be using these money-making hacks, too! Clean out your closet, garage and junk drawers and sell anything you no longer want or need online or in a good old-fashioned yard sale. Harness the sharing economy to make money on the things you need to keep, too - consider renting your spare room on AirBnB, loaning out your bike through Bike Share, or even renting out your car with ZipCar. With the power of the internet, you can find a buyer for almost anything you no longer want or need. You know the saying - one man’s trash is another man’s treasure. Even if you have nothing to sell or rent, you can share your skills, expertise or hobbies by selling your wares on Etsy or freelancing through sites like UpWork, earning extra cash while learning new skills.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

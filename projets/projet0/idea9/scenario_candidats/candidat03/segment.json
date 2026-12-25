@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.6663,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "video_id": "XgqaEf4G0PM",
+  "titre_video": "How Taliban Currency Climbed to the Top of the Global Ranking",
+  "url_video": "https://www.youtube.com/watch?v=XgqaEf4G0PM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XgqaEf4G0PM&t=117s",
+  "dossier_drive": "fudev200/lexiax-xgqaef4g0pm-src",
+  "segment_id": 4,
+  "debut": 117.9,
+  "fin": 138.78,
+  "duree_s": 20.88,
+  "temps_estime": false,
+  "titre": "Taliban currency controls and dollar ban",
+  "resume": "After retaking power in 2021 the Taliban banned the use of the US dollar and Pakistani rupee, which had displaced the afghani, and banned online trading commonly done in dollars. These controls are the main driver of the afghani's strength.",
+  "mots_cles": [
+    "currency controls",
+    "dollar ban",
+    "Pakistani rupee",
+    "Taliban 2021 takeover",
+    "online trading ban",
+    "capital controls",
+    "afghani",
+    "dollarization"
+  ],
+  "texte": "Immediately upon retaking power in 2021, the Taliban imposed currency control that barred anyone from using the dollar or Pakistani rupee, both of which had flooded Afghanistan and largely displaced the local currency. Online trading was also banned, as this is commonly done in dollars over various online marketplaces- so bad news for any Afghanistan amazon prime subscribers.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 42,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

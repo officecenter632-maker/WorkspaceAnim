@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5755,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "4uEKLhRc_4I",
+  "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+  "url_video": "https://www.youtube.com/watch?v=4uEKLhRc_4I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=4uEKLhRc_4I&t=411s",
+  "dossier_drive": "fudev900/lexiax-4ueklhrc-4i-src",
+  "segment_id": 9,
+  "debut": 411.98,
+  "fin": 444.69,
+  "duree_s": 32.71,
+  "temps_estime": false,
+  "titre": "Surviving the solar flare",
+  "resume": "A solar flare from Proxima Centauri is imminent, so the Captain has the solar panels retrofitted to absorb the heat and convert it to energy. The risky plan works and the flare propels the ship faster than the speed of light.",
+  "mots_cles": [
+    "solar flare",
+    "solar panels",
+    "Proxima Centauri",
+    "emergency plan",
+    "faster than light",
+    "hull",
+    "energy conversion",
+    "gamble"
+  ],
+  "texte": "Having rebooted the ship’s computer, the crew is suddenly faced with an even greater danger. A sudden alert warns them that a solar flare is imminent, coming from Proxima Centauri. Thinking fast, the Captain gets the engineering team to retrofit the vessel’s solar panels to absorb some of the excess heat and convert it into energy for the ship. It’s an insane gamble, the power of the solar flare could easily decimate the entire outer hull and incinerate everyone in seconds. But their alternative is doing nothing, so they get to work and brace for impact. The plan works, sending them hurtling through space faster than the speed of light…",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

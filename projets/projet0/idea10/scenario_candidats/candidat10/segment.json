@@ -1,0 +1,39 @@
+{
+  "rang": 10,
+  "score": 0.6112,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "You run to the bank. There's a line around the block and a sign promising that your deposits are safe. And they are. Every single dollar is still there. It just isn't worth much anymore."
+  },
+  "video_id": "vUYR5zv6gqU",
+  "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+  "url_video": "https://www.youtube.com/watch?v=vUYR5zv6gqU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vUYR5zv6gqU&t=147s",
+  "dossier_drive": "fudev200/lexiax-vuyr5zv6gqu-src",
+  "segment_id": 5,
+  "debut": 147.2,
+  "fin": 172.56,
+  "duree_s": 25.36,
+  "temps_estime": false,
+  "titre": "Why the losses don't feel like losses",
+  "resume": "Unlike a visible security flaw that people fix quickly, a risk spread across decades feels detached and gets ignored. The savings crisis is a long process that 2022 accelerated and that people are only now beginning to feel.",
+  "mots_cles": [
+    "savings crisis",
+    "gradual risk",
+    "complacency",
+    "inflation",
+    "long-term loss",
+    "2022"
+  ],
+  "texte": "The losses don’t feel like losses. When you find a flaw in your home security that could get your house robbed or your car stolen, you fix it. But when that same risk is stretched across decades, it feels so detached that most people stop worrying about it altogether. That’s the savings crisis in a nutshell. 2022 accelerated a process that had been happening for years. Only now, several years later, are people beginning to feel what had been happening to them all along.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

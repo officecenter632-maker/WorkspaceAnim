@@ -1,0 +1,39 @@
+{
+  "rang": 2,
+  "score": 0.6115,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "9OpeTbY6U3Y",
+  "titre_video": "How Does Craigslist Make $1 Billion a Year?",
+  "url_video": "https://www.youtube.com/watch?v=9OpeTbY6U3Y",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9OpeTbY6U3Y&t=490s",
+  "dossier_drive": "fudev700/lexiax-9opetby6u3y-src",
+  "segment_id": 17,
+  "debut": 490.55,
+  "fin": 523.69,
+  "duree_s": 33.14,
+  "temps_estime": false,
+  "titre": "Giving up potential wealth",
+  "resume": "Newmark says that by monetizing Craigslist as he did in 1999 he gave away 90 percent or more of his potential net worth. He wanted small businesses to keep their money, though the narrator notes he still earned plenty.",
+  "mots_cles": [
+    "monetization 1999",
+    "90% of potential net worth",
+    "classified fees",
+    "small business",
+    "business model",
+    "generosity"
+  ],
+  "texte": "“By monetizing Craigslist the way I did in 1999, I probably gave away already 90% or more of my potential net worth,” he said in another interview. He added, “The rationale is that if you’re a small businessman trying to put food on the table, I’d like you to keep the 100 bucks or whatever for a classified rather than me taking it and maybe giving back someday a buck.” Well, he didn’t need to take the 100 bucks from the little guy and it didn’t matter in terms of how much money he would make. He still made enough by anyone’s standards and he didn’t have to change the business model as the company was his.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

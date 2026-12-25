@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.6035,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "video_id": "LfEUn8HtO5Y",
+  "titre_video": "Largest Snakes That Ever Lived",
+  "url_video": "https://www.youtube.com/watch?v=LfEUn8HtO5Y",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LfEUn8HtO5Y&t=817s",
+  "dossier_drive": "fudev900/lexiax-lfeun8hto5y-src",
+  "segment_id": 24,
+  "debut": 817.2,
+  "fin": 835.25,
+  "duree_s": 18.05,
+  "temps_estime": false,
+  "titre": "Titanoboa diet and buoyancy",
+  "resume": "Titanoboa could have eaten almost anything but is believed to have mainly eaten fish. Its great bulk made it poorly suited to hunting on land, so it would have needed buoyancy in water to move quickly.",
+  "mots_cles": [
+    "Titanoboa",
+    "fish eater",
+    "diet",
+    "buoyancy",
+    "aquatic",
+    "heavy snake",
+    "hunting"
+  ],
+  "texte": "Curiously, while titanoboa could have eaten literally anything that crossed its path- except maybe another titanoboa- it's believed it was mainly a fish eater, which would help explain how this massive snake carried its bulk around. Such a heavy snake would have been poorly suited for hunting on land, and would need the aid of buoyancy to move around quickly.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 36,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

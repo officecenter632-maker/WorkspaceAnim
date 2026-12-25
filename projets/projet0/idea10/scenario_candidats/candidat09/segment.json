@@ -1,0 +1,39 @@
+{
+  "rang": 9,
+  "score": 0.6132,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "You run to the bank. There's a line around the block and a sign promising that your deposits are safe. And they are. Every single dollar is still there. It just isn't worth much anymore."
+  },
+  "video_id": "vUYR5zv6gqU",
+  "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+  "url_video": "https://www.youtube.com/watch?v=vUYR5zv6gqU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vUYR5zv6gqU&t=241s",
+  "dossier_drive": "fudev200/lexiax-vuyr5zv6gqu-src",
+  "segment_id": 7,
+  "debut": 241.2,
+  "fin": 266.8,
+  "duree_s": 25.6,
+  "temps_estime": false,
+  "titre": "Liquidity and the emergency fund are rational",
+  "resume": "In a crisis people prioritize liquidity, since a dollar available in 10 minutes beats one locked in an index fund sold at a loss. Building an emergency fund is sound advice; the problem is what happens to the money after the cushion is built.",
+  "mots_cles": [
+    "liquidity",
+    "emergency fund",
+    "financial advice",
+    "cash on hand",
+    "index fund",
+    "crisis behavior"
+  ],
+  "texte": "Government checks arrived, and with the future suddenly uncertain, people did what they always do in a crisis: they prioritized liquidity. Because in a genuine emergency, a dollar you can access in 10 minutes is worth more than one locked away in an index fund you'd have to sell at a loss. And by conventional financial advice, that’s completely rational. Build an emergency fund. Keep cash on hand. The problem isn't saving the money, it's what happens to it after the cushion is built.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

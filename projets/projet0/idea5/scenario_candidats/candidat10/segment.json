@@ -1,0 +1,40 @@
+{
+  "rang": 10,
+  "score": 0.516,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "yRgpAhc3WlA",
+  "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+  "url_video": "https://www.youtube.com/watch?v=yRgpAhc3WlA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=yRgpAhc3WlA&t=107s",
+  "dossier_drive": "fudev100/lexiax-yrgpahc3wla-src",
+  "segment_id": 6,
+  "debut": 107.64,
+  "fin": 122.0,
+  "duree_s": 14.36,
+  "temps_estime": false,
+  "titre": "The photon sphere",
+  "resume": "Passing the photon sphere, the view of the universe warps: the window of sky curves up and away and shrinks, giving a last glimpse of crewmates waving from the escaping ship.",
+  "mots_cles": [
+    "photon sphere",
+    "light bending",
+    "warped view",
+    "gravitational lensing",
+    "shrinking sky",
+    "last glimpse",
+    "crewmates"
+  ],
+  "texte": "Fact Five! Soon, you’ll pass the photon sphere, and things will start to look weird. Your window of the universe curves up and away from you, steadily shrinking smaller and smaller, giving you one last glimpse of your crewmates waving at you from the escaping ship.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 28,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

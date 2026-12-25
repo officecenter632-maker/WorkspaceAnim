@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.5325,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "rNlXeaW6Eec",
+  "titre_video": "China's Secret UFO History Revealed",
+  "url_video": "https://www.youtube.com/watch?v=rNlXeaW6Eec",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=rNlXeaW6Eec&t=163s",
+  "dossier_drive": "fudev300/lexiax-rnlxeaw6eec-src",
+  "segment_id": 6,
+  "debut": 163.56,
+  "fin": 205.44,
+  "duree_s": 41.88,
+  "temps_estime": false,
+  "titre": "Aboard the ship: refugees and a prophecy",
+  "resume": "The aliens return and take Meng inside their ship, where tall beings speak broken Chinese. They call themselves refugees fleeing a dying home, are vague about details, and tell him that in 60 years the son of a Chinese peasant will be born on a distant planet.",
+  "mots_cles": [
+    "alien ship",
+    "alien refugees",
+    "dying home planet",
+    "broken Chinese",
+    "prophecy",
+    "son of a Chinese peasant",
+    "Meng Zhaoguo"
+  ],
+  "texte": "Days after the nighttime visit, Meng claimed that the aliens returned and at one point, brought him inside their ship. There, a group of the tall beings began to speak to him in broken Chinese, which made it difficult for him to understand them. The aliens spoke with Meng about themselves, but were cagey about giving any specific details. They stated that they were refugees who were fleeing a dying home, though if they were escaping a planet that was physically dying or simply a social situation they did not like, remains unknown due to the strange wording the creatures used. Meng asked about the female alien he had had a sexual encounter with, but the creatures told him that it would be impossible for him to see her now, instead telling him quote- In 60 years, on a distant planet, the son of a Chinese peasant will be born.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 83,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

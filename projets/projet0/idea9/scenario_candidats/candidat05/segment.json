@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.6539,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "video_id": "9ymiq0AqFT8",
+  "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+  "url_video": "https://www.youtube.com/watch?v=9ymiq0AqFT8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9ymiq0AqFT8&t=993s",
+  "dossier_drive": "fudev800/lexiax-9ymiq0aqft8-src",
+  "segment_id": 26,
+  "debut": 993.6,
+  "fin": 1043.68,
+  "duree_s": 50.08,
+  "temps_estime": false,
+  "titre": "How the factors combine: debt, tariffs and loss of dollar status",
+  "resume": "The crash will not have a single cause or start with bank failures, but in the federal budget, agriculture and workers. Rising debt payments and tariffs push creditors toward higher rates and the dollar loses reserve currency status.",
+  "mots_cles": [
+    "economic crash causes",
+    "federal budget",
+    "interest rates",
+    "tariffs",
+    "default fears",
+    "reserve currency",
+    "dollar loses popularity"
+  ],
+  "texte": "The pending American economic crash won't have a single factor to blame, and it won't start with banks failing. The seeds of America's economic downfall will sprout simultaneously in several key sectors: the federal budget, US agriculture, and American workers. As the U.S. pours more money into debt payments while dragging down its own GDP with poor economic and domestic policies, creditors will eventually demand higher interest rates. With no other choice, increasing borrowing will lead to the cycle of destruction we discussed earlier as lenders lose faith in the US economy. The current tariff regime only weakens the US by putting the cost directly onto the consumer, further slowing the economy - and creating uncertainty in the mind of creditors. International fear over a US default on its loans would see the dollar quickly lose popularity as a global reserve currency. This would erode America's financial advantage in world",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 100,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

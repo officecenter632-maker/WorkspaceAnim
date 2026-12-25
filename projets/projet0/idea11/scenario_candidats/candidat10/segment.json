@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.6083,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But then you notice something. Your neighbors are panicking over empty shelves, and people have started to barter. They have no idea how to get by. You do. You can ration, catch dinner, and collect rain. For the first time, you're the richest person on the street."
+  },
+  "video_id": "NbdP4u8jBOY",
+  "titre_video": "Economy is Booming... Why You Will Never Feel Rich Again",
+  "url_video": "https://www.youtube.com/watch?v=NbdP4u8jBOY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NbdP4u8jBOY&t=119s",
+  "dossier_drive": "fudev200/lexiax-nbdp4u8jboy-src",
+  "segment_id": 5,
+  "debut": 119.44,
+  "fin": 145.52,
+  "duree_s": 26.08,
+  "temps_estime": false,
+  "titre": "Two earners to afford what one used to",
+  "resume": "A single income once carried a household, but now two paychecks barely buy the same. Families that look fine are often propped up by a second job, overtime, gig work or credit card debt, which is survival rather than choice.",
+  "mots_cles": [
+    "single income",
+    "two paychecks",
+    "second earner",
+    "second job",
+    "overtime",
+    "gig work",
+    "credit card",
+    "survival"
+  ],
+  "texte": "A single income used to carry a household. Now it takes two paychecks to barely buy what one used to. The American middle-class family added a whole second earner and stayed in the same place. So when a household looks fine, something is usually holding it up behind the scenes. It might be a second job, or the overtime. Or gig work after the kids are asleep, or a credit card filling the gap. None of that is a choice anymore. It’s how people survive.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 53,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

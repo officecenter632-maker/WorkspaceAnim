@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6714,
+      "video_id": "E7biyMskUZE",
+      "titre_video": "Is the US Military Financially Ready for a War with China? The SHOCKING Truth",
+      "segment_id": 4,
+      "debut": 134.54,
+      "fin": 186.42,
+      "titre": "Peace dividend and decades of bad policy decisions",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6704,
+      "video_id": "XgqaEf4G0PM",
+      "titre_video": "How Taliban Currency Climbed to the Top of the Global Ranking",
+      "segment_id": 2,
+      "debut": 33.27,
+      "fin": 71.06,
+      "titre": "Why the ranking is misleading: the Dogecoin comparison",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6663,
+      "video_id": "XgqaEf4G0PM",
+      "titre_video": "How Taliban Currency Climbed to the Top of the Global Ranking",
+      "segment_id": 4,
+      "debut": 117.9,
+      "fin": 138.78,
+      "titre": "Taliban currency controls and dollar ban",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6596,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 15,
+      "debut": 584.32,
+      "fin": 614.48,
+      "titre": "The emergency plan worked, then inflation sent the bill",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6539,
+      "video_id": "9ymiq0AqFT8",
+      "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+      "segment_id": 26,
+      "debut": 993.6,
+      "fin": 1043.68,
+      "titre": "How the factors combine: debt, tariffs and loss of dollar status",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6517,
+      "video_id": "9ymiq0AqFT8",
+      "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+      "segment_id": 4,
+      "debut": 96.48,
+      "fin": 113.12,
+      "titre": "Can the government run out of money? Trust in the dollar",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.649,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 1,
+      "debut": 0.0,
+      "fin": 47.36,
+      "titre": "Cash savings lose value: the $10,000 example",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6486,
+      "video_id": "9ymiq0AqFT8",
+      "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+      "segment_id": 18,
+      "debut": 605.44,
+      "fin": 676.16,
+      "titre": "Why China wants to unseat the dollar",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6486,
+      "video_id": "9ymiq0AqFT8",
+      "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+      "segment_id": 6,
+      "debut": 154.24,
+      "fin": 191.92,
+      "titre": "First pillar of the dollar: the government and its debt guarantees",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.6463,
+      "video_id": "9ymiq0AqFT8",
+      "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+      "segment_id": 11,
+      "debut": 314.24,
+      "fin": 344.88,
+      "titre": "Over-printing and creditor reactions",
+      "frames": true
+    }
+  ]
+}

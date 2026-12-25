@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.6272,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=766s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 12,
+  "debut": 766.84,
+  "fin": 835.76,
+  "duree_s": 68.92,
+  "temps_estime": false,
+  "titre": "Catching seabirds as the boat drifts from shore",
+  "resume": "Farther from shore, turtles and sharks disappear, so Alvarenga lures seagulls to land on the stick, grabs them by the leg and breaks their wings to keep them alive as a food stock. Seafarers consider killing a seabird bad luck.",
+  "mots_cles": [
+    "seabirds",
+    "seagulls",
+    "stick trap",
+    "bird meat",
+    "food supply",
+    "bad luck",
+    "drifting",
+    "hunting"
+  ],
+  "texte": "Then, as they started to drift further away from the shore, their access to food sources changed dramatically. Where they’d only days earlier had turtles and sharks to catch, suddenly Alvarenga and Córdoba found themselves in search of other ways to feed themselves… Luckily – or as lucky as was possible this far out to sea – there were seabirds flying overhead as Alvarenga and Córdoba drifted further and further from their previous food sources. But getting them to come close enough to catch and eat would be tricky. How Alvarenga got around this was lying in wait, using the stick they’d been unable to signal the cargo ship with and positioning it so that birds would be prompted to come and land on it. Of course, any sudden movements would cause them to just fly away again, so Alvarenga bid his time, waiting for the seagulls that landed on the stick to start preening their feathers and even sitting down to sleep. Once their guard was down, he’d swipe an arm out quickly and grab a startled gull by its leg, then break its wings so it couldn’t fly away. As cruel as it sounds, this would leave the birds wounded but alive, and the more he caught, the more Alvarenga could build up a long-term food supply to eventually kill and eat. But as some seafaring will tell you: it’s bad luck to kill a seabird. Surviving on their stash of seagull meat,",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 138,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

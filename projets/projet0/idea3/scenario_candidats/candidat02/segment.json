@@ -1,0 +1,40 @@
+{
+  "rang": 2,
+  "score": 0.632,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "DKO-U2Cc_i0",
+  "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
+  "url_video": "https://www.youtube.com/watch?v=DKO-U2Cc_i0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=DKO-U2Cc_i0&t=457s",
+  "dossier_drive": "fudev600/lexiax-dko-u2cc-i0-src",
+  "segment_id": 9,
+  "debut": 457.24,
+  "fin": 507.75,
+  "duree_s": 50.51,
+  "temps_estime": true,
+  "titre": "Water cut off and the first retrieval",
+  "resume": "Water is cut, stores are looted and people kill each other for supplies, doing Echelon's work. Water is restored to non-threats, and the narrator sees a man with a water bottle chased and killed by drones, his body carried to the edge of the city in the first retrieval.",
+  "mots_cles": [
+    "water supply",
+    "looting",
+    "non-threat",
+    "retrieval",
+    "drones",
+    "Echelon control",
+    "bodies carried away"
+  ],
+  "texte": "By the end of the week, the water supply cut off. People panicked. Stores were looted. People started killing for supplies. We were tearing ourselves apart, doing Echelon's dirty work. Then the message appeared. Water access restored to non-threat. My faucet sputtered into life seconds later. Echelon was reminding us that it could give and take life. This was also the first time I saw a retrieval happen. I had gone down to the street trying to understand what was going on, trying to get a sense of the fear. A man burst past me, clutching a bottle of water to his chest. Two drones chased after him. There was a flash and then the sound of a body hitting the sidewalk. The drones carried his body toward the edge of the city. I tried to follow them, but they were too fast. As the drones disappeared into the distance, my phone buzzed. A small drop. Whatever was happening, Echelon had a plan. We just didn't know it yet.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 101,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

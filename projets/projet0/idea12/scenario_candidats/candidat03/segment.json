@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.6032,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=361s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 7,
+  "debut": 361.92,
+  "fin": 431.76,
+  "duree_s": 69.84,
+  "temps_estime": false,
+  "titre": "Dumping the catch and five days of bailing",
+  "resume": "To steady the skiff, Alvarenga and Córdoba throw about 1100 pounds of fish overboard, losing their nets and most tools too. They spend the five-day storm bailing out water by hand and screaming at each other as they fight to keep the boat from sinking.",
+  "mots_cles": [
+    "dumping fish",
+    "bailing out",
+    "five-day storm",
+    "lost nets",
+    "electronics destroyed",
+    "1100 pounds",
+    "sinking",
+    "no way to signal"
+  ],
+  "texte": "Struggling to regain control of the spinning skiff, Alvarenga realized there was another large weight aboard causing an uneven distribution across the boat: all the fish they had caught. Even though he and Córdoba had successfully caught around 1100 pounds of fresh fish, right now they were in a crisis. They could always catch more fish on a clearer day, but not if they went overboard and died out here in the storm. Making the tough call, Alvarenga and Córdoba were forced to dump everything they’d caught overboard, in the hopes that it would make the skiff easier to maneuver in the unforgiving weather. As they threw the fish overboard, the powerful waves carried them all away, along with their nets and the majority of their tools. What few electronics had been aboard the skiff were now destroyed, leaving the two men with no way to contact the shore or further signal for help. Alvarenga had succeeded in contacting his boss, but without a way to pinpoint the boat's location, it would be hard enough to find them even if it wasn’t for the storm, and the waves carrying them off course. Both of them were frantically using their hands to scoop water out of the boat, or ‘bailing out’ the skiff. All the while, Alvarenga and Córdoba were screaming at each other, spending hours and hours battling against the water getting aboard the boat and threatening to sink it. The storm lasted for five whole days,",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 140,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

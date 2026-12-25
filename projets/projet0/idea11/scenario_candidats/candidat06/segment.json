@@ -1,0 +1,39 @@
+{
+  "rang": 6,
+  "score": 0.617,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But then you notice something. Your neighbors are panicking over empty shelves, and people have started to barter. They have no idea how to get by. You do. You can ration, catch dinner, and collect rain. For the first time, you're the richest person on the street."
+  },
+  "video_id": "xkfQSYvUzSw",
+  "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+  "url_video": "https://www.youtube.com/watch?v=xkfQSYvUzSw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xkfQSYvUzSw&t=3736s",
+  "dossier_drive": "fudev600/lexiax-xkfqsyvuzsw-src",
+  "segment_id": 60,
+  "debut": 3736.28,
+  "fin": 3792.0,
+  "duree_s": 55.72,
+  "temps_estime": true,
+  "titre": "Wealth changes the people around you",
+  "resume": "The first reason being a billionaire is bad: a Boston College survey of the ultra rich shows wealth affects relationships, breeding suspicion of friends, coworkers and family. Some firms even employ psychiatrists for wealthy clients.",
+  "mots_cles": [
+    "downsides of being a billionaire",
+    "trust",
+    "fake friends",
+    "Boston College survey",
+    "relationships",
+    "opportunists"
+  ],
+  "texte": "who wouldn't want a billion dollars honestly you might not want a billion dollars once you hear why being a billionaire actually sucks first and this should be the most obvious wealth might not necessarily change you but it definitely changes the people around you in the survey of the ultra Rich conducted by Boston College respondents claimed that their personal relationships were directly impacted by their wealth and how much of it they spread as one person put it I started to wonder how many people we know would cut us off if they didn't think they could get something from us co-workers friends even family members all become suspicious characters to a billionaire how much of their affection and attention is the real thing it's why people such is Presidents adopt a No New Friends rule after attaining higher office like the mega wealthy the mega famous and mega visible are prime targets for opportunists from every corner One Financial firm even has psychiatrists on staff specifically to address wealthy clients issues with family members",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 111,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

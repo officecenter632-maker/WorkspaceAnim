@@ -1,0 +1,39 @@
+{
+  "rang": 4,
+  "score": 0.5462,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "uNW642RYINI",
+  "titre_video": "How to Defend Earth Against an Alien Invasion",
+  "url_video": "https://www.youtube.com/watch?v=uNW642RYINI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=uNW642RYINI&t=60s",
+  "dossier_drive": "fudev100/lexiax-unw642ryini-src",
+  "segment_id": 4,
+  "debut": 60.56,
+  "fin": 69.96,
+  "duree_s": 9.4,
+  "temps_estime": false,
+  "titre": "The President is woken by news of alien ships",
+  "resume": "The President's phone rings late at night: NASA has detected alien ships heading to Earth that do not look friendly. The question becomes what to do now.",
+  "mots_cles": [
+    "President",
+    "NASA",
+    "alien ships",
+    "hostile aliens",
+    "late night call",
+    "detection"
+  ],
+  "texte": "So, the President's phone rings late one night, waking him from his sleep. NASA has discovered alien ships en route to earth and they don't look friendly. What now?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 18,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

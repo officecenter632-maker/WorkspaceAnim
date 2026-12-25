@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.5178,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "892aL1vxhrU",
+  "titre_video": "Downfall of Panera Bread - Why Nobody Eats Here Anymore",
+  "url_video": "https://www.youtube.com/watch?v=892aL1vxhrU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=892aL1vxhrU&t=634s",
+  "dossier_drive": "fudev300/lexiax-892al1vxhru-src",
+  "segment_id": 15,
+  "debut": 634.26,
+  "fin": 660.48,
+  "duree_s": 26.22,
+  "temps_estime": true,
+  "titre": "Quality complaints compared to other fast food",
+  "resume": "Declining quality is not necessarily fatal for a fast food chain: McDonald's, White Castle and Taco Bell are the butt of jokes about quality yet survive. People forgive fast food that is comforting and fast at a reasonable price.",
+  "mots_cles": [
+    "food quality",
+    "McDonald's",
+    "White Castle",
+    "Taco Bell",
+    "fast food jokes",
+    "comfort food",
+    "forgiving customers",
+    "cheap and fast"
+  ],
+  "texte": "Increasingly, people are saying Panera just isn't good anymore. Now, granted, this isn't a death blow for a fast food chain. McDonald's and White Castle have been the butt of jokes for years about their quality. Taco Bell has a whole meme about the gastrointestinal distress it causes. They're not supposed to be fine dining, but they're supposed to be satisfying when you need something fast and cheap. As long as a fast food place is offering something comforting at a reasonable price, people will be forgiving.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 52,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

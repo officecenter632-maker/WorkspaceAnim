@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5887,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "JLMV_A-1aaE",
+  "titre_video": "What Happens When You Drink Alcohol on an Empty Stomach?",
+  "url_video": "https://www.youtube.com/watch?v=JLMV_A-1aaE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=JLMV_A-1aaE&t=180s",
+  "dossier_drive": "fudev300/lexiax-jlmv-a-1aae-src",
+  "segment_id": 8,
+  "debut": 180.32,
+  "fin": 192.02,
+  "duree_s": 11.7,
+  "temps_estime": false,
+  "titre": "Effect of empty stomach drinking on the body's organs",
+  "resume": "Says the downside of empty stomach drinking is not just behavioral but physical. With food present, alcohol trickles into the liver, digestive system and kidneys instead of hitting them like a tidal wave.",
+  "mots_cles": [
+    "liver",
+    "kidneys",
+    "digestive system",
+    "organ damage",
+    "empty stomach",
+    "food slows alcohol",
+    "tidal wave",
+    "body effects"
+  ],
+  "texte": "The downside to empty stomach drinking is not only the effects it may have on your actions, but also your body. With food inside of you, the booze will drip into your liver, digestive system, and kidneys, rather than hit them like a tidal wave.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 24,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

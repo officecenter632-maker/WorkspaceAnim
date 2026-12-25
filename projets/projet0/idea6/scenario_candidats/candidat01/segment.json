@@ -1,0 +1,40 @@
+{
+  "rang": 1,
+  "score": 0.6932,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "To stay sane, you talk about home. The first thing you'll eat: a huge, juicy burger. Then a soft bed, a hot shower, and never looking at a fish again. You've got savings. You're going to be fine."
+  },
+  "video_id": "YHMkHCpDRXI",
+  "titre_video": "Do This If You Are Attacked By a Lion",
+  "url_video": "https://www.youtube.com/watch?v=YHMkHCpDRXI",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=YHMkHCpDRXI&t=506s",
+  "dossier_drive": "fudev100/lexiax-yhmkhcpdrxi-src",
+  "segment_id": 20,
+  "debut": 506.1,
+  "fin": 528.74,
+  "duree_s": 22.64,
+  "temps_estime": false,
+  "titre": "Conclusion: stay home and subscribe to The Infographics Show",
+  "resume": "Because it is confusing to remember which animals to scare off and which not, the joking advice is to stay at home to avoid wild animal attacks altogether. It also invites viewers to subscribe to The Infographics Show for more videos.",
+  "mots_cles": [
+    "conclusion",
+    "stay at home",
+    "scare off animals",
+    "The Infographics Show",
+    "subscribe",
+    "wild animal attacks",
+    "joke"
+  ],
+  "texte": "It can be confusing to remember which animals you should try to scare off and which you shouldn't, so your best bet to avoid a wild animal attack altogether is to stay at home and subscribe to The Infographics Show for more great videos!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 45,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

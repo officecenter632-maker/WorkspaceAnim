@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5151,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "LNpF_PKJUb0",
+  "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+  "url_video": "https://www.youtube.com/watch?v=LNpF_PKJUb0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LNpF_PKJUb0&t=197s",
+  "dossier_drive": "fudev600/lexiax-lnpf-pkjub0-src",
+  "segment_id": 7,
+  "debut": 197.32,
+  "fin": 229.39,
+  "duree_s": 32.07,
+  "temps_estime": false,
+  "titre": "Screens and license plate recognition at the drive-thru",
+  "resume": "Some chains use bright screens showing many options to customers. Drive-through technology can recognize a license plate, recall past orders and flash up items like super-sized meals or milkshakes. A person quoted by the New York Times says these technologies make moderation hard.",
+  "mots_cles": [
+    "drive-through",
+    "license plate recognition",
+    "technology",
+    "screens",
+    "order history",
+    "super-size",
+    "milkshake",
+    "moderation"
+  ],
+  "texte": "It’s not just the spoken word, either. Lately, some fast-food restaurants have invested in technology that shows customers many other options on a bright screen stationed in front of where they are standing. If you are visiting a drive-through restaurant, new technology can now recognize your license plate and quickly understand what you ordered in the past. That way, the company can know what options to flash up in front of you. It will know if you are partial to super-sizing meals or buying a milkshake. As one person told the New York Times, “These sorts of technologies are making it hard for people to just find some reasonable moderation.”",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

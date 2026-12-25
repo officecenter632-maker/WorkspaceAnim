@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "It all started with a simple fishing trip. Then a storm rolls in, your engine dies, your radio goes silent, and the coast is gone. No sail. No oars. No way to tell anyone where you are."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.7072,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 5,
+      "debut": 238.44,
+      "fin": 301.84,
+      "titre": "The storm drives them off course and the engine dies",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6734,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 6,
+      "debut": 301.84,
+      "fin": 361.92,
+      "titre": "Adrift with no sails, oars or anchor, and a last radio call",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6405,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 209,
+      "debut": 10577.04,
+      "fin": 10652.64,
+      "titre": "Stranded in the Gulf Stream with no rescue beacon",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6323,
+      "video_id": "np1LNKQQHhY",
+      "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+      "segment_id": 6,
+      "debut": 230.96,
+      "fin": 288.25,
+      "titre": "Stranded far from land: the plan to sail to the Doldrums",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6304,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 154,
+      "debut": 7559.6,
+      "fin": 7603.44,
+      "titre": "Ships pass by and Callahan is rescued on day 76",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6252,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 149,
+      "debut": 7278.44,
+      "fin": 7318.4,
+      "titre": "Intro: being stranded alone at sea",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6228,
+      "video_id": "gMgXiGKVdsQ",
+      "titre_video": "I Was Attacked By A Shark",
+      "segment_id": 3,
+      "debut": 72.67,
+      "fin": 104.53,
+      "titre": "Ignoring the danger and hunting for remote surf breaks",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6143,
+      "video_id": "mhdat7cu5s0",
+      "titre_video": "I Was Lost At Sea For 76 Days With Sharks Circling",
+      "segment_id": 1,
+      "debut": 0.0,
+      "fin": 37.08,
+      "titre": "Sailing alone and slim survival odds",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6093,
+      "video_id": "mhdat7cu5s0",
+      "titre_video": "I Was Lost At Sea For 76 Days With Sharks Circling",
+      "segment_id": 11,
+      "debut": 278.63,
+      "fin": 313.03,
+      "titre": "Missed ships, depression and storms",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.6078,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 7,
+      "debut": 361.92,
+      "fin": 431.76,
+      "titre": "Dumping the catch and five days of bailing",
+      "frames": true
+    }
+  ]
+}

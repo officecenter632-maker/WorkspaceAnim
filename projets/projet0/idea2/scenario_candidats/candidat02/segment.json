@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.6734,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "It all started with a simple fishing trip. Then a storm rolls in, your engine dies, your radio goes silent, and the coast is gone. No sail. No oars. No way to tell anyone where you are."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=301s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 6,
+  "debut": 301.84,
+  "fin": 361.92,
+  "duree_s": 60.08,
+  "temps_estime": false,
+  "titre": "Adrift with no sails, oars or anchor, and a last radio call",
+  "resume": "Without sails, oars or anchor, the skiff drifts through the storm while the dead motor unbalances it and throws nets, equipment and electronics overboard. Alvarenga grabs the two-way radio and manages a brief distress call to his employer before the battery dies.",
+  "mots_cles": [
+    "drifting",
+    "distress call",
+    "two-way radio",
+    "dead outboard motor",
+    "weight distribution",
+    "lost equipment",
+    "storm",
+    "employer"
+  ],
+  "texte": "Carried by the furious tides, the boat started to drift. Aboard a tiny vessel with no sails, no oars, and no anchor, Alvarenga and his rookie shipmate were lost in the open ocean. Within hours of losing the skiff’s single outboard motor, the huge, relentless storm hammered down on them from above. It caused massive swells in the water, causing the boat to lurch violently up and down, enough to make even a seasoned seaman sick to his stomach. What’s worse, even though the motor had died, it was still affixed to the back of the skiff. Deadweight, and heavy at that, which started to throw off the weight distribution across the entire boat. It started spinning around uncontrollably, hurling much of Alvarenga’s fishing nets and other equipment overboard. The few portable electronics aboard the skiff were thrown into the water or damaged beyond use, but thinking quickly, Alvarenga grabbed the two-way radio and made a distress call to his employer. He had seconds to get through to someone back on the shore, alerting them that he and Córdoba desperately needed help, right before the radio’s battery died, rendering it useless.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 120,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

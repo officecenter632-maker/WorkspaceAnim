@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.6229,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "To stay sane, you talk about home. The first thing you'll eat: a huge, juicy burger. Then a soft bed, a hot shower, and never looking at a fish again. You've got savings. You're going to be fine."
+  },
+  "video_id": "ZjozDAryWs0",
+  "titre_video": "Inside America's First Permanent Moon Base",
+  "url_video": "https://www.youtube.com/watch?v=ZjozDAryWs0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ZjozDAryWs0&t=1395s",
+  "dossier_drive": "fudev100/lexiax-zjozdaryws0-src",
+  "segment_id": 42,
+  "debut": 1395.04,
+  "fin": 1430.08,
+  "duree_s": 35.04,
+  "temps_estime": false,
+  "titre": "Food, recycled water and the psychology of isolation",
+  "resume": "Food is much better than in the Apollo era with hundreds of meal options, though none fresh, and hydroponic lettuce acts as a morale strategy. Water is thoroughly recycled, probably from your own urine, and the real adversary is isolation with a social circle of just 2 to 6 people.",
+  "mots_cles": [
+    "lunar food",
+    "hydroponic lettuce",
+    "recycled urine",
+    "molecularly purified",
+    "isolation",
+    "psychological challenge",
+    "morale",
+    "small crew"
+  ],
+  "texte": "Food is vastly better than the Apollo era, though “better” remains relative. Hundreds of meal options will be available, though none of them fresh. Hydroponic lettuce becomes less a vegetable and more a morale strategy. And the water? It’s recycled…thoroughly…repeatedly…probably from your own urine. Astronauts learn to appreciate phrases like “molecularly purified.” Living on the moon would be a psychological gauntlet. Isolation would be the real adversary, with a social circle of just 2 to 6 humans. But ask anyone involved, and the complaints about food, the regolith, and the solar flares will seem inconsequential.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 70,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

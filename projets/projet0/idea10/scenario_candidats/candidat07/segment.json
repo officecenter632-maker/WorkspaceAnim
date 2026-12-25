@@ -1,0 +1,40 @@
+{
+  "rang": 7,
+  "score": 0.6219,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "You run to the bank. There's a line around the block and a sign promising that your deposits are safe. And they are. Every single dollar is still there. It just isn't worth much anymore."
+  },
+  "video_id": "44JXLX7wRDQ",
+  "titre_video": "Gamers Just Forced the EU to STOP THIS",
+  "url_video": "https://www.youtube.com/watch?v=44JXLX7wRDQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=44JXLX7wRDQ&t=101s",
+  "dossier_drive": "fudev500/lexiax-44jxlx7wrdq-src",
+  "segment_id": 4,
+  "debut": 101.52,
+  "fin": 144.64,
+  "duree_s": 43.12,
+  "temps_estime": false,
+  "titre": "A dangerous precedent for gaming",
+  "resume": "Beyond scamming customers out of $60 to $80, the shutdown sets a dangerous precedent. Reddit reactions and an Engadget quote compare it to streaming services removing series and studios deleting movies for tax write-offs, raising fears of a slippery slope.",
+  "mots_cles": [
+    "precedent",
+    "Reddit reaction",
+    "Engadget",
+    "streaming removal",
+    "tax write-off",
+    "consumer ownership",
+    "slippery slope"
+  ],
+  "texte": "But this is more than a company with a questionable history scamming their customers out of $60 to $80 apiece. It’s an extremely dangerous precedent to set for the entire gaming industry. One fan on reddit said, “This was the saddest and most ruthless decision I've ever seen in gaming history.” Another called it “abhorrent behavior that needs to stop being legal.” And as Engadget put it, it’s a reminder that we as consumers own nothing. We’re living in a world where streaming services can just remove a beloved series because it’s taking too much attention away from their expensive new releases.. Or a studio executive can snap his fingers and make a movie disappear for a tax write-off. Could a move like this push video games down the same slippery slope?",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 86,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

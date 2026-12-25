@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.601,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "You just spent four hundred days alone on the ocean. You ate raw fish, drank rain, and told your deepest secrets to a seabird. When you finally get home, at least you've got forty thousand dollars waiting in the bank. Yeah... about that."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=1145s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 19,
+  "debut": 1145.88,
+  "fin": 1217.92,
+  "duree_s": 72.04,
+  "temps_estime": false,
+  "titre": "Alone with the corpse and the burial at sea",
+  "resume": "Alvarenga keeps Córdoba's body propped at the bow for days, talking to it and contemplating giving up. Fearing he is going insane, he slips the withered body into the ocean after about six days and faces the rest alone.",
+  "mots_cles": [
+    "corpse",
+    "talking to the dead",
+    "insanity",
+    "burial at sea",
+    "loneliness",
+    "giving up",
+    "Córdoba",
+    "grief"
+  ],
+  "texte": "Alvarenga kept his promise. For four days after Córdoba died, the remaining fisherman contemplated just giving in. Left alone, he kept his now dead shipmate’s corpse propped up at the bow of the fishing skiff and began to talk to it, as if Córdoba was still alive. As the body started to turn purple, he asked what death was like, hoping that it was peaceful. He contemplated why both of them hadn’t died, why he was continuing to suffer alone, lost in the endless ocean. He remembered how Córdoba had been earlier in their journey, how the younger man was hysterically crying about his mother, how they would talk about all the foods they missed from their lives on land. In his dying hours, all of the pain and suffering from starvation had faded, and the younger man’s death had ended his agony. Alvarenga spent six days having a one-sided conversation with Córdoba. But soon he realized that he’d been speaking aloud to a dead man, and worried that he was starting to go insane. So, Alvarenga decided that, for the sake of his own sanity, he had to get rid of Córdoba. The remains were thin, his frame wiry due to starvation and withered under the heat from the sun. Effortlessly, Alvarenga carried the body to the edge of the skiff and slipped it into the ocean. Now, he was facing the rest of his hellish journey with nobody to talk to.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 144,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

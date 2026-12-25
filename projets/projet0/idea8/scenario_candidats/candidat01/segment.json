@@ -1,0 +1,42 @@
+{
+  "rang": 1,
+  "score": 0.6073,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "LNpF_PKJUb0",
+  "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+  "url_video": "https://www.youtube.com/watch?v=LNpF_PKJUb0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LNpF_PKJUb0&t=145s",
+  "dossier_drive": "fudev600/lexiax-lnpf-pkjub0-src",
+  "segment_id": 6,
+  "debut": 145.45,
+  "fin": 197.32,
+  "duree_s": 51.87,
+  "temps_estime": false,
+  "titre": "7. Upselling: Do you want fries with that?",
+  "resume": "Studies show that when less effort goes into ordering, people make worse choices, and being asked to upsize makes customers feel less guilty because responsibility shifts to the seller. Sources say McDonald's made an extra $28 million in one year from upsizing, and the New York Times noted the company already knows the answer when it asks about fries.",
+  "mots_cles": [
+    "upselling",
+    "upsizing",
+    "fries",
+    "McDonald's",
+    "$28 million",
+    "New York Times",
+    "guilt",
+    "manipulation",
+    "ordering"
+  ],
+  "texte": "7. They know how our minds work Studies have shown that when less energy is put into ordering food we will make worse choices. Basically, it is less likely you’d go for a large fries if the server didn’t ask you if you’d like to boost the size of your meal. In fact, you might not go for the fries at all if someone didn’t ask you, “Do you want fries with that?” Scientists believe that we feel less guilty when someone asks us to order a bit more since there is less responsibility on the buyer. They’re not asking you out of curiosity. They’re manipulating you. When we say ‘you’ we mean of course the company, not the server. It works, too. Some sources say in one year McDonald’s made an extra $28 million in revenue just from upsizing its products for people. As a consumer, you might go into a place with the best intentions of not eating too much, but as soon as you are asked if you want more, you will get more. As the New York Times once wrote, when McDonald’s asks you if you want fries with that it already knows the answer.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 104,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

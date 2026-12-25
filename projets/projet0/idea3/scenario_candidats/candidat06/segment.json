@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.6096,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "mDYmd55L-bE",
+  "titre_video": "Every Drug Used in World War II in 12 Minutes",
+  "url_video": "https://www.youtube.com/watch?v=mDYmd55L-bE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=mDYmd55L-bE&t=127s",
+  "dossier_drive": "fudev500/lexiax-mdymd55l-be-src",
+  "segment_id": 5,
+  "debut": 127.01,
+  "fin": 154.95,
+  "duree_s": 27.94,
+  "temps_estime": true,
+  "titre": "Alcohol in the jungle: dehydration, heatstroke and drunken patrols",
+  "resume": "In Burma's heat alcohol worsened dehydration and heatstroke, and drunken patrols were easy to ambush. Enemy forces exploited rum-filled naps and eliminated whiskey watches, and the brief courage destroyed accuracy.",
+  "mots_cles": [
+    "alcohol",
+    "Burma",
+    "jungle",
+    "dehydration",
+    "heatstroke",
+    "drunken patrols",
+    "ambush",
+    "accuracy"
+  ],
+  "texte": "But, alcohol made the jungle conditions even more dangerous. In Burma's extreme heat, it worsened [music] dehydration and contributed to additional cases of heatstroke, a rookie mistake for anyone operating in that climate. And [music] drunken patrols crashing through the jungle were never going to take anyone by surprise. >> [music] >> Enemy forces learned to exploit the pattern, launching charges during rum-filled naps, and enemy spotters eliminated whiskey watches easily. Alcohol could offer a brief surge of courage, but it absolutely destroyed accuracy.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 55,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

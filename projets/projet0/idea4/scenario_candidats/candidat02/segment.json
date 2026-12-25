@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.6382,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=642s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 11,
+  "debut": 642.92,
+  "fin": 766.84,
+  "duree_s": 123.92,
+  "temps_estime": false,
+  "titre": "Surviving on turtles, small sharks and urine",
+  "resume": "With water solved, they need food. Alvarenga catches sea turtles and small sharks by hand; they drink turtle blood, eat the raw meat and shark livers rich in fish oils, and sometimes drink their own urine when rain or blood runs short.",
+  "mots_cles": [
+    "sea turtles",
+    "turtle blood",
+    "shark livers",
+    "raw shark meat",
+    "urine",
+    "scavenging food",
+    "hand fishing",
+    "survival diet"
+  ],
+  "texte": "Although Alvarenga and Córdoba were still stranded at sea, they could now collect drinking water whenever it rained. But being able to save up rainwater had only marginally improved their chances of survival. Neither of them would live long without food, even if they did now have a way to stay hydrated. With their time at sea gradually getting longer, and no sign of a rescue on its way to save them, the two were soon forced to scavenge food from any sources that presented themselves, no matter how unappealing. Occasionally they were able to salvage saltwater-sodden bits of food along with the plastic refuse they found floating in the water. Other times, they had to get… let’s call it ‘creative’. Over the first month, the two men managed to catch turtles with their bare hands. They were still relatively close to shore, albeit off course and not close enough to see land. But the area they were adrift in had several groups of sea turtles swimming through it, and with no other options, Alvarenga and Córdoba had to take what little food they could get their hands on. Alvarenga would snatch turtles out from the water when they were close enough to the skiff, bringing them aboard so he could kill them. As he did, he’d have Córdoba collect up the turtle’s blood inside some of the empty plastic bottles they’d retrieved. This wasn’t to conduct some bizarre, maritime sacrificial ritual, to appease some dark ocean god to save them. No, both men would drink bottles of turtle blood. As vile as the metallic liquid tasted, it did both of them some good. The blood gave the pair of them enough energy to then cook up the turtles’ meat to feed themselves. While they were still near the shore, there were also plenty of small sharks, which of course Alvarenga was an expert at catching. Even without his nets and other fishing gear, he would wait until one swam up next to the boat. He kept an eye out for the smaller sharks, anything that was less than two to three feet in length, and once one started to follow them, Alvarenga would quickly reach into the water and grab it by its rear fin. Bringing their catch aboard, the two men wouldn’t just eat the unappealing raw shark meat, but they would also make sure to eat the sharks’ livers too. These were full of healthy fish oils and enough nutrition to sustain them. Thanks to their absurd diet of sea turtle meat and shark livers, all washed down with rain water or turtle blood, the two stranded men were able to stay alive for a little longer. On some occasions though, both Alvarenga and Córdoba were forced to collect and drink their own urine to survive, when there hadn’t been enough rainfall, or when they’d run low on turtle blood.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 248,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

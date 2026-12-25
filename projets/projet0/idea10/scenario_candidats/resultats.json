@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "You run to the bank. There's a line around the block and a sign promising that your deposits are safe. And they are. Every single dollar is still there. It just isn't worth much anymore."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6514,
+      "video_id": "9ymiq0AqFT8",
+      "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+      "segment_id": 4,
+      "debut": 96.48,
+      "fin": 113.12,
+      "titre": "Can the government run out of money? Trust in the dollar",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.6491,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 1,
+      "debut": 0.0,
+      "fin": 47.36,
+      "titre": "Cash savings lose value: the $10,000 example",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6441,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 9,
+      "debut": 320.72,
+      "fin": 361.04,
+      "titre": "Cash is the asset with no way to adjust",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6399,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 18,
+      "debut": 717.12,
+      "fin": 751.2,
+      "titre": "Americans rarely switch banks, even for free",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6315,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 22,
+      "debut": 855.28,
+      "fin": 891.6,
+      "titre": "Money left alone is not protected",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6298,
+      "video_id": "gyOq0MrPJTc",
+      "titre_video": "What Happens if Social Security Runs Out and You Can't Retire",
+      "segment_id": 22,
+      "debut": 534.48,
+      "fin": 563.2,
+      "titre": "History of the safety net and where to keep your cash",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.6219,
+      "video_id": "44JXLX7wRDQ",
+      "titre_video": "Gamers Just Forced the EU to STOP THIS",
+      "segment_id": 4,
+      "debut": 101.52,
+      "fin": 144.64,
+      "titre": "A dangerous precedent for gaming",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.6168,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 15,
+      "debut": 584.32,
+      "fin": 614.48,
+      "titre": "The emergency plan worked, then inflation sent the bill",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.6132,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 7,
+      "debut": 241.2,
+      "fin": 266.8,
+      "titre": "Liquidity and the emergency fund are rational",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.6112,
+      "video_id": "vUYR5zv6gqU",
+      "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+      "segment_id": 5,
+      "debut": 147.2,
+      "fin": 172.56,
+      "titre": "Why the losses don't feel like losses",
+      "frames": true
+    }
+  ]
+}

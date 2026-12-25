@@ -1,0 +1,39 @@
+{
+  "rang": 3,
+  "score": 0.6399,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "To stay sane, you talk about home. The first thing you'll eat: a huge, juicy burger. Then a soft bed, a hot shower, and never looking at a fish again. You've got savings. You're going to be fine."
+  },
+  "video_id": "JLMV_A-1aaE",
+  "titre_video": "What Happens When You Drink Alcohol on an Empty Stomach?",
+  "url_video": "https://www.youtube.com/watch?v=JLMV_A-1aaE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=JLMV_A-1aaE&t=318s",
+  "dossier_drive": "fudev300/lexiax-jlmv-a-1aae-src",
+  "segment_id": 14,
+  "debut": 318.0,
+  "fin": 325.68,
+  "duree_s": 7.68,
+  "temps_estime": false,
+  "titre": "Conclusion: always eat before drinking",
+  "resume": "Concludes that anyone who is going to drink should always eat first. It is better for the body and could keep you from going haywire.",
+  "mots_cles": [
+    "conclusion",
+    "always eat before drinking",
+    "better for your body",
+    "avoid going haywire",
+    "summary",
+    "drinking advice"
+  ],
+  "texte": "In conclusion, if you are going to drink, always eat before you do so. It’s not only better for your body, but could prevent you from going haywire.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 16,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

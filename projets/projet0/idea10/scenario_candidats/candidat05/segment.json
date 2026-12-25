@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.6315,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "You run to the bank. There's a line around the block and a sign promising that your deposits are safe. And they are. Every single dollar is still there. It just isn't worth much anymore."
+  },
+  "video_id": "vUYR5zv6gqU",
+  "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+  "url_video": "https://www.youtube.com/watch?v=vUYR5zv6gqU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vUYR5zv6gqU&t=855s",
+  "dossier_drive": "fudev200/lexiax-vuyr5zv6gqu-src",
+  "segment_id": 22,
+  "debut": 855.28,
+  "fin": 891.6,
+  "duree_s": 36.32,
+  "temps_estime": false,
+  "titre": "Money left alone is not protected",
+  "resume": "Inflation is a slow leak hidden by a growing balance, and escheatment is a disappearance into a government database. Both rest on the same mistake of assuming idle money is safe; the most dangerous thing is not paying attention to it.",
+  "mots_cles": [
+    "inflation",
+    "escheatment",
+    "money management",
+    "complacency",
+    "conclusion",
+    "idle money",
+    "active management"
+  ],
+  "texte": "Cash losing value to inflation is a slow leak nobody notices because the number on the screen keeps getting bigger. An account escheated to the state disappears in a completely different way. The balance disappears, replaced by a record sitting in a government database you probably never knew you needed to search. The threats are different, but the mistake is the same: assuming money left alone is automatically protected. It isn’t. Money that nobody actively manages is under threat from inflation shrinking its value or inactivity rules that take it away entirely. The most dangerous thing you can do with your money isn’t spending it. It’s not paying attention to it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 73,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

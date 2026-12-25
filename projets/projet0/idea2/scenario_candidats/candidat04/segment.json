@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.6323,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "It all started with a simple fishing trip. Then a storm rolls in, your engine dies, your radio goes silent, and the coast is gone. No sail. No oars. No way to tell anyone where you are."
+  },
+  "video_id": "np1LNKQQHhY",
+  "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+  "url_video": "https://www.youtube.com/watch?v=np1LNKQQHhY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=np1LNKQQHhY&t=230s",
+  "dossier_drive": "fudev800/lexiax-np1lnkqqhhy-src",
+  "segment_id": 6,
+  "debut": 230.96,
+  "fin": 288.25,
+  "duree_s": 57.29,
+  "temps_estime": false,
+  "titre": "Stranded far from land: the plan to sail to the Doldrums",
+  "resume": "Caught in a strong current, over 1,000 miles from South America and far from shipping lanes, with little water and nobody aware they were lost, the family had slim rescue chances. Dougal and Douglas decided to head 400 miles north to the Doldrums for rain, then toward the shipping lanes to Australia and New Zealand.",
+  "mots_cles": [
+    "Doldrums",
+    "ocean current",
+    "shipping lanes",
+    "rescue chances",
+    "water shortage",
+    "trade winds",
+    "navigation plan",
+    "lost at sea"
+  ],
+  "texte": "Things were looking grim for the family. They were caught in a strong current; it was nearly impossible to row the 200 miles (322 km) back to the Galapagos Islands. They were over 1,000 miles (1609 km) northeast of the coast of South America and over 2,000 miles (3208 km) west of their original destination the Marquesas Islands. They weren’t adrift near any shipping lanes so their chances of been sighted and rescued were slim. Even with extreme rationing, their water wouldn’t last long. Worse yet, no one knew that their boat had sank and that they were lost at sea. Rather than sailing towards land, Dougal and Douglas came up with the idea of sailing north 400 miles (644 km) to an area of the ocean where the northern and southern trade winds collide called the Doldrums. The Doldrums are known for their calm water and mild surface winds; it also frequently rained there. The Robertstons would have fresh water. After the Doldrums, they would assess where to go next, but would probably try to sail towards America. This route would take them through the shipping lanes that go to Australia and New Zealand from America, increasing their chances of rescue.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 115,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

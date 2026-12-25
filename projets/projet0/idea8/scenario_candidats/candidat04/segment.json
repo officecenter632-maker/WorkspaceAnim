@@ -1,0 +1,39 @@
+{
+  "rang": 4,
+  "score": 0.5338,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "LNpF_PKJUb0",
+  "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+  "url_video": "https://www.youtube.com/watch?v=LNpF_PKJUb0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LNpF_PKJUb0&t=303s",
+  "dossier_drive": "fudev600/lexiax-lnpf-pkjub0-src",
+  "segment_id": 10,
+  "debut": 303.46,
+  "fin": 320.9,
+  "duree_s": 17.44,
+  "temps_estime": false,
+  "titre": "The era of the mega-burger and the value instinct",
+  "resume": "Giant meals did not exist in the past and we now live in an era of the mega-burger. If one restaurant offers a bigger burger than another at the same price, people choose it because not getting a good deal feels painful.",
+  "mots_cles": [
+    "mega-burger",
+    "giant meals",
+    "value option",
+    "bigger burger",
+    "good deal",
+    "price comparison"
+  ],
+  "texte": "Back in the day, there was no such thing as these giant meals. We are living in an era of the mega-burger. The thing is, we are suckers for punishment. If restaurant A offers a bigger burger than restaurant B and they cost the same, we generally go for the value option. Remember it’s painful to not feel we have gotten a good deal.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 35,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

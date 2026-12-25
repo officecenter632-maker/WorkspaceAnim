@@ -1,0 +1,42 @@
+{
+  "rang": 10,
+  "score": 0.5999,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "video_id": "pEeAAyIFf8Y",
+  "titre_video": "How Poland is Becoming Europe's Next Military Superpower",
+  "url_video": "https://www.youtube.com/watch?v=pEeAAyIFf8Y",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=pEeAAyIFf8Y&t=408s",
+  "dossier_drive": "fudev700/lexiax-peeaayiff8y-src",
+  "segment_id": 10,
+  "debut": 408.82,
+  "fin": 488.86,
+  "duree_s": 80.04,
+  "temps_estime": false,
+  "titre": "1981 hunger protests and martial law",
+  "resume": "In 1981 Poland was at the bottom of the crisis: corrupt police and officials, buses idle for lack of tires, rationed meat, and marches with skull-and-fork banners and slogans such as being tired of hunger. The New York Times reported anger over food spreading, and the government responded with martial law, blaming strikes.",
+  "mots_cles": [
+    "1981",
+    "food protests",
+    "martial law",
+    "Rzeczpospolita",
+    "New York Times",
+    "rationing",
+    "corruption",
+    "hunger",
+    "Warsaw buses"
+  ],
+  "texte": "Economic experts often talk about how GDP doesn’t always tell the full story of how well people live, and that’s correct, but in 1981, Poland was indeed an economic tragedy. People struggled to buy the most basic necessities, the Police were highly corrupt, as were most other officials, and the regular working person didn’t have much hope. The Rzeczpospolita Daily newspaper wrote that in the summer of 1981, Poland was at the “bottom of the crisis,” stating that Warsaw was so poor that the buses couldn’t run because there wasn’t enough money to replace tires. As food was rationed and people could buy just a few pounds of meat per month, citizens took to the streets flying banners that showed a black skull with a knife and fork crossed below. People shouted in unison, “We are tired of being hungry!” “We are tired of queueing!” We demand life on the level of a civilized country!” The New York Times wrote on July 30, 1981, that “ANGER OVER FOOD SPREADS IN POLAND” and that there was a “new wave of unrest” as people called out that they were hungry; they wanted bread; they wanted meat. They said they’d had enough of lies and threatened that “the Hungry Will Eat the Authorities.” The government responded by implementing martial law, blaming the food shortages on strikes. While not the response the protestors were looking for, in some ways, this was a slight improvement, since in the decades earlier, being part of a protest might have meant torture and a bullet in the back.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 160,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

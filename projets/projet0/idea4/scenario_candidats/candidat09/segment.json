@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.6012,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=10872s",
+  "dossier_drive": "fudev900/lexiax-n8xapsjmjza-src",
+  "segment_id": 214,
+  "debut": 10872.72,
+  "fin": 10964.17,
+  "duree_s": 91.45,
+  "temps_estime": false,
+  "titre": "Cannibalism considered; a prayer and burial at sea",
+  "resume": "Starving, the two consider cannibalism but decide Meg is too infected to eat. They remove her jewelry, Deborah recites Psalm 23, and they push her body overboard to the waiting sharks.",
+  "mots_cles": [
+    "cannibalism",
+    "survival cannibalism",
+    "Psalm 23",
+    "burial at sea",
+    "Meg's body",
+    "infected body",
+    "starvation",
+    "taboo"
+  ],
+  "texte": "starving, and both are intimately familiar with the stories of sailors committing cannibalism in order to survive. It's a bonafide taboo of the worst kind. But a stranded sailor lost at sea is always forgiven for committing what to many is the most horrific act imaginable, eating human flesh. Brad begins to consider how to best begin to eat me. But Deborah warns him. Me is too infected to eat. Her body is still boiling with an outofcrol infection that's now consuming it from the inside out. Despite their starvation, eating Mag could prove fatal. But they can't keep the body in the raft with them. The filthy water they have to continuously bail is filled with her bodily fluids, and the smallest nick could see them infected as well. There's just one thing to do. The two remove Me's jewelry in her shirt, hoping to give it to a family member should they survive the ordeal. Then, with grim determination, they move the naked body onto the side of the raft and prepare to push it over. Despite intense dehydration and near delirium, though, the two stop. It doesn't feel right to [music] just dump me over without saying something. So Deborah improvises and she recites the Lord's Prayer in Psalm 23. Thou preparest the table before me in the presence of mine enemies. Thou [music] anointest my head with oil. My cup runth over. Surely goodness and mercy shall follow me all the days of my life, and I will dwell in the house of the Lord forever. [music] And with a splash, they push Mag's body overboard. The sharks were waiting. Physically, mentally, and emotionally exhausted, the two simply roll back over to the edge of the raft and settle into the murky bottom. They close their eyes and drift off to sleep as the sharks devour their dead friend. Dawn breaks on",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 183,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

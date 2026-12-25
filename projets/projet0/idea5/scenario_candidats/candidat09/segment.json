@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.5172,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "5sjaZdr4cEQ",
+  "titre_video": "Apollo 13 Space Mission Disaster (Hour by Hour)",
+  "url_video": "https://www.youtube.com/watch?v=5sjaZdr4cEQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=5sjaZdr4cEQ&t=325s",
+  "dossier_drive": "fudev200/lexiax-5sjazdr4ceq-src",
+  "segment_id": 9,
+  "debut": 325.48,
+  "fin": 353.75,
+  "duree_s": 28.27,
+  "temps_estime": false,
+  "titre": "Hour 46: bored in space and a false master alarm",
+  "resume": "CapCom Joe Kerwin says the spacecraft is in great shape and they are bored to tears, just before the master alarm sounds. It turns out to be a false alarm and Kerwin jokes about the comforts of home.",
+  "mots_cles": [
+    "Hour 46",
+    "Joe Kerwin",
+    "master alarm",
+    "false alarm",
+    "CapCom",
+    "routine flight",
+    "spacecraft in good shape"
+  ],
+  "texte": "Hour 46 Nothing major is happening right now. At some point, a guy named Joe Kerwin, who’s the main capsule communicator at this point, reports, “The spacecraft is in real good shape as far as we are concerned. We're bored to tears down here.” Just after he says that, the master alarm sounds and scares the hell out of everyone. It’s a false alarm though. The guys then listen to a song as Kerwin winds them up by sarcastically telling them space looks great and that they have “all the comforts of home.”. He is well aware that space travel is extremely uncomfortable.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

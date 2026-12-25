@@ -1,0 +1,39 @@
+{
+  "rang": 10,
+  "score": 0.6463,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "video_id": "9ymiq0AqFT8",
+  "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+  "url_video": "https://www.youtube.com/watch?v=9ymiq0AqFT8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9ymiq0AqFT8&t=314s",
+  "dossier_drive": "fudev800/lexiax-9ymiq0aqft8-src",
+  "segment_id": 11,
+  "debut": 314.24,
+  "fin": 344.88,
+  "duree_s": 30.64,
+  "temps_estime": false,
+  "titre": "Over-printing and creditor reactions",
+  "resume": "New dollars should be printed in line with economic growth. Printing too aggressively makes creditors raise interest rates or sell US debt for more stable currencies, making them less willing to finance the government.",
+  "mots_cles": [
+    "money supply",
+    "economic growth",
+    "creditors",
+    "interest rates",
+    "selling US debt",
+    "debt financing"
+  ],
+  "texte": "The key is to print new dollars in line with steady economic growth, so the money supply matches the real value being created. As long as the economy grows, the U.S. can use freshly printed dollars to cover debts - but if it prints too aggressively, creditors will notice fast and raise interest rates. They may also opt to sell their debt off to third parties in exchange for different, more stable currency. In the end, creditors are left burned and with a sour taste in their mouth when it comes to U.S. debt. This makes them less likely to buy more in the future and thus help the government finance itself.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

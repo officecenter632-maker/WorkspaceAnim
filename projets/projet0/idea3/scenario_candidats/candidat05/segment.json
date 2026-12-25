@@ -1,0 +1,39 @@
+{
+  "rang": 5,
+  "score": 0.6125,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "kRBesT7V5qg",
+  "titre_video": "What Happens If You Get Rabies",
+  "url_video": "https://www.youtube.com/watch?v=kRBesT7V5qg",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=kRBesT7V5qg&t=894s",
+  "dossier_drive": "fudev900/lexiax-krbest7v5qg-src",
+  "segment_id": 30,
+  "debut": 894.32,
+  "fin": 910.74,
+  "duree_s": 16.42,
+  "temps_estime": false,
+  "titre": "Hydrophobia and aerophobia",
+  "resume": "Rabies can produce a fear of water linked to difficulty swallowing, where even thinking of water triggers violent throat spasms. It can also cause aerophobia, with a light breeze provoking painful spasms.",
+  "mots_cles": [
+    "hydrophobia",
+    "fear of water",
+    "aerophobia",
+    "throat spasms",
+    "swallowing",
+    "delirium"
+  ],
+  "texte": "You might develop a fear of water (hydrophobia), a part of the delirium related to a fear of swallowing. Just the thought of water can make the throat convulse in violent spasms. This might also cause you to have a fear of air and wind (aerophobia); a light breeze could cause painful spasms.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 33,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

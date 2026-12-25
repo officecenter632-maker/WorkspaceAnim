@@ -1,0 +1,39 @@
+{
+  "rang": 5,
+  "score": 0.6174,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But then you notice something. Your neighbors are panicking over empty shelves, and people have started to barter. They have no idea how to get by. You do. You can ration, catch dinner, and collect rain. For the first time, you're the richest person on the street."
+  },
+  "video_id": "xkfQSYvUzSw",
+  "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+  "url_video": "https://www.youtube.com/watch?v=xkfQSYvUzSw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xkfQSYvUzSw&t=4292s",
+  "dossier_drive": "fudev600/lexiax-xkfqsyvuzsw-src",
+  "segment_id": 69,
+  "debut": 4292.53,
+  "fin": 4335.53,
+  "duree_s": 43.0,
+  "temps_estime": true,
+  "titre": "Billionaires still worry about money",
+  "resume": "The fifth downside: billionaires worry about keeping, investing and growing their money and know the value of every penny. Bill Gates said he would still pick up a $100 bill.",
+  "mots_cles": [
+    "money worries",
+    "keeping wealth",
+    "Bill Gates",
+    "$100 bill",
+    "Remy Blumenfeld",
+    "value of money"
+  ],
+  "texte": "though it does highlight a problem that you probably don't think billionaires have it's our fifth reason why being a billionaire sucks you worry about money obviously we all worry about money a lot of us because we don't seem to have enough of it but becoming a billionaire doesn't make that go away for one thing people forget that in order to have billions of dollars you have to make billions of dollars and keep making it to quote the producer Remy blumenfield they worry about losing it they worry about how it's invested they worry about the effect it's going to have they also know the value of every penny Bill Gates admitted that despite being worth $75 billion he would still pick up a $100 bill off the street though he says he would then immediately donate it to his foundation",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 86,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

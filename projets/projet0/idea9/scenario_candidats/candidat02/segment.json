@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.6704,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "video_id": "XgqaEf4G0PM",
+  "titre_video": "How Taliban Currency Climbed to the Top of the Global Ranking",
+  "url_video": "https://www.youtube.com/watch?v=XgqaEf4G0PM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XgqaEf4G0PM&t=33s",
+  "dossier_drive": "fudev200/lexiax-xgqaef4g0pm-src",
+  "segment_id": 2,
+  "debut": 33.27,
+  "fin": 71.06,
+  "duree_s": 37.79,
+  "temps_estime": false,
+  "titre": "Why the ranking is misleading: the Dogecoin comparison",
+  "resume": "The narrator argues the afghani beating the dollar is like Dogecoin temporarily outperforming Bitcoin: a short-term performance blip, not a sign of real strength. Jokes about Elon Musk, X (Twitter) and Doge illustrate that temporary outperformance does not mean lasting value.",
+  "mots_cles": [
+    "Dogecoin",
+    "Bitcoin",
+    "Elon Musk",
+    "short-term performance",
+    "nuance",
+    "currency comparison",
+    "X Twitter",
+    "hype"
+  ],
+  "texte": "Is the US dollar going to go the way of the ruble and all your future Blizzard game purchases be immediately refunded to you in afghanis because Blizzard is a terrible game developer? The situation requires some nuance, because the afghani beating the dollar is sort of like Doge coin beating Bitcoin in performance- it doesn't mean Doge coin is worth the electricity it takes to check your balance, it just means that Dogedaddy Elon probably sent out another tweet- sorry, Xeet- and Musk-stans bought more Doge. Or at least they would if Twitter- sorry X- wasn't a dead platform. Bitcoin still beats the pants out of Doge, but the useless coin temporarily performed better.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 76,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

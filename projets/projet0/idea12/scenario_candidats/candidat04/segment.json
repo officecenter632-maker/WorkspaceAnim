@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.6029,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "vUYR5zv6gqU",
+  "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+  "url_video": "https://www.youtube.com/watch?v=vUYR5zv6gqU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vUYR5zv6gqU&t=0s",
+  "dossier_drive": "fudev200/lexiax-vuyr5zv6gqu-src",
+  "segment_id": 1,
+  "debut": 0.0,
+  "fin": 47.36,
+  "duree_s": 47.36,
+  "temps_estime": false,
+  "titre": "Cash savings lose value: the $10,000 example",
+  "resume": "Opening hook: savings sitting in a bank lose buying power whenever interest is below inflation. In 2022 the average US savings account paid 0.06% while inflation was just over 9%, so $10,000 bought only about $9,100 worth a year earlier.",
+  "mots_cles": [
+    "savings account",
+    "inflation",
+    "purchasing power",
+    "0.06% interest",
+    "2022",
+    "bank",
+    "losing money"
+  ],
+  "texte": "If you've got a big chunk of your savings sitting in a bank account... you're losing money. Your balance might look the same, but your buying power isn’t. You worked hard, played by the rules, kept your money safe and waited for a rainy day. But here's what almost nobody told you... The moment your cash earns less than inflation, your savings start to disappear. The banks know this. And they say nothing. So how did the safest place for your money become one of the easiest ways to lose wealth? In 2022, the average American savings account paid just 0.06% interest, while inflation across the country soared to just over 9%. That means if you had $10,000 sitting in the bank, a year later it could only buy what roughly $9,100 bought 12 months earlier. That’s $900 gone without you spending a dime.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 95,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

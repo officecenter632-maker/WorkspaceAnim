@@ -1,0 +1,43 @@
+{
+  "rang": 8,
+  "score": 0.5244,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "mhdat7cu5s0",
+  "titre_video": "I Was Lost At Sea For 76 Days With Sharks Circling",
+  "url_video": "https://www.youtube.com/watch?v=mhdat7cu5s0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=mhdat7cu5s0&t=278s",
+  "dossier_drive": "fudev600/lexiax-mhdat7cu5s0-src",
+  "segment_id": 11,
+  "debut": 278.63,
+  "fin": 313.03,
+  "duree_s": 34.4,
+  "temps_estime": false,
+  "titre": "Missed ships, depression and storms",
+  "resume": "About seven ships pass nearby, two within a mile, but Callahan's flare gun and emergency radio beacon fail to attract them. He grows helpless and depressed, enduring cramped conditions, fierce storms, huge waves and loneliness while his survival chances shrink.",
+  "mots_cles": [
+    "passing ships",
+    "flare gun",
+    "emergency radio beacon",
+    "failed rescue",
+    "depression",
+    "loneliness",
+    "storms",
+    "huge waves",
+    "6-man inflatable raft",
+    "helplessness"
+  ],
+  "texte": "Throughout the entirety of his ordeal, around seven ships passed within his vicinity. Two of them were less than a mile away. Callahan desperately tried to signal them, using a flare gun and emergency radio beacon to gain their attention. But his attempts ended in failure. He felt utterly helpless and became increasingly depressed. Though his raft was rated a 6-man inflatable, it still felt cramped after a while. On top of everything, he endured fierce storms, battled huge waves, and fought against extreme loneliness. With each passing day, his chances of survival were also growing more and more bleak.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 69,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

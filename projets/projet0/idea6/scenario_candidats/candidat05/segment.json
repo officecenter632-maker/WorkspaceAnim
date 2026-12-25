@@ -1,0 +1,40 @@
+{
+  "rang": 5,
+  "score": 0.6339,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "To stay sane, you talk about home. The first thing you'll eat: a huge, juicy burger. Then a soft bed, a hot shower, and never looking at a fish again. You've got savings. You're going to be fine."
+  },
+  "video_id": "AchryAfYegk",
+  "titre_video": "50 Insane Life Hacks You Need To Try Today to Improve Your Life",
+  "url_video": "https://www.youtube.com/watch?v=AchryAfYegk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AchryAfYegk&t=303s",
+  "dossier_drive": "fudev300/lexiax-achryafyegk-src",
+  "segment_id": 13,
+  "debut": 303.84,
+  "fin": 322.56,
+  "duree_s": 18.72,
+  "temps_estime": false,
+  "titre": "Hack 39: Shop with a list and fridge photos",
+  "resume": "Avoid buying unnecessary groceries by making a list before shopping to limit impulse buying. Photos of the fridge and cupboards help you remember missing ingredients and avoid duplicates.",
+  "mots_cles": [
+    "shopping list",
+    "impulse buying",
+    "fridge photo",
+    "pantry",
+    "grocery spending",
+    "duplicates",
+    "budget"
+  ],
+  "texte": "39. Another great way to cut down your grocery spending is to avoid buying things you don’t need. Making a list before you set out to do the shopping can help you avoid impulse buying, and snapping a picture of the inside of your fridge and cupboards before you head to the grocery store will ensure that you never again forget an important ingredient, or buy something you already have at home.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 38,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

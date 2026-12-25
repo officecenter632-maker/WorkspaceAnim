@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 7,
+    "id": 7,
+    "texte": "Then, on day four hundred, you see land. You throw yourself into the waves and drag your body onto the sand. Your ankles are swollen, your beard is wild, and your legs barely remember how to walk. But you made it."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.601,
+      "video_id": "mhdat7cu5s0",
+      "titre_video": "I Was Lost At Sea For 76 Days With Sharks Circling",
+      "segment_id": 12,
+      "debut": 313.03,
+      "fin": 329.6,
+      "titre": "Rescue off Guadeloupe on day 76",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.585,
+      "video_id": "gMgXiGKVdsQ",
+      "titre_video": "I Was Attacked By A Shark",
+      "segment_id": 4,
+      "debut": 104.53,
+      "fin": 130.35,
+      "titre": "Perfect waves and surfing as religious ecstasy",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5849,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 210,
+      "debut": 10652.64,
+      "fin": 10704.56,
+      "titre": "Day two: dehydration, infection and bailing bloody water",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5805,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 22,
+      "debut": 1309.68,
+      "fin": 1372.76,
+      "titre": "Hospital, recovery and return to El Salvador",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5718,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 21,
+      "debut": 1260.92,
+      "fin": 1309.68,
+      "titre": "Land at last: reaching Ebon in the Marshall Islands",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5673,
+      "video_id": "gMgXiGKVdsQ",
+      "titre_video": "I Was Attacked By A Shark",
+      "segment_id": 6,
+      "debut": 177.52,
+      "fin": 209.54,
+      "titre": "Paddling out and the first strike",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5664,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 7,
+      "debut": 361.92,
+      "fin": 431.76,
+      "titre": "Dumping the catch and five days of bailing",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5633,
+      "video_id": "DKO-U2Cc_i0",
+      "titre_video": "AI Assigned Numbers. Humanity's FINAL Hour.",
+      "segment_id": 30,
+      "debut": 2136.92,
+      "fin": 2206.58,
+      "titre": "Day 100: captured by the resistance and Jess",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5607,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 19,
+      "debut": 1145.88,
+      "fin": 1217.92,
+      "titre": "Alone with the corpse and the burial at sea",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5561,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 5,
+      "debut": 238.44,
+      "fin": 301.84,
+      "titre": "The storm drives them off course and the engine dies",
+      "frames": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 5,
+  "score": 0.6304,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "It all started with a simple fishing trip. Then a storm rolls in, your engine dies, your radio goes silent, and the coast is gone. No sail. No oars. No way to tell anyone where you are."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=7559s",
+  "dossier_drive": "fudev900/lexiax-n8xapsjmjza-src",
+  "segment_id": 154,
+  "debut": 7559.6,
+  "fin": 7603.44,
+  "duree_s": 43.84,
+  "temps_estime": false,
+  "titre": "Ships pass by and Callahan is rescued on day 76",
+  "resume": "About seven ships passed, two within a mile, but his flares and emergency beacon failed to attract them, leaving him depressed amid storms and loneliness. Fishermen spotted him off the southeastern coast of Guadeloupe on his 76th day adrift.",
+  "mots_cles": [
+    "Callahan rescue",
+    "76 days adrift",
+    "Guadeloupe",
+    "flare gun",
+    "emergency radio beacon",
+    "ships passing",
+    "loneliness",
+    "fishermen"
+  ],
+  "texte": "entirety of his ordeal, around seven ships passed within his vicinity. Two of them were less than a mile away. Callahan desperately tried to signal them using a flare gun and emergency radio beacon to gain their attention, but his attempts ended in failure. He felt utterly helpless and became increasingly depressed. Though his raft was rated a six-man inflatable, it still felt cramped after a while. On top of everything, he endured fierce storms, battled huge waves, and fought against extreme loneliness. With each passing day, his chances of survival were also growing more and more bleak. On the morning of his 76th day a drift, a group of fishermen spotted him just off the southeastern coast of Guadalupe. Finally, he was rescued. By this point",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 87,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

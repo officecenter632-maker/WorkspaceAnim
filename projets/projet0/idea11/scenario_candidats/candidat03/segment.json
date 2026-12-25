@@ -1,0 +1,42 @@
+{
+  "rang": 3,
+  "score": 0.6261,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But then you notice something. Your neighbors are panicking over empty shelves, and people have started to barter. They have no idea how to get by. You do. You can ration, catch dinner, and collect rain. For the first time, you're the richest person on the street."
+  },
+  "video_id": "NbdP4u8jBOY",
+  "titre_video": "Economy is Booming... Why You Will Never Feel Rich Again",
+  "url_video": "https://www.youtube.com/watch?v=NbdP4u8jBOY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=NbdP4u8jBOY&t=864s",
+  "dossier_drive": "fudev200/lexiax-nbdp4u8jboy-src",
+  "segment_id": 25,
+  "debut": 864.8,
+  "fin": 891.21,
+  "duree_s": 26.41,
+  "temps_estime": true,
+  "titre": "Inheritance, cheaper towns and the age wealth gap",
+  "resume": "Housing outcomes increasingly depend on inherited money rather than jobs, and some leave for cheaper towns far from work at the cost of distance and community. Older owners hold homes that doubled or tripled in value while younger workers hold rent receipts and loan statements, creating two economies.",
+  "mots_cles": [
+    "inheritance",
+    "wealth gap by age",
+    "homeowners",
+    "renters",
+    "cheaper towns",
+    "distance",
+    "home values",
+    "two economies",
+    "loan statements"
+  ],
+  "texte": "More and more, the home you end up with depends on the money you inherit. Not on the job you work. Some escape to cheaper towns far from their workplace. But the trade is distance, and the people they leave behind. The wealth gap by age tells the same story from the other end. Older owners hold homes that doubled or tripled in value. Younger workers hold rent receipts and loan statements. America gave its old and its young two completely different economies.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 53,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

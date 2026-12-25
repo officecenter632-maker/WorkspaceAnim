@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5869,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "gyOq0MrPJTc",
+  "titre_video": "What Happens if Social Security Runs Out and You Can't Retire",
+  "url_video": "https://www.youtube.com/watch?v=gyOq0MrPJTc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=gyOq0MrPJTc&t=534s",
+  "dossier_drive": "fudev600/lexiax-gyoq0mrpjtc-src",
+  "segment_id": 22,
+  "debut": 534.48,
+  "fin": 563.2,
+  "duree_s": 28.72,
+  "temps_estime": false,
+  "titre": "History of the safety net and where to keep your cash",
+  "resume": "For most of history people worked until they dropped, and the social safety net for the elderly has existed only about a century. With the net breaking by 2033 and a 21% cut, where you put your remaining cash becomes critical, and the worst place is where banks want you to leave it.",
+  "mots_cles": [
+    "social safety net",
+    "history of retirement",
+    "2033",
+    "21% cut",
+    "where to keep cash",
+    "banks",
+    "savings",
+    "financial preparation"
+  ],
+  "texte": "For most of human history, we’ve been worked like horses until we dropped. The social safety net that guarantees security for the elderly has only existed for the last century. But by 2033, that net is breaking and what will we be left tumbling toward? With a 21% Social Security cut draining your income, and your body no longer able to fill the gap, where you put your remaining cash becomes everything. Because the worst place you can keep it right now… is exactly where the banks want you to leave it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 58,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

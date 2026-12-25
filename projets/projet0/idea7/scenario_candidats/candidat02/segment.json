@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.585,
+  "idee_recherchee": {
+    "numero": 7,
+    "id": 7,
+    "texte": "Then, on day four hundred, you see land. You throw yourself into the waves and drag your body onto the sand. Your ankles are swollen, your beard is wild, and your legs barely remember how to walk. But you made it."
+  },
+  "video_id": "gMgXiGKVdsQ",
+  "titre_video": "I Was Attacked By A Shark",
+  "url_video": "https://www.youtube.com/watch?v=gMgXiGKVdsQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=gMgXiGKVdsQ&t=104s",
+  "dossier_drive": "fudev500/lexiax-gmgxigkvdsq-src",
+  "segment_id": 4,
+  "debut": 104.53,
+  "fin": 130.35,
+  "duree_s": 25.82,
+  "temps_estime": false,
+  "titre": "Perfect waves and surfing as religious ecstasy",
+  "resume": "At about 8 am he first gets in the water, with perfect waves and a forecast for another brilliant day. He describes the majesty of being carried by waves, the sublime feeling of being lost in the moment, and calls surfing his religious ecstasy and answer to futility.",
+  "mots_cles": [
+    "8 am",
+    "perfect waves",
+    "walking on water",
+    "religious ecstasy",
+    "meaning of surfing",
+    "answer to futility",
+    "sublime",
+    "flow state"
+  ],
+  "texte": "It was about 8 am when I first got in the water. The waves were perfect. The forecast for the day in my mind was another brilliant day with the waves, the elements, the closest thing you get to walking on water. That’s’ what people might not realize about surfing; the majesty of being carried along the waves, the sublime feeling of being lost in the moment. For me, that was my religious ecstasy. It was my answer to futility. Everything made sense to me when I was in the water.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "rang": 7,
+  "score": 0.5865,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "L4Bobswuv8k",
+  "titre_video": "The Fat-Cure Hype Faces COLLAPSE. Tesamorelin Peptide Has a Cancer Warning.",
+  "url_video": "https://www.youtube.com/watch?v=L4Bobswuv8k",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=L4Bobswuv8k&t=964s",
+  "dossier_drive": "fudev800/lexiax-l4bobswuv8k-src",
+  "segment_id": 22,
+  "debut": 964.84,
+  "fin": 980.8,
+  "duree_s": 15.96,
+  "temps_estime": false,
+  "titre": "Conclusion: is a lifelong rented waistline worth it?",
+  "resume": "The viewer must decide whether renting a smaller waistline through lifelong pituitary manipulation is worth it. The video ends with a subscribe call and a pointer to another video on how peptides work.",
+  "mots_cles": [
+    "conclusion",
+    "lifelong commitment",
+    "pituitary",
+    "subscribe",
+    "peptides",
+    "decision"
+  ],
+  "texte": "So before you manipulate your pituitary gland to melt that toxic fat, you have to decide if renting a smaller waistline is actually worth the lifelong commitment. Subscribe to the channel to never miss a new video on peptides, and click the video on screen to learn more about how peptides work.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 32,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

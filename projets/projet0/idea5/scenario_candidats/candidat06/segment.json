@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.532,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "6A5dqQdGK6Q",
+  "titre_video": "The Solar Storm That Could Shut Down the AI Economy",
+  "url_video": "https://www.youtube.com/watch?v=6A5dqQdGK6Q",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=6A5dqQdGK6Q&t=116s",
+  "dossier_drive": "fudev100/lexiax-6a5dqqdgk6q-src",
+  "segment_id": 4,
+  "debut": 116.56,
+  "fin": 145.2,
+  "duree_s": 28.64,
+  "temps_estime": false,
+  "titre": "The sun's first attack: the solar flare",
+  "resume": "A solar flare is an intense burst of electromagnetic radiation that reaches Earth in 8 minutes at the speed of light. It ionizes the upper atmosphere, knocking out aviation, maritime and emergency communications, and blinds satellites and GPS with X-rays and ultraviolet radiation. The second attack, the killer, is introduced.",
+  "mots_cles": [
+    "solar flare",
+    "electromagnetic radiation",
+    "X-rays",
+    "ultraviolet",
+    "ionosphere",
+    "GPS",
+    "emergency communications",
+    "8 minutes"
+  ],
+  "texte": "When the sun unleashes an explosive eruption, it launches two major attacks on our planet. The first is a solar flare. An intense burst of electromagnetic radiation travels at the speed of light, slamming into the Earth in just 8 minutes. The flare ionizes Earth’s upper atmosphere, knocking aviation, maritime, and emergency communications offline. Satellites and GPS signals are blinded as the atmosphere is flooded with X-rays and extreme levels of ultraviolet radiation. But the second attack is the killer.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

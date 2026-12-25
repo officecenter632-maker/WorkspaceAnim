@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.6486,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "video_id": "9ymiq0AqFT8",
+  "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+  "url_video": "https://www.youtube.com/watch?v=9ymiq0AqFT8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9ymiq0AqFT8&t=605s",
+  "dossier_drive": "fudev800/lexiax-9ymiq0aqft8-src",
+  "segment_id": 18,
+  "debut": 605.44,
+  "fin": 676.16,
+  "duree_s": 70.72,
+  "temps_estime": false,
+  "titre": "Why China wants to unseat the dollar",
+  "resume": "The narrator argues China seeks to replace the dollar because it favors authoritarianism and sees fewer liberal values as vital to the Communist Party's survival. A multi-currency world would be unstable and Xi Jinping wants the yuan to replace the dollar.",
+  "mots_cles": [
+    "China",
+    "yuan",
+    "Xi Jinping",
+    "authoritarianism",
+    "Communist Party",
+    "liberal democratic values",
+    "dollar replacement"
+  ],
+  "texte": "While the U.S. enjoys major benefits from its global economic edge, so does the rest of the world - provided Washington continues to uphold, or at least appears to uphold, its traditional commitment to liberal democratic values. This is why China seeks to unseat the dollar, as it has no interest in using its global economic might to push liberal democratic values. In fact, it’s quite the opposite. China favors authoritarianism and sees a reduction in global liberal values and human rights as critical for the survival of the Chinese Communist Party. So China attacks the US dollar as vigorously as it can, pushing its own currency to either replace it or at least match the United States dollar. Its professed dream of a world with multiple, equal currencies is in fact inherently unstable, promoting unhealthy competition and manipulation or outright sabotage that inevitably could lead to armed conflict. For better or worse, a world unified by a single currency is easier to control, and conflict easier to mitigate - and China's ambitions are of course not actually about balance, but domination. If President Xi Jinping had his way, China’s yuan would replace the dollar entirely. The talk of ‘balance’ is simply bait for moderates around the world, quickly discarded once the goal is reached",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 142,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

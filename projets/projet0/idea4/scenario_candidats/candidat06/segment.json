@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.6158,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "video_id": "o4YO_3-MIvA",
+  "titre_video": "Can You Survive A Nuclear Winter (And Other Nuclear Stories)",
+  "url_video": "https://www.youtube.com/watch?v=o4YO_3-MIvA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=o4YO_3-MIvA&t=464s",
+  "dossier_drive": "fudev200/lexiax-o4yo-3-miva-src",
+  "segment_id": 12,
+  "debut": 464.68,
+  "fin": 511.1,
+  "duree_s": 46.42,
+  "temps_estime": true,
+  "titre": "Survival step three: food and collapsing food webs",
+  "resume": "Perishable food would vanish and production centers would likely be nuclear targets. Hunting and fishing depend on food webs rooted in sunlight, from plankton and krill to seals and polar bears, so those chains would collapse.",
+  "mots_cles": [
+    "food supply",
+    "food web",
+    "food chain",
+    "hunting",
+    "fishing",
+    "plankton",
+    "sunlight",
+    "collapse"
+  ],
+  "texte": "Your third task will be to secure food supplies. This can be more difficult than finding water or keeping warm, as even perishable goods will quickly become scarce. And since most nuclear weapons are aimed at large production and distribution centers, you're unlikely to find much that can be safely collected without irradiating yourself. Hunting and fishing may seem like viable alternatives, but the world functions according to a complex food web, where organisms feed on each other. And at the very bottom of this food web is the sun. It doesn't matter if you are a polar bear or an Antarctic leopard seal. The food you eat inevitably eats food, which in turn eats something that grows thanks to the sun. Polar bears, for example, hunt seals, which in turn hunt small fish, which in turn feed on krill or sun-dependent plankton. Global food chains are inevitably collapsing.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 93,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

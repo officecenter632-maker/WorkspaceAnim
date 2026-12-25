@@ -1,0 +1,40 @@
+{
+  "rang": 6,
+  "score": 0.6033,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "You just spent four hundred days alone on the ocean. You ate raw fish, drank rain, and told your deepest secrets to a seabird. When you finally get home, at least you've got forty thousand dollars waiting in the bank. Yeah... about that."
+  },
+  "video_id": "xkfQSYvUzSw",
+  "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+  "url_video": "https://www.youtube.com/watch?v=xkfQSYvUzSw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xkfQSYvUzSw&t=10212s",
+  "dossier_drive": "fudev600/lexiax-xkfqsyvuzsw-src",
+  "segment_id": 186,
+  "debut": 10212.75,
+  "fin": 10286.66,
+  "duree_s": 73.91,
+  "temps_estime": true,
+  "titre": "Homeless on the beach in Phuket",
+  "resume": "With about a hundred dollars, Pira handed out hotel flyers illegally for about 100 dollars a month, drank rum with tourists and was thrown out for unpaid rent. He slept on the beach, hiding from police and immigration jails.",
+  "mots_cles": [
+    "homeless",
+    "Phuket beach",
+    "flyer job",
+    "no work permit",
+    "Sangsom rum",
+    "immigration jail",
+    "broke abroad"
+  ],
+  "texte": "but with barely over a hundred bucks in his pocket he didn't have much time to find a way to make money just buying the bus ticket from Bank to the beaches was almost enough to bankrupt him and puket after traing on the streets and asking anyone he met where he could find work he got a job handing out flyers for a hotel Not only was working without a permit illegal but the job only paid about a 100 bucks a month that was far less than the lowest paid locals or migrant laborers got who was barely enough to pay for a rotten room and buy himself a noodle soup every day just had the energy to walk around but when he could he took advantage of well-off vacationers who were only too happy to share in their bottle of the dreaded sangsom Ty rum this this stuff has been the downfall of many a man and it was partly the reason why Andres ended up not being able to pay his rent he was thrown out of his Hub and had no place to go the vacationers now not wanting any part of a man who couldn't even afford to have a decent wash he was lost in Paradise down and out but how could he tell his parents what had happened he couldn't do that to them he slept on the beach at night and woke up Before Sunrise so no one would know he was homeless had the Tha cops ever found him he would have likely been sent to one of Thailand's notorious immigration jails hell on Earth for most people that have been unlucky enough to stay in one there wasn't much time he had to somehow find a way out",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 148,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

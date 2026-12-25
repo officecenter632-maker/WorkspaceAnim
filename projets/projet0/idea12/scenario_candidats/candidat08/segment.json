@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.5849,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "vUYR5zv6gqU",
+  "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+  "url_video": "https://www.youtube.com/watch?v=vUYR5zv6gqU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vUYR5zv6gqU&t=320s",
+  "dossier_drive": "fudev200/lexiax-vuyr5zv6gqu-src",
+  "segment_id": 9,
+  "debut": 320.72,
+  "fin": 361.04,
+  "duree_s": 40.32,
+  "temps_estime": false,
+  "titre": "Cash is the asset with no way to adjust",
+  "resume": "Nobody needs $30,000 in a 0.06% account, but everyone needs enough cash to survive emergencies. Cash saved in April 2020 was hit hardest by inflation because stocks, real estate and wages could reprice while cash had no adjustment mechanism.",
+  "mots_cles": [
+    "cash",
+    "inflation",
+    "stocks",
+    "real estate",
+    "wages",
+    "emergency cash",
+    "0.06% savings account"
+  ],
+  "texte": "Cash works on similar logic. Nobody needs $30,000 sitting in a 0.06% savings account, collecting less over a year than the extra charge on a few vending machine purchases. But they do need enough cash to survive when life stops going according to plan. The irony is that the same dollars people viewed as their safety net in April 2020 became the asset hit hardest by inflation. Every other major asset had a way to adjust. Stocks could reprice overnight. Real estate could reset within a season. Wages, slowly and unevenly, could rise as workers moved into a labor market suddenly desperate for them. Cash had no mechanism at all. It just absorbed whatever inflation showed up that year.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

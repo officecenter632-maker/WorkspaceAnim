@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6049,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=514s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 9,
+  "debut": 514.92,
+  "fin": 573.64,
+  "duree_s": 58.72,
+  "temps_estime": false,
+  "titre": "Failed attempts to signal a passing cargo ship",
+  "resume": "Thinking they see a cargo ship, the men tie a burning shirt to a stick and wave it, then try to flash sunlight with their small mirror. Neither is noticed, and the ship drifts out of view, leaving them alone again.",
+  "mots_cles": [
+    "cargo ship",
+    "burning shirt",
+    "signal mirror",
+    "flagging a ship",
+    "failed rescue",
+    "stick",
+    "sunlight reflection",
+    "stranded"
+  ],
+  "texte": "size of a baseball, and a stick. Thinking they spotted a cargo ship in the distance, the two men attempted to catch the attention of the crew on board, hurriedly tying one of their shirts to the end of the stick and lighting it on fire. Alvarenga waved it around in the air, trying to flag down the larger boat in the hopes that someone, anyone, would spot the flames at a distance and divert the cargo ship towards him and Córdoba, bringing them aboard and back to the safety of dry land. After a few moments, it became painfully apparent that the ship’s crew hadn’t noticed Alvarenga and Córdoba, and keeping the shirt burning risked setting the whole skiff ablaze. So, putting the fire out, the two men change tactics, grabbing the small mirror they had on hand. Trying to angle it just right so that they can catch what little sunlight there is, they make several agonizingly futile attempts to use the reflection to signal the cargo ship. But what few glints of refracted light they manage to make are either missed or ignored completely. Before long, the cargo ship in the distance had already slowly drifted out of view, leaving the two men stranded and alone once more.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 118,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

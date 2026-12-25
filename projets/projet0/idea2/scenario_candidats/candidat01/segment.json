@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.7072,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "It all started with a simple fishing trip. Then a storm rolls in, your engine dies, your radio goes silent, and the coast is gone. No sail. No oars. No way to tell anyone where you are."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=238s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 5,
+  "debut": 238.44,
+  "fin": 301.84,
+  "duree_s": 63.4,
+  "temps_estime": false,
+  "titre": "The storm drives them off course and the engine dies",
+  "resume": "The two men catch almost a thousand pounds of fish, but Alvarenga underestimates an approaching storm and stays out fishing. When he heads back, the storm pushes them off course, waves flood the boat and the engine, and the motor dies.",
+  "mots_cles": [
+    "storm",
+    "engine failure",
+    "off course",
+    "1000 pounds of fish",
+    "waves",
+    "flooded engine",
+    "gamble",
+    "drifting"
+  ],
+  "texte": "However, it doesn’t take long for things to start going wrong. At first, the two men are working well together, and catching a lot too. Before long, they had amassed the better part of almost a thousand pounds of fresh fish and thrown it in the ice box. That was when they noticed the storm approaching. From a distance, it didn’t look so bad to Alvarenga; maybe some impending choppy waters and nasty wind speeds, but nothing too severe, especially with all his experience. It was a gamble, but with Córdoba’s help, he was catching plenty of fish. So, he decided to stay put for the time and keep reeling in the abundant sharks that swim in the waters. They kept the skiff in the water until the storm rolled in, and it started to look less and less like they were going to keep afloat. So, Alvarenga made the call; it was time to head back into shore. But as they turned in the direction they came from, the storm was whipping the sea into a frenzy, jostling the skiff this way and that until – unbeknownst to both Alvarenga and Córdoba – they were driven off course. Soon enough, the waves started getting bigger, so much so that water started to come crashing into the boat. It seeped into the inner workings of the skiff, flooding the engine… Then the engine died.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 127,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

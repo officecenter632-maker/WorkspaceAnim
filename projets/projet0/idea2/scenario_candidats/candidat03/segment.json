@@ -1,0 +1,40 @@
+{
+  "rang": 3,
+  "score": 0.6405,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "It all started with a simple fishing trip. Then a storm rolls in, your engine dies, your radio goes silent, and the coast is gone. No sail. No oars. No way to tell anyone where you are."
+  },
+  "video_id": "n8XaPSJmJZA",
+  "titre_video": "Animal Stories So Insane They Sound Impossible",
+  "url_video": "https://www.youtube.com/watch?v=n8XaPSJmJZA",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=n8XaPSJmJZA&t=10577s",
+  "dossier_drive": "fudev900/lexiax-n8xapsjmjza-src",
+  "segment_id": 209,
+  "debut": 10577.04,
+  "fin": 10652.64,
+  "duree_s": 75.6,
+  "temps_estime": false,
+  "titre": "Stranded in the Gulf Stream with no rescue beacon",
+  "resume": "The storm ends but the sharks stay, and the five are in a rarely used shipping lane in the Gulf Stream off North Carolina, with no food, water or distress call. Meg's wound is infected and discolored.",
+  "mots_cles": [
+    "Gulf Stream",
+    "North Carolina",
+    "no distress call",
+    "no rescue beacon",
+    "infected wound",
+    "stranded at sea",
+    "sharks circling"
+  ],
+  "texte": "for the shipwrecked 5, the storm eventually blows itself out, as do the sharks. And as dawn comes, the sea is calm once again. But as Deborah and her friends look out across the waves, they see dozens of fins cutting through the water. The sharks are still there. And to make matters [music] worse, there's no sign of land or another ship. And they've been blown into the Gulfream off the coast of North Carolina into a lane of ocean rarely frequented by normal shipping. They didn't even get a chance to radio off a Mayday before the ship sank. And there's no rescue beacon technology in the early 80s. In fact, the group of five has absolutely [music] nothing with them but the clothes on their backs. No food, no water, an ocean full of sharks, and nobody knows the trashman has sunk. The group tries to keep each other's [music] spirits up. They know they're off the coast of North Carolina somewhere, and the east coast of the United States is one of the busiest stretches of ocean in the world. It's only a matter of time before somebody spots them. [music] Be it a merchant vessel or even a US Navy ship. They feel relieved at first, but Mag isn't doing very well. She's lost a lot of blood, but even worse, it's clear her wound is becoming infected. Even now, it's turning purplish and bruising. And the sight of the fins in the water is an ever constant reminder of what lurks just past a few inches of hard rubber raft. Dawn of the second day stranded at",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 151,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

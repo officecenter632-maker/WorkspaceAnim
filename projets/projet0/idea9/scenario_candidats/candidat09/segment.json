@@ -1,0 +1,39 @@
+{
+  "rang": 9,
+  "score": 0.6486,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "video_id": "9ymiq0AqFT8",
+  "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+  "url_video": "https://www.youtube.com/watch?v=9ymiq0AqFT8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9ymiq0AqFT8&t=154s",
+  "dossier_drive": "fudev800/lexiax-9ymiq0aqft8-src",
+  "segment_id": 6,
+  "debut": 154.24,
+  "fin": 191.92,
+  "duree_s": 37.68,
+  "temps_estime": false,
+  "titre": "First pillar of the dollar: the government and its debt guarantees",
+  "resume": "The first thing backing the dollar is the government's legally binding promise to repay its debt. If the US ignores international norms on trade, military force or institutions, faith in repayment and the dollar's value falls.",
+  "mots_cles": [
+    "government debt",
+    "debt repayment",
+    "international norms",
+    "good-faith actor",
+    "dollar value",
+    "trade"
+  ],
+  "texte": "The first thing backing the dollar is the government itself. Basically, when the government takes on debt it promises to repay it. But not in a pinky-swear kind of way, rather with legally binding guarantees. However, if the U.S. goes rogue or starts ignoring international norms, faith in these guarantees is greatly diminished. This is why it's important to be a good-faith actor in international relations. This is especially true when it comes to fair trade, the use of military force, and respect for international institutions. If the world loses faith in the U.S.'s willingness to play by the international rules, then their faith that debts will be repaid also collapses, reducing the value of the dollar.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 75,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

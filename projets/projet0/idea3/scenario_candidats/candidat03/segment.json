@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.6278,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "AmXb2s1_UWo",
+  "titre_video": "Could You Survive Living Underground Forever?",
+  "url_video": "https://www.youtube.com/watch?v=AmXb2s1_UWo",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AmXb2s1_UWo&t=143s",
+  "dossier_drive": "fudev300/lexiax-amxb2s1-uwo-src",
+  "segment_id": 6,
+  "debut": 143.1,
+  "fin": 182.06,
+  "duree_s": 38.96,
+  "temps_estime": false,
+  "titre": "Fresh water: wells, purification, stored and rain water",
+  "resume": "Survivors need fresh water; the video cites the average American drinking about two and a half cups a day. Options include digging to a water source, purification kits, large stored emergency supplies and rainwater collection, while preventing the cave from flooding.",
+  "mots_cles": [
+    "fresh water",
+    "water purification",
+    "emergency water",
+    "rain water",
+    "well digging",
+    "flooding",
+    "water consumption",
+    "drinking water"
+  ],
+  "texte": "We’d need access to fresh water. The average American consumes 58 gallons of water a year, which is about 7,242 ounces, or about two and a half cups a day; this doesn’t include water that Americans consume via soda and other drinks. One of the ways we could get fresh water would be to dig until we find a source, and it might help if we have brought with us from the top some kind of water purification kit. We would also have lots and lots of stored emergency water, and we would have a way of collecting rain water, providing of course that above ground is not a toxic hell. With all this, we should be able to survive. We’d have to be able to collect the water, but also make sure our cave wouldn’t flood, from water seeping in from above, or from another part of our dwelling.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 78,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "rang": 6,
+  "score": 0.6517,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "video_id": "9ymiq0AqFT8",
+  "titre_video": "Economists Predict When the US Economy Will Crash, THIS is the Date",
+  "url_video": "https://www.youtube.com/watch?v=9ymiq0AqFT8",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=9ymiq0AqFT8&t=96s",
+  "dossier_drive": "fudev800/lexiax-9ymiq0aqft8-src",
+  "segment_id": 4,
+  "debut": 96.48,
+  "fin": 113.12,
+  "duree_s": 16.64,
+  "temps_estime": false,
+  "titre": "Can the government run out of money? Trust in the dollar",
+  "resume": "Technically the US government cannot run out of money because it can print more, but printing risks undermining trust, one of the three pillars of the dollar's value. The segment sets up the discussion of what backs the dollar.",
+  "mots_cles": [
+    "government finances",
+    "print money",
+    "dollar value",
+    "trust",
+    "three pillars",
+    "US debt"
+  ],
+  "texte": "get into that, let's talk about government finances - and what happens if the U.S. government suddenly can't pay its bills anymore. Technically the government can't just run out of money as it can simply print more of it. This however could undermine one of the three pillars that make up the true value of American dollars - trust.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 34,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

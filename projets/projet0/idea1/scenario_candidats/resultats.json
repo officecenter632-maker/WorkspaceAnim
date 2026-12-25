@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "You just spent four hundred days alone on the ocean. You ate raw fish, drank rain, and told your deepest secrets to a seabird. When you finally get home, at least you've got forty thousand dollars waiting in the bank. Yeah... about that."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6379,
+      "video_id": "n8XaPSJmJZA",
+      "titre_video": "Animal Stories So Insane They Sound Impossible",
+      "segment_id": 149,
+      "debut": 7278.44,
+      "fin": 7318.4,
+      "titre": "Intro: being stranded alone at sea",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.609,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 20,
+      "debut": 1217.92,
+      "fin": 1260.92,
+      "titre": "Pancho the bird, a companion he cannot afford",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.6088,
+      "video_id": "mhdat7cu5s0",
+      "titre_video": "I Was Lost At Sea For 76 Days With Sharks Circling",
+      "segment_id": 1,
+      "debut": 0.0,
+      "fin": 37.08,
+      "titre": "Sailing alone and slim survival odds",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.6075,
+      "video_id": "wSJ3zKQbDdU",
+      "titre_video": "I Ate One Meal a Day For 30 Days - Food Challenge",
+      "segment_id": 9,
+      "debut": 224.56,
+      "fin": 256.48,
+      "titre": "Eating out and the $100 sushi bill",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.6044,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 7,
+      "debut": 361.92,
+      "fin": 431.76,
+      "titre": "Dumping the catch and five days of bailing",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.6033,
+      "video_id": "xkfQSYvUzSw",
+      "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+      "segment_id": 186,
+      "debut": 10212.75,
+      "fin": 10286.66,
+      "titre": "Homeless on the beach in Phuket",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.601,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 19,
+      "debut": 1145.88,
+      "fin": 1217.92,
+      "titre": "Alone with the corpse and the burial at sea",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5933,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 5,
+      "debut": 238.44,
+      "fin": 301.84,
+      "titre": "The storm drives them off course and the engine dies",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5899,
+      "video_id": "np1LNKQQHhY",
+      "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+      "segment_id": 8,
+      "debut": 332.37,
+      "fin": 384.89,
+      "titre": "Rationing, fishing, thirst, sharks and a missed ship",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.5893,
+      "video_id": "Qi5iRWzsQdc",
+      "titre_video": "CHINA IS OVER",
+      "segment_id": 23,
+      "debut": 910.08,
+      "fin": 954.88,
+      "titre": "The single economy and the Are You Dead app",
+      "frames": true
+    }
+  ]
+}

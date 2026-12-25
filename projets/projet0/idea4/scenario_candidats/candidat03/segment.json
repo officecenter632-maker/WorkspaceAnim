@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.6292,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "video_id": "np1LNKQQHhY",
+  "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+  "url_video": "https://www.youtube.com/watch?v=np1LNKQQHhY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=np1LNKQQHhY&t=522s",
+  "dossier_drive": "fudev800/lexiax-np1lnkqqhhy-src",
+  "segment_id": 12,
+  "debut": 522.08,
+  "fin": 562.53,
+  "duree_s": 40.45,
+  "temps_estime": false,
+  "titre": "Physical misery and the loss of the water tanks",
+  "resume": "Clothes rotted away, bony bodies hurt from sitting, boils broke open and stung with salt, and sea turtle claws cut their hands and arms. The low point came when a sea turtle slashed the rope holding their water tanks, which floated away, leaving only rainwater in a bag and cups.",
+  "mots_cles": [
+    "physical suffering",
+    "salt sores",
+    "turtle claws",
+    "water tanks lost",
+    "lowest point",
+    "rainwater",
+    "boils",
+    "exposure"
+  ],
+  "texte": "Every day was a new lesson in misery. By now the castaways’ clothes were rotting off their bodies. It hurt to sit in a single position for very long--there was little padding on their bones. Also, their tender boil infested skin, would break open, sting from the salt and weep puss. Their hands and arms were criss crossed with cuts and scratches from catching sea turtles which had razor-sharp claws. The Robertson’s lowest point came when they lost their water reserves. They had a couple of tanks of water which were tied together and hung off the side of the boat. While trying to catch an angry sea turtle, the creature the slashed the rope with its claws, and the water tanks floated away before the Robertsons could rescue them. They were left trying to save rainwater in a plastic bag and small cups.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 81,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

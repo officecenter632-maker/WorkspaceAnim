@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5803,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "AVOt4CCwAB4",
+  "titre_video": "How AI quietly rewrote daily life in under 3 years",
+  "url_video": "https://www.youtube.com/watch?v=AVOt4CCwAB4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AVOt4CCwAB4&t=9767s",
+  "dossier_drive": "fudev800/lexiax-avot4ccwab4-src",
+  "segment_id": 203,
+  "debut": 9767.28,
+  "fin": 9830.72,
+  "duree_s": 63.44,
+  "temps_estime": false,
+  "titre": "S&P 500 falls 6.4% and a 401k loses $9,600 in 11 minutes",
+  "resume": "The investor opens a brokerage app and sees the S&P 500 down 6.4%, the biggest drop since March 2020 at the start of the pandemic, when a sibling begged them to hold and the market recovered. With about $150,000 in a 401k, $9,600 has been erased after just 11 minutes of trading.",
+  "mots_cles": [
+    "S&P 500 drop 6.4%",
+    "March 2020 crash",
+    "401k loss",
+    "$9,600 erased",
+    "retirement savings",
+    "market selloff",
+    "brokerage app",
+    "panic"
+  ],
+  "texte": "pull out your phone that morning and you open your brokerage app. You've been watching the news with detached concern. Coreweave's missed payment and Nvidia being slightly down only matters to rich people at large institutions. It doesn't apply to you and your sibling who occasionally talk about meme stocks over coffee, but you notice that the S&P 500 is down 6.4% this morning. You rack your brain and then it hits you. The last time you saw a drop like that was in March 2020 in the early days of the global pandemic when nobody knew how bad things were going to get. The time the world briefly stopped and the market fell off a cliff in real time. You remember that because you lived through it. You saw how it affected neighbors and friends and your [music] parents. You remember the conversation with your sibling where they begged you to hold and not sell since the market would come back stronger than ever. And it did come back that time. You take a second to do the math. If you're like most of your mildly affluent peers, [music] you've spent a decade or two building up to $150,000 in your 401k. $9,600 has been erased. The market has been open for just 11 minutes. There's a reason why",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 127,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

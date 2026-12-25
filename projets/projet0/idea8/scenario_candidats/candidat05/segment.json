@@ -1,0 +1,43 @@
+{
+  "rang": 5,
+  "score": 0.5324,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "LNpF_PKJUb0",
+  "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+  "url_video": "https://www.youtube.com/watch?v=LNpF_PKJUb0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LNpF_PKJUb0&t=560s",
+  "dossier_drive": "fudev600/lexiax-lnpf-pkjub0-src",
+  "segment_id": 16,
+  "debut": 560.05,
+  "fin": 637.22,
+  "duree_s": 77.17,
+  "temps_estime": false,
+  "titre": "Foreign objects found in fast food, and a fake finger claim",
+  "resume": "Cases include a needle from a syringe in a Burger King Triple Stacker (2011 lawsuit), a condom in a Burger King burger (2010 settlement), and knives baked into or found in Subway sandwiches in the UK and New York (2008). Other items reported are band-aids, feathers, a human tooth, a mouse and fingers, including one at Arby's, while a woman who claimed a finger at Wendy's had planted it herself.",
+  "mots_cles": [
+    "needle",
+    "Burger King lawsuit",
+    "condom",
+    "Subway",
+    "knife",
+    "Arby's",
+    "Wendy's",
+    "finger",
+    "foreign objects",
+    "compensation"
+  ],
+  "texte": "In 2011, it was reported that a man in the US was suing Burger King after eating a Triple Stacker burger and finding a needle from a syringe had pierced his tongue. During his 6-day stay in the hospital, another needle was retrieved from the man’s small intestine. In 2010, the media reported that a man had settled out of court after he bit into a Burger King burger and discovered it contained a condom. According to the guy’s lawyer, he “sustained pain and suffering, vomiting, nightmares, mental and emotional distress.” Sure he did. In 2008, a guy in the UK had just opened his sweet chili chicken sandwich from Subway only to find a four-inch knife baked into it. His wife said later, “Something small like a hair you could understand - accidents happen - but not a knife.” The same year, at a Subway restaurant in New York City, a man said he found a 7-inch blade in his sandwich. He apparently only got as far as biting into the handle. Other things found in fast-food meals have been band-aids, feathers, lungs, a human tooth, chicken heads, a mouse, bullets, painkillers, household nails, human skin, and even a finger. Quite a few bits of fingers have been found in fact, notably one at Arby’s. A woman once tried to claim compensation from Wendy’s on another occasion, after saying she’d found a finger. The truth was, she’d placed it there herself. She’d been given it by her husband who’d bought it from a co-worker who’d had an accident at work.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 154,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

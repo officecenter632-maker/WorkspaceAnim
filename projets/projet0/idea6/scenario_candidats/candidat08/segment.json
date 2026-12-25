@@ -1,0 +1,43 @@
+{
+  "rang": 8,
+  "score": 0.6253,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "To stay sane, you talk about home. The first thing you'll eat: a huge, juicy burger. Then a soft bed, a hot shower, and never looking at a fish again. You've got savings. You're going to be fine."
+  },
+  "video_id": "ksRmL0SDKhY",
+  "titre_video": "High School vs College - How Do They Compare?",
+  "url_video": "https://www.youtube.com/watch?v=ksRmL0SDKhY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=ksRmL0SDKhY&t=226s",
+  "dossier_drive": "fudev800/lexiax-ksrml0sdkhy-src",
+  "segment_id": 8,
+  "debut": 226.93,
+  "fin": 258.18,
+  "duree_s": 31.25,
+  "temps_estime": false,
+  "titre": "Cooking for yourself, junk food and weight gain",
+  "resume": "Students must cook for themselves or rely on cheap places like the local pizza shop, which is not good for health. Weight gain is common in college because of cheap junk food near campuses, so the narrator recommends student and low-budget cookbooks such as Tiny Budget Cooking by Limahl Asmall and says learning to cook pays off later.",
+  "mots_cles": [
+    "cooking",
+    "junk food",
+    "pizza",
+    "weight gain",
+    "student cookbooks",
+    "Tiny Budget Cooking",
+    "Limahl Asmall",
+    "cheap food",
+    "healthy eating",
+    "learn to cook"
+  ],
+  "texte": "Another thing that is going to change is that you are going to either have to cook for yourself or take advantage of those cheap student deals at places such as the local pizza shop. Pizza slices may be cheap, but they are not always conducive to good health. Weight gain is common in college, mostly because many students don’t cook and only feast on cheap junk food that is everywhere near most colleges. Check out all the student cookbooks online, or just cookbooks for people with little cash, such as “Tiny Budget Cooking by Limahl Asmall”. Learn how to cook! This is a very important piece of advice, and in the future you’ll be happy (and your partner will be happy) that you made the effort.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 63,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

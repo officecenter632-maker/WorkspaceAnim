@@ -1,0 +1,38 @@
+{
+  "rang": 2,
+  "score": 0.6264,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But then you notice something. Your neighbors are panicking over empty shelves, and people have started to barter. They have no idea how to get by. You do. You can ration, catch dinner, and collect rain. For the first time, you're the richest person on the street."
+  },
+  "video_id": "xkfQSYvUzSw",
+  "titre_video": "Billionaires Share Secrets to Unlocking Insane Wealth",
+  "url_video": "https://www.youtube.com/watch?v=xkfQSYvUzSw",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=xkfQSYvUzSw&t=2702s",
+  "dossier_drive": "fudev600/lexiax-xkfqsyvuzsw-src",
+  "segment_id": 43,
+  "debut": 2702.86,
+  "fin": 2754.0,
+  "duree_s": 51.14,
+  "temps_estime": true,
+  "titre": "Most millionaires are frugal",
+  "resume": "Surveys show many millionaires live below their means, buy affordable homes and save up to half their pay. Many do not budget because sensible spending is enough.",
+  "mots_cles": [
+    "frugal millionaires",
+    "live below your means",
+    "saving rate",
+    "budgeting",
+    "survey"
+  ],
+  "texte": "According to some experts mere millionaires on the Bottom Rung of the ladder are actually very careful with their money when 600 millionaires in the US were questioned in a survey many of them said they spent below their means even though they had a big income they weren't Rich enough to go crazy with their cash so being Frugal was the way to go most of them didn't live in a house that was super costly in relation to their wage there was no showing off going on most of them lived in a place they could comfortably afford many of them even managed to save around half of the pay they received each year put it this way if you're a millionaire with a $2,000 a year salary it's unlikely you'll be spending 20 grand a night on a hotel room nonetheless in another survey of regular millionaires most of the people interviewed said they didn't budget they had enough cash to know that if they were sensible everything was going to be okay if you have a million in the bank you don't really need to worry too much about buying a pair of Louis Vuitton shoes",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 102,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

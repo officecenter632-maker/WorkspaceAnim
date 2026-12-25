@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6714,
+  "idee_recherchee": {
+    "numero": 9,
+    "id": 9,
+    "texte": "Here's what you missed. While you were counting full moons, the world lost faith in the dollar. Foreign buyers stopped lending America money, prices took off, and your forty thousand dollars now buys a fraction of what it used to."
+  },
+  "video_id": "E7biyMskUZE",
+  "titre_video": "Is the US Military Financially Ready for a War with China? The SHOCKING Truth",
+  "url_video": "https://www.youtube.com/watch?v=E7biyMskUZE",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=E7biyMskUZE&t=134s",
+  "dossier_drive": "fudev300/lexiax-e7biymskuze-src",
+  "segment_id": 4,
+  "debut": 134.54,
+  "fin": 186.42,
+  "duree_s": 51.88,
+  "temps_estime": false,
+  "titre": "Peace dividend and decades of bad policy decisions",
+  "resume": "America's budget problems stem less from lack of cash than from decades of poor policy by Republican and Democratic administrations and a lack of foresight. After the Cold War the US expected a peace dividend and cut defense spending, avoiding the extreme cuts of European countries, but it overlooked the rise of China.",
+  "mots_cles": [
+    "budget problems",
+    "peace dividend",
+    "Cold War",
+    "defense spending cuts",
+    "bad policy decisions",
+    "rise of China",
+    "Soviet Union",
+    "Pentagon"
+  ],
+  "texte": "Let's start with a general overview of the problems facing America's armed forces, and then delve into the budgetary problems of each individual branch of the military. America's budget problems are not so much a lack of cash, although there are very important areas where this is a truly critical problem. More on that later. Its problems are largely due to decades of terrible policy decisions by both Republican and Democratic administrations and a complete lack of foresight. Like any other country, the United States also counted on a \" peace dividend\" after the Cold War. After the defeat of the Soviet Union, the United States reduced defense spending because any serious threats had disappeared. To its credit, America has not reduced its combat capability to critically low levels, as most European countries have done. But she definitely made a mistake by overlooking the most obvious geopolitical event of the centuries—the rapid rise of the Chinese dragon. For the",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 103,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

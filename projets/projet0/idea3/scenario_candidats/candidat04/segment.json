@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.6221,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "XgbbAKqo9fk",
+  "titre_video": "'I Was Trapped For 49 Days After Plane Crash’ - True Survival Story",
+  "url_video": "https://www.youtube.com/watch?v=XgbbAKqo9fk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=XgbbAKqo9fk&t=250s",
+  "dossier_drive": "fudev700/lexiax-xgbbakqo9fk-src",
+  "segment_id": 10,
+  "debut": 250.6,
+  "fin": 283.2,
+  "duree_s": 32.6,
+  "temps_estime": false,
+  "titre": "Food runs out and starvation begins",
+  "resume": "Their sardines, tuna, fruit and crackers were gone by day 10, leaving only snow melted over fire for water. Too injured and ill-equipped to hunt, with Flores's slingshot proving useless, they starved and lost weight.",
+  "mots_cles": [
+    "starvation",
+    "rationing",
+    "melting snow",
+    "drinking water",
+    "matches",
+    "slingshot",
+    "hunting rabbits",
+    "weight loss"
+  ],
+  "texte": "They literally had nothing to eat after they finished off some cans of sardines, tuna, fruit and some crackers. There were no supplies at all after that and they were only 10 days in. The one important thing they could do to survive was to melt snow for water. They had a box of matches and so could make a fire. With both of them in pain from their injuries and without the equipment to hunt, they just sat and waited and starved. Day by day the pounds came off as their bodies burned their own fat reserves. Flores did try and make something that looked like a slingshot, but it was useless, and he soon gave up on hunting rabbits.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 65,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

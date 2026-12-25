@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6073,
+      "video_id": "LNpF_PKJUb0",
+      "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+      "segment_id": 6,
+      "debut": 145.45,
+      "fin": 197.32,
+      "titre": "7. Upselling: Do you want fries with that?",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5768,
+      "video_id": "wSJ3zKQbDdU",
+      "titre_video": "I Ate One Meal a Day For 30 Days - Food Challenge",
+      "segment_id": 9,
+      "debut": 224.56,
+      "fin": 256.48,
+      "titre": "Eating out and the $100 sushi bill",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5408,
+      "video_id": "LNpF_PKJUb0",
+      "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+      "segment_id": 8,
+      "debut": 229.39,
+      "fin": 262.35,
+      "titre": "Value meals and the orbitofrontal cortex",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5338,
+      "video_id": "LNpF_PKJUb0",
+      "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+      "segment_id": 10,
+      "debut": 303.46,
+      "fin": 320.9,
+      "titre": "The era of the mega-burger and the value instinct",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5324,
+      "video_id": "LNpF_PKJUb0",
+      "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+      "segment_id": 16,
+      "debut": 560.05,
+      "fin": 637.22,
+      "titre": "Foreign objects found in fast food, and a fake finger claim",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.5297,
+      "video_id": "LNpF_PKJUb0",
+      "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+      "segment_id": 15,
+      "debut": 530.16,
+      "fin": 560.05,
+      "titre": "3. Would you like a finger with that? Burger volumes",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5194,
+      "video_id": "ksRmL0SDKhY",
+      "titre_video": "High School vs College - How Do They Compare?",
+      "segment_id": 8,
+      "debut": 226.93,
+      "fin": 258.18,
+      "titre": "Cooking for yourself, junk food and weight gain",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5178,
+      "video_id": "892aL1vxhrU",
+      "titre_video": "Downfall of Panera Bread - Why Nobody Eats Here Anymore",
+      "segment_id": 15,
+      "debut": 634.26,
+      "fin": 660.48,
+      "titre": "Quality complaints compared to other fast food",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5151,
+      "video_id": "LNpF_PKJUb0",
+      "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+      "segment_id": 7,
+      "debut": 197.32,
+      "fin": 229.39,
+      "titre": "Screens and license plate recognition at the drive-thru",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.505,
+      "video_id": "bxj8h9bOdpE",
+      "titre_video": "A Boy Ate Nothing But Junk Food! This Is What Happened To Him",
+      "segment_id": 12,
+      "debut": 352.28,
+      "fin": 388.86,
+      "titre": "Fast food did not cause the blindness: extreme restriction and processed foods did",
+      "frames": true
+    }
+  ]
+}

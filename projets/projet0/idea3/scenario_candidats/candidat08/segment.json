@@ -1,0 +1,40 @@
+{
+  "rang": 8,
+  "score": 0.6003,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "mQQyScA_uM0",
+  "titre_video": "I Survived 600 days of NUCLEAR WAR (NOT MINECRAFT)",
+  "url_video": "https://www.youtube.com/watch?v=mQQyScA_uM0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=mQQyScA_uM0&t=1109s",
+  "dossier_drive": "fudev500/lexiax-mqqysca-um0-src",
+  "segment_id": 31,
+  "debut": 1109.7,
+  "fin": 1153.5,
+  "duree_s": 43.8,
+  "temps_estime": false,
+  "titre": "Days 571-574: torrential rain and an unspoken love",
+  "resume": "Freak torrential downpours of dirty brown rain, a sign of worsening environmental crises, force the group to shelter three days on high ground against flash floods. While Christina tends his back, the narrator realizes they have not said I love you since before the old world ended.",
+  "mots_cles": [
+    "dirty rain",
+    "extreme weather",
+    "flash flood",
+    "shelter",
+    "Christina",
+    "I love you",
+    "healing back"
+  ],
+  "texte": "Days 571-574 Harsh weather forced us to shelter in place for a few days, freak torrential downpours of dirty, brown rain. Extreme weather events were becoming more common as the earth dealt with multiple environmental crises at the same time, and the unexpected torrent of rain created a serious danger of flash flooding. We moved to high ground and set up our tents, spending a miserable three days waiting for the rain to end. I didn't want to admit it but I was glad for the break. My back was still healing and the stress of travel was taking a real toll. Christina tended to it every day at sunrise and sunset and I was grateful for her attention. As we lay together one night though I realized we hadn't said I love you to each other since before the end of the old world, long before the fight that led to our breakup.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 87,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

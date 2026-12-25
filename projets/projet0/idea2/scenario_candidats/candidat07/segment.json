@@ -1,0 +1,41 @@
+{
+  "rang": 7,
+  "score": 0.6228,
+  "idee_recherchee": {
+    "numero": 2,
+    "id": 2,
+    "texte": "It all started with a simple fishing trip. Then a storm rolls in, your engine dies, your radio goes silent, and the coast is gone. No sail. No oars. No way to tell anyone where you are."
+  },
+  "video_id": "gMgXiGKVdsQ",
+  "titre_video": "I Was Attacked By A Shark",
+  "url_video": "https://www.youtube.com/watch?v=gMgXiGKVdsQ",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=gMgXiGKVdsQ&t=72s",
+  "dossier_drive": "fudev500/lexiax-gmgxigkvdsq-src",
+  "segment_id": 3,
+  "debut": 72.67,
+  "fin": 104.53,
+  "duree_s": 31.86,
+  "temps_estime": false,
+  "titre": "Ignoring the danger and hunting for remote surf breaks",
+  "resume": "The narrator says surfers cannot dwell on danger or they would never enter the water, and that the statistical risk of injury is small. He knew of people killed or maimed by sharks but never thought it would happen to him. He traveled the coast seeking remote, hidden breaks and found such a place on the fateful day.",
+  "mots_cles": [
+    "shark risk",
+    "statistics",
+    "ignoring danger",
+    "denial",
+    "remote surf spot",
+    "perfect break",
+    "shark victims",
+    "never me"
+  ],
+  "texte": "I never thought about the dangers, if you did, you’d never get in the water. Statistically, there’s little chance you’ll get seriously injured surfing, never mind die. I knew it happened to people. I knew people had lost their lives to sharks, lost limbs, had their stomach’s ripped open, but I never thought it would happen to me. When I wasn’t working that’s all I did, surf. I traveled the coast, looking for the perfect break, traveling far and wide in an attempt to discover some hidden gem; my own private surfing paradise. The more remote, the better, and on the fateful day I had found such a place.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 64,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

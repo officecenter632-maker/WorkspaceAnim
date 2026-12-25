@@ -1,0 +1,39 @@
+{
+  "rang": 8,
+  "score": 0.6168,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "You run to the bank. There's a line around the block and a sign promising that your deposits are safe. And they are. Every single dollar is still there. It just isn't worth much anymore."
+  },
+  "video_id": "vUYR5zv6gqU",
+  "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+  "url_video": "https://www.youtube.com/watch?v=vUYR5zv6gqU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vUYR5zv6gqU&t=584s",
+  "dossier_drive": "fudev200/lexiax-vuyr5zv6gqu-src",
+  "segment_id": 15,
+  "debut": 584.32,
+  "fin": 614.48,
+  "duree_s": 30.16,
+  "temps_estime": false,
+  "titre": "The emergency plan worked, then inflation sent the bill",
+  "resume": "Flooding the system with cheap money kept credit flowing and the post-COVID recession lasted only about two months. Every printed dollar came at the expense of existing dollars, and the bill arrived as the highest inflation in four decades.",
+  "mots_cles": [
+    "emergency stimulus",
+    "post-COVID recession",
+    "cheap money",
+    "credit",
+    "highest inflation in 40 years",
+    "cost of rescue"
+  ],
+  "texte": "The emergency plan. If you flood the system with cheap enough money in a way that keeps the credit flowing, you can keep businesses from collapsing and save the economy. In the short term, it worked. The post-COVID recession that could’ve rivaled 2008 lasted only about 2 months. But every extra dollar that got printed was enacted at the expense of the money already sitting in people’s pockets. Nobody noticed, but the bill for the emergency rescue came hiding in plain sight after years of the same old same old: The highest inflation in 4 decades.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 60,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

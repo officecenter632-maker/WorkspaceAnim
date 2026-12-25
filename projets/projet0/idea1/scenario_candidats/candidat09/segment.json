@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.5899,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "You just spent four hundred days alone on the ocean. You ate raw fish, drank rain, and told your deepest secrets to a seabird. When you finally get home, at least you've got forty thousand dollars waiting in the bank. Yeah... about that."
+  },
+  "video_id": "np1LNKQQHhY",
+  "titre_video": "Family Shipwrecked By Killer Whales and Lost At Sea - True Story",
+  "url_video": "https://www.youtube.com/watch?v=np1LNKQQHhY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=np1LNKQQHhY&t=332s",
+  "dossier_drive": "fudev800/lexiax-np1lnkqqhhy-src",
+  "segment_id": 8,
+  "debut": 332.37,
+  "fin": 384.89,
+  "duree_s": 52.52,
+  "temps_estime": false,
+  "titre": "Rationing, fishing, thirst, sharks and a missed ship",
+  "resume": "The castaways rationed food, learned to catch and dry fish, and drank spinal cord fluid and sucked fish eyes for moisture, which drew 9-foot sharks. The leaking raft needed constant reinflating, they were always wet, cold and covered in salt boils, and on day 7 a ship passed without seeing their three flares.",
+  "mots_cles": [
+    "food rationing",
+    "catching fish",
+    "spinal fluid thirst",
+    "sharks",
+    "leaking raft",
+    "salt boils",
+    "ship missed",
+    "rocket flares"
+  ],
+  "texte": "The castaways carefully rationed the food and after some missteps, figured out how to catch fish to supplement their meager supplies. They drank spinal cord fluid and sucked on fish eyes to slake their thirst. They also dried strips of fish for later. Unfortunately, catching and cleaning fish attracted 9 foot (2.7 m) sharks to circle the raft. Day by day, the leak on the raft kept growing though they kept trying to patch it. Their mouths grew sore from taking turns blowing up the raft to replace lost air. They were wet and cold all the time, as there was always water in the bottom of the raft. Only the thwart seat stayed dry and they would take hour long turns sitting on it. Lyn would often give up her turn for her younger sons. Their sunburned skin became encrusted with salt and broke out in painful boils. On day 7 the Robertsons spotted a ship in the distance. They used up all 3 of their rocket flares, trying to signal the boat. They became extremely disheartened the ship didn’t see them and sailed on.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 105,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

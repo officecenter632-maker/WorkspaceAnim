@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.609,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "You just spent four hundred days alone on the ocean. You ate raw fish, drank rain, and told your deepest secrets to a seabird. When you finally get home, at least you've got forty thousand dollars waiting in the bank. Yeah... about that."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=1217s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 20,
+  "debut": 1217.92,
+  "fin": 1260.92,
+  "duree_s": 43.0,
+  "temps_estime": false,
+  "titre": "Pancho the bird, a companion he cannot afford",
+  "resume": "Around ten weeks into being alone, Alvarenga keeps a different bird instead of killing it, naming it Pancho and building it a shelter. As birds and fish become scarce and his stock drops, he looks at Pancho with a heavy heart.",
+  "mots_cles": [
+    "Pancho",
+    "pet bird",
+    "companionship",
+    "food shortage",
+    "seabirds",
+    "loneliness",
+    "hunger",
+    "sacrifice"
+  ],
+  "texte": "Roughly ten weeks had passed, and Alvarenga’s boat had continued to drift through the Pacific Ocean. He noticed more birds flying overhead, spotting one that seemed to be different from the others. Prompting it to land on the skiff, he didn’t kill it or break its wings… this time he kept it. Adopting the small bird and naming it Pancho, Alvarenga made a little shelter for his new pet, feeding him for a time. For the first time since Córdoba had died, the fisherman wasn’t alone anymore. But as more and more time passed, Alvarenga found himself getting hungrier. There are hardly any birds or fish in the area of the ocean he’d reached, and day by day he began to run low on the supply of seabirds he’d kept aboard the boat. One day he had six left, then before he knew it, only four. Alvarenga, with a heavy heart, looked at Pancho….",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 86,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

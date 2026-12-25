@@ -1,0 +1,41 @@
+{
+  "rang": 4,
+  "score": 0.5805,
+  "idee_recherchee": {
+    "numero": 7,
+    "id": 7,
+    "texte": "Then, on day four hundred, you see land. You throw yourself into the waves and drag your body onto the sand. Your ankles are swollen, your beard is wild, and your legs barely remember how to walk. But you made it."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=1309s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 22,
+  "debut": 1309.68,
+  "fin": 1372.76,
+  "duree_s": 63.08,
+  "temps_estime": false,
+  "titre": "Hospital, recovery and return to El Salvador",
+  "resume": "Alvarenga is taken to hospital from a local couple's beach house with low blood pressure, swollen ankles from dangling his feet in water, and finger scars from gull pecks. After eleven days he flies to El Salvador, with anemia, insomnia and a fear of water; his family is relieved.",
+  "mots_cles": [
+    "hospital",
+    "swollen ankles",
+    "anemia",
+    "dehydration",
+    "intravenous drip",
+    "fear of water",
+    "insomnia",
+    "family reunion"
+  ],
+  "texte": "Stumbling up to a beach house owned by a local couple, Alvarenga was rushed to hospital. Doctors assessed his vital signs to be good, but his blood pressure was unusually low. His ankles had swollen too; while adrift, he had taken to putting his feet over the side of the boat in the water, in order to prevent his skin from drying out and splitting in the intense heat. But this had made it hard for Alvarenga to walk now he was back on land. He had scars on his fingers too, left behind by the pecks of gulls he’d had to kill by hand. Within days, his condition began to deteriorate, and he was placed on an intravenous drip to treat his severe dehydration. It took eleven days in the hospital for doctors to deem Alvarenga healthy enough to return to El Salvador. But he was hardly back to his old self. He’d been diagnosed with anemia, meaning his blood could no longer carry much oxygen around his body. For long after the ordeal, he had trouble sleeping, having developed a fear of going near water. Still, even though they’d lost contact with him and believed him to be dead years before he went missing at sea, Alvarenga’s family, were relieved to learn he was still alive.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 126,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

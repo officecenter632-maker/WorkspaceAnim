@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.6342,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "To stay sane, you talk about home. The first thing you'll eat: a huge, juicy burger. Then a soft bed, a hot shower, and never looking at a fish again. You've got savings. You're going to be fine."
+  },
+  "video_id": "AchryAfYegk",
+  "titre_video": "50 Insane Life Hacks You Need To Try Today to Improve Your Life",
+  "url_video": "https://www.youtube.com/watch?v=AchryAfYegk",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=AchryAfYegk&t=373s",
+  "dossier_drive": "fudev300/lexiax-achryafyegk-src",
+  "segment_id": 16,
+  "debut": 373.2,
+  "fin": 401.6,
+  "duree_s": 28.4,
+  "temps_estime": false,
+  "titre": "Hack 36: Drink water instead of paid beverages",
+  "resume": "Sodas, coffees and alcoholic drinks quickly inflate spending when out. Make water the main drink, carry a bottle, use a water filter and brew coffee at home to take with you.",
+  "mots_cles": [
+    "drink water",
+    "water bottle",
+    "water filter",
+    "coffee at home",
+    "soda",
+    "beverage costs",
+    "save money"
+  ],
+  "texte": "36. If you’ve ever found yourself thirsty while out and about, you know just how expensive drinks can be. Between 3 dollar sodas, 5 dollar coffees, and 10-plus dollar alcoholic drinks, your beverage bill can quickly get out of control. A simple way to avoid overpaying for hydration is to stick to water as your primary - or even exclusive - drink. Carry a water bottle everywhere you go, invest in a water filter to encourage you to stick to water, make coffee to-go at home, and sit back and sip as you watch the savings pile up.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 57,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 4,
+  "score": 0.6399,
+  "idee_recherchee": {
+    "numero": 10,
+    "id": 10,
+    "texte": "You run to the bank. There's a line around the block and a sign promising that your deposits are safe. And they are. Every single dollar is still there. It just isn't worth much anymore."
+  },
+  "video_id": "vUYR5zv6gqU",
+  "titre_video": "If YOU Are 'Saving' Money, You NEED To Stop!",
+  "url_video": "https://www.youtube.com/watch?v=vUYR5zv6gqU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=vUYR5zv6gqU&t=717s",
+  "dossier_drive": "fudev200/lexiax-vuyr5zv6gqu-src",
+  "segment_id": 18,
+  "debut": 717.12,
+  "fin": 751.2,
+  "duree_s": 34.08,
+  "temps_estime": false,
+  "titre": "Americans rarely switch banks, even for free",
+  "resume": "A Bankrate survey found the average American keeps the same savings account for 17 years and the same checking account for 19. Two-thirds of savers would not switch to a better-paying account even if it cost nothing.",
+  "mots_cles": [
+    "Bankrate survey",
+    "switching banks",
+    "high-yield savings",
+    "inertia",
+    "savings account",
+    "checking account",
+    "17 years"
+  ],
+  "texte": "According to Bankrate’s most recent survey on the subject, the average American has kept the same savings account for 17 years, and the same checking account for 19. Few of these people did any real calculations to land on their bank of choice. They just picked one close to them, one they’d heard of, maybe ones their parents used and that’s it. When Bankrate asked people directly whether they’d be willing to switch to a better-paying account if it cost them absolutely nothing, two-thirds of savers still said no. When it comes to hard-earned savings, people, for some reason, are not in the business of weighing the effort of switching accounts against the reward.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 68,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

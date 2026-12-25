@@ -1,0 +1,42 @@
+{
+  "rang": 6,
+  "score": 0.6332,
+  "idee_recherchee": {
+    "numero": 6,
+    "id": 6,
+    "texte": "To stay sane, you talk about home. The first thing you'll eat: a huge, juicy burger. Then a soft bed, a hot shower, and never looking at a fish again. You've got savings. You're going to be fine."
+  },
+  "video_id": "6ODUua302VY",
+  "titre_video": "Former Inmate Reveals What Really Happens After Prison",
+  "url_video": "https://www.youtube.com/watch?v=6ODUua302VY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=6ODUua302VY&t=200s",
+  "dossier_drive": "fudev800/lexiax-6oduua302vy-src",
+  "segment_id": 8,
+  "debut": 200.64,
+  "fin": 233.8,
+  "duree_s": 33.16,
+  "temps_estime": false,
+  "titre": "Finding housing with family support",
+  "resume": "The first task after release is usually finding housing that doesn't violate parole conditions, meaning free of drugs and other criminals. Most felons can live anywhere except those on a special offender registry, and family is typically the first refuge, often a sibling's or parents' couch.",
+  "mots_cles": [
+    "housing",
+    "stable living space",
+    "family support",
+    "parents' couch",
+    "offender registry",
+    "sex offender registry",
+    "parole conditions",
+    "first harbor",
+    "release"
+  ],
+  "texte": "The first task of a released prisoner is often to find housing, and this is a lot easier if they have a support system. All they need is a stable living space that doesn’t violate any of the conditions, meaning it should be free of drugs and not have any other criminals living there. Felons can usually live anywhere, unless they’re on a special offender’s registry- in which case things can be much more restrictive. But for most inmates, family is the first harbor. They might spend a few months or more crashing on a sibling or parents’ couch until they can get on their feet. But for others, it’s a race against time.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

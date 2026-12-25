@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.6088,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "You just spent four hundred days alone on the ocean. You ate raw fish, drank rain, and told your deepest secrets to a seabird. When you finally get home, at least you've got forty thousand dollars waiting in the bank. Yeah... about that."
+  },
+  "video_id": "mhdat7cu5s0",
+  "titre_video": "I Was Lost At Sea For 76 Days With Sharks Circling",
+  "url_video": "https://www.youtube.com/watch?v=mhdat7cu5s0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=mhdat7cu5s0&t=0s",
+  "dossier_drive": "fudev600/lexiax-mhdat7cu5s0-src",
+  "segment_id": 1,
+  "debut": 0.0,
+  "fin": 37.08,
+  "duree_s": 37.08,
+  "temps_estime": false,
+  "titre": "Sailing alone and slim survival odds",
+  "resume": "The narrator opens by asking whether the viewer would sail the open sea alone, contrasting the appeal of a relaxing voyage with the reality of being stranded in the open ocean. Survival chances in such a situation are slim, and the story of one man who lived it is introduced.",
+  "mots_cles": [
+    "sailing alone",
+    "open ocean",
+    "stranded at sea",
+    "survival odds",
+    "vacation",
+    "seasick",
+    "introduction",
+    "Steven Callahan"
+  ],
+  "texte": "Have you ever thought about sailing the open sea alone? Would you ever want to? For many of us, it might sound fun, exciting or simply relaxing to take some time away from our day to day lives, like enjoying a nice vacation. Perhaps picturing yourself on a boat with beautiful sunshine and salty sea air is appealing to you. Either that or maybe the idea just makes you seasick. Whatever your case may be, most of us can probably agree that sailing is one thing but being stranded out in the open ocean alone is far less than ideal. Should anything like this happen to you, your chances of survival are slim. No one knows this better than a man who has experienced it firsthand.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 75,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

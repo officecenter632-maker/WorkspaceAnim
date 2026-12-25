@@ -1,0 +1,41 @@
+{
+  "rang": 9,
+  "score": 0.6096,
+  "idee_recherchee": {
+    "numero": 11,
+    "id": 11,
+    "texte": "But then you notice something. Your neighbors are panicking over empty shelves, and people have started to barter. They have no idea how to get by. You do. You can ration, catch dinner, and collect rain. For the first time, you're the richest person on the street."
+  },
+  "video_id": "BYa9DBB71CM",
+  "titre_video": "How Gen Z Turned Mental Illness Into a Trend",
+  "url_video": "https://www.youtube.com/watch?v=BYa9DBB71CM",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=BYa9DBB71CM&t=182s",
+  "dossier_drive": "fudev700/lexiax-bya9dbb71cm-src",
+  "segment_id": 6,
+  "debut": 182.47,
+  "fin": 204.56,
+  "duree_s": 22.09,
+  "temps_estime": false,
+  "titre": "Reddit user: six-figure job, still no house",
+  "resume": "A Reddit user quoted in the video earns almost six figures yet cannot buy a house where they live, and their parents earned half as much but could afford three times as much. The narrator calls this a bleak picture for Generation Z.",
+  "mots_cles": [
+    "Reddit",
+    "six figures",
+    "cannot afford house",
+    "parents",
+    "remote work",
+    "Generation Z",
+    "housing problem",
+    "bleak picture"
+  ],
+  "texte": "Reddit user summed up the housing problem facing Generation Z. I have a job that pays almost six figures, and I still can't afford to buy a house where I live. I could move somewhere rural and remote , but then I wouldn't have the opportunity to work. When my parents were my age, they earned half as much as I earn today and could afford three times as much as I do. If you belong to Generation Z, it's a pretty bleak picture. But",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 45,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "rang": 9,
+  "score": 0.583,
+  "idee_recherchee": {
+    "numero": 12,
+    "id": 12,
+    "texte": "Four hundred days ago, you'd have given every cent to get off that ocean. Turns out it was training you for this. So which would you rather have: a fat bank account, or a fishing line? And if you want to see how the dollar could actually fall, day by day, click the video on your screen."
+  },
+  "video_id": "2FL_vpusKHY",
+  "titre_video": "How Much Is An Entire Human Body Worth?",
+  "url_video": "https://www.youtube.com/watch?v=2FL_vpusKHY",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=2FL_vpusKHY&t=0s",
+  "dossier_drive": "fudev200/lexiax-2fl-vpuskhy-src",
+  "segment_id": 1,
+  "debut": 0.42,
+  "fin": 47.73,
+  "duree_s": 47.31,
+  "temps_estime": false,
+  "titre": "Selling your organs to pay off debt",
+  "resume": "Introduces the premise: young people with student loans and debt could sell their organs instead of living in their parents' basement. The hosts joke about organs as freeloaders and set up the video's question of how much each body part is worth.",
+  "mots_cles": [
+    "debt",
+    "student loans",
+    "selling organs",
+    "body worth",
+    "college",
+    "black market",
+    "humor"
+  ],
+  "texte": "Most of you probably have lingering debts, and if you're a member of our younger audience then hold on to your butt and wait until you finish college and those school loans starting coming due. On the one hand, you could always move back home, live in your parent's basement, and deal with the crippling shame of having a Master's degree and not being able to afford to move out of your parent's house- all the while your dad tells you how his generation was buying houses at age fourteen while leaving out the part about how college and homes both cost a nickel. On the other hand though maybe you have more pride than that, and you start thinking about all those organs you've been carrying around since you were a baby. Surely they're worth something, and you have been lugging them around your entire life without so much as a thank you from your small intestine- so we say that it's time to take out the antiseptic and a hacksaw and start figuring out how much these freeloaders are worth, cuz you got bills.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 95,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

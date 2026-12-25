@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5509,
+  "idee_recherchee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "video_id": "4uEKLhRc_4I",
+  "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+  "url_video": "https://www.youtube.com/watch?v=4uEKLhRc_4I",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=4uEKLhRc_4I&t=0s",
+  "dossier_drive": "fudev900/lexiax-4ueklhrc-4i-src",
+  "segment_id": 1,
+  "debut": 0.31,
+  "fin": 30.78,
+  "duree_s": 30.47,
+  "temps_estime": false,
+  "titre": "Emergency aboard the crippled ship",
+  "resume": "A spaceship crew panics as emergency lights flood the vessel and the thrusters fail. The Captain charts a course to the nearest recorded planet, unaware that they are about to tour the most dangerous planets in the galaxy.",
+  "mots_cles": [
+    "spaceship emergency",
+    "mayday",
+    "crew",
+    "captain",
+    "dangerous planets",
+    "deep space vessel",
+    "intro",
+    "stranded crew"
+  ],
+  "texte": "Mayday, mayday! The ship’s thrusters erupt into a plume of fire,the blinking of bright red emergency lights flood every chamber. The crew is panicking, instinct causing them to try and run despite being trapped aboard the doomed vessel. They need to land fast, and they need somewhere safe to do it. Rallying his crew, the Captain charts a course to the nearest recorded planet. What nobody aboard realizes is that they’re not out of danger yet. Aboard the remnants of their deep space vessel, they are about to go on a tour of some of the most dangerous planets in our galaxy!",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 61,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

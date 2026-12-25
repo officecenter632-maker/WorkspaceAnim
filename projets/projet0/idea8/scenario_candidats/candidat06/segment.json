@@ -1,0 +1,41 @@
+{
+  "rang": 6,
+  "score": 0.5297,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "LNpF_PKJUb0",
+  "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+  "url_video": "https://www.youtube.com/watch?v=LNpF_PKJUb0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LNpF_PKJUb0&t=530s",
+  "dossier_drive": "fudev600/lexiax-lnpf-pkjub0-src",
+  "segment_id": 15,
+  "debut": 530.16,
+  "fin": 560.05,
+  "duree_s": 29.89,
+  "temps_estime": false,
+  "titre": "3. Would you like a finger with that? Burger volumes",
+  "resume": "Strange and dangerous things are sometimes found in fast food. McDonald's sold 2.36 billion burgers worldwide in 2019, around 75 a second, and Burger King sells a similar number, so with such volumes things sometimes go wrong and get reported.",
+  "mots_cles": [
+    "2.36 billion burgers",
+    "McDonald's",
+    "75 burgers a second",
+    "Burger King",
+    "2019",
+    "sales numbers",
+    "foreign objects",
+    "mistakes"
+  ],
+  "texte": "3. Would you like a finger with that? You might not be surprised to hear that sometimes strange and even dangerous things are found in the products at fast-food restaurants. It was said in 2019, Mcdonald’s sold 2.36 billion burgers worldwide. That worked out at around 75 burgers a second. Burger King sells a similar number of burgers, so if you add up all sales from fast-food restaurants, well, the numbers are mind boggling. That’s one reason why sometimes things go wrong, and when they do, you can be sure you’ll hear about it.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 60,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

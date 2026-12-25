@@ -1,0 +1,41 @@
+{
+  "rang": 8,
+  "score": 0.6015,
+  "idee_recherchee": {
+    "numero": 4,
+    "id": 4,
+    "texte": "Then comes hunger. You grab turtles with your bare hands, snatch birds off the side of the boat, and eat your catch raw. And you used to complain about cold pizza."
+  },
+  "video_id": "wSJ3zKQbDdU",
+  "titre_video": "I Ate One Meal a Day For 30 Days - Food Challenge",
+  "url_video": "https://www.youtube.com/watch?v=wSJ3zKQbDdU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=wSJ3zKQbDdU&t=513s",
+  "dossier_drive": "fudev300/lexiax-wsj3zkqbddu-src",
+  "segment_id": 18,
+  "debut": 513.92,
+  "fin": 539.16,
+  "duree_s": 25.24,
+  "temps_estime": false,
+  "titre": "Doubting that ancient humans ate this way",
+  "resume": "The host doubts ancient humans ate one huge meal, since it felt unnatural, like a snake starving then gorging. He argues hunter-gatherers could not stay active that way and likely ate frequent small snacks like berries and fruit with a larger meal.",
+  "mots_cles": [
+    "ancient humans",
+    "hunter-gatherers",
+    "natural eating",
+    "snacks",
+    "berries and fruit",
+    "gorging",
+    "ancestor argument",
+    "OMAD critique"
+  ],
+  "texte": "I really doubt the ancients ate like this to be honest with you. I know they were hunter-gatherers and meals weren't exactly guaranteed, but it really didn't feel natural. I felt like a big, fat snake- starving myself until I gorged on one huge meal. I just don't see how ancient man could've led such an active lifestyle with only one big meal, I think something more natural would be to get frequent smaller snacks with a larger meal- berries and fruits that they picked or whatever.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 51,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

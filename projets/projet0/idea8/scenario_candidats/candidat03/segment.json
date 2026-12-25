@@ -1,0 +1,41 @@
+{
+  "rang": 3,
+  "score": 0.5408,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "LNpF_PKJUb0",
+  "titre_video": "Fast Food Industry Secrets - What They Don't Want You To Know",
+  "url_video": "https://www.youtube.com/watch?v=LNpF_PKJUb0",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=LNpF_PKJUb0&t=229s",
+  "dossier_drive": "fudev600/lexiax-lnpf-pkjub0-src",
+  "segment_id": 8,
+  "debut": 229.39,
+  "fin": 262.35,
+  "duree_s": 32.96,
+  "temps_estime": false,
+  "titre": "Value meals and the orbitofrontal cortex",
+  "resume": "Restaurants know customers often pick value meals despite intending to buy a single burger. Looking at prices activates the orbitofrontal cortex, and knowing a better deal existed produces a form of pain in brain activity, which explains why good offers require spending and eating more.",
+  "mots_cles": [
+    "value meals",
+    "orbitofrontal cortex",
+    "prices",
+    "brain activity",
+    "pain",
+    "deals",
+    "good offer",
+    "manipulation"
+  ],
+  "texte": "It’s the same with Value meals. The restaurants know very well that you’ll more often than not go for them even though you went in with the best intentions of getting one solitary burger. You see, when you look at prices a place in your brain called the orbitofrontal cortex starts to fire up. Scientists have found that when a person buys something knowing there was a better deal, brain activity shows some amount of pain. That’s the reason there’s always a good offer only if you spend more and eat more. In a nutshell, as soon as you walk through the door there’s a lot of manipulation going on, but as you’ll soon see, maybe that’s the least of your worries.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 66,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "rang": 1,
+  "score": 0.6374,
+  "idee_recherchee": {
+    "numero": 3,
+    "id": 3,
+    "texte": "Your first enemy is thirst. You're surrounded by water, and you can't drink any of it. So when the rain comes, you scramble to fill every bottle you've got."
+  },
+  "video_id": "anHkEBRtJL4",
+  "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+  "url_video": "https://www.youtube.com/watch?v=anHkEBRtJL4",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=anHkEBRtJL4&t=573s",
+  "dossier_drive": "fudev500/lexiax-anhkebrtjl4-src",
+  "segment_id": 10,
+  "debut": 573.64,
+  "fin": 642.92,
+  "duree_s": 69.28,
+  "temps_estime": false,
+  "titre": "Search called off, dehydration and collecting rainwater",
+  "resume": "Alvarenga's employer organized a search after the radio call, but the storm and poor visibility ended it after two days. Weeks without rain bring severe dehydration, until the men gather floating plastic bottles and an oil drum, 72 bottles and a 55-gallon drum, to catch rainwater.",
+  "mots_cles": [
+    "search party",
+    "dehydration",
+    "thirst",
+    "rainwater",
+    "plastic bottles",
+    "oil drum",
+    "55-gallon drum",
+    "swollen tongue"
+  ],
+  "texte": "Meanwhile, closer to the shore, Alvarenga’s employer was attempting to track down the missing fishing boat. Having received the radio message from the adrift skiff, he’d gathered a search party. However, thanks to the storm rolling its way toward the shore, visibility at sea was poor, and after just two days, the search had to be called off entirely; leaving Alvarenga and Córdoba on their own. Days at sea turned into weeks, some of them passing without rain, leaving both men on the verge of death thanks to intense dehydration. The thirst was unbearable, Alvarenga could feel his tongue had swollen up inside his mouth, so much that he could hardly even speak. Had it not been for the eventual arrival of rainwater, both the stranded sailors would have undoubtedly suffered a slow, painful death. Soon enough, they began to drift across discarded water bottles floating in the ocean, and even an empty, fifty-five-gallon oil drum. Acting quickly, Alvarenga and Córdoba start to grab as much of the floating plastic waste out of the ocean as they can. Sadly, this wasn’t a climate-conscious effort to clean up the Pacific, but more a necessity; they needed to gather the plastic bottles so they had something to catch any future rainwater in. All in all, they managed to get a hold of seventy-two small bottles as well as the oil drum, ready for when it next rained.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 138,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

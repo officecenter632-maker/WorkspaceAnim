@@ -1,0 +1,41 @@
+{
+  "rang": 10,
+  "score": 0.5893,
+  "idee_recherchee": {
+    "numero": 1,
+    "id": 1,
+    "texte": "You just spent four hundred days alone on the ocean. You ate raw fish, drank rain, and told your deepest secrets to a seabird. When you finally get home, at least you've got forty thousand dollars waiting in the bank. Yeah... about that."
+  },
+  "video_id": "Qi5iRWzsQdc",
+  "titre_video": "CHINA IS OVER",
+  "url_video": "https://www.youtube.com/watch?v=Qi5iRWzsQdc",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=Qi5iRWzsQdc&t=910s",
+  "dossier_drive": "fudev500/lexiax-qi5irwzsqdc-src",
+  "segment_id": 23,
+  "debut": 910.08,
+  "fin": 954.88,
+  "duree_s": 44.8,
+  "temps_estime": false,
+  "titre": "The single economy and the Are You Dead app",
+  "resume": "The single economy is worth over a trillion dollars a year, with a quarter of Chinese households containing one person. Spending flows into hourly karaoke booths, hired hiking companions, video games, streaming, AI companions and short micro-dramas, and a viral app for people living alone is named Are You Dead.",
+  "mots_cles": [
+    "single economy",
+    "one-person households",
+    "karaoke booths",
+    "AI companions",
+    "micro-dramas",
+    "Are You Dead app",
+    "trillion dollars",
+    "solo living"
+  ],
+  "texte": "And where it goes tells you more about modern China than any of the collapse statistics. It fueled the rise of the single economy, a market worth more than a trillion U.S. dollars a year. With a quarter of all Chinese households now consisting of 1 person, a new ecosystem has emerged. The spending isn’t lonely in the traditional sense. Millions of dollars are flowing into miniature karaoke booths, booked by the hour. Hired hiking companions, sightseeing partners, and personal photographers. Video games, streaming subscriptions, AI companions and micro-dramas with episodes under 2 minutes. The shift is so intense that a viral app launched to check in on people living alone is literally called “Are You Dead?” An entire economy has been built on being single.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 89,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

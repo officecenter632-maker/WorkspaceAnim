@@ -1,0 +1,41 @@
+{
+  "rang": 2,
+  "score": 0.5768,
+  "idee_recherchee": {
+    "numero": 8,
+    "id": 8,
+    "texte": "A few weeks later, you're home, and you head straight for that burger. You hand over a twenty. The cashier looks at you like you just paid with seashells. That won't even cover the fries."
+  },
+  "video_id": "wSJ3zKQbDdU",
+  "titre_video": "I Ate One Meal a Day For 30 Days - Food Challenge",
+  "url_video": "https://www.youtube.com/watch?v=wSJ3zKQbDdU",
+  "vignette": "vignette.jpg",
+  "url_au_debut": "https://www.youtube.com/watch?v=wSJ3zKQbDdU&t=224s",
+  "dossier_drive": "fudev300/lexiax-wsj3zkqbddu-src",
+  "segment_id": 9,
+  "debut": 224.56,
+  "fin": 256.48,
+  "duree_s": 31.92,
+  "temps_estime": false,
+  "titre": "Eating out and the $100 sushi bill",
+  "resume": "OMAD disrupted eating out because the girlfriend's work schedule makes dinner their outing, which is hard after starving all day. At a sushi restaurant he ordered so much that the staff worried, running up a nearly $100 bill alone and joking he is half mercury.",
+  "mots_cles": [
+    "eating out",
+    "dinner dates",
+    "sushi",
+    "$100 bill",
+    "starving all day",
+    "mercury",
+    "girlfriend",
+    "restaurant staff"
+  ],
+  "texte": "OMAD kind of screwed with my eating out to be honest. First, the girlfriend is usually either at a shoot or on set somewhere until the evening, so our eating out is dinner. That was really hard when you've been starving all day and have to wait even longer to eat. We got sushi one night and I think the staff was worried I'd eat everything in their inventory. I love sushi but it's never really been very filling for me, so I already order a lot of it. This time though I ran up a nearly $100 bill all on my own with all the sushi I ordered. I'm pretty sure I'm half mercury by now.",
+  "frames": {
+    "archive": "frames.axz",
+    "nb": 63,
+    "format": "webp",
+    "pas_s": 0.5,
+    "resolution": "originale",
+    "nommage": "tNNNNNNNNN.webp : NNNNNNNNN = millisecondes depuis le début de la vidéo"
+  }
+}

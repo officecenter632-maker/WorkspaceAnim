@@ -1,0 +1,131 @@
+{
+  "idee": {
+    "numero": 5,
+    "id": 5,
+    "texte": "One morning, there's a ship on the horizon. You scream, you wave your shirt, you flash a tiny mirror at the sun. And the ship... just keeps going."
+  },
+  "modele": "BAAI/bge-base-en-v1.5",
+  "nb_candidats": 10,
+  "candidats": [
+    {
+      "rang": 1,
+      "dossier": "candidat01",
+      "score": 0.6049,
+      "video_id": "anHkEBRtJL4",
+      "titre_video": "Insane Way Man Survived 438 Days Lost At Sea",
+      "segment_id": 9,
+      "debut": 514.92,
+      "fin": 573.64,
+      "titre": "Failed attempts to signal a passing cargo ship",
+      "frames": true
+    },
+    {
+      "rang": 2,
+      "dossier": "candidat02",
+      "score": 0.5755,
+      "video_id": "4uEKLhRc_4I",
+      "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+      "segment_id": 9,
+      "debut": 411.98,
+      "fin": 444.69,
+      "titre": "Surviving the solar flare",
+      "frames": true
+    },
+    {
+      "rang": 3,
+      "dossier": "candidat03",
+      "score": 0.5509,
+      "video_id": "4uEKLhRc_4I",
+      "titre_video": "Insane Planets Most Hostile to Life in Our Galaxy",
+      "segment_id": 1,
+      "debut": 0.31,
+      "fin": 30.78,
+      "titre": "Emergency aboard the crippled ship",
+      "frames": true
+    },
+    {
+      "rang": 4,
+      "dossier": "candidat04",
+      "score": 0.5462,
+      "video_id": "uNW642RYINI",
+      "titre_video": "How to Defend Earth Against an Alien Invasion",
+      "segment_id": 4,
+      "debut": 60.56,
+      "fin": 69.96,
+      "titre": "The President is woken by news of alien ships",
+      "frames": true
+    },
+    {
+      "rang": 5,
+      "dossier": "candidat05",
+      "score": 0.5325,
+      "video_id": "rNlXeaW6Eec",
+      "titre_video": "China's Secret UFO History Revealed",
+      "segment_id": 6,
+      "debut": 163.56,
+      "fin": 205.44,
+      "titre": "Aboard the ship: refugees and a prophecy",
+      "frames": true
+    },
+    {
+      "rang": 6,
+      "dossier": "candidat06",
+      "score": 0.532,
+      "video_id": "6A5dqQdGK6Q",
+      "titre_video": "The Solar Storm That Could Shut Down the AI Economy",
+      "segment_id": 4,
+      "debut": 116.56,
+      "fin": 145.2,
+      "titre": "The sun's first attack: the solar flare",
+      "frames": true
+    },
+    {
+      "rang": 7,
+      "dossier": "candidat07",
+      "score": 0.5255,
+      "video_id": "gMgXiGKVdsQ",
+      "titre_video": "I Was Attacked By A Shark",
+      "segment_id": 4,
+      "debut": 104.53,
+      "fin": 130.35,
+      "titre": "Perfect waves and surfing as religious ecstasy",
+      "frames": true
+    },
+    {
+      "rang": 8,
+      "dossier": "candidat08",
+      "score": 0.5244,
+      "video_id": "mhdat7cu5s0",
+      "titre_video": "I Was Lost At Sea For 76 Days With Sharks Circling",
+      "segment_id": 11,
+      "debut": 278.63,
+      "fin": 313.03,
+      "titre": "Missed ships, depression and storms",
+      "frames": true
+    },
+    {
+      "rang": 9,
+      "dossier": "candidat09",
+      "score": 0.5172,
+      "video_id": "5sjaZdr4cEQ",
+      "titre_video": "Apollo 13 Space Mission Disaster (Hour by Hour)",
+      "segment_id": 9,
+      "debut": 325.48,
+      "fin": 353.75,
+      "titre": "Hour 46: bored in space and a false master alarm",
+      "frames": true
+    },
+    {
+      "rang": 10,
+      "dossier": "candidat10",
+      "score": 0.516,
+      "video_id": "yRgpAhc3WlA",
+      "titre_video": "50 Insane Facts About Black Holes That Will Shock You!",
+      "segment_id": 6,
+      "debut": 107.64,
+      "fin": 122.0,
+      "titre": "The photon sphere",
+      "frames": true
+    }
+  ]
+}
