@@ -1,0 +1,341 @@
+{
+ "decor_mer": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_mer",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image",
+   "vie": "poussée de caméra lente avec oscillation tenue à la main",
+   "mouvements": [
+    {
+     "id": "rapproche",
+     "pieces": [
+      "decor_mer"
+     ],
+     "declencheur": "beat 2, « yell » (2,78 s)",
+     "description": "le cadre se resserre vers le naufragé, le décor zoome en bloc avec ce qui est posé dessus"
+    }
+   ],
+   "sortie": "reste derrière le dernier plan"
+  }
+ },
+ "cargo": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "cargo",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "glisse depuis la droite sur la ligne d'horizon",
+   "vie": "léger tangage et dérive lente vers la droite",
+   "mouvements": [
+    {
+     "id": "apparait",
+     "pieces": [
+      "cargo"
+     ],
+     "declencheur": "beat 1, « cargo » (0,83 s)",
+     "description": "le navire avance sur l'horizon et se découvre en entier à droite"
+    },
+    {
+     "id": "s_eloigne",
+     "pieces": [
+      "cargo"
+     ],
+     "declencheur": "beat 4, « Sails » (7,47 s)",
+     "description": "le navire file vers la droite, rapetisse un peu et sort en partie du cadre"
+    }
+   ],
+   "sortie": "sort par la droite"
+  }
+ },
+ "barque": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "barque",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présente dès la première image, devant les jambes du naufragé",
+   "vie": "tangage et montée-descente sur la houle, le naufragé suit",
+   "mouvements": [
+    {
+     "id": "houle",
+     "pieces": [
+      "barque"
+     ],
+     "declencheur": "beat 2, « swing » (3,89 s)",
+     "description": "la barque roule davantage sous ses gestes"
+    }
+   ],
+   "sortie": "reste jusqu'à la fin"
+  }
+ },
+ "naufrage_corps": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_gauche_haut",
+    "parent": "torse",
+    "articulation": "épaule gauche"
+   },
+   {
+    "id": "bras_gauche_bas",
+    "parent": "bras_gauche_haut",
+    "articulation": "coude gauche"
+   },
+   {
+    "id": "bras_droit_haut",
+    "parent": "torse",
+    "articulation": "épaule droite"
+   },
+   {
+    "id": "bras_droit_bas",
+    "parent": "bras_droit_haut",
+    "articulation": "coude droit"
+   },
+   {
+    "id": "cuisse_gauche",
+    "parent": "torse",
+    "articulation": "hanche gauche"
+   },
+   {
+    "id": "jambe_gauche_bas",
+    "parent": "cuisse_gauche",
+    "articulation": "genou gauche"
+   },
+   {
+    "id": "cuisse_droite",
+    "parent": "torse",
+    "articulation": "hanche droite"
+   },
+   {
+    "id": "jambe_droite_bas",
+    "parent": "cuisse_droite",
+    "articulation": "genou droit"
+   }
+  ],
+  "animation": {
+   "entree": "debout dans la barque dès la première image",
+   "vie": "respiration du torse, tête qui suit, genoux souples avec la houle",
+   "mouvements": [
+    {
+     "id": "sursaut",
+     "pieces": [
+      "tete",
+      "torse"
+     ],
+     "declencheur": "beat 1, « cargo » (0,83 s)",
+     "description": "la tête se tourne vers la droite et le torse se redresse"
+    },
+    {
+     "id": "crie",
+     "pieces": [
+      "tete",
+      "torse"
+     ],
+     "declencheur": "beat 2, « yell » (2,78 s)",
+     "description": "le torse se penche vers la droite, la tête bascule en arrière"
+    },
+    {
+     "id": "agite",
+     "pieces": [
+      "bras_droit_haut",
+      "bras_droit_bas",
+      "bras_gauche_haut",
+      "bras_gauche_bas"
+     ],
+     "declencheur": "beat 2, « swing » (3,89 s)",
+     "description": "les deux bras montent par les épaules, les coudes se déplient, le poing droit fait des cercles au-dessus de la tête"
+    },
+    {
+     "id": "renonce",
+     "pieces": [
+      "bras_droit_haut",
+      "bras_droit_bas",
+      "bras_gauche_haut",
+      "bras_gauche_bas",
+      "tete",
+      "cuisse_gauche",
+      "jambe_gauche_bas",
+      "cuisse_droite",
+      "jambe_droite_bas"
+     ],
+     "declencheur": "beat 4, « Sails » (7,47 s)",
+     "description": "les bras retombent le long du corps, la tête s'incline, les genoux fléchissent un peu"
+    }
+   ],
+   "sortie": "reste, épaules basses"
+  }
+ },
+ "naufrage_visage": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "oeil_g",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "oeil_d",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "sourcil_g",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "sourcil_d",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "bouche_cri",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "bouche_espoir",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "bouche_depit",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "posé sur la tête dès la première image",
+   "vie": "clignement régulier des yeux",
+   "mouvements": [
+    {
+     "id": "espoir",
+     "pieces": [
+      "bouche_espoir",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 1, « cargo » (0,83 s)",
+     "description": "les sourcils montent, la bouche sourit"
+    },
+    {
+     "id": "hurle",
+     "pieces": [
+      "bouche_cri",
+      "bouche_neutre"
+     ],
+     "declencheur": "beat 2, « yell » (2,78 s)",
+     "description": "la bouche s'ouvre en grand par à-coups"
+    },
+    {
+     "id": "plisse",
+     "pieces": [
+      "oeil_g",
+      "oeil_d",
+      "bouche_neutre"
+     ],
+     "declencheur": "beat 4, « ship » (7,18 s)",
+     "description": "le regard suit le navire, la bouche se referme"
+    },
+    {
+     "id": "depit",
+     "pieces": [
+      "bouche_depit",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 4, « by » (8,32 s)",
+     "description": "les sourcils tombent vers l'extérieur, moue dépitée"
+    }
+   ],
+   "sortie": "reste dépité"
+  }
+ },
+ "tshirt": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "tshirt",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "monte avec la main droite au début du beat 2",
+   "vie": "le tissu ondule en continu",
+   "mouvements": [
+    {
+     "id": "tournoie",
+     "pieces": [
+      "tshirt"
+     ],
+     "declencheur": "beat 2, « shirt » (4,44 s)",
+     "description": "attaché au poing droit, il suit la main en grands cercles avec un temps de retard"
+    }
+   ],
+   "sortie": "au beat 4 il retombe avec le bras"
+  }
+ },
+ "main_miroir": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "main_miroir",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "entre par le bas à droite en gros plan",
+   "vie": "léger tremblement du poignet",
+   "mouvements": [
+    {
+     "id": "incline",
+     "pieces": [
+      "main_miroir"
+     ],
+     "declencheur": "beat 3, « bounce » (5,27 s)",
+     "description": "la main bascule autour du poignet d'un côté puis de l'autre pour attraper le soleil"
+    },
+    {
+     "id": "vise",
+     "pieces": [
+      "main_miroir"
+     ],
+     "declencheur": "beat 3, « mirror » (6,63 s)",
+     "description": "la main s'arrête sur le bon angle en avançant un peu vers la caméra"
+    }
+   ],
+   "sortie": "sort avec la coupe vers le plan large"
+  }
+ }
+}

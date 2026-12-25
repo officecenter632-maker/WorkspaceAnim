@@ -1,0 +1,24 @@
+{
+ "idee": 5,
+ "passe_1": {
+  "faite": true,
+  "angle": "contrôle automatique : outils/check_etape2.py",
+  "date": "2026-12-25",
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "passe_2": {
+  "faite": true,
+  "angle": "relecture ciblée beat par beat",
+  "date": "2026-12-25",
+  "mises_a_jour": [
+   "assets.json : main_miroir, longueur et bout de l'avant-bras précisés (formulation contradictoire)"
+  ],
+  "non_verifie": []
+ },
+ "decisions_fermees": [
+  "D1 : passe globale 2.11 bis non attendue (demande de l'utilisateur d'enchaîner sur la seule idée 5)",
+  "D2 : visage demandé après acceptation du corps, joint en référence",
+  "D3 : fond vert pour toutes les images détourées"
+ ]
+}

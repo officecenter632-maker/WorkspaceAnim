@@ -1,0 +1,129 @@
+{
+ "_convention": "une clé par élément fait en code",
+ "sillage_navire": {
+  "reference_style": {
+   "fichier": "references_code/rc_c01_t518000.webp",
+   "niveau": "N1",
+   "a_reprendre": "traits horizontaux clairs sur la mer (#4ABEE6, #D8F1F4)",
+   "a_ne_pas_reprendre": "logo, texte, flamme et personnages de la frame"
+  },
+  "entree": "naît derrière la poupe avec le navire",
+  "vie": "les traits ondulent",
+  "mouvements": [
+   {
+    "id": "file",
+    "declencheur": "beat 4, « Sails » (7,47 s)",
+    "description": "le sillage s'allonge derrière le navire"
+   }
+  ],
+  "sortie": "suit le navire hors du cadre"
+ },
+ "traits_cri": {
+  "reference_style": {
+   "fichier": "references_code/rc_c01_t531500.webp",
+   "niveau": "N1",
+   "a_reprendre": "traits blancs courts à bouts ronds, sans bulle",
+   "a_ne_pas_reprendre": "logo, texte, flamme et personnages de la frame"
+  },
+  "entree": "jaillissent en éventail près de la bouche",
+  "vie": "pulsent au rythme des cris",
+  "mouvements": [
+   {
+    "id": "eclate",
+    "declencheur": "beat 2, « lungs » (3,33 s)",
+    "description": "une seconde salve plus large part vers la droite"
+   }
+  ],
+  "sortie": "rétrécissent avant le gros plan"
+ },
+ "soleil": {
+  "reference_style": {
+   "fichier": "references_code/rc_c01_t558500.webp",
+   "niveau": "N4 (aucune référence trouvée : candidat01)",
+   "a_reprendre": "disque crème (#FBF8E3) à halo clair",
+   "a_ne_pas_reprendre": "logo, texte, flamme et personnages de la frame"
+  },
+  "entree": "se découvre en haut à gauche du gros plan",
+  "vie": "halo qui pulse",
+  "mouvements": [
+   {
+    "id": "brille",
+    "declencheur": "beat 3, « sunlight » (5,54 s)",
+    "description": "le halo s'élargit et des rayons courts tournent"
+   }
+  ],
+  "sortie": "disparaît à la coupe"
+ },
+ "eclat_miroir": {
+  "reference_style": {
+   "fichier": "references_code/rc_c01_t555500.webp",
+   "niveau": "N1",
+   "a_reprendre": "bande blanche translucide sur le verre",
+   "a_ne_pas_reprendre": "logo, texte, flamme et personnages de la frame"
+  },
+  "entree": "glisse sur le verre du miroir",
+  "vie": "scintille",
+  "mouvements": [
+   {
+    "id": "renvoie",
+    "declencheur": "beat 3, « mirror » (6,63 s)",
+    "description": "un rayon blanc part du miroir vers la droite avec une étoile brève"
+   }
+  ],
+  "sortie": "s'éteint à la coupe"
+ },
+ "transition_1_2": {
+  "reference_style": {
+   "fichier": "references_code/rc_c01_t543500.webp",
+   "niveau": "N1",
+   "a_reprendre": "recadrage serré sur le ciel et le buste",
+   "a_ne_pas_reprendre": "logo, texte, flamme et personnages de la frame"
+  },
+  "entree": "poussée rapide vers le naufragé",
+  "vie": "l'oscillation de caméra continue",
+  "mouvements": [
+   {
+    "id": "pousse",
+    "declencheur": "beat 1 → 2, 2,5 s",
+    "description": "zoom continu du plan large au plan rapproché"
+   }
+  ],
+  "sortie": "se pose sur le buste"
+ },
+ "transition_2_3": {
+  "reference_style": {
+   "fichier": "references_code/rc_c01_t546500.webp",
+   "niveau": "N1",
+   "a_reprendre": "bascule rapide avec flou de filé",
+   "a_ne_pas_reprendre": "logo, texte, flamme et personnages de la frame"
+  },
+  "entree": "filé vers le bas",
+  "vie": "l'oscillation de caméra continue",
+  "mouvements": [
+   {
+    "id": "file_bas",
+    "declencheur": "beat 2 → 3, 5,0 s",
+    "description": "le plan file vers le bas et découvre la main au miroir"
+   }
+  ],
+  "sortie": "se pose sur la main"
+ },
+ "transition_3_4": {
+  "reference_style": {
+   "fichier": "references_code/rc_c01_t555500.webp",
+   "niveau": "N1",
+   "a_reprendre": "éclat blanc issu du miroir",
+   "a_ne_pas_reprendre": "logo, texte, flamme et personnages de la frame"
+  },
+  "entree": "l'éclat du miroir envahit le cadre",
+  "vie": "l'oscillation de caméra continue",
+  "mouvements": [
+   {
+    "id": "blanc",
+    "declencheur": "beat 3 → 4, 6,9 s",
+    "description": "un voile blanc bref puis le plan large revient"
+   }
+  ],
+  "sortie": "le voile se dissipe"
+ }
+}

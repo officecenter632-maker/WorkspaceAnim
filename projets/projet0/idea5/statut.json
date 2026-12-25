@@ -1,7 +1,7 @@
 {
  "etapes": {
   "speech": "fait",
-  "assets": "",
+  "assets": "fait",
   "images": "",
   "detourage": ""
  },
@@ -18,7 +18,13 @@
     "candidat": 1,
     "frame": "t000524000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_mer",
+    "cargo",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage"
+   ]
   },
   {
    "n": 2,
@@ -32,7 +38,14 @@
     "candidat": 1,
     "frame": "t000536000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_mer",
+    "cargo",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage",
+    "tshirt"
+   ]
   },
   {
    "n": 3,
@@ -46,7 +59,10 @@
     "candidat": 1,
     "frame": "t000555500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_mer",
+    "main_miroir"
+   ]
   },
   {
    "n": 4,
@@ -60,7 +76,14 @@
     "candidat": 1,
     "frame": "t000570500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_mer",
+    "cargo",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage",
+    "tshirt"
+   ]
   }
  ]
 }
