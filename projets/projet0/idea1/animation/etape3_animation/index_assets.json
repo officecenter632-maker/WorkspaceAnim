@@ -92,5 +92,12 @@
     "pieces": {
       "barque": "assets/barque/barque.svg"
     }
+  },
+  "decor_banque": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_banque": "decors/decor_banque.svg"
+    }
   }
 }
