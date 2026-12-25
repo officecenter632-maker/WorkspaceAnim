@@ -194,7 +194,7 @@
    "n": 5,
    "debut": 11.7,
    "fin": 13.4,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Yeah... funny thing about that money.",
    "scenario": "Le sourire tombe, un point d'interrogation sur le solde.",
    "gestes": [
@@ -233,5 +233,6 @@
     "naufrage_visage"
    ]
   }
- ]
+ ],
+ "statut": "done"
 }
