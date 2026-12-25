@@ -1,0 +1,1 @@
+{"ordre": ["poisson", "gobelet", "nuage"], "pieces": {"poisson": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24, 25, 27], "gobelet": [15, 26], "nuage": [16]}, "pivots": {"poisson": [342, 487], "gobelet": [836, 472], "nuage": [1351, 472]}}

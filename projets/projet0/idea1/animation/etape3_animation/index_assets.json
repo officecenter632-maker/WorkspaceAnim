@@ -1,0 +1,15 @@
+{
+  "petits_objets": {
+    "etat": "fait",
+    "ordre": [
+      "poisson",
+      "gobelet",
+      "nuage"
+    ],
+    "pieces": {
+      "poisson": "assets/petits_objets/poisson.svg",
+      "gobelet": "assets/petits_objets/gobelet.svg",
+      "nuage": "assets/petits_objets/nuage.svg"
+    }
+  }
+}
