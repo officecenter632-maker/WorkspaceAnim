@@ -71,6 +71,7 @@
    "titre": "Naufragé : pièces du visage",
    "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Pièces de visage de l'homme des références (la planche de son corps, jointe en première, donne l'échelle et le style), trois quarts vers la droite. 8 pièces séparées, aplats nets #282E3D, aucune ne touche une autre : œil gauche ouvert, œil droit ouvert (petits points ovales), sourcil gauche, sourcil droit, bouche neutre, bouche grande ouverte (intérieur #7A2E2A), bouche de dégoût en ligne tordue, bouche au sourire rêveur. Les quatre bouches ont la même largeur. Sans tête ni peau autour. Style dessin animé vectoriel plat : aplats nets, sans ombre portée, sans contour noir, comme l'image de référence. Aucun logo, aucun texte, aucune lettre ni aucun chiffre dans l'image. Aucune ressemblance avec une personne réelle.",
    "references": [
+    "projets/projet0/idea4/animation/etape2_assets/generes/naufrage_corps.png",
     "projets/projet0/idea4/animation/etape2_assets/references/c02_t000733000.webp",
     "projets/projet0/idea4/animation/etape2_assets/references/c02_t000745500.webp"
    ],
