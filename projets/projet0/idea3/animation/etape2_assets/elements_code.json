@@ -1,0 +1,129 @@
+{
+ "_convention": "instants calculés depuis speech_adapte.md",
+ "halo_soleil": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000600000.webp",
+   "niveau": "N4",
+   "a_reprendre": "jaune pâle #FCFCC5, anneaux ronds",
+   "a_ne_pas_reprendre": "tout texte, bulle, logo ou donnée de la frame"
+  },
+  "entree": "présent dès la première image",
+  "vie": "les anneaux pulsent autour du soleil",
+  "mouvements": [
+   {
+    "id": "chaleur",
+    "declencheur": "beat 1, « Thirst » (0,00 s)",
+    "description": "le halo gonfle pour dire la chaleur"
+   }
+  ],
+  "sortie": "s'efface quand le nuage passe"
+ },
+ "vagues_avant": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000622000.webp",
+   "niveau": "N1",
+   "a_reprendre": "bandes ondulées #26C3E2 et #28A9D9 devant la coque",
+   "a_ne_pas_reprendre": "tout texte, bulle, logo ou donnée de la frame"
+  },
+  "entree": "présentes dès la première image",
+  "vie": "ondulation continue",
+  "mouvements": [
+   {
+    "id": "houle",
+    "declencheur": "beat 3, « rains » (6,47 s)",
+    "description": "la houle monte un peu"
+   }
+  ],
+  "sortie": "restent jusqu'à la dernière image"
+ },
+ "croix_interdit": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000622000.webp",
+   "niveau": "N4",
+   "a_reprendre": "pastille ronde rouge #D8342F à barre blanche, aucune référence trouvée, niveaux cherchés : N1",
+   "a_ne_pas_reprendre": "tout texte, bulle, logo ou donnée de la frame"
+  },
+  "entree": "surgit avec rebond au-dessus de l'eau, loin du visage",
+  "vie": "légère pulsation",
+  "mouvements": [
+   {
+    "id": "non",
+    "declencheur": "beat 2, « none » (3,25 s)",
+    "description": "la pastille se plaque sur une goutte d'eau de mer et tremble"
+   }
+  ],
+  "sortie": "rétrécit avant l'arrivée du nuage"
+ },
+ "gouttes_pluie": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000622000.webp",
+   "niveau": "N1",
+   "a_reprendre": "traits fins blancs inclinés, semi-transparents",
+   "a_ne_pas_reprendre": "tout texte, bulle, logo ou donnée de la frame"
+  },
+  "entree": "les premières gouttes tombent du nuage",
+  "vie": "chute continue, éclats sur la barque",
+  "mouvements": [
+   {
+    "id": "averse",
+    "declencheur": "beat 3, « rains » (6,47 s)",
+    "description": "l'averse s'intensifie"
+   }
+  ],
+  "sortie": "continue jusqu'à la dernière image"
+ },
+ "eau_bouteilles": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000622000.webp",
+   "niveau": "N4",
+   "a_reprendre": "aplat #26C3E2 à surface ondulée, découpé dans la forme de la bouteille",
+   "a_ne_pas_reprendre": "tout texte, bulle, logo ou donnée de la frame"
+  },
+  "entree": "apparaît au fond de chaque bouteille",
+  "vie": "la surface clapote",
+  "mouvements": [
+   {
+    "id": "niveau",
+    "declencheur": "beat 3, « fill » (7,64 s)",
+    "description": "le niveau monte dans chaque bouteille"
+   }
+  ],
+  "sortie": "reste à l'écran"
+ },
+ "transition_1_2": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000600000.webp",
+   "niveau": "N1",
+   "a_reprendre": "recul de caméra continu, sans coupe",
+   "a_ne_pas_reprendre": "tout texte, bulle, logo ou donnée de la frame"
+  },
+  "entree": "la caméra commence à reculer",
+  "vie": "oscillation de caméra maintenue",
+  "mouvements": [
+   {
+    "id": "dezoom",
+    "declencheur": "beat 1 → 2, 1,50 s",
+    "description": "le gros plan s'ouvre sur la mer entière"
+   }
+  ],
+  "sortie": "se fond dans le plan large"
+ },
+ "transition_2_3": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000616000.webp",
+   "niveau": "N1",
+   "a_reprendre": "le nuage entre dans le ciel, sans coupe",
+   "a_ne_pas_reprendre": "tout texte, bulle, logo ou donnée de la frame"
+  },
+  "entree": "le ciel commence à s'assombrir",
+  "vie": "oscillation de caméra maintenue",
+  "mouvements": [
+   {
+    "id": "ciel",
+    "declencheur": "beat 2 → 3, 5,30 s",
+    "description": "le ciel se voile à l'entrée du nuage"
+   }
+  ],
+  "sortie": "plan de pluie"
+ }
+}

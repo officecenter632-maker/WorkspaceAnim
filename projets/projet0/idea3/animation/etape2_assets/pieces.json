@@ -1,0 +1,307 @@
+{
+ "decor_mer": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image",
+   "vie": "la mer glisse doucement et la caméra oscille légèrement",
+   "mouvements": [
+    {
+     "id": "recul",
+     "pieces": [
+      "decor"
+     ],
+     "declencheur": "beat 2, « ocean » (1,79 s)",
+     "description": "la caméra recule en bloc avec la barque et découvre la mer de tous côtés"
+    }
+   ],
+   "sortie": "reste jusqu'à la dernière image"
+  }
+ },
+ "barque": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "barque",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présente dès la première image, vue en gros plan",
+   "vie": "roulis et tangage doux sur la houle",
+   "mouvements": [
+    {
+     "id": "toute_petite",
+     "pieces": [
+      "barque"
+     ],
+     "declencheur": "beat 2, « side » (2,67 s)",
+     "description": "la barque rapetisse au centre avec le recul de la caméra"
+    },
+    {
+     "id": "retour",
+     "pieces": [
+      "barque"
+     ],
+     "declencheur": "beat 3, « racing » (7,05 s)",
+     "description": "la caméra revient sur la barque, qui tangue plus fort"
+    }
+   ],
+   "sortie": "reste jusqu'à la dernière image"
+  }
+ },
+ "naufrage_corps": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_gauche_haut",
+    "parent": "torse",
+    "articulation": "épaule gauche"
+   },
+   {
+    "id": "bras_gauche_bas",
+    "parent": "bras_gauche_haut",
+    "articulation": "coude gauche"
+   },
+   {
+    "id": "cuisse_gauche",
+    "parent": "torse",
+    "articulation": "hanche gauche"
+   },
+   {
+    "id": "jambe_gauche",
+    "parent": "cuisse_gauche",
+    "articulation": "genou gauche"
+   },
+   {
+    "id": "bras_droit_haut",
+    "parent": "torse",
+    "articulation": "épaule droite"
+   },
+   {
+    "id": "bras_droit_bas",
+    "parent": "bras_droit_haut",
+    "articulation": "coude droit"
+   },
+   {
+    "id": "cuisse_droite",
+    "parent": "torse",
+    "articulation": "hanche droite"
+   },
+   {
+    "id": "jambe_droite",
+    "parent": "cuisse_droite",
+    "articulation": "genou droit"
+   }
+  ],
+  "animation": {
+   "entree": "assis dans la barque, affaissé contre le bord, jambes cachées par la coque",
+   "vie": "respiration lente du torse, tête qui suit, bras qui ballottent avec le roulis",
+   "mouvements": [
+    {
+     "id": "soif",
+     "pieces": [
+      "tete",
+      "bras_droit_haut",
+      "bras_droit_bas"
+     ],
+     "declencheur": "beat 1, « Thirst » (0,00 s)",
+     "description": "la tête retombe puis se relève, la main droite monte à la gorge : bras autour de l'épaule, avant-bras replié au coude"
+    },
+    {
+     "id": "tend_vers_la_mer",
+     "pieces": [
+      "torse",
+      "bras_droit_haut",
+      "bras_droit_bas"
+     ],
+     "declencheur": "beat 2, « every » (2,38 s)",
+     "description": "le torse se penche vers la mer, le bras droit et l'avant-bras s'allongent par-dessus le bord"
+    },
+    {
+     "id": "renonce",
+     "pieces": [
+      "torse",
+      "bras_droit_haut",
+      "bras_droit_bas",
+      "tete"
+     ],
+     "declencheur": "beat 2, « none » (3,25 s)",
+     "description": "la main se retire au coude, le torse se redresse, la tête fait non"
+    },
+    {
+     "id": "leve_les_yeux",
+     "pieces": [
+      "tete",
+      "torse"
+     ],
+     "declencheur": "beat 3, « rains » (6,47 s)",
+     "description": "la tête se lève vers le nuage et le torse se redresse d'un coup"
+    },
+    {
+     "id": "remplit",
+     "pieces": [
+      "bras_gauche_haut",
+      "bras_gauche_bas",
+      "bras_droit_haut",
+      "bras_droit_bas"
+     ],
+     "declencheur": "beat 3, « fill » (7,64 s)",
+     "description": "les deux bras montent autour des épaules, les avant-bras tendent une bouteille sous la pluie, gestes vifs et alternés"
+    }
+   ],
+   "sortie": "reste à l'écran, bras levés"
+  }
+ },
+ "naufrage_visage": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "sourcil_g",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "sourcil_d",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_ouverte",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_sourire",
+    "parent": "tete",
+    "articulation": "visage"
+   }
+  ],
+  "animation": {
+   "entree": "posé sur la tête dès la première image",
+   "vie": "clignement régulier, regard qui dérive",
+   "mouvements": [
+    {
+     "id": "assoiffe",
+     "pieces": [
+      "bouche_ouverte",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 1, « Thirst » (0,00 s)",
+     "description": "bouche ouverte qui halète, sourcils inclinés par la détresse"
+    },
+    {
+     "id": "degout",
+     "pieces": [
+      "bouche_neutre",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 2, « none » (3,25 s)",
+     "description": "bouche refermée, sourcils abaissés"
+    },
+    {
+     "id": "joie",
+     "pieces": [
+      "bouche_sourire",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 3, « rains » (6,47 s)",
+     "description": "sourcils levés, grand sourire, la bouche suit les mots"
+    }
+   ],
+   "sortie": "suit la tête"
+  }
+ },
+ "pluie_et_bouteilles": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "nuage_pluie",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "bouteille_grande",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "bouteille_moyenne",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "bouteille_petite",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "le nuage glisse depuis la droite, les bouteilles surgissent une à une sur le bord de la barque",
+   "vie": "le nuage flotte, les bouteilles tanguent avec la barque",
+   "mouvements": [
+    {
+     "id": "nuage_arrive",
+     "pieces": [
+      "nuage_pluie"
+     ],
+     "declencheur": "beat 3, « moment » (5,88 s)",
+     "description": "le nuage glisse devant le soleil et s'arrête au-dessus de la barque"
+    },
+    {
+     "id": "alignement",
+     "pieces": [
+      "bouteille_moyenne",
+      "bouteille_petite"
+     ],
+     "declencheur": "beat 3, « every » (7,93 s)",
+     "description": "les bouteilles se posent en rang avec un petit rebond"
+    },
+    {
+     "id": "brandie",
+     "pieces": [
+      "bouteille_grande"
+     ],
+     "declencheur": "beat 3, « fill » (7,64 s)",
+     "description": "la grande bouteille suit la main droite et monte sous la pluie"
+    }
+   ],
+   "sortie": "restent jusqu'à la dernière image"
+  }
+ }
+}

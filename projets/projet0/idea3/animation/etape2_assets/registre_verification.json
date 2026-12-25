@@ -1,0 +1,24 @@
+{
+ "idee": 3,
+ "passe_1": {
+  "faite": true,
+  "angle": "contrôle automatique : outils/check_etape2.py",
+  "date": "2026-12-25",
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "passe_2": {
+  "faite": true,
+  "angle": "relecture ciblée beat par beat",
+  "date": "2026-12-25",
+  "mises_a_jour": [
+   "pieces.json et statut.json : instant de « every » (beat 2) corrigé à 2,38 s après le contrôle"
+  ],
+  "non_verifie": []
+ },
+ "décisions fermées": [
+  "D1 : un seul décor, plan continu.",
+  "D2 : fond vert #00FF00 pour les images à détourer.",
+  "D3 : 2.11 bis non faite, consigne de rester dans l'idée 3."
+ ]
+}

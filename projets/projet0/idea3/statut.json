@@ -1,0 +1,113 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "fait",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 1.5,
+   "etat": "a_faire",
+   "speech": "Thirst comes for you first.",
+   "scenario": "Gros plan sur le naufragé assoiffé dans sa barque, sous le soleil.",
+   "gestes": [
+    {
+     "t": 0.0,
+     "mot": "Thirst",
+     "qui": "naufragé",
+     "quoi": "la tête retombe, la main monte à la gorge"
+    }
+   ],
+   "reference": {
+    "candidat": 1,
+    "frame": "t000606000.webp"
+   },
+   "assets": [
+    "decor_mer",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage"
+   ]
+  },
+  {
+   "n": 2,
+   "debut": 1.5,
+   "fin": 5.3,
+   "etat": "a_faire",
+   "speech": "There's ocean on every side, yet none of it is safe to drink.",
+   "scenario": "La caméra recule sur la mer immense ; il tend la main vers l'eau puis renonce.",
+   "gestes": [
+    {
+     "t": 1.79,
+     "mot": "ocean",
+     "qui": "caméra",
+     "quoi": "recul"
+    },
+    {
+     "t": 2.38,
+     "mot": "every",
+     "qui": "naufragé",
+     "quoi": "tend la main"
+    },
+    {
+     "t": 3.25,
+     "mot": "none",
+     "qui": "naufragé",
+     "quoi": "renonce, croix sur l'eau"
+    }
+   ],
+   "reference": {
+    "candidat": 1,
+    "frame": "t000600000.webp"
+   },
+   "assets": [
+    "decor_mer",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage"
+   ]
+  },
+  {
+   "n": 3,
+   "debut": 5.3,
+   "fin": 9.1,
+   "etat": "a_faire",
+   "speech": "So the moment it rains, you're racing to fill every bottle you own.",
+   "scenario": "Le nuage arrive, il remplit ses bouteilles sous la pluie.",
+   "gestes": [
+    {
+     "t": 5.88,
+     "mot": "moment",
+     "qui": "nuage",
+     "quoi": "arrive"
+    },
+    {
+     "t": 6.47,
+     "mot": "rains",
+     "qui": "pluie",
+     "quoi": "l'averse tombe"
+    },
+    {
+     "t": 7.64,
+     "mot": "fill",
+     "qui": "naufragé",
+     "quoi": "brandit les bouteilles"
+    }
+   ],
+   "reference": {
+    "candidat": 1,
+    "frame": "t000622000.webp"
+   },
+   "assets": [
+    "decor_mer",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage",
+    "pluie_et_bouteilles"
+   ]
+  }
+ ]
+}
