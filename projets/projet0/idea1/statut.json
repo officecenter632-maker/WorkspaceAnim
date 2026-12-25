@@ -145,10 +145,41 @@
    "n": 4,
    "debut": 7.8,
    "fin": 11.7,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Then you make it home, thinking: hey, forty grand is waiting in my account.",
    "scenario": "À la banque, sourire confiant, carte du solde à 40 000 $.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 7.8,
+     "mot": "Then",
+     "qui": "naufrage_corps",
+     "quoi": "entre en marchant dans la banque"
+    },
+    {
+     "t": 9.0,
+     "mot": "thinking:",
+     "qui": "naufrage_corps",
+     "quoi": "s'arrête et réfléchit, main levée"
+    },
+    {
+     "t": 9.5,
+     "mot": "hey,",
+     "qui": "naufrage_visage",
+     "quoi": "grand sourire, main en l'air"
+    },
+    {
+     "t": 9.85,
+     "mot": "forty",
+     "qui": "carte_solde",
+     "quoi": "surgit, le montant monte jusqu'à 40 000 $"
+    },
+    {
+     "t": 10.6,
+     "mot": "waiting",
+     "qui": "naufrage_corps",
+     "quoi": "mains sur les hanches, billets qui tombent"
+    }
+   ],
    "reference": {
     "candidat": 5,
     "frame": "t000407500.webp"
