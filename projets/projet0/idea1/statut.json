@@ -1,0 +1,80 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 2.5,
+   "etat": "a_faire",
+   "speech": "Four hundred days. Nothing but you and the ocean.",
+   "scenario": "Le naufragé seul dans sa barque au milieu de l'océan, compteur de jours.",
+   "gestes": [],
+   "reference": {
+    "candidat": 2,
+    "frame": "t001222000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 2,
+   "debut": 2.5,
+   "fin": 5.3,
+   "etat": "a_faire",
+   "speech": "Dinner was raw fish, your drinks fell from the sky,",
+   "scenario": "Poisson cru à la main, nuage et pluie bue dans un gobelet.",
+   "gestes": [],
+   "reference": {
+    "candidat": 2,
+    "frame": "t000376000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 3,
+   "debut": 5.3,
+   "fin": 7.8,
+   "etat": "a_faire",
+   "speech": "and one seabird now knows every secret you've got.",
+   "scenario": "Il se penche vers la mouette perchée et lui parle.",
+   "gestes": [],
+   "reference": {
+    "candidat": 2,
+    "frame": "t001232000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 4,
+   "debut": 7.8,
+   "fin": 11.7,
+   "etat": "a_faire",
+   "speech": "Then you make it home, thinking: hey, forty grand is waiting in my account.",
+   "scenario": "À la banque, sourire confiant, carte du solde à 40 000 $.",
+   "gestes": [],
+   "reference": {
+    "candidat": 5,
+    "frame": "t000407500.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 5,
+   "debut": 11.7,
+   "fin": 13.4,
+   "etat": "a_faire",
+   "speech": "Yeah... funny thing about that money.",
+   "scenario": "Le sourire tombe, un point d'interrogation sur le solde.",
+   "gestes": [],
+   "reference": {
+    "candidat": 5,
+    "frame": "t000407500.webp"
+   },
+   "assets": []
+  }
+ ]
+}
