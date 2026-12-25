@@ -1,0 +1,102 @@
+{
+ "type": "imgen",
+ "projet": "Idée 2 : assets",
+ "dossier": "projets/projet0/idea2/animation/etape2_assets/generes",
+ "taches": [
+  {
+   "id": "decor_ciel_calme",
+   "titre": "Ciel calme",
+   "prompt": "Image pleine de bord à bord, sans fond uni, format 16:9 paysage (1920x1080). Garde de la référence uniquement le ciel de beau temps et le style des nuages ; retire le bateau, les personnages, la canne et la mer. Ciel bleu #82C2EA sur toute la hauteur, trois ou quatre nuages arrondis à base plate #C1E0F3 dans la moitié haute, bas de l'image uni et dégagé. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000240500.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "decor_ciel_orage",
+   "titre": "Ciel d'orage",
+   "prompt": "Image pleine de bord à bord, sans fond uni, format 16:9 paysage (1920x1080). Garde de la référence uniquement le ciel d'orage ; retire le bateau, les personnages, la mer et la pluie. Ciel gris-bleu #899EB8 avec de grandes masses de nuages bas et lourds #B7C5D3 et quelques bandes plus sombres #6F829F, aucun élément d'horizon. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000276500.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "mer_calme",
+   "titre": "Bande de mer calme",
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format grande image 16:9. Une seule bande de mer calme vue de côté, qui occupe toute la largeur de l'image et son tiers inférieur jusqu'au bord bas : bleu #30679E, ligne de surface presque droite avec de très petites ondulations, quelques traits de vaguelettes #3F7AB4. Retire le bateau, les personnages et le ciel de la référence ; le ciel est remplacé par le fond magenta. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000242500.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "mer_orage",
+   "titre": "Bande de mer en tempête",
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format grande image 16:9. La première référence donne la forme des vagues, la seconde les couleurs. Une seule bande de mer démontée vue de côté, sur toute la largeur et la moitié inférieure de l'image jusqu'au bord bas : grandes vagues à crêtes, couches #30607B, #3E7592 et #4E8FA4, liserés d'écume #9CC9D6. Retire le bateau, les personnages, le ciel et la pluie. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c02_t000318000.webp",
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000276500.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "barque",
+   "titre": "Barque de pêche nue",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format grande image 16:9. Une seule barque de pêche ouverte vue de côté, proue à gauche, poupe droite à droite, comme dans la référence : coque blanche #FCFFFC, large bande bleue #275DBA sur le plat-bord, au milieu une glacière rectangulaire gris clair #DCDADD bordée de bleu, fermée. La barque est entière, carène comprise. Retire les personnages, le filet, les poissons, la canne, le moteur, les lignes grises de la coque, la mer et le ciel. Aucun mât, aucune voile, aucune rame. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000242500.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "objets",
+   "titre": "Moteur, canne et radio",
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format grande image 16:9. La première référence sert pour le moteur et la canne, la seconde pour la radio. Trois objets séparés, côte à côte, qui ne se touchent pas : 1) à gauche un moteur hors-bord vu de côté, capot et tige vert très sombre #2E4034, avec son hélice ; 2) au centre une canne à pêche seule, inclinée, tige gris clair #C9D3DC, poignée bleu #275DBA, moulinet rond bleu clair #52B8E1, avec un fil fin qui pend du bout ; 3) à droite un talkie-walkie de face, boîtier #464662, antenne sombre, écran vert #77AE1E avec une icône de batterie, bouton orange #E58027, grille de haut-parleur. Aucune main. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000244500.webp",
+    "projets/projet0/idea2/animation/etape2_assets/references/c02_t000354000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "cote_phare",
+   "titre": "Côte avec phare",
+   "prompt": "Fond uni #FF00FF, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Format grande image 16:9. Un seul îlot côtier vu de côté, comme à droite de la référence : rocher plat beige-gris #9D9A87 avec touffes d'herbe olive #8C9A5B, grand phare blanc #C9D3DC à bandes rouges #B5546A et dôme rouge #9C4359, petite maison blanche à toit rouge #9C4359. Base du rocher coupée droit à l'horizontale. Retire la mer, le bateau, le ciel et la pluie. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000288500.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "pecheur_corps",
+   "titre": "Pêcheur, corps en pièces",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Personnage de dessin animé en pièces détachées : jeune pêcheur adulte de la première référence (peau #EBA878, cheveux noirs #0E0F2A, tee-shirt brun #786955, jean bleu #1C71B6, chaussures brun sombre #4A3628), regardant vers la droite de l'image, tête et chaussures de trois quarts vers la droite. La seconde référence sert seulement pour le style du visage et du corps. Exactement 10 pièces, bien séparées, aucune ne touche une autre, à la même échelle, posées à plat en pose neutre ; gauche et droite désignent les côtés de l'image : 1) tête avec cheveux, oreille et cou, SANS yeux, SANS sourcils, SANS bouche, peau continue (nez seul autorisé) ; 2) torse en tee-shirt SANS manches et sans bras, épaules nues coupées à l'emmanchure, sans aucune partie des cuisses ; 3) haut du bras gauche avec sa manche courte brune ; 4) avant-bras gauche avec la main ouverte ; 5) haut du bras droit avec sa manche courte brune ; 6) avant-bras droit avec la main ; 7) cuisse gauche ; 8) jambe basse gauche avec la chaussure ; 9) cuisse droite ; 10) jambe basse droite avec la chaussure. Chaque bras et chaque jambe est droit, jamais plié. À chaque épaule, coude, hanche et genou, l'extrémité est entièrement arrondie en demi-cercle, de même largeur que la pièce voisine, avec une partie de recouvrement qui se prolonge sous l'autre pièce ; la manche enveloppe tout le haut du bras ; jamais coupée à plat, aucun bord droit à une articulation. Mains vides : aucune canne. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000244500.webp",
+    "projets/projet0/idea2/animation/etape2_assets/references/c02_t000304000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "pecheur_visage",
+   "titre": "Pêcheur, traits du visage",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. La première référence, quand elle montre les pièces du corps de ce pêcheur, donne le style, l'échelle et les proportions de la tête ; la frame donne son visage. Huit petits traits de visage isolés, bien séparés, à la même échelle que la tête, pour un visage de trois quarts tourné vers la droite, gauche et droite désignant les côtés de l'image : œil gauche ouvert, œil droit ouvert, sourcil gauche, sourcil droit (noirs #0E0F2A), bouche neutre, bouche grande ouverte (cri), bouche inquiète tournée vers le bas, bouche souriante. Les quatre bouches ont la même largeur. Traits en aplats nets (#0E0F2A, lèvres #8C3B3B, dents #FCFFFC). Aucune tête, aucune peau autour. Style : dessin animé vectoriel plat, aplats nets, sans dégradé, sans ombre portée, comme l'image de référence. Aucun logo, aucun badge, aucun bandeau, aucune bulle, aucun texte, aucune lettre, aucun chiffre. Aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea2/animation/etape2_assets/references/c01_t000244500.webp"
+   ],
+   "depend_de": [
+    "pecheur_corps"
+   ],
+   "desactive": false
+  }
+ ]
+}

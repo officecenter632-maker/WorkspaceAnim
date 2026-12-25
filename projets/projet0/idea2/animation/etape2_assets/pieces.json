@@ -1,0 +1,416 @@
+{
+ "decor_ciel_calme": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_ciel_calme",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image",
+   "vie": "les nuages et le décor dérivent lentement vers la gauche avec une légère poussée de caméra",
+   "mouvements": [
+    {
+     "id": "assombrit",
+     "pieces": [
+      "decor_ciel_calme"
+     ],
+     "declencheur": "beat 2, « storm » (3,42 s)",
+     "description": "le ciel s'assombrit d'un bloc avant de laisser la place au ciel d'orage"
+    }
+   ],
+   "sortie": "remplacé par le ciel d'orage en fondu"
+  }
+ },
+ "decor_ciel_orage": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_ciel_orage",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "fondu sur le mot storm",
+   "vie": "dérive des nuages et roulis léger du décor entier",
+   "mouvements": [
+    {
+     "id": "gronde",
+     "pieces": [
+      "decor_ciel_orage"
+     ],
+     "declencheur": "beat 2, « storm » (3,42 s)",
+     "description": "secousse du ciel avec un éclair en code"
+    }
+   ],
+   "sortie": "reste jusqu'à la dernière image"
+  }
+ },
+ "mer_calme": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "mer_calme",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présente dès la première image",
+   "vie": "houle douce, va-et-vient vertical et latéral",
+   "mouvements": [
+    {
+     "id": "gonfle",
+     "pieces": [
+      "mer_calme"
+     ],
+     "declencheur": "beat 2, « storm » (3,42 s)",
+     "description": "la surface se soulève et cède la place aux vagues"
+    }
+   ],
+   "sortie": "sort par le bas sous la mer d'orage"
+  }
+ },
+ "mer_orage": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "mer_orage",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "monte du bas sur le mot storm",
+   "vie": "deux copies décalées qui roulent en sens contraires",
+   "mouvements": [
+    {
+     "id": "frappe",
+     "pieces": [
+      "mer_orage"
+     ],
+     "declencheur": "beat 2, « slams » (3,74 s)",
+     "description": "une grande vague monte contre la coque puis retombe"
+    }
+   ],
+   "sortie": "reste jusqu'à la dernière image"
+  }
+ },
+ "barque": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "barque",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "glisse de la gauche",
+   "vie": "tangage et roulis selon la mer, les objets posés suivent",
+   "mouvements": [
+    {
+     "id": "secousse",
+     "pieces": [
+      "barque"
+     ],
+     "declencheur": "beat 2, « slams » (3,74 s)",
+     "description": "la barque bascule fortement d'un côté puis de l'autre"
+    },
+    {
+     "id": "eloigne",
+     "pieces": [
+      "barque"
+     ],
+     "declencheur": "beat 5, « no » (10,71 s)",
+     "description": "le plan recule, la barque rapetisse au milieu de l'océan avec le pêcheur"
+    }
+   ],
+   "sortie": "reste jusqu'à la dernière image"
+  }
+ },
+ "objets": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "moteur",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "canne",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "radio",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présents avec la barque : moteur à la poupe, canne dans les mains, radio rangée",
+   "vie": "les trois suivent le tangage de la barque, le fil de la canne oscille",
+   "mouvements": [
+    {
+     "id": "moteur_cale",
+     "pieces": [
+      "moteur"
+     ],
+     "declencheur": "beat 2, « quits » (4,99 s)",
+     "description": "le moteur tremble, crache de la fumée en code puis s'arrête de vibrer"
+    },
+    {
+     "id": "radio_sortie",
+     "pieces": [
+      "radio"
+     ],
+     "declencheur": "beat 3, « radio » (5,62 s)",
+     "description": "la radio monte avec la main droite jusqu'à la bouche"
+    },
+    {
+     "id": "radio_coupe",
+     "pieces": [
+      "radio"
+     ],
+     "declencheur": "beat 3, « cuts » (5,95 s)",
+     "description": "l'écran de la radio s'éteint sous un cache sombre en code"
+    }
+   ],
+   "sortie": "la radio redescend avec le bras ; le reste demeure"
+  }
+ },
+ "cote_phare": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "cote_phare",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présente à l'horizon dès la première image",
+   "vie": "léger va-et-vient de parallaxe",
+   "mouvements": [
+    {
+     "id": "disparait",
+     "pieces": [
+      "cote_phare"
+     ],
+     "declencheur": "beat 3, « vanishes » (7,58 s)",
+     "description": "la côte pâlit derrière un rideau de pluie et s'efface"
+    }
+   ],
+   "sortie": "disparue après le mot vanishes"
+  }
+ },
+ "pecheur_corps": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_gauche_haut",
+    "parent": "torse",
+    "articulation": "épaule gauche"
+   },
+   {
+    "id": "bras_gauche_bas",
+    "parent": "bras_gauche_haut",
+    "articulation": "coude gauche"
+   },
+   {
+    "id": "bras_droit_haut",
+    "parent": "torse",
+    "articulation": "épaule droite"
+   },
+   {
+    "id": "bras_droit_bas",
+    "parent": "bras_droit_haut",
+    "articulation": "coude droit"
+   },
+   {
+    "id": "cuisse_gauche",
+    "parent": "torse",
+    "articulation": "hanche gauche"
+   },
+   {
+    "id": "jambe_gauche",
+    "parent": "cuisse_gauche",
+    "articulation": "genou gauche"
+   },
+   {
+    "id": "cuisse_droite",
+    "parent": "torse",
+    "articulation": "hanche droite"
+   },
+   {
+    "id": "jambe_droite",
+    "parent": "cuisse_droite",
+    "articulation": "genou droit"
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image, debout dans la barque, les jambes cachées par la coque",
+   "vie": "respiration du torse, tête qui suit, genoux qui amortissent le roulis",
+   "mouvements": [
+    {
+     "id": "lance",
+     "pieces": [
+      "bras_droit_haut",
+      "bras_droit_bas"
+     ],
+     "declencheur": "beat 1, « fishing » (2,49 s)",
+     "description": "le bras avec la canne part en arrière autour de l'épaule d'environ 40°, le coude se plie, puis lancer vers la droite"
+    },
+    {
+     "id": "chancelle",
+     "pieces": [
+      "torse",
+      "bras_gauche_haut",
+      "bras_gauche_bas",
+      "cuisse_gauche",
+      "jambe_gauche",
+      "cuisse_droite",
+      "jambe_droite"
+     ],
+     "declencheur": "beat 2, « slams » (3,74 s)",
+     "description": "le torse bascule, les genoux plient, le bras gauche se lève pour retrouver l'équilibre"
+    },
+    {
+     "id": "appelle",
+     "pieces": [
+      "bras_droit_haut",
+      "bras_droit_bas",
+      "tete"
+     ],
+     "declencheur": "beat 3, « radio » (5,62 s)",
+     "description": "l'épaule monte d'environ 40° et le coude plie d'environ 110° pour porter la radio à la bouche"
+    },
+    {
+     "id": "cherche",
+     "pieces": [
+      "bras_gauche_haut",
+      "bras_gauche_bas",
+      "tete"
+     ],
+     "declencheur": "beat 4, « sail » (8,84 s)",
+     "description": "les bras s'écartent coudes pliés, la tête se tourne vers la gauche puis revient"
+    },
+    {
+     "id": "affaisse",
+     "pieces": [
+      "torse",
+      "tete",
+      "bras_droit_haut",
+      "bras_droit_bas"
+     ],
+     "declencheur": "beat 5, « call » (11,65 s)",
+     "description": "le bras retombe le long du corps, la tête et le torse s'affaissent"
+    }
+   ],
+   "sortie": "reste jusqu'à la dernière image"
+  }
+ },
+ "pecheur_visage": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": null
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": null
+   },
+   {
+    "id": "sourcil_g",
+    "parent": "tete",
+    "articulation": null
+   },
+   {
+    "id": "sourcil_d",
+    "parent": "tete",
+    "articulation": null
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": null
+   },
+   {
+    "id": "bouche_ouverte",
+    "parent": "tete",
+    "articulation": null
+   },
+   {
+    "id": "bouche_inquiete",
+    "parent": "tete",
+    "articulation": null
+   },
+   {
+    "id": "bouche_sourire",
+    "parent": "tete",
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "posé sur la tête dès la première image",
+   "vie": "clignement des deux yeux environ à un rythme régulier, la bouche suit les mots appuyés",
+   "mouvements": [
+    {
+     "id": "sourit",
+     "pieces": [
+      "bouche_sourire"
+     ],
+     "declencheur": "beat 1, « fishing » (2,49 s)",
+     "description": "bouche souriante"
+    },
+    {
+     "id": "inquiet",
+     "pieces": [
+      "sourcil_g",
+      "sourcil_d",
+      "bouche_inquiete"
+     ],
+     "declencheur": "beat 2, « storm » (3,42 s)",
+     "description": "sourcils relevés au centre, bouche inquiète"
+    },
+    {
+     "id": "crie",
+     "pieces": [
+      "bouche_ouverte",
+      "bouche_neutre"
+     ],
+     "declencheur": "beat 3, « radio » (5,62 s)",
+     "description": "la bouche s'ouvre et se ferme sur l'appel"
+    },
+    {
+     "id": "abattu",
+     "pieces": [
+      "bouche_inquiete",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 5, « call » (11,65 s)",
+     "description": "sourcils tombants, bouche vers le bas"
+    }
+   ],
+   "sortie": "reste avec la tête"
+  }
+ }
+}

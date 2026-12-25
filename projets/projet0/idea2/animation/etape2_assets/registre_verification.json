@@ -1,0 +1,23 @@
+{
+ "idee": 2,
+ "passe_1": {
+  "faite": true,
+  "angle": "contrôle automatique : outils/check_etape2.py",
+  "date": "2026-12-25",
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "passe_2": {
+  "faite": true,
+  "angle": "relecture ciblée beat par beat",
+  "date": "2026-12-25",
+  "mises_a_jour": [
+   {
+    "fichier": "pieces.json, elements_code.json",
+    "changement": "gestes du beat 5 avancés sur « no » et « call »",
+    "raison": "le dernier mot laisse trop peu de temps pour les gestes"
+   }
+  ],
+  "non_verifie": []
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "_convention": "instants recalculés depuis speech_adapte.md",
+ "pluie": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000288500.webp",
+   "niveau": "N1",
+   "a_reprendre": "traits fins obliques #C1E0F3 semi-transparents",
+   "a_ne_pas_reprendre": "le texte et les données de la frame, tout logo"
+  },
+  "entree": "commence avec la tempête",
+  "vie": "les traits tombent en continu",
+  "mouvements": [
+   {
+    "id": "averse",
+    "declencheur": "beat 2, « storm » (3,42 s)",
+    "description": "la pluie démarre et s'épaissit"
+   }
+  ],
+  "sortie": "s'allège sur la dernière image"
+ },
+ "eclair": {
+  "reference_style": {
+   "fichier": "references_code/c01_t000288500.webp",
+   "niveau": "N1",
+   "a_reprendre": "ligne brisée blanche et voile clair bref",
+   "a_ne_pas_reprendre": "le texte et les données de la frame, tout logo"
+  },
+  "entree": "jaillit avec la tempête",
+  "vie": "scintille à chaque retour",
+  "mouvements": [
+   {
+    "id": "frappe_eclair",
+    "declencheur": "beat 2, « storm » (3,42 s)",
+    "description": "flash sur le ciel derrière la barque"
+   }
+  ],
+  "sortie": "s'efface aussitôt"
+ },
+ "fumee_moteur": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000304000.webp",
+   "niveau": "N1",
+   "a_reprendre": "volutes rondes gris clair #D8DEE4",
+   "a_ne_pas_reprendre": "le texte et les données de la frame, tout logo"
+  },
+  "entree": "sort du moteur quand il cale",
+  "vie": "les volutes montent et gonflent",
+  "mouvements": [
+   {
+    "id": "crache",
+    "declencheur": "beat 2, « quits » (4,99 s)",
+    "description": "trois volutes jaillissent du capot"
+   }
+  ],
+  "sortie": "se dissipe au beat suivant"
+ },
+ "cartons_manques": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000304000.webp",
+   "niveau": "N1",
+   "a_reprendre": "carte blanche à coins arrondis, mots en gras #2C2631",
+   "a_ne_pas_reprendre": "le texte et les données de la frame, tout logo"
+  },
+  "entree": "chaque carte surgit avec rebond",
+  "vie": "léger flottement",
+  "mouvements": [
+   {
+    "id": "carte_voile",
+    "declencheur": "beat 4, « sail » (8,84 s)",
+    "description": "carte NO SAIL à gauche du pêcheur, barrée de rouge"
+   },
+   {
+    "id": "carte_rames",
+    "declencheur": "beat 4, « oar » (10,09 s)",
+    "description": "carte NO OAR à droite, barrée de rouge"
+   }
+  ],
+  "sortie": "les deux cartes rétrécissent à la fin du beat"
+ },
+ "repere_perdu": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000354000.webp",
+   "niveau": "N1",
+   "a_reprendre": "repère de carte rond orange #E58027 et arcs d'onde",
+   "a_ne_pas_reprendre": "le texte et les données de la frame, tout logo"
+  },
+  "entree": "le repère tombe au-dessus de la barque",
+  "vie": "pulsation des arcs d'onde",
+  "mouvements": [
+   {
+    "id": "interroge",
+    "declencheur": "beat 5, « call » (11,65 s)",
+    "description": "un point d'interrogation remplace le centre du repère et les arcs s'éteignent"
+   }
+  ],
+  "sortie": "reste jusqu'à la dernière image"
+ }
+}
