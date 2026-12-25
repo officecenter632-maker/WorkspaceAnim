@@ -12,5 +12,39 @@
       "x": 1351,
       "y": 472
     }
+  },
+  "naufrage_visage": {
+    "bouche_ouverte": {
+      "x": 614,
+      "y": 624
+    },
+    "oeil_g": {
+      "x": 215,
+      "y": 268
+    },
+    "oeil_d": {
+      "x": 589,
+      "y": 267
+    },
+    "sourcil_g": {
+      "x": 1002,
+      "y": 260
+    },
+    "sourcil_d": {
+      "x": 1442,
+      "y": 262
+    },
+    "bouche_sourire": {
+      "x": 1026,
+      "y": 628
+    },
+    "bouche_inquiete": {
+      "x": 1446,
+      "y": 624
+    },
+    "bouche_neutre": {
+      "x": 218,
+      "y": 626
+    }
   }
 }

@@ -11,5 +11,35 @@
       "gobelet": "assets/petits_objets/gobelet.svg",
       "nuage": "assets/petits_objets/nuage.svg"
     }
+  },
+  "naufrage_visage": {
+    "etat": "fait",
+    "ordre": [
+      "oeil_g",
+      "oeil_d",
+      "sourcil_g",
+      "sourcil_d",
+      "bouche_neutre",
+      "bouche_ouverte",
+      "bouche_sourire",
+      "bouche_inquiete"
+    ],
+    "pieces": {
+      "oeil_g": "assets/naufrage_visage/oeil_g.svg",
+      "oeil_d": "assets/naufrage_visage/oeil_d.svg",
+      "sourcil_g": "assets/naufrage_visage/sourcil_g.svg",
+      "sourcil_d": "assets/naufrage_visage/sourcil_d.svg",
+      "bouche_neutre": "assets/naufrage_visage/bouche_neutre.svg",
+      "bouche_ouverte": "assets/naufrage_visage/bouche_ouverte.svg",
+      "bouche_sourire": "assets/naufrage_visage/bouche_sourire.svg",
+      "bouche_inquiete": "assets/naufrage_visage/bouche_inquiete.svg"
+    }
+  },
+  "decor_ocean": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_ocean": "decors/decor_ocean.svg"
+    }
   }
 }
