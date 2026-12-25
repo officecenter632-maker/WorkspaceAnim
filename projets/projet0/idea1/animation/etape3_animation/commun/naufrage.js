@@ -13,7 +13,14 @@ window.Anim.creerNaufrage = function (parent, cfg) {
   var racine = A.el('div', PLEIN + 'transform-origin:0 0;', parent);
   racine.style.transform = 'translate(' + (cfg.x - cfg.s * 590) + 'px,' + (cfg.y - cfg.s * 420) + 'px) scale(' + cfg.s + ')';
   (cfg.sansJambes ? [] : ['g', 'd']).forEach(function (c) { var h = groupe(racine, C, 'cuisse_' + c), b = groupe(h, C, 'jambe_' + c + '_bas'); img(b, C, 'jambe_' + c + '_bas'); img(h, C, 'cuisse_' + c); });
-  var haut = groupe(racine, C, 'torse'); img(haut, C, 'torse');
+  var haut = groupe(racine, C, 'torse');
+  if (cfg.sansJambes) {   // le short descend derrière la coque : aucun vide sous la ceinture
+    var NS = 'http://www.w3.org/2000/svg', bas = document.createElementNS(NS, 'svg');
+    bas.setAttribute('viewBox', '0 0 1672 941'); bas.setAttribute('style', PLEIN + 'overflow:visible');
+    bas.innerHTML = '<path fill="#1c4353" d="M489 405H653L668 760H482Z"/><path stroke="#142f3b" stroke-width="7" stroke-linecap="round" fill="none" d="M574 468L577 750"/>';
+    haut.appendChild(bas);
+  }
+  img(haut, C, 'torse');
   var tete = groupe(haut, C, 'tete'); img(tete, C, 'tete');
   var v = {};
   Object.keys(D.index[V].pieces).forEach(function (id) { var g = groupe(tete, V, id); img(g, V, id); v[id] = g; });
