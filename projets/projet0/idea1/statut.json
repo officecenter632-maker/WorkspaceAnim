@@ -3,17 +3,42 @@
   "speech": "fait",
   "assets": "fait",
   "images": "fait",
-  "detourage": ""
+  "detourage": "fait"
  },
  "beats": [
   {
    "n": 1,
    "debut": 0.0,
    "fin": 2.5,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Four hundred days. Nothing but you and the ocean.",
    "scenario": "Le naufragé seul dans sa barque au milieu de l'océan, compteur de jours.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 0.05,
+     "mot": "Four",
+     "qui": "compteur_jours",
+     "quoi": "surgit et défile"
+    },
+    {
+     "t": 0.56,
+     "mot": "days.",
+     "qui": "compteur_jours",
+     "quoi": "s'arrête sur 400, le naufragé le regarde"
+    },
+    {
+     "t": 1.45,
+     "mot": "Nothing",
+     "qui": "naufrage_visage",
+     "quoi": "air inquiet"
+    },
+    {
+     "t": 2.22,
+     "mot": "ocean.",
+     "qui": "barque",
+     "quoi": "recule, le plan s'élargit"
+    }
+   ],
    "reference": {
     "candidat": 2,
     "frame": "t001222000.webp"
