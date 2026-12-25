@@ -1,0 +1,117 @@
+{
+ "_convention": "instants dans le temps du speech",
+ "compteur_jours": {
+  "reference_style": {
+   "fichier": "references_code/c02_t001222000.webp",
+   "niveau": "N1",
+   "a_reprendre": "feuille de calendrier blanche à bandeau rouge, grand chiffre sombre",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte ou donnée de la frame"
+  },
+  "entree": "surgit avec un rebond sur « Four » (0 s)",
+  "vie": "léger balancement",
+  "mouvements": [
+   {
+    "id": "defile",
+    "pieces": [],
+    "declencheur": "beat 1, « days. » (0,56 s)",
+    "description": "le chiffre défile et s'arrête sur 400, avec DAYS dessous"
+   }
+  ],
+  "sortie": "rapetisse au début du beat 2"
+ },
+ "pluie": {
+  "reference_style": {
+   "fichier": "references_code/c05_t000386500.webp",
+   "niveau": "N4",
+   "a_reprendre": "traits d'eau clairs et fins (aucune référence de pluie trouvée, niveaux cherchés : candidats retenus)",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte ou donnée de la frame"
+  },
+  "entree": "les gouttes tombent du nuage",
+  "vie": "chute continue",
+  "mouvements": [
+   {
+    "id": "averse",
+    "pieces": [],
+    "declencheur": "beat 2, « drinks » (3,9 s)",
+    "description": "gouttes obliques du nuage jusqu'au gobelet"
+   }
+  ],
+  "sortie": "les gouttes s'espacent et cessent"
+ },
+ "bulle_secret": {
+  "reference_style": {
+   "fichier": "references_code/c05_t000414500.webp",
+   "niveau": "N1",
+   "a_reprendre": "bulle blanche arrondie à pointe",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte ou donnée de la frame"
+  },
+  "entree": "surgit près de la bouche",
+  "vie": "frémit",
+  "mouvements": [
+   {
+    "id": "cadenas",
+    "pieces": [],
+    "declencheur": "beat 3, « secret » (6,97 s)",
+    "description": "la bulle montre un cadenas dessiné et part vers la mouette"
+   }
+  ],
+  "sortie": "éclate à la coupe"
+ },
+ "carte_solde": {
+  "reference_style": {
+   "fichier": "references_code/c05_t000376000.webp",
+   "niveau": "N1",
+   "a_reprendre": "carte claire à bord bleu, grand texte sombre gras",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte ou donnée de la frame"
+  },
+  "entree": "glisse depuis la droite",
+  "vie": "pulsation douce",
+  "mouvements": [
+   {
+    "id": "montant",
+    "pieces": [],
+    "declencheur": "beat 4, « forty » (9,75 s)",
+    "description": "le montant $40,000 s'inscrit sous BANK"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin"
+ },
+ "point_interrogation": {
+  "reference_style": {
+   "fichier": "references_code/c05_t000414500.webp",
+   "niveau": "N4",
+   "a_reprendre": "blanc gras à bord sombre (style décidé, aucune référence trouvée)",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte ou donnée de la frame"
+  },
+  "entree": "surgit avec un rebond",
+  "vie": "oscille",
+  "mouvements": [
+   {
+    "id": "doute",
+    "pieces": [],
+    "declencheur": "beat 5, « money. » (13,12 s)",
+    "description": "le point d'interrogation frappe la carte du solde, qui tremble"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin"
+ },
+ "transitions": {
+  "reference_style": {
+   "fichier": "references_code/c02_t001242000.webp",
+   "niveau": "N1",
+   "a_reprendre": "changement net de plan",
+   "a_ne_pas_reprendre": "le logo de la chaîne et tout texte ou donnée de la frame"
+  },
+  "entree": "plans de mer enchaînés en continu",
+  "vie": "la caméra ne s'arrête jamais",
+  "mouvements": [
+   {
+    "id": "coupe_banque",
+    "pieces": [],
+    "declencheur": "beat 3 → 4, 7,8 s",
+    "description": "coupe franche de la mer vers la banque"
+   }
+  ],
+  "sortie": "sans objet"
+ }
+}

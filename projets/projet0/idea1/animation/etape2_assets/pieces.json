@@ -1,0 +1,385 @@
+{
+ "decor_ocean": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_ocean",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image",
+   "vie": "dérive lente vers la gauche et légère poussée de caméra, en bloc avec la barque",
+   "mouvements": [
+    {
+     "id": "houle",
+     "pieces": [
+      "decor_ocean"
+     ],
+     "declencheur": "beat 1, « ocean. » (2,22 s)",
+     "description": "le plan s'élargit un peu, la mer paraît plus vaste autour de la barque"
+    }
+   ],
+   "sortie": "coupe franche vers la banque"
+  }
+ },
+ "barque": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "barque",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présente dès la première image, au milieu du bas de l'écran",
+   "vie": "tangage doux autour de son centre, le naufragé et la mouette suivent",
+   "mouvements": [
+    {
+     "id": "recule",
+     "pieces": [
+      "barque"
+     ],
+     "declencheur": "beat 1, « ocean. » (2,22 s)",
+     "description": "la barque rapetisse légèrement vers le centre"
+    }
+   ],
+   "sortie": "coupe franche"
+  }
+ },
+ "naufrage_corps": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_g_haut",
+    "parent": "torse",
+    "articulation": "épaule gauche"
+   },
+   {
+    "id": "bras_g_bas",
+    "parent": "bras_g_haut",
+    "articulation": "coude gauche"
+   },
+   {
+    "id": "cuisse_g",
+    "parent": "torse",
+    "articulation": "hanche gauche"
+   },
+   {
+    "id": "jambe_g_bas",
+    "parent": "cuisse_g",
+    "articulation": "genou gauche"
+   },
+   {
+    "id": "bras_d_haut",
+    "parent": "torse",
+    "articulation": "épaule droit"
+   },
+   {
+    "id": "bras_d_bas",
+    "parent": "bras_d_haut",
+    "articulation": "coude droit"
+   },
+   {
+    "id": "cuisse_d",
+    "parent": "torse",
+    "articulation": "hanche droit"
+   },
+   {
+    "id": "jambe_d_bas",
+    "parent": "cuisse_d",
+    "articulation": "genou droit"
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image, debout dans la barque, jambes cachées par la coque",
+   "vie": "respiration du torse, tête qui suit, bras qui se balancent avec la houle",
+   "mouvements": [
+    {
+     "id": "mange",
+     "pieces": [
+      "bras_d_haut",
+      "bras_d_bas"
+     ],
+     "declencheur": "beat 2, « fish, » (3,34 s)",
+     "description": "le bras droit monte à l'épaule et l'avant-bras se replie au coude jusqu'à la bouche avec le poisson"
+    },
+    {
+     "id": "boit",
+     "pieces": [
+      "bras_g_haut",
+      "bras_g_bas",
+      "tete"
+     ],
+     "declencheur": "beat 2, « sky, » (5,02 s)",
+     "description": "le bras gauche lève le gobelet vers le ciel, la tête bascule en arrière"
+    },
+    {
+     "id": "confie",
+     "pieces": [
+      "torse",
+      "tete",
+      "bras_g_haut",
+      "bras_g_bas"
+     ],
+     "declencheur": "beat 3, « secret » (6,97 s)",
+     "description": "le torse se penche vers la mouette, la main gauche vient en paravent près de la bouche"
+    },
+    {
+     "id": "confiant",
+     "pieces": [
+      "bras_d_haut",
+      "bras_d_bas"
+     ],
+     "declencheur": "beat 4, « forty » (9,75 s)",
+     "description": "debout devant le guichet, poing levé de victoire, coude replié"
+    },
+    {
+     "id": "tombe",
+     "pieces": [
+      "bras_d_haut",
+      "bras_d_bas",
+      "tete",
+      "torse"
+     ],
+     "declencheur": "beat 5, « Yeah... » (11,7 s)",
+     "description": "les bras retombent, les épaules s'affaissent, la tête s'incline"
+    }
+   ],
+   "sortie": "coupe franche à la fin"
+  }
+ },
+ "naufrage_visage": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "sourcil_g",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "sourcil_d",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_ouverte",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_sourire",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_inquiete",
+    "parent": "tete",
+    "articulation": "visage"
+   }
+  ],
+  "animation": {
+   "entree": "présent avec la tête",
+   "vie": "clignement régulier, regard qui suit ce qui compte",
+   "mouvements": [
+    {
+     "id": "parle",
+     "pieces": [
+      "bouche_ouverte",
+      "bouche_neutre"
+     ],
+     "declencheur": "beat 3, « secret » (6,97 s)",
+     "description": "la bouche s'ouvre et se referme pendant qu'il chuchote"
+    },
+    {
+     "id": "sourit",
+     "pieces": [
+      "bouche_sourire",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 4, « home, » (8,91 s)",
+     "description": "grand sourire, sourcils levés"
+    },
+    {
+     "id": "inquiet",
+     "pieces": [
+      "bouche_inquiete",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 5, « Yeah... » (11,7 s)",
+     "description": "bouche tombante, sourcils relevés vers le milieu"
+    }
+   ],
+   "sortie": "suit la tête"
+  }
+ },
+ "mouette": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "corps",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "corps",
+    "articulation": "cou"
+   },
+   {
+    "id": "bec_bas",
+    "parent": "tete",
+    "articulation": "bec"
+   },
+   {
+    "id": "oeil",
+    "parent": "tete",
+    "articulation": "œil"
+   },
+   {
+    "id": "aile",
+    "parent": "corps",
+    "articulation": "base de l’aile"
+   }
+  ],
+  "animation": {
+   "entree": "arrive en volant au beat 2 et se pose sur le coffre",
+   "vie": "respiration, clignement de l'œil, petits hochements de tête",
+   "mouvements": [
+    {
+     "id": "atterrit",
+     "pieces": [
+      "aile",
+      "corps"
+     ],
+     "declencheur": "beat 2, « raw » (3,06 s)",
+     "description": "battement d'ailes autour de la base, puis l'aile se replie"
+    },
+    {
+     "id": "ecoute",
+     "pieces": [
+      "tete",
+      "oeil"
+     ],
+     "declencheur": "beat 3, « seabird » (5,86 s)",
+     "description": "la tête pivote au cou vers le naufragé et se penche"
+    },
+    {
+     "id": "stupeur",
+     "pieces": [
+      "bec_bas",
+      "tete"
+     ],
+     "declencheur": "beat 3, « got. » (7,52 s)",
+     "description": "le bec inférieur tombe, la tête recule"
+    }
+   ],
+   "sortie": "reste dans la barque jusqu'à la coupe"
+  }
+ },
+ "petits_objets": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "poisson",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "gobelet",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "nuage",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "chacun surgit avec un rebond sur son mot",
+   "vie": "poisson qui frétille à peine, eau qui ondule, nuage qui flotte",
+   "mouvements": [
+    {
+     "id": "poisson_main",
+     "pieces": [
+      "poisson"
+     ],
+     "declencheur": "beat 2, « raw » (3,06 s)",
+     "description": "apparaît dans la main droite et suit l'avant-bras"
+    },
+    {
+     "id": "nuage_arrive",
+     "pieces": [
+      "nuage"
+     ],
+     "declencheur": "beat 2, « drinks » (3,9 s)",
+     "description": "le nuage glisse au-dessus de la tête"
+    },
+    {
+     "id": "gobelet_main",
+     "pieces": [
+      "gobelet"
+     ],
+     "declencheur": "beat 2, « sky, » (5,02 s)",
+     "description": "le gobelet apparaît dans la main gauche et suit l'avant-bras"
+    }
+   ],
+   "sortie": "s'effacent au début du beat 3"
+  }
+ },
+ "decor_banque": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor_banque",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "coupe franche au début du beat 4",
+   "vie": "poussée lente de caméra vers le guichet, en bloc avec le personnage",
+   "mouvements": [
+    {
+     "id": "serre",
+     "pieces": [
+      "decor_banque"
+     ],
+     "declencheur": "beat 5, « money. » (13,12 s)",
+     "description": "petit zoom sec vers le visage et la carte du solde"
+    }
+   ],
+   "sortie": "dernière image tenue"
+  }
+ }
+}

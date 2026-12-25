@@ -1,0 +1,81 @@
+{
+ "type": "imgen",
+ "projet": "Idée 1 : assets",
+ "dossier": "projets/projet0/idea1/animation/etape2_assets/generes",
+ "taches": [
+  {
+   "id": "decor_ocean",
+   "titre": "Pleine mer",
+   "prompt": "Image pleine de bord à bord, sans fond uni, format 16:9 paysage (1920x1080). À partir de l'image de référence, garde seulement le ciel, la mer, l'horizon et le style ; retire la barque, l'homme, l'oiseau, les caisses. Pleine mer déserte en plein jour : horizon droit un peu au-dessus du milieu, ciel #388AA5 en haut qui s'éclaircit par bandes plates vers #6EA5C0 à l'horizon, mer #30679E avec quelques longues bandes plates plus claires #32699F et de petits traits de vagues, deux petits nuages plats #D3F0F6 dans le coin haut gauche. Aucune terre, aucun bateau, aucun être vivant. Style dessin animé vectoriel plat : aplats nets, aucun contour noir, aucun dégradé, aucune ombre portée. Pose au repos, sans flou de mouvement. Aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea1/animation/etape2_assets/references/c02_t001232000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "barque",
+   "titre": "Barque",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9 paysage (1920x1080). Une seule barque de pêche ouverte vue exactement de côté, comme dans l'image de référence, proue à droite : longue coque blanche #FCFFFC avec un large bandeau bleu #275DBA le long du bord supérieur, deux fines bandes grises sur le flanc à droite, petit moteur hors-bord #333D37 à gauche. Posées dans la barque et dépassant du bord : une caisse orange #F46130 au milieu et un coffre rectangulaire gris clair #DBDBDB à liseré bleu #275DBA à droite, au dessus plat. La barque est vide : aucun personnage, aucun oiseau, aucun bâton, aucune eau. Style dessin animé vectoriel plat : aplats nets, aucun contour noir, aucun dégradé, aucune ombre portée. Pose au repos, sans flou de mouvement. Aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea1/animation/etape2_assets/references/c02_t001232000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "naufrage_corps",
+   "titre": "Naufragé, corps",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9 paysage (1920x1080). Planche de pièces détachées d'un seul personnage, le naufragé des images de référence (la première pour la silhouette et le jean, la deuxième pour le visage, la peau et la ceinture) : homme adulte torse nu, peau #FCA484, cheveux courts et barbe pleine #2A2F3B, jean bleu pétrole #234459, ceinture et petite sacoche marron #714629, pieds nus. Vu de trois quarts face, regardant vers la droite de l'image. Exactement 10 pièces, à la même échelle, bien séparées, aucune ne touche une autre : (1) tête avec cheveux, barbe, oreilles et cou, SANS yeux, sans sourcils, sans bouche, peau et barbe continues à leur place ; (2) torse nu avec le bassin du jean, la ceinture et la sacoche, sans bras et sans cuisses, épaules arrondies ; (3) haut du bras gauche et (4) haut du bras droit, de l'épaule au coude ; (5) avant-bras gauche avec main et (6) avant-bras droit avec main, du coude au bout des doigts ; (7) cuisse gauche et (8) cuisse droite en jean, de la hanche au genou ; (9) bas de jambe gauche avec pied nu et (10) bas de jambe droite avec pied nu, du genou à la plante. Gauche et droite désignent les côtés de l'image. Bras et jambes droits, jamais pliés. À chaque épaule, coude, hanche et genou, les deux extrémités sont entièrement arrondies en demi-cercle, de même largeur que la pièce voisine, avec une partie de recouvrement qui se prolonge sous l'autre pièce ; jamais coupées à plat, aucun bord droit à une articulation. Mains vides. Style dessin animé vectoriel plat : aplats nets, aucun contour noir, aucun dégradé, aucune ombre portée. Pose au repos, sans flou de mouvement. Aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea1/animation/etape2_assets/references/c02_t001244000.webp",
+    "projets/projet0/idea1/animation/etape2_assets/references/c02_t001240000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "naufrage_visage",
+   "titre": "Naufragé, visage",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9 paysage (1920x1080). Planche de pièces de visage pour le personnage des images de référence (homme barbu à cheveux #2A2F3B, peau #FCA484), même style, même échelle entre elles, proportionnées à sa tête. Exactement 8 pièces bien séparées, sans tête autour : (1) œil gauche et (2) œil droit, simples ovales pleins #252F3A ; (3) sourcil gauche et (4) sourcil droit, traits épais arrondis #2A2F3B ; (5) bouche neutre, court trait arrondi #FCFFFC qui reste lisible sur la barbe ; (6) bouche ouverte, ovale #7A2F35 avec rangée de dents #FCFFFC en haut ; (7) bouche souriante, large demi-lune de dents #FCFFFC ; (8) bouche inquiète, petit arc tombant #FCFFFC. Les quatre bouches ont la même largeur. Gauche et droite désignent les côtés de l'image. Style dessin animé vectoriel plat : aplats nets, aucun contour noir, aucun dégradé, aucune ombre portée. Pose au repos, sans flou de mouvement. Aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea1/animation/etape2_assets/references/c02_t001240000.webp",
+    "projets/projet0/idea1/animation/etape2_assets/references/c02_t001244000.webp"
+   ],
+   "depend_de": [
+    "naufrage_corps"
+   ],
+   "desactive": false
+  },
+  {
+   "id": "mouette",
+   "titre": "Mouette",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9 paysage (1920x1080). Planche de pièces détachées d'une seule mouette, celle de l'image de référence, vue de côté et regardant vers la gauche de l'image, sans halo lumineux. Couleurs : corps blanc #F7F3F1, aile gris clair #CAD1D1 à pointe gris foncé #424650, bec #C97B46, pattes #CF9562, œil noir #111111. Exactement 5 pièces à la même échelle, bien séparées : (1) corps avec queue et les deux pattes, sans tête, sans aile ; (2) tête avec son cou et la mandibule supérieure du bec, SANS œil ; (3) mandibule inférieure du bec seule ; (4) œil seul, rond noir ; (5) aile seule, repliée, avec sa pointe foncée. Le cou et la base de l'aile sont arrondis et se prolongent pour recouvrir le corps, aucun bord droit à une articulation. Style dessin animé vectoriel plat : aplats nets, aucun contour noir, aucun dégradé, aucune ombre portée. Pose au repos, sans flou de mouvement. Aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea1/animation/etape2_assets/references/c02_t001232000_oiseau.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "petits_objets",
+   "titre": "Poisson, gobelet, nuage",
+   "prompt": "Fond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9 paysage (1920x1080). Trois petits objets bien séparés, alignés, dans le style des images de référence : à gauche un poisson cru entier gris bleuté #7C8FA6 à ventre clair #DBDBDB, une bouchée croquée dans le dos laissant voir la chair rose #F49A76 ; au milieu un gobelet de fortune taillé dans une bouteille en plastique bleu très pâle #BFD9E8, à moitié rempli d'eau #6EA5C0, sans étiquette ; à droite un nuage de pluie plat et dodu gris #8C9AAB, sans gouttes. Style dessin animé vectoriel plat : aplats nets, aucun contour noir, aucun dégradé, aucune ombre portée. Pose au repos, sans flou de mouvement. Aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea1/animation/etape2_assets/references/c05_t000376000.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  },
+  {
+   "id": "decor_banque",
+   "titre": "Banque",
+   "prompt": "Image pleine de bord à bord, sans fond uni, format 16:9 paysage (1920x1080). Intérieur d'une petite agence bancaire dans le style, la palette et le cadrage de l'image de référence, sans aucun personnage. Mur #828699, sol #503D2F, à droite un guichet en bois #704F36 à panneaux, surmonté d'une vitre claire, avec un écran d'ordinateur vu de dos et une petite lampe #5B493D ; au fond à gauche la porte d'un coffre-fort ronde gris métal. Toute la partie gauche et centrale au premier plan reste dégagée pour poser un personnage debout. Panneaux et écriteaux vides. Style dessin animé vectoriel plat : aplats nets, aucun contour noir, aucun dégradé, aucune ombre portée. Pose au repos, sans flou de mouvement. Aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune ressemblance avec une personne réelle.",
+   "references": [
+    "projets/projet0/idea1/animation/etape2_assets/references/c05_t000407500.webp"
+   ],
+   "depend_de": [],
+   "desactive": false
+  }
+ ]
+}

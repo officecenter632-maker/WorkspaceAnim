@@ -1,7 +1,7 @@
 {
  "etapes": {
   "speech": "fait",
-  "assets": "",
+  "assets": "fait",
   "images": "",
   "detourage": ""
  },
@@ -18,7 +18,12 @@
     "candidat": 2,
     "frame": "t001222000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_ocean",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage"
+   ]
   },
   {
    "n": 2,
@@ -32,7 +37,14 @@
     "candidat": 2,
     "frame": "t000376000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_ocean",
+    "barque",
+    "mouette",
+    "petits_objets",
+    "naufrage_corps",
+    "naufrage_visage"
+   ]
   },
   {
    "n": 3,
@@ -46,7 +58,13 @@
     "candidat": 2,
     "frame": "t001232000.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_ocean",
+    "barque",
+    "mouette",
+    "naufrage_corps",
+    "naufrage_visage"
+   ]
   },
   {
    "n": 4,
@@ -60,7 +78,11 @@
     "candidat": 5,
     "frame": "t000407500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_banque",
+    "naufrage_corps",
+    "naufrage_visage"
+   ]
   },
   {
    "n": 5,
@@ -74,7 +96,11 @@
     "candidat": 5,
     "frame": "t000407500.webp"
    },
-   "assets": []
+   "assets": [
+    "decor_banque",
+    "naufrage_corps",
+    "naufrage_visage"
+   ]
   }
  ]
 }

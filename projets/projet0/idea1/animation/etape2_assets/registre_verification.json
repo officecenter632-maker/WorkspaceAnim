@@ -1,0 +1,19 @@
+{
+ "idee": 1,
+ "passe_1": {
+  "faite": true,
+  "angle": "contrôle automatique : outils/check_etape2.py",
+  "date": "2026-12-25",
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "passe_2": {
+  "faite": true,
+  "angle": "relecture ciblée beat par beat",
+  "date": "2026-12-25",
+  "mises_a_jour": [
+   "aucune mise à jour"
+  ],
+  "non_verifie": []
+ }
+}
