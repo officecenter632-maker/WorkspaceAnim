@@ -31,6 +31,8 @@
   "tortue": "ok",
   "mouette": "ok",
   "naufrage_corps": "ok (2e version, hanches arrondies)",
-  "petits_elements": "refuse : le morceau cru est tenu par une main ajoutée"
+  "petits_elements": "ok (2e version)",
+  "decor_mer": "ok",
+  "naufrage_visage": "refuse : bouches couleur peau, invisibles sur le visage"
  }
 }
