@@ -85,5 +85,12 @@
       "bec_bas": "assets/mouette/bec_bas.svg",
       "oeil": "assets/mouette/oeil.svg"
     }
+  },
+  "barque": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "barque": "assets/barque/barque.svg"
+    }
   }
 }
