@@ -1,0 +1,116 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "fait",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 2.8,
+   "etat": "a_faire",
+   "speech": "Next, your stomach takes over. Turtles? You haul them in barehanded.",
+   "scenario": "Le naufragé se penche hors de la barque et hisse une tortue à mains nues.",
+   "gestes": [
+    {
+     "t": 1.27,
+     "mot": "Turtles",
+     "qui": "tortue",
+     "quoi": "surgit de l'eau"
+    },
+    {
+     "t": 2.55,
+     "mot": "barehanded",
+     "qui": "naufragé",
+     "quoi": "hisse la tortue"
+    }
+   ],
+   "reference": {
+    "candidat": 2,
+    "frame": "t000700500.webp"
+   },
+   "assets": [
+    "decor_mer",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage",
+    "tortue"
+   ]
+  },
+  {
+   "n": 2,
+   "debut": 2.8,
+   "fin": 5.9,
+   "etat": "a_faire",
+   "speech": "Birds resting on the boat's edge? Snatched. Every catch goes down raw.",
+   "scenario": "Une mouette se pose sur le bord, il la saisit puis mord dans un morceau cru.",
+   "gestes": [
+    {
+     "t": 2.8,
+     "mot": "Birds",
+     "qui": "mouette",
+     "quoi": "se pose"
+    },
+    {
+     "t": 4.35,
+     "mot": "Snatched",
+     "qui": "naufragé",
+     "quoi": "saisit la mouette"
+    },
+    {
+     "t": 5.64,
+     "mot": "raw",
+     "qui": "naufragé",
+     "quoi": "mord dans le morceau cru"
+    }
+   ],
+   "reference": {
+    "candidat": 4,
+    "frame": "t000803000.webp"
+   },
+   "assets": [
+    "decor_mer",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage",
+    "mouette",
+    "petits_elements"
+   ]
+  },
+  {
+   "n": 3,
+   "debut": 5.9,
+   "fin": 8.2,
+   "etat": "a_faire",
+   "speech": "Funny how cold pizza once felt like a tragedy.",
+   "scenario": "Il rêve d'une part de pizza froide dans une bulle.",
+   "gestes": [
+    {
+     "t": 6.41,
+     "mot": "cold",
+     "qui": "bulle",
+     "quoi": "s'ouvre avec la pizza"
+    },
+    {
+     "t": 7.94,
+     "mot": "tragedy",
+     "qui": "naufragé",
+     "quoi": "soupire"
+    }
+   ],
+   "reference": {
+    "candidat": 2,
+    "frame": "t000760500.webp"
+   },
+   "assets": [
+    "decor_mer",
+    "barque",
+    "naufrage_corps",
+    "naufrage_visage",
+    "petits_elements"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "idee": 4,
+ "passe_1": {
+  "faite": true,
+  "angle": "contrôle automatique : outils/check_etape2.py",
+  "date": "2026-12-25",
+  "mises_a_jour": [],
+  "non_verifie": []
+ },
+ "passe_2": {
+  "faite": true,
+  "angle": "relecture ciblée beat par beat",
+  "date": "2026-12-25",
+  "mises_a_jour": [
+   {
+    "fichier": "pieces.json",
+    "changement": "naufragé « assis » devient « debout »",
+    "raison": "cohérence avec les pièces de jambes en pose neutre"
+   }
+  ],
+  "non_verifie": [
+   "couleurs de la pizza et du morceau cru choisies par l'agent : absentes des frames"
+  ]
+ },
+ "decisions_fermees": [
+  "Passe globale 2.11 bis non faite : périmètre limité à idea4.",
+  "Jambes générées en segments bien que cachées par la coque (principe 18)."
+ ]
+}

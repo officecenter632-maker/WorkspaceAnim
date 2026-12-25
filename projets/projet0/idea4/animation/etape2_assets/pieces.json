@@ -1,0 +1,400 @@
+{
+ "decor_mer": {
+  "fond": null,
+  "pieces": [
+   {
+    "id": "decor",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présent dès la première image",
+   "vie": "dérive lente des bandes de mer avec la caméra, poussée douce du plan",
+   "mouvements": [
+    {
+     "id": "poussee",
+     "pieces": [
+      "decor"
+     ],
+     "declencheur": "beat 3, « Funny » (5,90 s)",
+     "description": "le plan se resserre d'environ 4 % vers le naufragé"
+    }
+   ],
+   "sortie": "reste jusqu'à la fin"
+  }
+ },
+ "barque": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "barque",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "présente dès la première image",
+   "vie": "tangage de 1° et montée et descente de quelques pixels, avec tout ce qu'elle porte",
+   "mouvements": [
+    {
+     "id": "gite",
+     "pieces": [
+      "barque"
+     ],
+     "declencheur": "beat 1, « haul » (1,78 s)",
+     "description": "la barque penche de 3° vers la droite sous le poids du corps, puis revient"
+    }
+   ],
+   "sortie": "reste jusqu'à la fin"
+  }
+ },
+ "naufrage_corps": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "torse",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "tete",
+    "parent": "torse",
+    "articulation": "cou"
+   },
+   {
+    "id": "bras_g_haut",
+    "parent": "torse",
+    "articulation": "épaule g"
+   },
+   {
+    "id": "bras_g_bas",
+    "parent": "bras_g_haut",
+    "articulation": "coude g"
+   },
+   {
+    "id": "cuisse_g",
+    "parent": "torse",
+    "articulation": "hanche g"
+   },
+   {
+    "id": "jambe_g",
+    "parent": "cuisse_g",
+    "articulation": "genou g"
+   },
+   {
+    "id": "bras_d_haut",
+    "parent": "torse",
+    "articulation": "épaule d"
+   },
+   {
+    "id": "bras_d_bas",
+    "parent": "bras_d_haut",
+    "articulation": "coude d"
+   },
+   {
+    "id": "cuisse_d",
+    "parent": "torse",
+    "articulation": "hanche d"
+   },
+   {
+    "id": "jambe_d",
+    "parent": "cuisse_d",
+    "articulation": "genou d"
+   }
+  ],
+  "animation": {
+   "entree": "déjà debout derrière le bord, jambes cachées par la coque",
+   "vie": "respiration du torse, tête qui suit, léger balancement avec la barque",
+   "mouvements": [
+    {
+     "id": "se_penche",
+     "pieces": [
+      "torse",
+      "tete",
+      "bras_g_haut",
+      "bras_g_bas",
+      "bras_d_haut",
+      "bras_d_bas"
+     ],
+     "declencheur": "beat 1, « haul » (1,78 s)",
+     "description": "le torse bascule autour de la taille vers la droite, les deux bras descendent par-dessus le bord, coudes presque tendus"
+    },
+    {
+     "id": "remonte_tortue",
+     "pieces": [
+      "torse",
+      "bras_g_haut",
+      "bras_g_bas",
+      "bras_d_haut",
+      "bras_d_bas"
+     ],
+     "declencheur": "beat 1, « barehanded » (2,55 s)",
+     "description": "le torse se redresse, les coudes se plient, les deux mains remontent la tortue au-dessus du bord"
+    },
+    {
+     "id": "saisit_oiseau",
+     "pieces": [
+      "bras_d_haut",
+      "bras_d_bas",
+      "tete"
+     ],
+     "declencheur": "beat 2, « Snatched » (4,35 s)",
+     "description": "le bras droit part d'un coup vers la mouette, coude qui se déplie, puis ramène l'oiseau près du torse"
+    },
+    {
+     "id": "mord",
+     "pieces": [
+      "bras_d_haut",
+      "bras_d_bas",
+      "tete"
+     ],
+     "declencheur": "beat 2, « raw » (5,64 s)",
+     "description": "la main droite porte le morceau cru à la bouche, coude replié, la tête vient à sa rencontre"
+    },
+    {
+     "id": "reve",
+     "pieces": [
+      "tete",
+      "bras_d_haut",
+      "bras_d_bas"
+     ],
+     "declencheur": "beat 3, « pizza » (6,67 s)",
+     "description": "la main descend, la tête se relève de 6° vers la bulle"
+    },
+    {
+     "id": "soupir",
+     "pieces": [
+      "torse",
+      "tete"
+     ],
+     "declencheur": "beat 3, « tragedy » (7,94 s)",
+     "description": "les épaules retombent et la tête penche de 4°"
+    }
+   ],
+   "sortie": "reste jusqu'à la fin"
+  }
+ },
+ "naufrage_visage": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "oeil_g",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "oeil_d",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "sourcil_g",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "sourcil_d",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_neutre",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_ouverte",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_degout",
+    "parent": "tete",
+    "articulation": "visage"
+   },
+   {
+    "id": "bouche_sourire",
+    "parent": "tete",
+    "articulation": "visage"
+   }
+  ],
+  "animation": {
+   "entree": "avec la tête",
+   "vie": "clignement régulier des yeux, regard qui suit la prise",
+   "mouvements": [
+    {
+     "id": "faim",
+     "pieces": [
+      "sourcil_g",
+      "sourcil_d",
+      "bouche_neutre"
+     ],
+     "declencheur": "beat 1, « stomach » (0,51 s)",
+     "description": "sourcils rapprochés par l'intérieur, bouche serrée"
+    },
+    {
+     "id": "effort",
+     "pieces": [
+      "bouche_ouverte"
+     ],
+     "declencheur": "beat 1, « haul » (1,78 s)",
+     "description": "la bouche ouverte remplace la neutre, sourcils froncés"
+    },
+    {
+     "id": "degout",
+     "pieces": [
+      "bouche_degout",
+      "sourcil_g",
+      "sourcil_d"
+     ],
+     "declencheur": "beat 2, « raw » (5,64 s)",
+     "description": "bouche tordue, sourcils remontés au centre, yeux plissés"
+    },
+    {
+     "id": "nostalgie",
+     "pieces": [
+      "bouche_sourire",
+      "oeil_g",
+      "oeil_d"
+     ],
+     "declencheur": "beat 3, « pizza » (6,67 s)",
+     "description": "sourire rêveur, les deux yeux glissent vers la bulle"
+    }
+   ],
+   "sortie": "reste jusqu'à la fin"
+  }
+ },
+ "tortue": {
+  "fond": "#FF00FF",
+  "pieces": [
+   {
+    "id": "corps",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "nageoire_proche",
+    "parent": "corps",
+    "articulation": "épaule proche"
+   },
+   {
+    "id": "nageoire_loin",
+    "parent": "corps",
+    "articulation": "épaule éloignée"
+   }
+  ],
+  "animation": {
+   "entree": "surgit de l'eau contre la coque",
+   "vie": "nageoires qui battent, corps qui gigote",
+   "mouvements": [
+    {
+     "id": "surgit",
+     "pieces": [
+      "corps",
+      "nageoire_proche",
+      "nageoire_loin"
+     ],
+     "declencheur": "beat 1, « Turtles » (1,27 s)",
+     "description": "la tortue monte à la surface près de la proue avec une éclaboussure"
+    },
+    {
+     "id": "hissee",
+     "pieces": [
+      "corps",
+      "nageoire_proche",
+      "nageoire_loin"
+     ],
+     "declencheur": "beat 1, « barehanded » (2,55 s)",
+     "description": "elle suit les deux mains vers le haut et les nageoires s'agitent plus vite"
+    }
+   ],
+   "sortie": "glisse au fond de la barque, cachée par le bord, au changement de beat"
+  }
+ },
+ "mouette": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "corps",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "aile_proche",
+    "parent": "corps",
+    "articulation": "épaule proche"
+   },
+   {
+    "id": "aile_loin",
+    "parent": "corps",
+    "articulation": "épaule éloignée"
+   }
+  ],
+  "animation": {
+   "entree": "descend et se pose sur le bord à droite",
+   "vie": "petits coups de tête, ailes qui frémissent",
+   "mouvements": [
+    {
+     "id": "pose",
+     "pieces": [
+      "corps",
+      "aile_proche",
+      "aile_loin"
+     ],
+     "declencheur": "beat 2, « Birds » (2,80 s)",
+     "description": "arrivée en arc depuis le haut à droite, ailes battantes, puis pose sur le bord"
+    },
+    {
+     "id": "saisie",
+     "pieces": [
+      "corps",
+      "aile_proche",
+      "aile_loin"
+     ],
+     "declencheur": "beat 2, « Snatched » (4,35 s)",
+     "description": "elle suit la main, ailes écartées qui battent vite, des plumes s'échappent"
+    }
+   ],
+   "sortie": "disparaît derrière le bord avant le morceau cru"
+  }
+ },
+ "petits_elements": {
+  "fond": "#00FF00",
+  "pieces": [
+   {
+    "id": "pizza",
+    "parent": null,
+    "articulation": null
+   },
+   {
+    "id": "morceau_cru",
+    "parent": null,
+    "articulation": null
+   }
+  ],
+  "animation": {
+   "entree": "le morceau cru apparaît dans la main droite, la pizza dans la bulle",
+   "vie": "le morceau suit la main, la pizza oscille doucement dans la bulle",
+   "mouvements": [
+    {
+     "id": "morceau",
+     "pieces": [
+      "morceau_cru"
+     ],
+     "declencheur": "beat 2, « Every » (4,61 s)",
+     "description": "le morceau apparaît dans la main droite avec un rebond et suit l'avant-bras"
+    },
+    {
+     "id": "pizza_bulle",
+     "pieces": [
+      "pizza"
+     ],
+     "declencheur": "beat 3, « cold » (6,41 s)",
+     "description": "la part de pizza gonfle dans la bulle avec un rebond"
+    }
+   ],
+   "sortie": "s'effacent avec leur support"
+  }
+ }
+}

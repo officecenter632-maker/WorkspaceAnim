@@ -1,0 +1,111 @@
+{
+ "_convention": "un bloc par élément en code et par transition",
+ "bulle_pensee": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000760500.webp",
+   "niveau": "N1",
+   "a_reprendre": "bulle blanche à coins arrondis, pointe en bas à droite, ombre légère",
+   "a_ne_pas_reprendre": "le logo, les textes et le contenu de la frame"
+  },
+  "entree": "gonfle depuis la tête avec un rebond",
+  "vie": "flottement lent",
+  "mouvements": [
+   {
+    "id": "ouvre",
+    "declencheur": "beat 3, « cold » (6,41 s)",
+    "description": "la bulle s'ouvre au-dessus de la tête"
+   }
+  ],
+  "sortie": "reste jusqu'à la fin"
+ },
+ "flocons": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000760500.webp",
+   "niveau": "N4",
+   "a_reprendre": "petits flocons #A4D4F4 à six branches, trait net (aucune référence trouvée, niveaux cherchés : N1 à N3)",
+   "a_ne_pas_reprendre": "le logo, les textes et le contenu de la frame"
+  },
+  "entree": "apparaissent autour de la pizza",
+  "vie": "tournent lentement",
+  "mouvements": [
+   {
+    "id": "givre",
+    "declencheur": "beat 3, « pizza » (6,67 s)",
+    "description": "trois flocons éclosent autour de la part"
+   }
+  ],
+  "sortie": "restent avec la bulle"
+ },
+ "eclaboussures": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000700500.webp",
+   "niveau": "N4",
+   "a_reprendre": "gouttes blanches #FCFFFC et arcs #B4E4EC au ras de la coque",
+   "a_ne_pas_reprendre": "le logo, les textes et le contenu de la frame"
+  },
+  "entree": "jaillissent de l'eau",
+  "vie": "retombent en s'élargissant",
+  "mouvements": [
+   {
+    "id": "plouf",
+    "declencheur": "beat 1, « Turtles » (1,27 s)",
+    "description": "gerbe de gouttes à l'endroit où monte la tortue"
+   }
+  ],
+  "sortie": "s'effacent dans la mer"
+ },
+ "plumes": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000760500.webp",
+   "niveau": "N4",
+   "a_reprendre": "plumes plates #F5F4ED et #CAD1D1 (aucune référence trouvée, niveaux cherchés : N1 à N3)",
+   "a_ne_pas_reprendre": "le logo, les textes et le contenu de la frame"
+  },
+  "entree": "éclatent autour de la mouette",
+  "vie": "tombent en tournoyant",
+  "mouvements": [
+   {
+    "id": "eclat",
+    "declencheur": "beat 2, « Snatched » (4,35 s)",
+    "description": "six plumes partent en éventail"
+   }
+  ],
+  "sortie": "s'effacent en tombant"
+ },
+ "transition_1_2": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000700500.webp",
+   "niveau": "N4",
+   "a_reprendre": "coupe franche",
+   "a_ne_pas_reprendre": "le logo, les textes et le contenu de la frame"
+  },
+  "entree": "la mouette arrive sur la même mer",
+  "vie": "caméra continue",
+  "mouvements": [
+   {
+    "id": "coupe",
+    "declencheur": "beat 1 → 2, 2,8 s",
+    "description": "la tortue passe sous le bord et la mouette entre par la droite"
+   }
+  ],
+  "sortie": "aucun voile"
+ },
+ "transition_2_3": {
+  "reference_style": {
+   "fichier": "references_code/c02_t000700500.webp",
+   "niveau": "N4",
+   "a_reprendre": "coupe franche",
+   "a_ne_pas_reprendre": "le logo, les textes et le contenu de la frame"
+  },
+  "entree": "la bulle prend la place de la mouette",
+  "vie": "caméra continue",
+  "mouvements": [
+   {
+    "id": "coupe",
+    "declencheur": "beat 2 → 3, 5,9 s",
+    "description": "la mouette a disparu, le regard monte vers la bulle"
+   }
+  ],
+  "sortie": "aucun voile"
+ }
+}
