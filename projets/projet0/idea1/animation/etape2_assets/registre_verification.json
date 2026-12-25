@@ -15,5 +15,12 @@
    "aucune mise à jour"
   ],
   "non_verifie": []
+ },
+ "acceptation": {
+  "barque": "ok",
+  "decor_ocean": "ok",
+  "petits_objets": "ok",
+  "naufrage_corps": "refuse : regarde à gauche, hauts de bras coudés, coudes non arrondis",
+  "mouette": "refuse : mandibule supérieure blanche"
  }
 }
