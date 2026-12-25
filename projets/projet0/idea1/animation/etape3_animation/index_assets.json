@@ -41,5 +41,32 @@
     "pieces": {
       "decor_ocean": "decors/decor_ocean.svg"
     }
+  },
+  "naufrage_corps": {
+    "etat": "fait",
+    "ordre": [
+      "jambe_g_bas",
+      "cuisse_g",
+      "jambe_d_bas",
+      "cuisse_d",
+      "torse",
+      "tete",
+      "bras_g_haut",
+      "bras_g_bas",
+      "bras_d_haut",
+      "bras_d_bas"
+    ],
+    "pieces": {
+      "jambe_g_bas": "assets/naufrage_corps/jambe_g_bas.svg",
+      "cuisse_g": "assets/naufrage_corps/cuisse_g.svg",
+      "jambe_d_bas": "assets/naufrage_corps/jambe_d_bas.svg",
+      "cuisse_d": "assets/naufrage_corps/cuisse_d.svg",
+      "torse": "assets/naufrage_corps/torse.svg",
+      "tete": "assets/naufrage_corps/tete.svg",
+      "bras_g_haut": "assets/naufrage_corps/bras_g_haut.svg",
+      "bras_g_bas": "assets/naufrage_corps/bras_g_bas.svg",
+      "bras_d_haut": "assets/naufrage_corps/bras_d_haut.svg",
+      "bras_d_bas": "assets/naufrage_corps/bras_d_bas.svg"
+    }
   }
 }
