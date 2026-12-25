@@ -1,0 +1,66 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "",
+  "images": "",
+  "detourage": ""
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0.0,
+   "fin": 2.5,
+   "etat": "a_faire",
+   "speech": "One dawn, a cargo ship creeps along the skyline.",
+   "scenario": "Plan large : le naufragé dans sa barque, un cargo passe lentement à l’horizon.",
+   "gestes": [],
+   "reference": {
+    "candidat": 1,
+    "frame": "t000524000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 2,
+   "debut": 2.5,
+   "fin": 5.0,
+   "etat": "a_faire",
+   "speech": "You yell your lungs out, swing your shirt overhead,",
+   "scenario": "Plan rapproché : il hurle et fait tournoyer son t-shirt au-dessus de la tête.",
+   "gestes": [],
+   "reference": {
+    "candidat": 1,
+    "frame": "t000536000.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 3,
+   "debut": 5.0,
+   "fin": 6.9,
+   "etat": "a_faire",
+   "speech": "and bounce sunlight off a little mirror.",
+   "scenario": "Gros plan : sa main incline un petit miroir qui renvoie le soleil.",
+   "gestes": [],
+   "reference": {
+    "candidat": 1,
+    "frame": "t000555500.webp"
+   },
+   "assets": []
+  },
+  {
+   "n": 4,
+   "debut": 6.9,
+   "fin": 8.6,
+   "etat": "a_faire",
+   "speech": "The ship? Sails right on by.",
+   "scenario": "Plan large : le cargo continue et sort du champ, le naufragé baisse les bras.",
+   "gestes": [],
+   "reference": {
+    "candidat": 1,
+    "frame": "t000570500.webp"
+   },
+   "assets": []
+  }
+ ]
+}
