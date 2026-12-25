@@ -1,0 +1,24 @@
+{
+  "pluie_et_bouteilles": {
+    "etat": "fait",
+    "ordre": [
+      "nuage_pluie",
+      "bouteille_grande",
+      "bouteille_moyenne",
+      "bouteille_petite"
+    ],
+    "pieces": {
+      "nuage_pluie": "assets/pluie_et_bouteilles/nuage_pluie.svg",
+      "bouteille_grande": "assets/pluie_et_bouteilles/bouteille_grande.svg",
+      "bouteille_moyenne": "assets/pluie_et_bouteilles/bouteille_moyenne.svg",
+      "bouteille_petite": "assets/pluie_et_bouteilles/bouteille_petite.svg"
+    }
+  },
+  "barque": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "barque": "assets/barque/barque.svg"
+    }
+  }
+}
