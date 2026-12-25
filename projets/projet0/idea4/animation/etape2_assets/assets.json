@@ -82,15 +82,12 @@
   {
    "id": "naufrage_visage",
    "titre": "Naufragé : pièces du visage",
-   "prompt": "La PREMIÈRE image jointe est la référence commune du projet. Même sujet : mêmes proportions, mêmes détails reconnaissables ; seuls changent : même visage, expressions demandées par les beats de l'idée. Les images jointes suivantes sont les références décrites ci-dessous, dans le même ordre (la « première référence » du texte est la deuxième image jointe).\n\nFond uni #00FF00, aplat parfait, aucun dégradé, aucune ombre, aucun sol, chaque élément entier avec de la marge. Grande image 16:9. Pièces de visage de l'homme des références (la planche de son corps, jointe en première, donne l'échelle et le style), trois quarts vers la droite. 8 pièces séparées, aplats nets #282E3D, aucune ne touche une autre : œil gauche ouvert, œil droit ouvert (petits points ovales), sourcil gauche, sourcil droit, bouche neutre, bouche grande ouverte (intérieur #7A2E2A), bouche de dégoût en ligne tordue, bouche au sourire rêveur. Les quatre bouches ont la même largeur. Sans tête ni peau autour. Style dessin animé vectoriel plat : aplats nets, sans ombre portée, sans contour noir, comme l'image de référence. Aucun logo, aucun texte, aucune lettre ni aucun chiffre dans l'image. Aucune ressemblance avec une personne réelle. Très important : les quatre bouches (neutre, ouverte, dégoût, sourire) sont en rouge brun foncé #7A2E2A, bien contrasté sur une peau #FCA484, jamais couleur peau, rose clair ni saumon.",
+   "prompt": "La première image jointe est la référence commune des traits du visage : reprends exactement les mêmes yeux (ovales pleins sombres, sans blanc ni reflet), les mêmes sourcils épais et le même style de bouches claires. La seconde image jointe montre la tête barbue du personnage et donne seulement l'échelle : ne la redessine pas.\n\nPlanche de traits de visage détachés. Fond uni #00FF00, aplat parfait, sans dégradé, sans ombre, sans sol. Grande image 16:9 paysage (1920x1080). Visage de trois quarts vers la droite. Exactement 8 pièces séparées, à la même échelle, bien espacées, aucune ne touche une autre, sans tête ni peau autour : 1) œil gauche ouvert ; 2) œil droit ouvert ; 3) sourcil gauche ; 4) sourcil droit ; 5) bouche neutre (trait blanc) ; 6) bouche grande ouverte (rouge sombre, dents blanches en haut) ; 7) bouche de dégoût en ligne blanche tordue ; 8) bouche au sourire rêveur (blanche). Les bouches se posent sur une barbe sombre #2A2F3B : elles restent bien contrastées, blanches ou rouge sombre bordé de dents blanches, comme dans la référence, jamais un simple trait sombre. Dessin vectoriel plat : aplats nets, sans contour noir, sans dégradé. Aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune ressemblance avec une personne réelle.",
    "references": [
     "projets/projet0/idea1/animation/etape2_assets/generes/naufrage_visage.png",
-    "projets/projet0/idea4/animation/etape2_assets/generes/naufrage_corps.png",
-    "projets/projet0/idea4/animation/etape2_assets/references/c02_t000733000.webp",
-    "projets/projet0/idea4/animation/etape2_assets/references/c02_t000745500.webp"
+    "projets/projet0/idea1/animation/etape2_assets/generes/naufrage_corps.png"
    ],
    "depend_de": [
-    "naufrage_corps",
     "idea1:naufrage_visage"
    ],
    "desactive": false,
