@@ -26,8 +26,8 @@
       porteur.style.transform = 'translate(720px,0)';
       ombre.style.transform = 'translate(720px,0)';
       homme.maj(t, {
-        bgh: mix(22, 0, chute), bgb: mix(-48, 0, chute),
-        bdh: mix(-22, -95, gratte), bdb: mix(48, -125, gratte) + (perdu ? 8 * Math.sin(t * 20) : 0),
+        bgh: mix(mix(22, 0, chute), 32, gratte), bgb: mix(mix(-48, 0, chute), 62, gratte),
+        bdh: mix(mix(-22, 0, chute), -32, gratte), bdb: mix(mix(48, 0, chute), -62, gratte),
         torse: mix(-4, 2, chute), tete: mix(-7, 9, chute),
         regard: 12 * chute, sourcils: mix(4, 10, chute),
         bouche: t < 12.25 ? 'sourire' : t < 12.6 ? 'neutre' : 'inquiete'
