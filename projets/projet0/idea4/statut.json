@@ -3,14 +3,14 @@
   "speech": "fait",
   "assets": "fait",
   "images": "fait",
-  "detourage": ""
+  "detourage": "fait"
  },
  "beats": [
   {
    "n": 1,
    "debut": 0.0,
    "fin": 2.8,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Next, your stomach takes over. Turtles? You haul them in barehanded.",
    "scenario": "Le naufragé se penche hors de la barque et hisse une tortue à mains nues.",
    "gestes": [

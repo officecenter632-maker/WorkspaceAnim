@@ -1,0 +1,104 @@
+{
+ "decor_mer": {
+  "etat": "fait",
+  "pieces": {
+   "decor_mer": "decors/decor_mer.svg"
+  }
+ },
+ "barque": {
+  "etat": "fait",
+  "ordre": [
+   "barque"
+  ],
+  "pieces": {
+   "barque": "assets/barque/barque.svg"
+  }
+ },
+ "naufrage_corps": {
+  "etat": "fait",
+  "ordre": [
+   "cuisse_g",
+   "cuisse_d",
+   "jambe_g",
+   "jambe_d",
+   "bras_g_haut",
+   "bras_g_bas",
+   "torse",
+   "tete",
+   "bras_d_haut",
+   "bras_d_bas"
+  ],
+  "pieces": {
+   "cuisse_g": "assets/naufrage_corps/cuisse_g.svg",
+   "cuisse_d": "assets/naufrage_corps/cuisse_d.svg",
+   "jambe_g": "assets/naufrage_corps/jambe_g.svg",
+   "jambe_d": "assets/naufrage_corps/jambe_d.svg",
+   "bras_g_haut": "assets/naufrage_corps/bras_g_haut.svg",
+   "bras_g_bas": "assets/naufrage_corps/bras_g_bas.svg",
+   "torse": "assets/naufrage_corps/torse.svg",
+   "tete": "assets/naufrage_corps/tete.svg",
+   "bras_d_haut": "assets/naufrage_corps/bras_d_haut.svg",
+   "bras_d_bas": "assets/naufrage_corps/bras_d_bas.svg"
+  }
+ },
+ "naufrage_visage": {
+  "etat": "fait",
+  "ordre": [
+   "oeil_g",
+   "oeil_d",
+   "sourcil_g",
+   "sourcil_d",
+   "bouche_neutre",
+   "bouche_ouverte",
+   "bouche_degout",
+   "bouche_sourire"
+  ],
+  "pieces": {
+   "oeil_g": "assets/naufrage_visage/oeil_g.svg",
+   "oeil_d": "assets/naufrage_visage/oeil_d.svg",
+   "sourcil_g": "assets/naufrage_visage/sourcil_g.svg",
+   "sourcil_d": "assets/naufrage_visage/sourcil_d.svg",
+   "bouche_neutre": "assets/naufrage_visage/bouche_neutre.svg",
+   "bouche_ouverte": "assets/naufrage_visage/bouche_ouverte.svg",
+   "bouche_degout": "assets/naufrage_visage/bouche_degout.svg",
+   "bouche_sourire": "assets/naufrage_visage/bouche_sourire.svg"
+  }
+ },
+ "tortue": {
+  "etat": "fait",
+  "ordre": [
+   "nageoire_loin",
+   "nageoire_proche",
+   "corps"
+  ],
+  "pieces": {
+   "nageoire_loin": "assets/tortue/nageoire_loin.svg",
+   "nageoire_proche": "assets/tortue/nageoire_proche.svg",
+   "corps": "assets/tortue/corps.svg"
+  }
+ },
+ "mouette": {
+  "etat": "fait",
+  "ordre": [
+   "corps",
+   "aile_proche",
+   "aile_loin"
+  ],
+  "pieces": {
+   "corps": "assets/mouette/corps.svg",
+   "aile_proche": "assets/mouette/aile_proche.svg",
+   "aile_loin": "assets/mouette/aile_loin.svg"
+  }
+ },
+ "petits_elements": {
+  "etat": "fait",
+  "ordre": [
+   "morceau_cru",
+   "pizza"
+  ],
+  "pieces": {
+   "morceau_cru": "assets/petits_elements/morceau_cru.svg",
+   "pizza": "assets/petits_elements/pizza.svg"
+  }
+ }
+}

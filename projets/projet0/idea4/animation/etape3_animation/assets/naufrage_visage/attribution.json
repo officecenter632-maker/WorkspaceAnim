@@ -1,0 +1,1 @@
+{"ordre": ["oeil_g", "oeil_d", "sourcil_g", "sourcil_d", "bouche_neutre", "bouche_ouverte", "bouche_degout", "bouche_sourire"], "pieces": {"oeil_g": [5], "oeil_d": [4], "sourcil_g": [3], "sourcil_d": [2], "bouche_neutre": [7], "bouche_ouverte": [1, 9, 10, 11, 12, 13, 14, 15], "bouche_degout": [8], "bouche_sourire": [6]}}
