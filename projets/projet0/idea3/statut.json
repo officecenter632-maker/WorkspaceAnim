@@ -2,15 +2,15 @@
  "etapes": {
   "speech": "fait",
   "assets": "fait",
-  "images": "",
-  "detourage": ""
+  "images": "fait",
+  "detourage": "fait"
  },
  "beats": [
   {
    "n": 1,
    "debut": 0.0,
    "fin": 1.5,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "Thirst comes for you first.",
    "scenario": "Gros plan sur le naufragé assoiffé dans sa barque, sous le soleil.",
    "gestes": [
