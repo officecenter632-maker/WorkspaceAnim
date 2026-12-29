@@ -1,0 +1,13 @@
+{
+ "etapes": {"speech": "fait", "assets": "a_faire", "images": "a_faire", "detourage": "a_faire"},
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0,
+   "fin": 12,
+   "etat": "a_faire",
+   "speech": "What's waiting at the very bottom of the ocean? Nearly eleven kilometers down, in total darkness, can anything be alive? Let's drop a probe and find out.",
+   "scenario": "Temps estimés (pas de speech.json). Une seule plongée continue, sans coupe. IMAGE FORTE : la mer coupée en deux, ciel de couchant corail et or en haut, puits d'eau turquoise, puis indigo, puis noir en dessous. COUCHES (du fond vers l'avant) : 1 ciel ; 2 eau profonde (3 ambiances : turquoise, indigo, abysse) ; 3 parois lointaines de la fosse ; 4 parois proches et rochers ; 5 objets (navire, sonde, méduses) ; 6 neige marine, bulles, rayons, brume ; compteur de profondeur en code.\n\n0,0-3,2 s « What's waiting at the very bottom of the ocean? » : caméra qui pousse vers la ligne d'eau puis la traverse (t=2,0). Vagues, reflets, rayons en éventail, navire qui tangue. Nouveaux éléments : navire (t=0), bulles de la traversée (t=2,0).\n3,2-6,0 s « Nearly eleven kilometers down, in total darkness, » : descente qui accélère, parallaxe des parois, turquoise puis indigo puis noir ; compteur 0 à 10 900 m (t=3,2) ; rayons qui s'éteignent un à un (t=4,5) ; neige marine (t=5,0).\n6,0-8,2 s « can anything be alive? » : ralenti et silence visuel presque noir ; un point cyan palpite (t=6,6), puis des anneaux et des lueurs répondent autour (t=7,4). Zoom lent sur le point.\n8,2-12,0 s « Let's drop a probe and find out. » : changement d'échelle : recul rapide, le point cyan devient le phare de la sonde jaune suspendue au-dessus de la mer (t=8,6) ; lâcher (t=9,6), gerbe et ondes (t=10,2) ; la sonde s'enfonce, faisceau allumé vers le noir (t=11,0).\n\nBOUCLES : houle, rayons pulsés, neige marine en 3 vitesses, bulles en spirale, halo du point qui bat, compteur vibrant. CAMÉRA : ne s'arrête jamais, ralentit seulement. TRANSITION : le faisceau et la descente de la sonde mènent à l'idée 2 (zone éclairée). SONS : houle, plouf, grondement grave qui monte, battement pendant le silence, ping de sonar, gerbe."
+  }
+ ]
+}
