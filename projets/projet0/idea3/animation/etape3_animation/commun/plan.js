@@ -20,7 +20,7 @@
     var halo = svg(monde), SX = 1272, SY = 121;
     var anneaux = [0, 1, 2].map(function () { return forme(halo, 'circle', { cx: SX, cy: SY, fill: 'none', stroke: '#FCFCC5' }); });
     var bateau = A.el('div', PLEIN + 'transform-origin:836px 800px', monde);
-    var homme = A.creerNaufrage(bateau, { x: 850, y: 735, s: 0.8 });
+    var homme = A.creerNaufrage(bateau, { x: 1010, y: 735, s: 0.8, sansJambes: true });
     var coque = A.el('img', PLEIN + 'transform-origin:844px 540px;transform:translate(-210px,250px) scale(1.2);', bateau);
     coque.src = 'assets/barque/barque.svg'; coque.alt = '';
     var eau = svg(monde);

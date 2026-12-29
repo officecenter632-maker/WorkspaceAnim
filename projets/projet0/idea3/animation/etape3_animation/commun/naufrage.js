@@ -30,19 +30,24 @@
     }
     membre('jg', racine, 'cuisse_gauche', 'jambe_gauche');
     membre('jd', racine, 'cuisse_droite', 'jambe_droite');
+    if (cfg.sansJambes) ['jgh', 'jdh'].forEach(function (k) { g[k].style.display = 'none'; });
     g.torse = A.el('div', PLEIN, racine); g.torse.style.transformOrigin = HANCHE.x + 'px ' + HANCHE.y + 'px';
+    g.bdh = groupe(g.torse, C, 'bras_droit_haut'); img(g.bdh, C, 'bras_droit_haut');
+    g.bdb = groupe(g.bdh, C, 'bras_droit_bas'); img(g.bdb, C, 'bras_droit_bas');
+    g.bdh.style.filter = 'brightness(.87)';
     img(g.torse, C, 'torse');
     g.tete = groupe(g.torse, C, 'tete'); img(g.tete, C, 'tete');
     var v = {};
     ['oeil_g', 'oeil_d', 'sourcil_g', 'sourcil_d', 'bouche_neutre', 'bouche_ouverte', 'bouche_sourire'].forEach(function (k) {
       v[k] = groupe(g.tete, V, k); img(v[k], V, k);
     });
-    g.bgh = groupe(g.torse, C, 'bras_gauche_haut'); img(g.bgh, C, 'bras_gauche_haut');
+    g.bgh = groupe(g.torse, C, 'bras_gauche_haut');
+    var ombre = A.el('div', PLEIN + 'clip-path:inset(175px 0 0 0);filter:drop-shadow(0 0 4px rgba(140,58,34,.8));', g.bgh);
+    var cache = A.el('div', PLEIN + 'clip-path:inset(175px 0 0 0);', ombre); img(cache, C, 'bras_gauche_haut');
+    img(g.bgh, C, 'bras_gauche_haut');
     g.bgb = groupe(g.bgh, C, 'bras_gauche_bas'); img(g.bgb, C, 'bras_gauche_bas');
-    g.bdh = groupe(g.torse, C, 'bras_droit_haut'); img(g.bdh, C, 'bras_droit_haut');
-    g.bdb = groupe(g.bdh, C, 'bras_droit_bas'); img(g.bdb, C, 'bras_droit_bas');
 
-    [g.bgh, g.bdh, g.bdb].forEach(function (x) { x.style.filter = 'drop-shadow(0 0 3px rgba(150,66,38,.6))'; });
+    g.bgb.style.filter = 'drop-shadow(0 0 4px rgba(140,58,34,.8))';
 
     return {
       /* t : secondes ; e : angles (degrés) torse, tete, bgh, bgb, bdh, bdb ; yeux (1 = ouverts) ; bouche ('neutre'|'ouverte'|'sourire'),
@@ -54,7 +59,7 @@
         g.torse.style.transform = 'rotate(' + (e.torse || 0) + 'deg) scale(1,' + (1 + 0.012 * r) + ')';
         rot(g.tete, (e.tete || 0) + 1.2 * sin(T * t / 2.4 - 0.7));
         rot(g.bgh, (e.bgh || 0) + 2 * sin(T * t / 3.1 + 1)); rot(g.bgb, (e.bgb || 0) + 3 * sin(T * t / 2.7 + 1.6));
-        rot(g.bdh, (e.bdh || 0) + 1.2 * sin(T * t / 3.1 + 3)); rot(g.bdb, (e.bdb || 0) + 1.5 * sin(T * t / 2.7 + 3.6));
+        g.bdh.style.transform = 'rotate(' + ((e.bdh || 0) + 1.2 * sin(T * t / 3.1 + 3)) + 'deg) scale(.93)'; rot(g.bdb, (e.bdb || 0) + 1.5 * sin(T * t / 2.7 + 3.6));
         var yeux = (e.yeux == null ? 1 : e.yeux) * (1 - 0.9 * A.clignement(t, 3, 2.2));
         v.oeil_g.style.transform = v.oeil_d.style.transform = 'scale(1,' + yeux + ')';
         var sy = e.sourcilsY || 0, a = e.sourcils || 0;

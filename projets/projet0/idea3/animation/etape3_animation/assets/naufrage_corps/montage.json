@@ -10,23 +10,23 @@
   "s": 1
  },
  "bras_gauche_haut": {
-  "dx": -376,
-  "dy": 2,
+  "dx": -361,
+  "dy": -26,
   "s": 1
  },
  "bras_droit_haut": {
-  "dx": -425,
-  "dy": 2,
+  "dx": -422,
+  "dy": 14,
   "s": 1
  },
  "bras_gauche_bas": {
-  "dx": -807,
-  "dy": 244,
+  "dx": -792,
+  "dy": 216,
   "s": 1
  },
  "bras_droit_bas": {
-  "dx": -843,
-  "dy": 244,
+  "dx": -840,
+  "dy": 256,
   "s": 1
  },
  "cuisse_gauche": {
