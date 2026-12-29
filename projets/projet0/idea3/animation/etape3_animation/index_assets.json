@@ -20,5 +20,60 @@
     "pieces": {
       "barque": "assets/barque/barque.svg"
     }
+  },
+  "naufrage_corps": {
+    "etat": "fait",
+    "ordre": [
+      "jambe_gauche",
+      "cuisse_gauche",
+      "jambe_droite",
+      "cuisse_droite",
+      "torse",
+      "tete",
+      "bras_gauche_haut",
+      "bras_gauche_bas",
+      "bras_droit_haut",
+      "bras_droit_bas"
+    ],
+    "pieces": {
+      "jambe_gauche": "assets/naufrage_corps/jambe_gauche.svg",
+      "cuisse_gauche": "assets/naufrage_corps/cuisse_gauche.svg",
+      "jambe_droite": "assets/naufrage_corps/jambe_droite.svg",
+      "cuisse_droite": "assets/naufrage_corps/cuisse_droite.svg",
+      "torse": "assets/naufrage_corps/torse.svg",
+      "tete": "assets/naufrage_corps/tete.svg",
+      "bras_gauche_haut": "assets/naufrage_corps/bras_gauche_haut.svg",
+      "bras_gauche_bas": "assets/naufrage_corps/bras_gauche_bas.svg",
+      "bras_droit_haut": "assets/naufrage_corps/bras_droit_haut.svg",
+      "bras_droit_bas": "assets/naufrage_corps/bras_droit_bas.svg"
+    }
+  },
+  "naufrage_visage": {
+    "etat": "fait",
+    "ordre": [
+      "oeil_g",
+      "oeil_d",
+      "sourcil_g",
+      "sourcil_d",
+      "bouche_neutre",
+      "bouche_ouverte",
+      "bouche_sourire"
+    ],
+    "pieces": {
+      "oeil_g": "assets/naufrage_visage/oeil_g.svg",
+      "oeil_d": "assets/naufrage_visage/oeil_d.svg",
+      "sourcil_g": "assets/naufrage_visage/sourcil_g.svg",
+      "sourcil_d": "assets/naufrage_visage/sourcil_d.svg",
+      "bouche_neutre": "assets/naufrage_visage/bouche_neutre.svg",
+      "bouche_ouverte": "assets/naufrage_visage/bouche_ouverte.svg",
+      "bouche_sourire": "assets/naufrage_visage/bouche_sourire.svg"
+    }
+  },
+  "decor_mer": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_mer": "decors/decor_mer.svg"
+    }
   }
 }

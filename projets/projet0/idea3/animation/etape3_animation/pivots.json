@@ -16,5 +16,77 @@
       "x": 1226,
       "y": 897
     }
+  },
+  "naufrage_corps": {
+    "torse": {
+      "x": 571,
+      "y": 430
+    },
+    "tete": {
+      "x": 222,
+      "y": 325
+    },
+    "bras_gauche_haut": {
+      "x": 881,
+      "y": 108
+    },
+    "bras_droit_haut": {
+      "x": 1090,
+      "y": 108
+    },
+    "bras_gauche_bas": {
+      "x": 1312,
+      "y": 120
+    },
+    "bras_droit_bas": {
+      "x": 1508,
+      "y": 120
+    },
+    "cuisse_gauche": {
+      "x": 408,
+      "y": 540
+    },
+    "cuisse_droite": {
+      "x": 754,
+      "y": 540
+    },
+    "jambe_gauche": {
+      "x": 1060,
+      "y": 530
+    },
+    "jambe_droite": {
+      "x": 1315,
+      "y": 528
+    }
+  },
+  "naufrage_visage": {
+    "oeil_g": {
+      "x": 215,
+      "y": 265
+    },
+    "oeil_d": {
+      "x": 588,
+      "y": 265
+    },
+    "sourcil_g": {
+      "x": 1001,
+      "y": 247
+    },
+    "sourcil_d": {
+      "x": 1441,
+      "y": 246
+    },
+    "bouche_neutre": {
+      "x": 289,
+      "y": 637
+    },
+    "bouche_ouverte": {
+      "x": 820,
+      "y": 630
+    },
+    "bouche_sourire": {
+      "x": 1348,
+      "y": 650
+    }
   }
 }
