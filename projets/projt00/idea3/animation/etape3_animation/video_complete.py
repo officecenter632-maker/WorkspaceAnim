@@ -17,13 +17,19 @@ for idee,n,d in BEATS:
     code=re.sub(r'"\.\./\.\./assets/([^"]+\.webp)"',ref,code)
     init='init();' if 'init();' in fin else ''
     mods.append(f'(()=>{{{js}{code}\nreturn{{d:{d},draw,load:()=>Promise.all(Object.entries(srcs).map(([n,u])=>new Promise((ok,ko)=>{{const i=new Image();i.onload=ok;i.onerror=ko;i.src=u;I[n]=i}}))).then(()=>{{{init}}})}}}})()')
+# sous-titres français, dans l'ordre des phrases anglaises (le minutage suit la voix, qui reste en anglais)
+FR={1:["Qu’est-ce qui attend tout au fond de l’océan ?","À près de onze kilomètres, dans le noir total, peut-il y avoir de la vie ?","Envoyons une sonde pour le découvrir."],
+2:["Ici, la lumière du soleil nourrit de minuscules plantes à la dérive.","Mais passé deux cents mètres, elle s’affaiblit vite.","À mille mètres, le soleil a disparu.","Alors pourquoi y a-t-il encore des lumières ?"],
+3:["Parce que les animaux fabriquent la leur.","Des étincelles, des lueurs, des éclairs dans le noir.","Continuons à descendre.","L’eau est à environ quatre degrés.","À quatre mille mètres, la pression est environ quatre cents fois celle que l’on ressent à la surface.","La nourriture est rare : surtout des restes qui tombent comme de la neige.","Rien ne peut vivre plus bas, n’est-ce pas ?"],
+4:["Puis, le fond.","Challenger Deep.","Plus de mille fois la pression de la surface.","Et dans la vase, il y a de la vie : de minuscules êtres faits d’une seule cellule.","L’endroit qui devrait tout écraser est leur maison."]}
 # sous-titres : phrases réparties au prorata de leur longueur (durées estimées, pas d'audio)
 for idee in (1,2,3,4):
     total=sum(d for i,_,d in BEATS if i==idee)
     ph=[p.strip() for p in re.findall(r'[^.?!]+[.?!]',idees[idee])]
     L=sum(map(len,ph))
-    for p in ph:
-        d=total*len(p)/L; subs.append([round(t0,2),round(t0+d,2),p]); t0+=d
+    assert len(ph)==len(FR[idee]),idee
+    for p,fr in zip(ph,FR[idee]):
+        d=total*len(p)/L; subs.append([round(t0,2),round(t0+d,2),fr]); t0+=d
 D=sum(d for *_,d in BEATS)
 html='''<!doctype html><meta charset="utf-8"><title>projt00 : vidéo complète</title>
 <style>body{margin:0;background:#000;color:#fff;font:14px system-ui}#v{display:flex;flex-direction:column;justify-content:center;background:#000}canvas{display:block;margin:auto;width:min(100vw,calc((100vh - 52px)*16/9))}#k{display:flex;gap:10px;padding:10px;align-items:center}input[type=range]{flex:1}button{padding:4px 14px}</style>
@@ -41,7 +47,7 @@ function frame(t){let a=0,k=0;while(k<B.length-1&&t>=a+B[k].d)a+=B[k++].d;
  if(fondu&&vk!==k){clean();gc.save();B[k-1].draw(B[k-1].d-.01);gc.restore();V.getContext('2d').drawImage(c,0,0);vk=k}
  clean();gc.save();B[k].draw(u);gc.restore();
  if(fondu){clean();const e=u/r[0],m=e*e*(3-2*e),z=1+1.5*m,[x0,y0]=r[1],[x1,y1]=r[2];gc.save();gc.globalAlpha=1-m;gc.translate(x0+(x1-x0)*m,y0+(y1-y0)*m);gc.scale(z,z);gc.drawImage(V,-x0,-y0);gc.restore()}gc.setTransform(1,0,0,1,0,0);gc.globalAlpha=1;gc.globalCompositeOperation='source-over';gc.shadowBlur=0;
- const x=st.checked&&SUBS.find(q=>t>=q[0]&&t<q[1]);if(x){gc.save();gc.font='600 44px system-ui';gc.textAlign='center';gc.lineJoin='round';gc.lineWidth=9;gc.strokeStyle='#000c';gc.fillStyle='#fff';gc.strokeText(x[2],960,1045);gc.fillText(x[2],960,1045);gc.restore()}}
+ const x=st.checked&&SUBS.find(q=>t>=q[0]&&t<q[1]);if(x){gc.save();gc.font='600 44px system-ui';gc.textAlign='center';gc.lineJoin='round';gc.lineWidth=9;gc.strokeStyle='#000c';gc.fillStyle='#fff';const L=[x[2]];if(gc.measureText(x[2]).width>1500){const m=x[2].split(" "),n=Math.ceil(m.length/2);L.splice(0,1,m.slice(0,n).join(" "),m.slice(n).join(" "))}L.forEach((q,i)=>{const y=1045-(L.length-1-i)*54;gc.strokeText(q,960,y);gc.fillText(q,960,y)});gc.restore()}}
 function ui(){s.value=T;h.textContent=T.toFixed(1)+' / '+D+' s'}
 function loop(n){if(on)T=(T+Math.min(.1,(n-(last??n))/1000))%D;last=n;frame(T);ui();requestAnimationFrame(loop)}
 p.onclick=()=>{on=!on;p.textContent=on?'Pause':'Lecture'};s.oninput=()=>{T=+s.value;if(on)p.onclick()};
