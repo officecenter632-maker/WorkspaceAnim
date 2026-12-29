@@ -1,0 +1,26 @@
+{
+ "etapes": {
+  "speech": "fait",
+  "assets": "en_cours",
+  "images": "a_faire",
+  "detourage": "a_faire"
+ },
+ "beats": [
+  {
+   "n": 1,
+   "debut": 0,
+   "fin": 11,
+   "speech": "Because animals make their own. Sparks, glows, flashes in the black. Keep sinking. The water is around four degrees.",
+   "scenario": "Temps estimés (pas de speech.json). Suite directe de l'idée 2 : on repart des lumières, avec la sonde, une seule descente sans coupe. IMAGE FORTE : une baudroie géante sort du noir, éclairée par son seul leurre. COUCHES (du fond vers l'avant) : 1 abysse ; 2 eau froide violet-pétrole ; 3 parois profondes ; 4 bancs de poissons-lanternes ; 5 héros (baudroie, calmar luciole, crevette, poisson-dragon, méduses, siphonophore) et sonde ; 6 neige marine, étincelles, halos, compteur en code.\n0,0-2,4 s « Because animals make their own. » : un point ambre pulse (t=0), la caméra plonge dessus, le leurre révèle la baudroie (t=1,4).\n2,4-6,2 s « Sparks, glows, flashes in the black. » : étincelles en gerbe sur « Sparks » (t=2,6 : crevette qui crache son nuage bleu), lueurs sur « glows » (t=3,8 : calmar luciole, points qui s'allument en vague), éclairs sur « flashes » (t=5,0 : poisson-dragon, flash qui blanchit le cadre en douceur).\n6,2-8,0 s « Keep sinking. » : la caméra bascule vers le bas, les créatures filent vers le haut, parois qui accélèrent ; compteur 1 000 à 2 500 m (t=6,4) ; bancs de poissons-lanternes (t=7,2).\n8,0-11,0 s « The water is around four degrees. » : la palette passe au froid (violet puis bleu glacier), courants en rubans, « 4 °C » dessiné en particules givrées (t=9,0), ralenti.\nCAMÉRA : plongée continue, jamais arrêtée. BOUCLES : leurre qui balance, photophores décalés, neige marine en 3 vitesses, spirales de particules, courants ondulants. TRANSFORMATION : le nuage de la crevette éclate en étincelles qui deviennent les points du calmar. TRANSITION : un cristal de froid grossit et devient un flocon de neige marine du beat 2. SONS : tintements, crépitement, flash sourd, grave descendant, souffle glacé.",
+   "etat": "a_faire"
+  },
+  {
+   "n": 2,
+   "debut": 11,
+   "fin": 26,
+   "speech": "At four thousand meters, the pressure is about four hundred times what you feel at the surface. Food is scarce, mostly scraps falling like snow. Surely nothing lives any deeper?",
+   "scenario": "Temps estimés. IMAGE FORTE : un gobelet de polystyrène écrasé par la pression, au milieu d'une tempête de neige marine. COUCHES : abysse ; eau presque noire ; parois ; plaine abyssale et bord de fosse ; sonde, gobelet, restes qui tombent ; neige marine au premier plan ; anneaux de pression et compteur en code.\n11,0-18,0 s « At four thousand meters, the pressure is about four hundred times what you feel at the surface. » : compteur à 4 000 m (t=12,0) ; anneaux de pression qui se resserrent autour de la sonde (t=13,5), hublot qui grince ; « × 400 » (t=15,0) ; le gobelet se ratatine en trois états (t=16,0 à 17,5).\n18,0-22,5 s « Food is scarce, mostly scraps falling like snow. » : le gobelet éclate en flocons, neige marine en spirales, rares créatures qui attrapent un flocon (t=20,0).\n22,5-26,0 s « Surely nothing lives any deeper? » : silence, la neige ralentit, la caméra découvre le bord d'une fosse noire (t=23,5), recul d'échelle spectaculaire : la sonde minuscule au-dessus du gouffre ; une lueur au fond (t=25,0).\nCAMÉRA : descente puis recul, continue. BOUCLES : anneaux, neige, halo de la sonde. TRANSITION : on plonge dans la fosse vers l'idée 4. SONS : grincement de métal, grave qui serre, silence, ping.",
+   "etat": "a_faire"
+  }
+ ]
+}
