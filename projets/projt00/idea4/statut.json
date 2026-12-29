@@ -12,7 +12,7 @@
    "fin": 12,
    "speech": "Then, the bottom. The Challenger Deep. More than a thousand times surface pressure.",
    "scenario": "Temps estimés (pas d'audio). UN SEUL FIL : on suit la lumière de la sonde jusqu'au fond. IMAGE FORTE : une petite lampe entre deux falaises géantes qui se resserrent. COUCHES : eau noire ; parois lointaines ; parois proches ; sonde et gobelet ; vase du fond ; brume et rares miettes.\n0,0-3,0 « Then, the bottom. » : reprise sur la lueur de la fin de l'idée 3, qui est la lampe de la sonde ; plongée continue, les parois défilent.\n3,0-6,0 « The Challenger Deep. » : les parois se referment, compteur jusqu'à 10 900 m, nom écrit en code.\n6,0-9,5 « More than a thousand times surface pressure. » : des anneaux serrent le gobelet déjà froissé, qui devient minuscule ; « × 1,000 ».\n9,5-12,0 : silence, la lampe touche la vase, un nuage de sédiment s'élève et remplit le cadre.\nCAMÉRA : descente puis poussée vers le sol. BOUCLES : brume, anneaux, halo. TRANSITION : on traverse le nuage et on entre dans la vase. SONS : grave qui serre, silence, choc mou.",
-   "etat": "a_valider"
+   "etat": "valide"
   },
   {
    "n": 2,
@@ -20,7 +20,8 @@
    "fin": 25,
    "speech": "And in the mud, there is life: tiny creatures made of a single cell. The place that should crush everything is home.",
    "scenario": "Temps estimés (pas d'audio). IMAGE FORTE : un monde microscopique où les grains de vase sont des rochers. COUCHES : fond macro ; grains lointains ; cellules ; héroïne (un foraminifère à paroi souple) ; grains d'avant-plan ; lumière et particules.\n12,0-15,5 « And in the mud, there is life » : le nuage retombe, un grain grossit, une forme qu'on croyait être un caillou respire.\n15,5-19,0 « tiny creatures made of a single cell. » : on entre dans la cellule, son intérieur circule ; elle déploie de fins filaments qui attrapent la miette de l'idée 3.\n19,0-22,0 « The place that should crush everything » : grand recul, les filaments mènent à d'autres cellules qui s'allument de proche en proche (lumière de mise en scène).\n22,0-25,0 « is home. » : ralenti, tout le village respire sous la lampe de la sonde.\nCAMÉRA : plongée macro puis recul. BOUCLES : respiration, courant intérieur, filaments. SONS : bulles sourdes, pulsation douce.",
-   "etat": "a_valider"
+   "etat": "valide"
   }
- ]
+ ],
+ "statut": "done"
 }
