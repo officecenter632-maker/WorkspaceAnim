@@ -18,7 +18,7 @@
   A.beat({ debut: 0, fin: 2.8,
     monter: function (monde) {
       ciel = img(monde, D.index.decor_ciel_calme.pieces.decor_ciel_calme);
-      phare = pose(monde, D.index.cote_phare.pieces.cote_phare, 1054, 278, 1338, 405, 0.657);
+      phare = pose(monde, D.index.cote_phare.pieces.cote_phare, 1054, 278, 1338, 305, 0.657);
       mer = img(monde, D.index.mer_calme.pieces.mer_calme);
       bateau = A.el('div', PLEIN + 'transform-origin:752px 750px;', monde);
       pecheur = A.pecheur(bateau, { x: 930, y: 750, h: 400 });
