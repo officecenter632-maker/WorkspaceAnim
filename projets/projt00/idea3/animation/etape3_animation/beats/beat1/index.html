@@ -75,7 +75,7 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fill
  if(calm<1)swim(t,{n:'baudroie',x:ax,y:ay,w:aw,amp:.07,k:7,sp:5,stiff:.5,rot:Math.sin(t*1.2)*.035,dot:18,a:E(t,.5,1.5)*(1-calm)});
  if(dark>0){g.restore();const r=mix(90,1500,E(t,1.1,2.8)),q=g.createRadialGradient(lx,ly,r*.25,lx,ly,r);q.addColorStop(0,'rgba(0,1,10,0)');q.addColorStop(1,`rgba(0,1,10,${.97*dark})`);g.fillStyle=q;g.fillRect(-W,-H,W*3,H*3)}
  const pulse=.75+.25*Math.sin(t*6);halo(lx,ly,(150+40*pulse),'#ffb22e',pulse*(1-calm));halo(lx,ly,44,'#fff4b0',1-calm);
- for(let k=0;k<3;k++){const u=(t*.7+k/3)%1;g.strokeStyle='#ffc75a';g.lineWidth=3;g.globalAlpha=(1-u)*.5*(1-E(t,2.4,3.4));g.beginPath();g.arc(lx,ly,30+u*260,0,TAU);g.stroke()}g.globalAlpha=1;
+ 
  orbit(t,ax,ay,.8*E(t,3.9,4.6)*(1-E(t,6,7)));
  // la sonde suit la descente
  const pk=E(t,5.8,6.8),px=mix(2100,1420,pk)-E(t,8,9)*40+Math.sin(t*.8)*30,py=mix(100,620,E(t,6,8))+Math.sin(t*2)*18;

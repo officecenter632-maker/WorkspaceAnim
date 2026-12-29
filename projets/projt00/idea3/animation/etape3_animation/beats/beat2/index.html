@@ -37,8 +37,7 @@ function cup(t){const hit=HIT.slice(0,3),sq=hit.reduce((s,h)=>s+Math.sin(ph(t,h,
  if(k1<1)s(0,1-k1*k1);if(k1>0&&k2<1)s(1,Math.min(1,k1*2)*(1-k2*k2));if(k2>0)s(2,Math.min(1,k2*2));
  g.strokeStyle='#2b3f66';g.lineWidth=11;g.beginPath();g.moveTo(x-half-6,y-8);g.quadraticCurveTo(x-half+18,y+10,x-half-4,y+30);g.stroke()}
 // anneaux de pression : partent du large et se referment sur le gobelet
-function rings(t){HIT.forEach((h,n)=>{const u=ph(t,h-1.15,h);if(u>0&&u<1){const r=mix(900,75,u*u);[[26,.1],[9,.3],[3,.9]].forEach(([lw,al])=>{g.save();g.globalCompositeOperation='lighter';g.strokeStyle=n%2?'#8a7bff':'#3fe6ff';g.lineWidth=lw;g.globalAlpha=al*Math.min(1,u*2.5);g.beginPath();g.arc(CX,CY,r,0,TAU);g.stroke();g.restore()});
-   for(let i=0;i<12;i++){const an=i*TAU/12+n*.26,R=r+34;g.save();g.translate(CX+Math.cos(an)*R,CY+Math.sin(an)*R);g.rotate(an);g.strokeStyle='#d6fbff';g.lineWidth=5;g.globalAlpha=u*.8;g.beginPath();g.moveTo(14,-13);g.lineTo(0,0);g.lineTo(14,13);g.stroke();g.restore()}}
+function rings(t){HIT.forEach((h,n)=>{const u=ph(t,h-1.15,h);if(u>0&&u<1){for(let i=0;i<42;i++){const v=cl(u*1.25-rnd(i+n*70)*.25);if(v<=0||v>=1)continue;const an=rnd(i+7+n*70)*TAU,r=mix(360,85,v*v),l=12+42*v;g.save();g.globalCompositeOperation='lighter';g.lineCap='round';g.strokeStyle=i%3?'#9defff':'#a99bff';g.lineWidth=1.5+2.5*rnd(i+3);g.globalAlpha=.5*Math.sin(v*Math.PI);g.beginPath();g.moveTo(CX+Math.cos(an)*(r+l),CY+Math.sin(an)*(r+l));g.lineTo(CX+Math.cos(an)*r,CY+Math.sin(an)*r);g.stroke();g.restore()}}
   const f=ph(t,h,h+.35);if(f>0&&f<1)halo(CX,CY,130+160*f,'#7ff0ff',.75*(1-f))})}
 function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
  const [camx0,camy0]=path(CAM,t),z=zoom(t),camx=cl(camx0+Math.sin(t*.7)*6,960/z,W-960/z),camy=camy0+Math.sin(t*.9)*5;
@@ -52,7 +51,7 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
  // la lueur qui répond au fond
  const lu=E(t,13.55,14.1);if(lu>0){const p=.8+.2*Math.sin(t*8);halo(1475,890,210*lu*p,'#1fd6ff',.85*lu);halo(1475,890,34*lu,'#e8ffff',lu);
   for(let i=0;i<9;i++){const an=i*2.4+t*.9,r=(26+i*7)*E(t,13.8,14.6);halo(1475+Math.cos(an)*r*1.5,890+Math.sin(an)*r*.6,9,i%2?'#ff4fd8':'#7dffcf',lu)}
-  for(let k=0;k<3;k++){const u=(t-13.6)*.9-k*.33;if(u>0&&u<1){g.strokeStyle='#7ff0ff';g.lineWidth=2.5;g.globalAlpha=(1-u)*.7;g.beginPath();g.ellipse(1475,890,20+u*240,(20+u*240)*.42,0,0,TAU);g.stroke();g.globalAlpha=1}}}
+  }
  // holothurie : tend ses tentacules, trop tard
  const re=E(t,10.2,10.8)*(1-.45*E(t,11.3,12.2)),br=Math.sin(t*3)*.018;
  const hx=850+E(t,9,11)*30,hy=615;g.save();g.globalAlpha=.45;g.fillStyle='#05062a';g.beginPath();g.ellipse(hx,hy+72,150,17,0,0,TAU);g.fill();g.restore();halo(hx,hy,200,'#ff5fa8',.22);
@@ -69,7 +68,7 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
  [[1,430,-260,44,1],[4,1500,-30,36,3],[2,520,190,30,5]].forEach(([n,x,y,w,p])=>img('miette'+n,x+Math.sin(t*.6+p)*14,y+(t-8)*26,w,.6*E(t,7.4,8.2)*(1-E(t,11.4,12.4)),t*.2+p));
  // la crevette s'élance et manque la miette
  const a=ph(t,8.15,9.05),b=ph(t,9.05,10.2);if(t>8.15&&t<10.2){const x=b>0?mix(970,1500,ez(b)):mix(350,970,a*a),y=b>0?mix(-95,-330,ez(b)):mix(-20,-95,ez(a));
-  swimShrimp(x,y,310,t,1-E(t,9.8,10.2),mix(-.12,-.45,b));const s=ph(t,9.0,9.6);if(s>0&&s<1){g.strokeStyle='#cfefff';g.lineWidth=3;g.globalAlpha=1-s;g.beginPath();g.arc(1060,-120,20+110*s,0,TAU);g.stroke();g.globalAlpha=1}}
+  swimShrimp(x,y,310,t,1-E(t,9.8,10.2),mix(-.12,-.45,b))}
  // roches d'avant-plan : montent dans le champ quand la caméra atteint le fond
  const rh=2100*I.roches.height/I.roches.width;g.drawImage(ROCHES,-90-(camx-960)*.25,H-rh+40+Math.max(0,800-camy)*.25);
  g.restore();
