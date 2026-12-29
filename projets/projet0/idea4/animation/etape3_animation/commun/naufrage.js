@@ -1,6 +1,6 @@
 /* Naufragé (jambes en 2 segments, visage en pièces), barque, tortue. Coordonnées : planche 1672 x 941. */
 (function(){var A=window.Anim,P='position:absolute;left:0;top:0;width:1672px;height:941px;';
-var C={tete:['assets/naufrage_corps/tete.svg',365,-300],torse:['assets/naufrage_corps/torse.svg',0,0],
+var C={tete:['assets/naufrage_corps/tete.svg',358,-280],torse:['assets/naufrage_corps/torse.svg',0,0],
 bgh:['assets/naufrage_corps/bras_g_haut.svg',-390,-32],bgb:['assets/naufrage_corps/bras_g_bas.svg',-819,183],
 bdh:['assets/naufrage_corps/bras_d_haut.svg',-404,-32],bdb:['assets/naufrage_corps/bras_d_bas.svg',-822,183],
 cg:['assets/naufrage_corps/cuisse_g.svg',135,-120],cd:['assets/naufrage_corps/cuisse_d.svg',-114,-120],
@@ -18,12 +18,15 @@ A.naufrage=function(parent,avant){var r=A.racine(parent,970,700,.55,590,430);
  function bras(sx,h,b){var u=grp(haut,sx,95),f=grp(u,sx,313);pc(u,h);pc(f,b);return[u,f]}
  var bg,bd;
  if(!avant){pc(haut,'torse');V.tete=grp(haut,590,45);pc(V.tete,'tete');
-  V.og=trait(V.tete,'assets/naufrage_visage/oeil_g.svg',217,266,606,-135,.2);
-  V.od=trait(V.tete,'assets/naufrage_visage/oeil_d.svg',592,265,656,-135,.18);
-  V.sg=trait(V.tete,'assets/naufrage_visage/sourcil_g.svg',997,265,603,-172,.17);
-  V.sd=trait(V.tete,'assets/naufrage_visage/sourcil_d.svg',1443,262,660,-172,.13);
-  V.neutre=trait(V.tete,'assets/naufrage_visage/bouche_neutre.svg',222,632,648,-40,.3);
-  V.ouverte=trait(V.tete,'assets/naufrage_visage/bouche_ouverte.svg',616,635,648,-38,.25)}
+  V.og=trait(V.tete,'assets/naufrage_visage/oeil_g.svg',215,268,620,-120,0.16);
+  V.od=trait(V.tete,'assets/naufrage_visage/oeil_d.svg',589,267,666,-120,0.15);
+  V.sg=trait(V.tete,'assets/naufrage_visage/sourcil_g.svg',1002,260,617,-150,0.15);
+  V.sd=trait(V.tete,'assets/naufrage_visage/sourcil_d.svg',1442,262,670,-150,0.14);
+  V.neutre=trait(V.tete,'assets/naufrage_visage/bouche_neutre.svg',218,626,648,-52,0.2);
+  V.ouverte=trait(V.tete,'assets/naufrage_visage/bouche_ouverte.svg',614,624,648,-50,0.2);
+  V.sourire=trait(V.tete,'assets/naufrage_visage/bouche_sourire.svg',1026,628,648,-52,0.2);
+  V.inquiete=trait(V.tete,'assets/naufrage_visage/bouche_inquiete.svg',1446,624,648,-48,0.2);
+  V.degout=trait(V.tete,'assets/naufrage_visage/bouche_degout.svg',1040,630,648,-52,0.2);}
  bg=bras(490,'bgh','bgb');bd=bras(685,'bdh','bdb');
  if(!avant){bg[0].style.visibility=bd[0].style.visibility='hidden'}
  return function(t,e){haut.style.transform='rotate('+e.torse+'deg)';
@@ -31,7 +34,7 @@ A.naufrage=function(parent,avant){var r=A.racine(parent,970,700,.55,590,430);
   if(V.tete){V.tete.style.transform='rotate('+e.tete+'deg)';var y=1-.9*A.clignement(t,3.1,1.4);
    V.og.style.transform=V.od.style.transform='scale(1,'+y+')';
    V.sg.style.transform='translateY('+e.sourcil+'px) rotate('+e.fronce+'deg)';V.sd.style.transform='translateY('+e.sourcil+'px) rotate('+(-e.fronce)+'deg)';
-   V.neutre.style.opacity=e.ouverte?0:1;V.ouverte.style.opacity=e.ouverte?1:0}}};
+   ['neutre','ouverte','sourire','inquiete','degout'].forEach(function(n){V[n].style.display=n===e.bouche?'':'none'})}}};
 /* position écran du milieu des mains (cinématique directe) */
 A.mains=function(e){function rot(p,c,a){a*=Math.PI/180;var x=p[0]-c[0],y=p[1]-c[1];return[c[0]+x*Math.cos(a)-y*Math.sin(a),c[1]+x*Math.sin(a)+y*Math.cos(a)]}
  var p=rot(rot(rot([592,575],[590,313],e.bb),[590,95],e.bh),[590,430],e.torse);return[970+.55*(p[0]-590),700+.55*(p[1]-430)]};

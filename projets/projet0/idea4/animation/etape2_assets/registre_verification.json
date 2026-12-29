@@ -26,7 +26,8 @@
   "Passe globale 2.11 bis non faite : périmètre limité à idea4.",
   "Jambes générées en segments bien que cachées par la coque (principe 18).",
   "Vectorisation locale (vtracer 0.6.11) ; décor reconstruit par script (dégradé et bandes mesurés), consigne utilisateur.",
-  "Rig du naufragé dans commun/naufrage.js (jambes en 2 segments), moteur copié non modifié."
+  "Rig du naufragé dans commun/naufrage.js (jambes en 2 segments), moteur copié non modifié.",
+  "Visage : tête, traits, centres et tailles copiés de l'idée 1 validée (cohérence demandée par l'utilisateur). Ne pas les régénérer depuis attribution.json."
  ],
  "acceptation": {
   "barque": "ok",
