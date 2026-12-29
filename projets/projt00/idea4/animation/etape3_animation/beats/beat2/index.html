@@ -16,7 +16,7 @@ const cv=(n,w,h)=>{const k=document.createElement('canvas');k.width=w;k.height=h
 // le nuage de vase : ferme le beat 1 et ouvre le beat 2
 function cloud(k,drop){if(k<=0)return;const w=mix(120,4300,k*k),h=w*I.nuage.height/I.nuage.width;g.save();g.globalAlpha=Math.min(1,k*5)*(1-drop*drop);
  const y=mix(880,1330,k)+drop*900;g.drawImage(I.nuage,960-w/2,y-h*.82,w,h);
- const f=cl((k-.72)/.28)*(1-cl(drop*2.2));if(f>0){g.globalAlpha=f;g.fillStyle='#d9a877';g.fillRect(0,0,W,H);for(let i=0;i<60;i++)dot(rnd(i)*W,(rnd(i+9)*H+drop*600)%H,14+rnd(i+3)*60,i%2?'#eec495':'#b98170',f*.8)}
+ const f=cl((k-.72)/.28)*(1-cl(drop*2.2));if(f>0){g.globalAlpha=f;g.fillStyle='#d9a877';g.fillRect(0,0,W,H);for(let i=0;i<60;i++)dot(rnd(i)*W,(rnd(i+9)*H+drop*600)%H,14+rnd(i+3)*60,i%2?'#eec495':'#b98170',f*.5);g.globalAlpha=f;[[250,200,1300],[1500,330,1500],[900,760,1700],[120,900,1200],[1800,940,1300],[1000,80,1100]].forEach(([x,yy,ww],i)=>{const hh=ww*I.nuage.height/I.nuage.width;g.save();g.translate(x+(i%2?1:-1)*drop*350,yy+drop*(500+i*90));g.scale(i&1?-1:1,1);g.drawImage(I.nuage,-ww/2,-hh/2,ww,hh);g.restore()})}
  g.restore()}
 let BG,ROCK;
 const HX=900,HY=640,HW=440,MX=HX+205,MY=HY-118; // héroïne et son ouverture
