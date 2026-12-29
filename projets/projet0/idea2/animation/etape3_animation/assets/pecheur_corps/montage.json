@@ -1,0 +1,42 @@
+{
+ "torse": {
+  "dx": 0,
+  "dy": 0
+ },
+ "tete": {
+  "dx": 365,
+  "dy": -265
+ },
+ "bras_gauche_haut": {
+  "dx": -450,
+  "dy": 30
+ },
+ "bras_gauche_bas": {
+  "dx": 205,
+  "dy": -140
+ },
+ "bras_droit_haut": {
+  "dx": -725,
+  "dy": 30
+ },
+ "bras_droit_bas": {
+  "dx": -395,
+  "dy": 245
+ },
+ "cuisse_gauche": {
+  "dx": 10,
+  "dy": -100
+ },
+ "jambe_gauche": {
+  "dx": -280,
+  "dy": 210
+ },
+ "cuisse_droite": {
+  "dx": -455,
+  "dy": -100
+ },
+ "jambe_droite": {
+  "dx": -790,
+  "dy": 210
+ }
+}

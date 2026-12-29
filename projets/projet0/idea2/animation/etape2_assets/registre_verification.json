@@ -22,6 +22,9 @@
  },
  "acceptation": {
   "pecheur_corps": "ok : contrôle visuel de la planche, membres en deux segments, extrémités arrondies, torse sans manches",
-  "pecheur_visage": "refuse (2 essais) : bouches blanches"
- }
+  "pecheur_visage": "ok : 3e essai, version 3"
+ },
+ "decisions_fermees": [
+  "traits du visage réduits à environ 22 % au montage (générés trop grands par rapport à la tête)"
+ ]
 }

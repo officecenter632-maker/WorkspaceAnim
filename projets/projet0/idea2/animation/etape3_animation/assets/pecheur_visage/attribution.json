@@ -1,0 +1,79 @@
+{
+ "ordre": [
+  "oeil_g",
+  "oeil_d",
+  "sourcil_g",
+  "sourcil_d",
+  "bouche_neutre",
+  "bouche_ouverte",
+  "bouche_inquiete",
+  "bouche_sourire"
+ ],
+ "pieces": {
+  "oeil_g": [
+   6
+  ],
+  "oeil_d": [
+   5,
+   14
+  ],
+  "sourcil_g": [
+   2
+  ],
+  "sourcil_d": [
+   3
+  ],
+  "bouche_neutre": [
+   8
+  ],
+  "bouche_ouverte": [
+   1,
+   9,
+   11,
+   12,
+   15
+  ],
+  "bouche_inquiete": [
+   7
+  ],
+  "bouche_sourire": [
+   4,
+   10,
+   13
+  ]
+ },
+ "pivots": {
+  "bouche_ouverte": [
+   617,
+   620
+  ],
+  "sourcil_g": [
+   1003,
+   257
+  ],
+  "sourcil_d": [
+   1454,
+   258
+  ],
+  "bouche_sourire": [
+   1462,
+   636
+  ],
+  "oeil_d": [
+   590,
+   261
+  ],
+  "oeil_g": [
+   215,
+   262
+  ],
+  "bouche_inquiete": [
+   1026,
+   622
+  ],
+  "bouche_neutre": [
+   220,
+   622
+  ]
+ }
+}

@@ -54,5 +54,39 @@
       "x": 1450,
       "y": 760
     }
+  },
+  "pecheur_visage": {
+    "bouche_ouverte": {
+      "x": 617,
+      "y": 620
+    },
+    "sourcil_g": {
+      "x": 1003,
+      "y": 257
+    },
+    "sourcil_d": {
+      "x": 1454,
+      "y": 258
+    },
+    "bouche_sourire": {
+      "x": 1462,
+      "y": 636
+    },
+    "oeil_d": {
+      "x": 590,
+      "y": 261
+    },
+    "oeil_g": {
+      "x": 215,
+      "y": 262
+    },
+    "bouche_inquiete": {
+      "x": 1026,
+      "y": 622
+    },
+    "bouche_neutre": {
+      "x": 220,
+      "y": 622
+    }
   }
 }

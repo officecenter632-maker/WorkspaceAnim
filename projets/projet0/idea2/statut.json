@@ -2,18 +2,25 @@
  "etapes": {
   "speech": "fait",
   "assets": "fait",
-  "images": "",
-  "detourage": ""
+  "images": "fait",
+  "detourage": "fait"
  },
  "beats": [
   {
    "n": 1,
    "debut": 0.0,
    "fin": 2.8,
-   "etat": "a_faire",
+   "etat": "a_valider",
    "speech": "You head out for an easy day of fishing.",
    "scenario": "Ciel calme : le pêcheur part en barque, moteur en marche, ligne prête.",
-   "gestes": [],
+   "gestes": [
+    {
+     "t": 2.49,
+     "mot": "fishing",
+     "qui": "pêcheur",
+     "quoi": "lance sa ligne et sourit"
+    }
+   ],
    "reference": {
     "candidat": 1
    },

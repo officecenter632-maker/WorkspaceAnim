@@ -80,5 +80,28 @@
       "canne": "assets/objets/canne.svg",
       "radio": "assets/objets/radio.svg"
     }
+  },
+  "pecheur_visage": {
+    "etat": "fait",
+    "ordre": [
+      "oeil_g",
+      "oeil_d",
+      "sourcil_g",
+      "sourcil_d",
+      "bouche_neutre",
+      "bouche_ouverte",
+      "bouche_inquiete",
+      "bouche_sourire"
+    ],
+    "pieces": {
+      "oeil_g": "assets/pecheur_visage/oeil_g.svg",
+      "oeil_d": "assets/pecheur_visage/oeil_d.svg",
+      "sourcil_g": "assets/pecheur_visage/sourcil_g.svg",
+      "sourcil_d": "assets/pecheur_visage/sourcil_d.svg",
+      "bouche_neutre": "assets/pecheur_visage/bouche_neutre.svg",
+      "bouche_ouverte": "assets/pecheur_visage/bouche_ouverte.svg",
+      "bouche_inquiete": "assets/pecheur_visage/bouche_inquiete.svg",
+      "bouche_sourire": "assets/pecheur_visage/bouche_sourire.svg"
+    }
   }
 }
