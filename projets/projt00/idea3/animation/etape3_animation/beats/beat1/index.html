@@ -29,7 +29,10 @@ const WC={};
 function walls(n,off,a,zoom){if(a<=0)return;const w=W*zoom,h=w*I[n].height/I[n].width;let C=WC[n];if(!C){C=WC[n]=document.createElement('canvas');C.width=w;C.height=Math.ceil(h);C.getContext('2d').drawImage(I[n],0,0,w,C.height)}g.save();g.globalAlpha=a;const k0=Math.floor(off/h);for(let k=k0;k<k0+3;k++){g.save();g.translate((W-w)/2,k*h-off);if(k&1){g.translate(0,h);g.scale(1,-1)}g.drawImage(C,0,0,w,h+2);g.restore()}g.restore()}
 function orbit(t,cx,cy,a){if(a<=0)return;for(let i=0;i<90;i++){const r=130+i*9.5+Math.sin(t*1.3+i)*20,an=i*2.39996+t*(.5-i*.003);halo(cx+Math.cos(an)*r,cy+Math.sin(an)*r*.55,7+rnd(i)*16,COL[i%5],a*(.45+.4*Math.sin(t*4+i)))}}
 function currents(t,a){if(a<=0)return;g.save();g.globalCompositeOperation='lighter';g.lineCap='round';for(let i=0;i<8;i++){const y0=100+i*135;g.strokeStyle=i%3?'#38dfff':'#9a7bff';[[34,.09],[9,.22],[2.5,.6]].forEach(([lw,al])=>{g.globalAlpha=a*al;g.lineWidth=lw;g.setLineDash([380+i*40,260]);g.lineDashOffset=-t*(170+i*23);g.beginPath();for(let x=-60;x<=W+60;x+=40){const y=y0+Math.sin(x*.0042+i*1.7+t*.9)*70+Math.sin(x*.011-t*1.4+i)*18;x<0?g.moveTo(x,y):g.lineTo(x,y)}g.stroke()})}g.restore()}
-function flake(g,x,y,r,rot,a){if(a<=0||r<=0)return;g.save();g.translate(x,y);g.rotate(rot);g.globalAlpha=a;g.strokeStyle='#e8fbff';g.lineCap='round';g.lineWidth=Math.max(1.5,r*.07);g.shadowColor='#4fe8ff';g.shadowBlur=18;g.beginPath();for(let k=0;k<6;k++){const an=k*TAU/6,cx=Math.cos(an),cy=Math.sin(an);g.moveTo(0,0);g.lineTo(cx*r,cy*r);for(const [u,l] of [[.45,.34],[.72,.22]])for(const s of [-1,1]){g.moveTo(cx*r*u,cy*r*u);g.lineTo(cx*r*u+Math.cos(an+s*.8)*r*l,cy*r*u+Math.sin(an+s*.8)*r*l)}}g.stroke();g.restore()}
+// neige marine : amas irréguliers de débris organiques (pas de glace)
+function flake(g,x,y,r,rot,a){if(a<=0||r<=0)return;g.save();g.translate(x,y);g.rotate(rot);g.lineCap='round';const C=['#d9cdb4','#b9a88e','#efe6d2','#9fb4b8'];
+ g.globalAlpha=a*.55;g.strokeStyle='#cbbfa8';g.lineWidth=Math.max(1,r*.025);for(let i=0;i<4;i++){const an=i*1.9+rnd(i)*2,l=r*(.6+.8*rnd(i+9));g.beginPath();g.moveTo((rnd(i+3)-.5)*r,(rnd(i+4)-.5)*r*.4);g.quadraticCurveTo(Math.cos(an+.7)*l*.6,Math.sin(an+.7)*l*.6,Math.cos(an)*l,Math.sin(an)*l);g.stroke()}
+ for(let i=0;i<70;i++){const j=i%5,an=i*2.39996,d=r*.3*Math.sqrt(rnd(i+20))*(.5+rnd(j+90)),s=r*(.02+.1*rnd(i+40));g.globalAlpha=a*(.55+.4*rnd(i+60));g.fillStyle=C[i%4];g.beginPath();g.ellipse((j-2)*r*.27+Math.cos(an)*d,(rnd(j+70)-.5)*r*.7+Math.sin(an)*d*.7,s,s*(.5+.5*rnd(i+80)),an,0,TAU);g.fill()}g.restore()}
 const FL=document.createElement('canvas');FL.width=FL.height=128;flake(FL.getContext('2d'),64,64,46,0,1);
 function crystal(x,y,r,rot,a){if(a<=0||r<=0)return;if(r>60)return flake(g,x,y,r,rot,a);g.save();g.translate(x,y);g.rotate(rot);g.globalAlpha=a;const d=r*128/46;g.drawImage(FL,-d/2,-d/2,d,d);g.restore()}
 // « 4 °C » formé de grains de givre
@@ -87,8 +90,8 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fill
  // éclair doux du poisson-dragon (un seul)
  const fl=E(t,5,5.15)*(1-E(t,5.15,5.9));if(fl>0){halo(mix(2500,200,.33)+60,760,1500,'#ff5a6e',.35*fl);g.fillStyle='#dff6ff';g.globalAlpha=.13*fl;g.fillRect(0,0,W,H);g.globalAlpha=1}
  frost(t);
- // le dernier cristal grossit : il deviendra le flocon du beat 2
- const big=E(t,10.2,11);crystal(960,mix(1150,540,big),mix(20,430,big),t*.8,E(t,10.2,10.5));halo(960,mix(1150,540,big),600*big,'#4fdcff',.35*big);
+ // le dernier amas grossit : il ouvre la neige marine du beat 2
+ const big=E(t,10.2,11);crystal(960,mix(1150,540,big),mix(20,330,big),t*.25,E(t,10.2,10.5));halo(960,mix(1150,540,big),600*big,'#4fdcff',.18*big);
  const ca=E(t,6.3,6.8);if(ca>0){const m=mix(1000,2500,E(t,6.4,10));g.globalAlpha=ca*(1-E(t,8.6,9.1));g.textAlign='right';g.font='700 92px system-ui';g.shadowColor='#00e5ff';g.shadowBlur=26;g.fillStyle='#fff';g.fillText((Math.round(m/5)*5).toLocaleString('en-US')+' m',1800,960);g.shadowBlur=0;g.globalAlpha=1}
  g.drawImage(VG,0,0)}
 const VG=document.createElement('canvas');{VG.width=W;VG.height=H;const x=VG.getContext('2d'),q=x.createRadialGradient(960,540,460,960,540,1180);q.addColorStop(0,'#0000');q.addColorStop(1,'rgba(0,0,25,.55)');x.fillStyle=q;x.fillRect(0,0,W,H)}
