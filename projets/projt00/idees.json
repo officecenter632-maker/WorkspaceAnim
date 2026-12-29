@@ -1,0 +1,20 @@
+{
+ "idees": [
+  {
+   "id": 1,
+   "texte": "What's waiting at the very bottom of the ocean? Nearly eleven kilometers down, in total darkness, can anything be alive? Let's drop a probe and find out."
+  },
+  {
+   "id": 2,
+   "texte": "Down here, sunlight feeds tiny drifting plants. But past two hundred meters, it fades fast. By one thousand, the sun is gone. So why are there still lights?"
+  },
+  {
+   "id": 3,
+   "texte": "Because animals make their own. Sparks, glows, flashes in the black. Keep sinking. The water is around four degrees. At four thousand meters, the pressure is about four hundred times what you feel at the surface. Food is scarce, mostly scraps falling like snow. Surely nothing lives any deeper?"
+  },
+  {
+   "id": 4,
+   "texte": "Then, the bottom. The Challenger Deep. More than a thousand times surface pressure. And in the mud, there is life: tiny creatures made of a single cell. The place that should crush everything is home."
+  }
+ ]
+}
