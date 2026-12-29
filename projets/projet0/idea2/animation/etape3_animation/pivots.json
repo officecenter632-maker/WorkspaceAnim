@@ -1,0 +1,58 @@
+{
+  "pecheur_corps": {
+    "torse": {
+      "x": 605,
+      "y": 420
+    },
+    "tete": {
+      "x": 240,
+      "y": 370
+    },
+    "bras_gauche_haut": {
+      "x": 945,
+      "y": 105
+    },
+    "bras_gauche_bas": {
+      "x": 225,
+      "y": 520
+    },
+    "bras_droit_haut": {
+      "x": 1440,
+      "y": 105
+    },
+    "bras_droit_bas": {
+      "x": 1175,
+      "y": 130
+    },
+    "cuisse_gauche": {
+      "x": 530,
+      "y": 520
+    },
+    "jambe_gauche": {
+      "x": 775,
+      "y": 515
+    },
+    "cuisse_droite": {
+      "x": 1125,
+      "y": 520
+    },
+    "jambe_droite": {
+      "x": 1430,
+      "y": 515
+    }
+  },
+  "objets": {
+    "moteur": {
+      "x": 420,
+      "y": 540
+    },
+    "canne": {
+      "x": 640,
+      "y": 850
+    },
+    "radio": {
+      "x": 1450,
+      "y": 760
+    }
+  }
+}

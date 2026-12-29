@@ -1,0 +1,84 @@
+{
+  "decor_ciel_calme": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_ciel_calme": "decors/decor_ciel_calme.svg"
+    }
+  },
+  "decor_ciel_orage": {
+    "etat": "fait",
+    "fond_retire": false,
+    "pieces": {
+      "decor_ciel_orage": "decors/decor_ciel_orage.svg"
+    }
+  },
+  "mer_calme": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "mer_calme": "assets/mer_calme/mer_calme.svg"
+    }
+  },
+  "mer_orage": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "mer_orage": "assets/mer_orage/mer_orage.svg"
+    }
+  },
+  "barque": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "barque": "assets/barque/barque.svg"
+    }
+  },
+  "cote_phare": {
+    "etat": "fait",
+    "fond_retire": true,
+    "pieces": {
+      "cote_phare": "assets/cote_phare/cote_phare.svg"
+    }
+  },
+  "pecheur_corps": {
+    "etat": "fait",
+    "ordre": [
+      "bras_gauche_bas",
+      "bras_gauche_haut",
+      "jambe_gauche",
+      "cuisse_gauche",
+      "jambe_droite",
+      "cuisse_droite",
+      "torse",
+      "tete",
+      "bras_droit_bas",
+      "bras_droit_haut"
+    ],
+    "pieces": {
+      "bras_gauche_bas": "assets/pecheur_corps/bras_gauche_bas.svg",
+      "bras_gauche_haut": "assets/pecheur_corps/bras_gauche_haut.svg",
+      "jambe_gauche": "assets/pecheur_corps/jambe_gauche.svg",
+      "cuisse_gauche": "assets/pecheur_corps/cuisse_gauche.svg",
+      "jambe_droite": "assets/pecheur_corps/jambe_droite.svg",
+      "cuisse_droite": "assets/pecheur_corps/cuisse_droite.svg",
+      "torse": "assets/pecheur_corps/torse.svg",
+      "tete": "assets/pecheur_corps/tete.svg",
+      "bras_droit_bas": "assets/pecheur_corps/bras_droit_bas.svg",
+      "bras_droit_haut": "assets/pecheur_corps/bras_droit_haut.svg"
+    }
+  },
+  "objets": {
+    "etat": "fait",
+    "ordre": [
+      "moteur",
+      "canne",
+      "radio"
+    ],
+    "pieces": {
+      "moteur": "assets/objets/moteur.svg",
+      "canne": "assets/objets/canne.svg",
+      "radio": "assets/objets/radio.svg"
+    }
+  }
+}
