@@ -34,12 +34,12 @@ const FL=document.createElement('canvas');FL.width=FL.height=128;flake(FL.getCon
 function crystal(x,y,r,rot,a){if(a<=0||r<=0)return;if(r>60)return flake(g,x,y,r,rot,a);g.save();g.translate(x,y);g.rotate(rot);g.globalAlpha=a;const d=r*128/46;g.drawImage(FL,-d/2,-d/2,d,d);g.restore()}
 // « 4 °C » formé de grains de givre
 let TXT=[];{const t=document.createElement('canvas');t.width=900;t.height=300;const x=t.getContext('2d');x.font='800 250px system-ui,sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#fff';x.fillText('4 °C',450,155);const d=x.getImageData(0,0,900,300).data;for(let y=0;y<300;y+=9)for(let X=0;X<900;X+=9)if(d[(y*900+X)*4+3]>128)TXT.push([X-450,y-150])}
-function frost(t){const a=E(t,8.7,9)*(1-E(t,10.5,10.95));if(a<=0)return;const out=E(t,10.4,11);
+function frost(t){const a=E(t,8.7,9)*(1-E(t,10,10.4));if(a<=0)return;const out=E(t,9.95,10.4);
  TXT.forEach(([x,y],i)=>{const k=E(t,8.7+rnd(i)*.35,9.35+rnd(i)*.35),sx=(rnd(i+1)-.5)*2000,sy=(rnd(i+2)-.5)*1100;
   const X=960+mix(sx,x,k)+Math.sin(t*3+i)*2+out*(rnd(i+3)-.5)*900,Y=360+mix(sy,y,k)+Math.cos(t*3+i)*2+out*(rnd(i+4)-.3)*600;
   halo(X,Y,16,'#4fdcff',a*.6);g.globalAlpha=a;g.fillStyle=i%4?'#ffffff':'#a9f1ff';g.beginPath();g.arc(X,Y,5.2,0,TAU);g.fill();g.globalAlpha=1})}
 function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#01030f';g.fillRect(0,0,W,H);
- const dive=E(t,6.1,8.6),sc=t*45+dive*2900,cold=E(t,7.8,9.2),rise=-dive*1500-Math.max(0,t-6.1)*30;
+ const dive=E(t,6.1,8.6),sc=t*45+dive*2900,cold=E(t,7.8,9.2),calm=E(t,7.7,8.9),rise=-dive*1500-Math.max(0,t-6.1)*30;
  // caméra : plongée vers le leurre, puis recul, puis bascule vers le bas
  const back=E(t,1.3,2.8),z=mix(mix(1.25,2.3,E(t,0,1.4)),1,back)+.03*Math.sin(t*.8)+.1*E(t,4.8,5.3)*(1-E(t,5.5,6.6));
  const AX=1180,AY=560,aw=880,ah=aw*I.baudroie.height/I.baudroie.width,ax=AX-Math.max(0,t-2.4)*55-E(t,3,4.6)*120,ay=AY+Math.sin(t*1.5)*18+rise;
@@ -48,39 +48,39 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fill
  g.save();g.translate(960,540);g.scale(z,z);g.rotate(Math.sin(t*.55)*.012+.03*Math.sin(dive*Math.PI));g.translate(-fx,-fy);
  if(cold<1)g.drawImage(I.abysse,-80,-60,W+160,H+120);
  g.globalAlpha=cold;const bz=1.36+.04*Math.sin(t);g.drawImage(I.fond_froid,960-W*bz/2,H*1.04-H*bz-(t-8)*14*cold,W*bz,H*bz);g.globalAlpha=1;
- walls('parois_loin',sc*.28,.75*E(t,1.6,3),1.08);
- currents(t,.3+.8*cold-.3*(1-E(t,6,8)));
+ walls('parois_loin',sc*.28,.75*E(t,1.6,3)*(1-.6*calm),1.08);
+ currents(t,mix(.3+.8*cold-.3*(1-E(t,6,8)),.14,calm));
  // méduses du lointain
- [['meduse_cyan',330,230,150,0],['meduse_rose',1730,170,120,1.7],['cteno',900,150,90,3],['siphonophore',180,640,210,4.4],['meduse_cyan',1500,900,110,5]].forEach(([n,x,y,w,p],i)=>{const yy=((y+rise*.55+300)%1500+1500)%1500-300,b=1+.07*Math.sin(t*4+p);halo(x,yy,w*1.3,COL[(i+3)%5],.25*E(t,1.8,3));img(n,x+Math.sin(t*.8+p)*30,yy-(t*14)%60,w*b,.8*E(t,1.6+i*.2,2.6+i*.2),Math.sin(t*.9+p)*.1)});
+ [['meduse_cyan',330,230,150,0],['meduse_rose',1730,170,120,1.7],['cteno',900,150,90,3],['siphonophore',180,640,210,4.4],['meduse_cyan',1500,900,110,5]].forEach(([n,x,y,w,p],i)=>{const yy=((y+rise*.55+300)%1500+1500)%1500-300,b=1+.07*Math.sin(t*4+p);halo(x,yy,w*1.3,COL[(i+3)%5],.25*E(t,1.8,3)*(1-calm));img(n,x+Math.sin(t*.8+p)*30,yy-(t*14)%60,w*b,.8*E(t,1.6+i*.2,2.6+i*.2)*(1-calm),Math.sin(t*.9+p)*.1)});
  // bancs de poissons-lanternes
- const f1=ph(t,6.6,10.6);if(f1>0&&f1<1)swim(t,{n:'lanternes',x:mix(-500,2500,f1),y:mix(980,200,f1),w:900,amp:.012,k:30,sp:9,stiff:0,rot:-.2,dot:15});
- const f2=ph(t,7.2,11.6);if(f2>0)swim(t,{n:'lanternes',x:mix(-600,1500,f2),y:mix(400,760,f2),w:560,amp:.012,k:30,sp:10,stiff:0,ph:2,a:.65,dot:10});
+ const f1=ph(t,6.6,10.6);if(f1>0&&f1<1&&calm<1)swim(t,{a:1-calm,n:'lanternes',x:mix(-500,2500,f1),y:mix(980,200,f1),w:900,amp:.012,k:30,sp:9,stiff:0,rot:-.2,dot:15});
+ const f2=ph(t,7.2,11.6);if(f2>0&&calm<1)swim(t,{n:'lanternes',x:mix(-600,1500,f2),y:mix(400,760,f2),w:560,amp:.012,k:30,sp:10,stiff:0,ph:2,a:.65*(1-calm),dot:10});
  // poisson-dragon
- const dk=ph(t,4.4,7.6);if(dk>0&&dk<1)swim(t,{n:'dragon',x:mix(2500,200,ez(dk)*.55+dk*.45),y:780+Math.sin(t*1.3)*40+rise*.7+E(t,6.1,7.6)*250,w:900,amp:.11,k:11,sp:6,stiff:.2,dot:17});
+ const dk=ph(t,4.4,7.6);if(dk>0&&dk<1&&calm<1)swim(t,{a:1-calm,n:'dragon',x:mix(2500,200,ez(dk)*.55+dk*.45),y:780+Math.sin(t*1.3)*40+rise*.7+E(t,6.1,7.6)*250,w:900,amp:.11,k:11,sp:6,stiff:.2,dot:17});
  // calmar luciole : photophores allumés en vague
- const sk=E(t,3.4,4.6);if(t>3.4)swim(t,{n:'calmar',axis:'y',x:mix(150,470,sk)+Math.sin(t*.9)*25,y:mix(-200,430,sk)+Math.sin(t*2.4)*18+rise*.8,w:560*(1+.035*Math.sin(t*4.5)),amp:.07,k:10,sp:5,stiff:.3,rot:-.06,lit:ph(t,3.8,5)*1.5,dot:15});
+ const sk=E(t,3.4,4.6);if(t>3.4&&calm<1)swim(t,{a:1-calm,n:'calmar',axis:'y',x:mix(150,470,sk)+Math.sin(t*.9)*25,y:mix(-200,430,sk)+Math.sin(t*2.4)*18+rise*.8,w:560*(1+.035*Math.sin(t*4.5)),amp:.07,k:10,sp:5,stiff:.3,rot:-.06,lit:ph(t,3.8,5)*1.5,dot:15});
  // crevette et son nuage lumineux qui devient étincelles
  const ck=E(t,2,2.7),cx=mix(-350,420,ck)-E(t,2.6,3.4)*90,cy=790+Math.sin(t*3)*16+rise*.9;
  const bk=ph(t,2.6,4.4);if(bk>0&&bk<1){const e=1-Math.pow(1-bk,3),nw=80+950*e;halo(cx+200+nw*.4,cy,nw*.7,'#21cfff',.7*(1-bk));img('nuage_bleu',cx+170+nw*.48,cy-30*e,nw,1-E(t,3.5,4.4),Math.sin(t*2)*.04-.08)}
  if(t>2.6&&t<6)for(let i=0;i<110;i++){const u=ph(t,2.6+rnd(i)*.3,3.6+rnd(i)*.4),v=E(t,3.5+rnd(i+2)*.5,4.6+rnd(i+2)*.5),an=(rnd(i+5)-.5)*2.4,r=(150+rnd(i+6)*850)*(1-Math.pow(1-u,3));
   const x0=cx+180+Math.cos(an)*r,y0=cy+Math.sin(an)*r*.6+Math.sin(t*3+i)*14,p=PTS.calmar[i%PTS.calmar.length];
   halo(mix(x0,470+(p[0]-.5)*560,v),mix(y0,430+(p[1]-.5)*380,v),8+rnd(i+8)*20,i%6?'#4ff8ff':'#ffffff',(u>0?.95:0)*(1-E(t,4.7,5.6)))}
- if(t>2)swim(t,{n:'crevette',x:cx,y:cy,w:520,amp:.05,k:9,sp:11,stiff:.0,rot:Math.sin(t*2)*.06-.05,a:ck});
+ if(t>2&&calm<1)swim(t,{n:'crevette',x:cx,y:cy,w:520,amp:.05,k:9,sp:11,stiff:.0,rot:Math.sin(t*2)*.06-.05,a:ck*(1-calm)});
  // obscurité : seul le leurre éclaire, puis la lumière s'ouvre
  const dark=1-E(t,1.4,2.8);if(dark>0){g.save();g.globalAlpha=1;}
  // la baudroie
- swim(t,{n:'baudroie',x:ax,y:ay,w:aw,amp:.07,k:7,sp:5,stiff:.5,rot:Math.sin(t*1.2)*.035,dot:18,a:E(t,.5,1.5)});
+ if(calm<1)swim(t,{n:'baudroie',x:ax,y:ay,w:aw,amp:.07,k:7,sp:5,stiff:.5,rot:Math.sin(t*1.2)*.035,dot:18,a:E(t,.5,1.5)*(1-calm)});
  if(dark>0){g.restore();const r=mix(90,1500,E(t,1.1,2.8)),q=g.createRadialGradient(lx,ly,r*.25,lx,ly,r);q.addColorStop(0,'rgba(0,1,10,0)');q.addColorStop(1,`rgba(0,1,10,${.97*dark})`);g.fillStyle=q;g.fillRect(-W,-H,W*3,H*3)}
- const pulse=.75+.25*Math.sin(t*6);halo(lx,ly,(150+40*pulse),'#ffb22e',pulse);halo(lx,ly,44,'#fff4b0',1);
+ const pulse=.75+.25*Math.sin(t*6);halo(lx,ly,(150+40*pulse),'#ffb22e',pulse*(1-calm));halo(lx,ly,44,'#fff4b0',1-calm);
  for(let k=0;k<3;k++){const u=(t*.7+k/3)%1;g.strokeStyle='#ffc75a';g.lineWidth=3;g.globalAlpha=(1-u)*.5*(1-E(t,2.4,3.4));g.beginPath();g.arc(lx,ly,30+u*260,0,TAU);g.stroke()}g.globalAlpha=1;
  orbit(t,ax,ay,.8*E(t,3.9,4.6)*(1-E(t,6,7)));
  // la sonde suit la descente
  const pk=E(t,5.8,6.8),px=mix(2100,1420,pk)-E(t,8,9)*40+Math.sin(t*.8)*30,py=mix(100,620,E(t,6,8))+Math.sin(t*2)*18;
- if(pk>0){g.save();g.globalCompositeOperation='lighter';const q=g.createLinearGradient(0,py,0,py+600);q.addColorStop(0,'#ffe9a088');q.addColorStop(1,'#ffe9a000');g.fillStyle=q;g.globalAlpha=pk;const s=Math.sin(t*1.6)*60;g.beginPath();g.moveTo(px-20,py+85);g.lineTo(px+20,py+85);g.lineTo(px+s+260,py+700);g.lineTo(px+s-260,py+700);g.fill();g.restore();img('sonde',px,py,210,pk,Math.sin(t*1.4)*.06);halo(px,py+95,120,'#ffe9a0',pk)}
- walls('parois_froides',sc*.9,E(t,5.9,6.6),1.3);
+ if(pk>0&&calm<1){g.save();g.globalCompositeOperation='lighter';const q=g.createLinearGradient(0,py,0,py+600);q.addColorStop(0,'#ffe9a088');q.addColorStop(1,'#ffe9a000');g.fillStyle=q;g.globalAlpha=pk*(1-calm);const s=Math.sin(t*1.6)*60;g.beginPath();g.moveTo(px-20,py+85);g.lineTo(px+20,py+85);g.lineTo(px+s+260,py+700);g.lineTo(px+s-260,py+700);g.fill();g.restore();img('sonde',px,py,210,pk*(1-calm),Math.sin(t*1.4)*.06);halo(px,py+95,120,'#ffe9a0',pk*(1-calm))}
+ walls('parois_froides',sc*.9,E(t,5.9,6.6)*(1-.55*calm),1.3);
  g.fillStyle='#1fb8ff';g.globalAlpha=.1*cold;g.globalCompositeOperation='overlay';g.fillRect(-100,-100,W+200,H+200);g.globalCompositeOperation='source-over';g.globalAlpha=1;
- snow(t,sc,.25+.6*E(t,1.6,3),'#6ffcff');
- for(let i=0;i<46;i++){const k=E(t,8+rnd(i)*1.6,8.8+rnd(i)*1.6);if(k<=0)continue;const y=((rnd(i+31)*1300+t*(30+rnd(i)*60))%1300)-100;crystal((rnd(i+11)*W+Math.sin(t+i)*40),y,(8+rnd(i+7)*30)*k,t*(i%2?.7:-.7)+i,.75*k)}
+ snow(t,sc,(.25+.6*E(t,1.6,3))*(1-.7*calm),'#6ffcff');
+ for(let i=0;i<12;i++){const k=E(t,8+rnd(i)*1.6,8.8+rnd(i)*1.6);if(k<=0)continue;const y=((rnd(i+31)*1300+t*(30+rnd(i)*60))%1300)-100;crystal((rnd(i+11)*W+Math.sin(t+i)*40),y,(8+rnd(i+7)*30)*k,t*(i%2?.7:-.7)+i,.4*k)}
  // traînées de vitesse pendant la plongée
  const v=Math.sin(ph(t,6.1,8.6)*Math.PI);if(v>0){g.strokeStyle='#8fdcff';g.lineWidth=2.5;for(let i=0;i<60;i++){const x=rnd(i)*W,y=((rnd(i+3)*H-t*(1500+rnd(i)*900))%H+H)%H;g.globalAlpha=v*.35*rnd(i+5);g.beginPath();g.moveTo(x,y);g.lineTo(x,y+60+v*190);g.stroke()}g.globalAlpha=1}
  g.restore();
@@ -88,8 +88,8 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fill
  const fl=E(t,5,5.15)*(1-E(t,5.15,5.9));if(fl>0){halo(mix(2500,200,.33)+60,760,1500,'#ff5a6e',.35*fl);g.fillStyle='#dff6ff';g.globalAlpha=.13*fl;g.fillRect(0,0,W,H);g.globalAlpha=1}
  frost(t);
  // le dernier cristal grossit : il deviendra le flocon du beat 2
- const big=E(t,10.1,11);crystal(960,mix(1150,540,big),mix(20,430,big),t*.8,E(t,10.1,10.4));halo(960,mix(1150,540,big),600*big,'#4fdcff',.35*big);
- const ca=E(t,6.3,6.8);if(ca>0){const m=mix(1000,2500,E(t,6.4,10));g.globalAlpha=ca*(1-E(t,10.4,10.9));g.textAlign='right';g.font='700 92px system-ui';g.shadowColor='#00e5ff';g.shadowBlur=26;g.fillStyle='#fff';g.fillText((Math.round(m/5)*5).toLocaleString('en-US')+' m',1800,960);g.shadowBlur=0;g.globalAlpha=1}
+ const big=E(t,10.2,11);crystal(960,mix(1150,540,big),mix(20,430,big),t*.8,E(t,10.2,10.5));halo(960,mix(1150,540,big),600*big,'#4fdcff',.35*big);
+ const ca=E(t,6.3,6.8);if(ca>0){const m=mix(1000,2500,E(t,6.4,10));g.globalAlpha=ca*(1-E(t,8.6,9.1));g.textAlign='right';g.font='700 92px system-ui';g.shadowColor='#00e5ff';g.shadowBlur=26;g.fillStyle='#fff';g.fillText((Math.round(m/5)*5).toLocaleString('en-US')+' m',1800,960);g.shadowBlur=0;g.globalAlpha=1}
  g.drawImage(VG,0,0)}
 const VG=document.createElement('canvas');{VG.width=W;VG.height=H;const x=VG.getContext('2d'),q=x.createRadialGradient(960,540,460,960,540,1180);q.addColorStop(0,'#0000');q.addColorStop(1,'rgba(0,0,25,.55)');x.fillStyle=q;x.fillRect(0,0,W,H)}
 let T=0,on=true,last;
