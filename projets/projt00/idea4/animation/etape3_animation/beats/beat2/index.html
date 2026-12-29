@@ -1,0 +1,61 @@
+<!doctype html><meta charset="utf-8"><title>projt00 idea4, beat 2</title>
+<style>body{margin:0;background:#000;color:#fff;font:14px system-ui}canvas{display:block;margin:auto;width:min(100vw,calc((100vh - 48px)*16/9))}div{display:flex;gap:10px;padding:10px;align-items:center}input{flex:1}button{padding:4px 14px}</style>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div><button id="p">Pause</button><input id="s" type="range" min="0" max="13" step="0.01" value="0" aria-label="Temps"><span id="h"></span></div>
+<script>
+const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={},D=13,T0=12;
+const srcs={macro:"../../assets/macro.webp",cellule:"../../assets/cellule.webp",cellule0:"../../assets/cellule0.webp",cellule1:"../../assets/cellule1.webp",cellule2:"../../assets/cellule2.webp",cellule3:"../../assets/cellule3.webp",grains:"../../assets/grains.webp",nuage:"../../assets/nuage.webp",sonde:"../../assets/sonde.webp",miette0:"../../assets/miette0.webp"};
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ph=(t,a,b)=>cl((t-a)/(b-a)),ez=x=>x*x*(3-2*x),E=(t,a,b)=>ez(ph(t,a,b)),mix=(a,b,k)=>a+(b-a)*k,rnd=i=>{const v=Math.sin(i*127.1+311.7)*43758.5453;return v-Math.floor(v)};
+function img(n,x,y,w,a=1,rot=0,sx=1,sy=1){if(a<=0||w<=0)return;const i=I[n],h=w*(i.height/i.width);g.save();g.globalAlpha=Math.min(1,a);g.translate(x,y);g.rotate(rot);g.scale(sx,sy);g.drawImage(i,-w/2,-h/2,w,h);g.restore()}
+const HC={};
+function halo(x,y,r,col,a=1){if(a<=0||r<=0)return;let s=HC[col];if(!s){s=HC[col]=document.createElement('canvas');s.width=s.height=128;const o=s.getContext('2d'),q=o.createRadialGradient(64,64,0,64,64,64);q.addColorStop(0,col);q.addColorStop(.35,col+'66');q.addColorStop(1,col+'00');o.fillStyle=q;o.fillRect(0,0,128,128)}g.save();g.globalCompositeOperation='lighter';g.globalAlpha=Math.min(1,a);g.drawImage(s,x-r,y-r,2*r,2*r);g.restore()}
+const dot=(x,y,r,col,a=1)=>{if(a<=0)return;g.globalAlpha=Math.min(1,a);g.fillStyle=col;g.beginPath();g.arc(x,y,r,0,TAU);g.fill();g.globalAlpha=1};
+function txt(s,x,y,size,a,al='right',col='#00e5ff'){if(a<=0)return;g.save();g.globalAlpha=a;g.textAlign=al;g.font=`800 ${size}px system-ui,sans-serif`;g.shadowColor=col;g.shadowBlur=30;g.fillStyle='#fff';g.fillText(s,x,y);g.restore()}
+const VG=document.createElement('canvas');{VG.width=W;VG.height=H;const x=VG.getContext('2d'),q=x.createRadialGradient(960,540,460,960,540,1180);q.addColorStop(0,'#0000');q.addColorStop(1,'rgba(0,0,20,.55)');x.fillStyle=q;x.fillRect(0,0,W,H)}
+const cv=(n,w,h)=>{const k=document.createElement('canvas');k.width=w;k.height=h;k.getContext('2d').drawImage(I[n],0,0,w,h);return k};
+// le nuage de vase : ferme le beat 1 et ouvre le beat 2
+function cloud(k,drop){if(k<=0)return;const w=mix(120,4300,k*k),h=w*I.nuage.height/I.nuage.width;g.save();g.globalAlpha=Math.min(1,k*5)*(1-drop*drop);
+ const y=mix(880,1330,k)+drop*900;g.drawImage(I.nuage,960-w/2,y-h*.82,w,h);
+ const f=cl((k-.72)/.28)*(1-cl(drop*2.2));if(f>0){g.globalAlpha=f;g.fillStyle='#d9a877';g.fillRect(0,0,W,H);for(let i=0;i<60;i++)dot(rnd(i)*W,(rnd(i+9)*H+drop*600)%H,14+rnd(i+3)*60,i%2?'#eec495':'#b98170',f*.8)}
+ g.restore()}
+let BG,ROCK;
+const HX=900,HY=640,HW=440,MX=HX+205,MY=HY-118; // héroïne et son ouverture
+const NB=[['cellule0',330,780,170],['cellule2',520,470,110],['cellule1',1530,760,160],['cellule3',1420,430,130],['cellule0',1760,560,80],['cellule2',1180,900,120],['cellule3',150,520,75],['cellule1',800,330,70]];
+function init(){BG=cv('macro',W,H);const i=I.cellule;ROCK=cv('cellule',i.width,i.height);const x=ROCK.getContext('2d');x.globalCompositeOperation='source-atop';x.fillStyle='rgba(98,58,82,.9)';x.fillRect(0,0,i.width,i.height)}
+// fin filament vivant entre deux points (k = longueur déployée)
+function thread(x0,y0,x1,y1,k,t,n,col){if(k<=0)return;const dx=x1-x0,dy=y1-y0,L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L;const P=u=>{const b=Math.sin(u*Math.PI)*(n%2?70:-70)+Math.sin(u*11-t*3+n)*13*Math.sin(u*Math.PI);return[x0+dx*u+nx*b,y0+dy*u+ny*b]};
+ g.save();g.globalCompositeOperation='lighter';g.lineCap='round';[[14,.1],[5,.3],[2,.85]].forEach(([lw,al])=>{g.strokeStyle=col;g.lineWidth=lw;g.globalAlpha=al;g.beginPath();for(let i=0;i<=40;i++){const[a,b]=P(i/40*k);i?g.lineTo(a,b):g.moveTo(a,b)}g.stroke()});g.restore();
+ for(let j=0;j<3;j++){const u=(t*.35+j/3+n*.17)%1;if(u<k){const[a,b]=P(u);halo(a,b,15,'#fff0c0',.9)}}}
+function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
+ const dive=E(t,3.4,5),out=E(t,7,9.8),z=mix(mix(1.04+t*.015,2.1+.04*(t-5),dive),1.0+.02*E(t,10,13),out),cx=cl(mix(mix(960,HX+60,dive),960,out),960/z,W-960/z),cy=cl(mix(mix(560,HY-20,dive),540,out)+Math.sin(t*.8)*5,540/z,H-540/z);
+ g.fillStyle='#0b2730';g.fillRect(0,0,W,H);g.save();g.translate(960,540);g.scale(z,z);g.translate(-cx,-cy);
+ g.drawImage(BG,0,0);
+ for(let i=0;i<4;i++){g.save();g.globalCompositeOperation='lighter';g.globalAlpha=.05;g.fillStyle='#8fe8d8';const x=650+i*210+Math.sin(t*.5+i)*60;g.beginPath();g.moveTo(960+i*30-90,-60);g.lineTo(960+i*30-30,-60);g.lineTo(x+120,900);g.lineTo(x-60,900);g.fill();g.restore()}
+ const wake=E(t,1.6,3.2),br=Math.sin(t*2.6)*.025*E(t,1.2,2);
+ // filaments vers les voisines, qui s'allument l'une après l'autre
+ NB.forEach(([n,x,y,w],i)=>{const a=7.2+i*.28,k=E(t,a,a+.9),lit=E(t,a+.7,a+1.2);thread(i%2?MX:HX-150,i%2?MY:HY+60,x,y,k,t,i,i%3?'#7ff0ff':'#ffc86a');
+  const b=1+Math.sin(t*2.6-i*.7)*.03;halo(x,y,w*1.3,['#ff9d3c','#3fc8ff','#ff5f86','#a77bff'][+n.slice(-1)],.5*lit);img(n,x,y,w*b,mix(.12,1,lit),Math.sin(t*.9+i)*.07)});
+ // l'héroïne : d'abord un « caillou », puis elle respire et s'éclaire
+ halo(HX,HY,420,'#35d8ff',.5*wake*(1+.15*Math.sin(t*2.6)));
+ img('cellule',HX,HY,HW,1,Math.sin(t*.8)*.02,1-br,1+br);
+ if(wake<1){g.save();g.globalAlpha=1-wake;g.translate(HX,HY);g.rotate(Math.sin(t*.8)*.02);g.scale(1-br,1+br);const h=HW*ROCK.height/ROCK.width;g.drawImage(ROCK,-HW/2,-h/2,HW,h);g.restore()}
+ // courant intérieur
+ for(let i=0;i<46;i++){const an=i*2.39996+t*(.5+rnd(i)*.5),r=.25+.7*rnd(i+4),u=Math.cos(an)*r*165,v=Math.sin(an)*r*72;dot(HX+u*.9+v*.42,HY-u*.42+v*.9,2+rnd(i+8)*4,i%3?'#e9ffff':'#ffd27a',.85*E(t,3.8,4.8))}
+ // les filaments attrapent la miette et la ramènent
+ const reach=E(t,4.6,5.6),pull=E(t,5.8,6.9),mx=mix(HX+330,MX,pull),my=mix(HY-195,MY,pull)+Math.sin(t*2)*6*(1-pull);
+ if(reach>0&&pull<1)for(let k=0;k<5;k++)thread(MX,MY,mx+Math.cos(k*1.3)*30,my+Math.sin(k*1.3)*30,reach,t,k,'#aef6ff');
+ const eat=E(t,6.7,7.2);if(eat<1){halo(mx,my,80,'#ffe3a8',.4*E(t,4,4.6)*(1-eat));img('miette0',mx,my,95*(1-.75*eat),E(t,3.8,4.6)*(1-eat),t*.4)}
+ const gulp=ph(t,6.9,7.6);if(gulp>0&&gulp<1)halo(HX,HY,200+260*gulp,'#ffd27a',.8*(1-gulp));
+ // la sonde veille, loin au-dessus
+ const sk=E(t,9.4,10.6);if(sk>0){const x=960+Math.sin(t*.7)*40,y=130+Math.sin(t*1.3)*8;g.save();g.globalCompositeOperation='lighter';const q=g.createLinearGradient(0,y,0,H);q.addColorStop(0,'#ffe9a055');q.addColorStop(1,'#ffe9a000');g.globalAlpha=sk;g.fillStyle=q;g.beginPath();g.moveTo(x-20,y+60);g.lineTo(x+20,y+60);g.lineTo(x+700,H);g.lineTo(x-700,H);g.fill();g.restore();img('sonde',x,y,130,sk);halo(x,y+62,80,'#fff2b8',sk)}
+ const gw=2150,gh=gw*I.grains.height/I.grains.width;g.drawImage(I.grains,-115-(cx-960)*.3,H-gh+30+(z-1)*170,gw,gh);
+ for(let i=0;i<110;i++){const k=1+i%3,y=((rnd(i+5)*H+t*7*k)%H);dot((rnd(i)*W+Math.sin(t*.7+i)*20*k+W)%W,y,k*1.1,i%7?'#e8d4c4':'#8ffcff',.14+.1*k)}
+ g.restore();g.drawImage(VG,0,0);
+ cloud(1,E(t,0,1.8));
+ txt('1 cell',1800,930,130,E(t,4,4.5)*(1-E(t,6.3,6.8)))}
+let T=0,on=true,last;
+function loop(n){if(on)T=(T+Math.min(.1,(n-(last??n))/1000))%D;last=n;draw(T);s.value=T;h.textContent=(T+T0).toFixed(1)+' s ('+T.toFixed(1)+' / '+D+')';requestAnimationFrame(loop)}
+p.onclick=()=>{on=!on;p.textContent=on?'Pause':'Lecture'};s.oninput=()=>{T=+s.value;if(on)p.onclick()};
+onkeydown=e=>{const d={ArrowLeft:-.1,ArrowRight:.1}[e.key];if(d){e.preventDefault();T=cl(T+d,0,D-.01);if(on)p.onclick()}else if(e.key===' '){e.preventDefault();p.onclick()}};
+Promise.all(Object.entries(srcs).map(([n,u])=>new Promise((ok,ko)=>{const i=new Image();i.onload=ok;i.onerror=ko;i.src=u;I[n]=i}))).then(()=>{init();requestAnimationFrame(loop)});
+</script>
