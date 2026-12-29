@@ -1,0 +1,107 @@
+{
+ "ordre": [
+  "jambe_gauche",
+  "cuisse_gauche",
+  "jambe_droite",
+  "cuisse_droite",
+  "torse",
+  "tete",
+  "bras_gauche_haut",
+  "bras_gauche_bas",
+  "bras_droit_haut",
+  "bras_droit_bas"
+ ],
+ "pieces": {
+  "torse": [
+   1,
+   13,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "tete": [
+   10,
+   11,
+   12,
+   29
+  ],
+  "bras_gauche_haut": [
+   9
+  ],
+  "bras_droit_haut": [
+   8
+  ],
+  "bras_gauche_bas": [
+   7
+  ],
+  "bras_droit_bas": [
+   6
+  ],
+  "cuisse_gauche": [
+   3
+  ],
+  "cuisse_droite": [
+   2
+  ],
+  "jambe_gauche": [
+   5,
+   15
+  ],
+  "jambe_droite": [
+   4,
+   14
+  ]
+ },
+ "pivots": {
+  "torse": [
+   571,
+   430
+  ],
+  "tete": [
+   222,
+   325
+  ],
+  "bras_gauche_haut": [
+   881,
+   108
+  ],
+  "bras_droit_haut": [
+   1090,
+   108
+  ],
+  "bras_gauche_bas": [
+   1312,
+   120
+  ],
+  "bras_droit_bas": [
+   1508,
+   120
+  ],
+  "cuisse_gauche": [
+   408,
+   540
+  ],
+  "cuisse_droite": [
+   754,
+   540
+  ],
+  "jambe_gauche": [
+   1060,
+   530
+  ],
+  "jambe_droite": [
+   1315,
+   528
+  ]
+ }
+}
