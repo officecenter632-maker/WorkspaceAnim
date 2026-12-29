@@ -10,9 +10,10 @@
    "n": 1,
    "debut": 0,
    "fin": 14,
-   "etat": "a_valider",
+   "etat": "valide",
    "speech": "Down here, sunlight feeds tiny drifting plants. But past two hundred meters, it fades fast. By one thousand, the sun is gone. So why are there still lights?",
    "scenario": "Temps estimés. Une seule descente avec la sonde, sans coupe, à la suite de l'idée 1. IMAGE FORTE : une forêt flottante de plancton vert et or dans les rayons du soleil. COUCHES : eau (surface vue d'en dessous, eau claire, crépuscule, abysse) ; bancs de poissons en ombre ; parois ; plancton et sonde ; grandes diatomées floues au premier plan ; rayons, particules, compteur en code.\n0,0-3,2 s « sunlight feeds tiny drifting plants » : on traverse le nuage de plancton, les diatomées tournent, des bulles d'oxygène montent (t=1,2), gros plan sur une diatomée qui s'illumine (t=2,2).\n3,2-6,2 s « past two hundred meters, it fades fast » : la diatomée passe devant l'objectif, la descente accélère, le compteur franchit 200 m (t=4,0), les rayons s'éteignent un à un, un banc de poissons passe (t=5,0).\n6,2-9,0 s « By one thousand, the sun is gone » : compteur à 1 000 m (t=7,4), le dernier rayon se ferme, la sonde éteint son phare (t=8,0), noir et silence.\n9,0-14,0 s « So why are there still lights? » : une étincelle cyan (t=9,2), des dizaines (t=10,0) ; les créatures sortent une à une de l'obscurité, éclairées de haut en bas : siphonophore (t=9,7), cténophore (t=10,5), méduse cyan (t=10,9), méduse rose (t=11,4) ; elles nagent : cloches qui se contractent, tentacules et corps ondulants, lumières qui courent sur le cténophore.\nBOUCLES : plancton en orbite lente, rayons pulsés, neige marine, clignotements décalés. CAMÉRA : descente continue. TRANSITION : les lumières mènent à l'idée 3. SONS : nappe claire, bulles, grave qui monte, silence, tintements."
   }
- ]
+ ],
+ "statut": "done"
 }
