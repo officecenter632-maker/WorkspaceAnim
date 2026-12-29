@@ -24,6 +24,25 @@ function init(){const w=W,h=Math.round(W*I.falaises.height/I.falaises.width);WAL
 // falaises qui défilent vers le haut (en miroir une fois sur deux) et se referment
 function walls(off,squeeze,a){if(a<=0)return;const h=WALL.height,k0=Math.floor(off/h);g.save();g.globalAlpha=a;for(let k=k0;k<k0+3;k++){g.save();g.translate(0,k*h-off);if(k&1){g.translate(0,h);g.scale(1,-1)}
  g.drawImage(WALL,0,0,W/2,h,0,0,W/2+squeeze,h+2);g.drawImage(WALL,W/2,0,W/2,h,W/2-squeeze,0,W/2+squeeze,h+2);g.restore()}g.restore()}
+// repères de descente : corniches qui remontent (deux plans) et bulles laissées par la sonde. s = distance parcourue, liée au compteur
+let LEDGE;
+function passing(t,src,s,a,px,py){if(a<=0)return;
+ if(!LEDGE){LEDGE=[0,1,2].map(n=>{const k=document.createElement('canvas');k.width=520;k.height=300;const x=k.getContext('2d'),poly=(col,p)=>{x.fillStyle=col;x.beginPath();p.forEach(([u,v],i)=>i?x.lineTo(u,v):x.moveTo(u,v));x.fill()};
+  // roche à trois tons : flanc sombre, facette, dessus éclairé
+  poly('#160e47',[[0,70],[190,112],[330,104],[505,150],[410,178],[350,240],[255,205],[150,285],[0,262]]);
+  poly('#2b1c74',[[0,100],[170,145],[250,205],[150,285],[90,190],[0,200]]);
+  poly('#5a46c4',[[0,52],[190,100],[330,90],[505,150],[360,138],[200,140],[0,100]]);
+  // coraux : la tache de couleur que l'œil suit
+  const c=['#ff4fa8','#ffb02e','#35e0d0'][n],cx=[300,190,390][n],cy=[100,104,112][n];x.strokeStyle=c;x.fillStyle=c;x.lineCap='round';
+  // corail ramifié, irrégulier
+  const br=(u,v,an,len,lw,d,id)=>{const e=u+Math.cos(an)*len,f=v+Math.sin(an)*len;x.lineWidth=lw;x.beginPath();x.moveTo(u,v);x.lineTo(e,f);x.stroke();if(d){br(e,f,an-.35-.4*rnd(id),len*.74,lw*.7,d-1,id*2+1);br(e,f,an+.25+.5*rnd(id+3),len*.66,lw*.7,d-1,id*2+2)}};
+  br(cx,cy+8,-1.75,34,13,3,n*31+1);br(cx+34,cy+10,-1.15,24,9,2,n*47+5);br(cx-30,cy+4,-2.2,20,8,2,n*59+7);
+  return k})}
+ g.save();g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='source-over';
+ [[.5,430,330,.55],[1,760,600,1]].forEach(([v,gap,w,al],l)=>{const off=s*v,k0=Math.floor(off/gap)-1;for(let k=k0;k<k0+6;k++){const y=k*gap-off+l*230,m=w*(.8+.4*rnd(k*7+l)),h=m*300/520;if(y<-h||y>1080)continue;
+   g.save();g.globalAlpha=a*al;if((k+l)&1){g.translate(1920,y);g.scale(-1,1)}else g.translate(0,y);g.drawImage(LEDGE[((k%3)+3)%3],0,0,m,h);g.restore()}});
+ g.strokeStyle='#cdf6ff';g.lineWidth=2.5;for(let i=0;i<26;i++){const u=(t*(1.1+rnd(i)*.6)+rnd(i+9))%1;g.globalAlpha=a*.8*(1-u);g.beginPath();g.arc(px+(rnd(i+1)-.5)*90+Math.sin(u*11+i)*22,py-90-u*(py+60),4+rnd(i+3)*9,0,6.283);g.stroke()}
+ g.restore()}
 function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#020616';g.fillRect(0,0,W,H);
  const land=E(t,9.2,10.6),near=E(t,.2,2.6),press=E(t,6,6.8)*(1-E(t,9,9.8));
  const fall=t<9.2?t*260+E(t,2,6)*1500:9.2*260+1500+(t-9.2)*40;
@@ -37,6 +56,7 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fill
  // le fond de vase monte dans le champ
  if(land>0){const vy=mix(1080,0,land);g.save();g.globalAlpha=E(t,9.2,10);g.drawImage(SOL,-60,vy-20);g.restore()}
  walls(fall,mix(-60,250,E(t,2.6,6)),1-E(t,9.2,10.2));
+ passing(t,'falaises',E(t,.8,5.6)*7500,E(t,.9,1.7)*(1-E(t,5.3,6.1)),sx,sy);
  // lumière de la sonde
  g.save();g.globalCompositeOperation='lighter';const len=mix(650,300,land),q=g.createLinearGradient(0,ly,0,ly+len);q.addColorStop(0,'#aef4ff70');q.addColorStop(1,'#aef4ff00');g.globalAlpha=near;g.fillStyle=q;const sw2=Math.sin(t*1.2)*40;g.beginPath();g.moveTo(lx-20,ly);g.lineTo(lx+20,ly);g.lineTo(lx+sw2+260,ly+len);g.lineTo(lx+sw2-260,ly+len);g.fill();g.restore();
  if(land>.3){g.save();g.translate(lx,915);g.scale(1,.26);halo(0,0,420,'#ffd9a0',.5*land);g.restore()}
