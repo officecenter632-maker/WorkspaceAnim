@@ -1,0 +1,11 @@
+{
+  "push": "officecenter632-maker/WorkspaceAnim/projets/projt00/audio@main",
+  "textes": {
+    "idea1_beat01": "What's waiting at the very bottom of the ocean? Nearly eleven kilometers down, in total darkness, can anything be alive? Let's drop a probe and find out.",
+    "idea2_beat01": "Down here, sunlight feeds tiny drifting plants. But past two hundred meters, it fades fast. By one thousand, the sun is gone. So why are there still lights?",
+    "idea3_beat01": "Because animals make their own. Sparks, glows, flashes in the black. Keep sinking. The water is around four degrees.",
+    "idea3_beat02": "At four thousand meters, the pressure is about four hundred times what you feel at the surface. Food is scarce, mostly scraps falling like snow. Surely nothing lives any deeper?",
+    "idea4_beat01": "Then, the bottom. The Challenger Deep. More than a thousand times surface pressure.",
+    "idea4_beat02": "And in the mud, there is life: tiny creatures made of a single cell. The place that should crush everything is home."
+  }
+}
