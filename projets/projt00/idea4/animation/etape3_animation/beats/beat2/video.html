@@ -2,7 +2,7 @@
 <style>html,body{margin:0;height:100%;overflow:hidden;background:#000}canvas{display:block;width:100vw;height:100vh;object-fit:contain}</style>
 <canvas id="c" width="1920" height="1080"></canvas>
 <script>
-const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={},D=13,T0=12;
+const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={},T0=12;
 const srcs={macro:"../../assets/macro.webp",cellule:"../../assets/cellule.webp",cellule0:"../../assets/cellule0.webp",cellule1:"../../assets/cellule1.webp",cellule2:"../../assets/cellule2.webp",cellule3:"../../assets/cellule3.webp",grains:"../../assets/grains.webp",nuage:"../../assets/nuage.webp",sonde:"../../assets/sonde.webp",miette0:"../../assets/miette0.webp"};
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ph=(t,a,b)=>cl((t-a)/(b-a)),ez=x=>x*x*(3-2*x),E=(t,a,b)=>ez(ph(t,a,b)),mix=(a,b,k)=>a+(b-a)*k,rnd=i=>{const v=Math.sin(i*127.1+311.7)*43758.5453;return v-Math.floor(v)};
 function img(n,x,y,w,a=1,rot=0,sx=1,sy=1){if(a<=0||w<=0)return;const i=I[n],h=w*(i.height/i.width);g.save();g.globalAlpha=Math.min(1,a);g.translate(x,y);g.rotate(rot);g.scale(sx,sy);g.drawImage(i,-w/2,-h/2,w,h);g.restore()}
@@ -25,7 +25,7 @@ function init(){BG=cv('macro',W,H);const i=I.cellule;ROCK=cv('cellule',i.width,i
 function thread(x0,y0,x1,y1,k,t,n,col){if(k<=0)return;const dx=x1-x0,dy=y1-y0,L=Math.hypot(dx,dy),nx=-dy/L,ny=dx/L;const P=u=>{const b=Math.sin(u*Math.PI)*(n%2?70:-70)+Math.sin(u*11-t*3+n)*13*Math.sin(u*Math.PI);return[x0+dx*u+nx*b,y0+dy*u+ny*b]};
  g.save();g.globalCompositeOperation='lighter';g.lineCap='round';[[14,.1],[5,.3],[2,.85]].forEach(([lw,al])=>{g.strokeStyle=col;g.lineWidth=lw;g.globalAlpha=al;g.beginPath();for(let i=0;i<=40;i++){const[a,b]=P(i/40*k);i?g.lineTo(a,b):g.moveTo(a,b)}g.stroke()});g.restore();
  for(let j=0;j<3;j++){const u=(t*.35+j/3+n*.17)%1;if(u<k){const[a,b]=P(u);halo(a,b,15,'#fff0c0',.9)}}}
-function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
+function draw0(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
  const dive=E(t,3.4,5),out=E(t,7,9.8),z=mix(mix(1.04+t*.015,2.1+.04*(t-5),dive),1.0+.02*E(t,10,13),out),cx=cl(mix(mix(960,HX+60,dive),960,out),960/z,W-960/z),cy=cl(mix(mix(560,HY-20,dive),540,out)+Math.sin(t*.8)*5,540/z,H-540/z);
  g.fillStyle='#0b2730';g.fillRect(0,0,W,H);g.save();g.translate(960,540);g.scale(z,z);g.translate(-cx,-cy);
  g.drawImage(BG,0,0);
@@ -53,9 +53,13 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
  cloud(1,E(t,0,1.8));
  txt('1 cell',1800,930,130,E(t,4,4.5)*(1-E(t,6.3,6.8)))}
 // calage sur la voix 20261230_001540_a1ffc3_idea4_beat02.wav : [instant vidéo, instant de l'animation d'origine]
-const CALAGE=[[0,0],[2.63,3.5],[5.83,7.0],[8.28,10.0],[10.78,13]],DUREE=10.78;
+const CALAGE=[[0,0],[2.63,3.5],[5.83,7.0],[8.28,10.0],[10.78,13]];
+const D=10.78;
 const caler=v=>{let i=1;while(i<CALAGE.length-1&&v>CALAGE[i][0])i++;const [a,x]=CALAGE[i-1],[b,y]=CALAGE[i];return x+(y-x)*Math.max(0,Math.min(1,(v-a)/(b-a)))};
+// appelé par le rendu : t = temps de la vidéo
+let last=0;
+function draw(t){draw0(Math.min(12.99,caler(t)))}
 let t0;
-function loop(n){t0??=n;draw(Math.min(12.99,caler((n-t0)/1000)));requestAnimationFrame(loop)}
+function loop(n){t0??=n;last=n;draw((n-t0)/1000);requestAnimationFrame(loop)}
 Promise.all(Object.entries(srcs).map(([n,u])=>new Promise((ok,ko)=>{const i=new Image();i.onload=ok;i.onerror=ko;i.src=u;I[n]=i}))).then(()=>{init();requestAnimationFrame(loop)});
 </script>

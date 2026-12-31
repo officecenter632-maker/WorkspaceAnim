@@ -2,7 +2,7 @@
 <style>html,body{margin:0;height:100%;overflow:hidden;background:#000}canvas{display:block;width:100vw;height:100vh;object-fit:contain}</style>
 <canvas id="c" width="1920" height="1080"></canvas>
 <script>
-const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={},D=15;
+const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={};
 const srcs={fosse:"../../assets/fosse.webp",fond_froid:"../../assets/fond_froid.webp",sonde:"../../assets/sonde.webp",gobelet0:"../../assets/gobelet0.webp",gobelet1:"../../assets/gobelet1.webp",gobelet2:"../../assets/gobelet2.webp",miette0:"../../assets/miette0.webp",miette1:"../../assets/miette1.webp",miette2:"../../assets/miette2.webp",miette4:"../../assets/miette4.webp",miette5:"../../assets/miette5.webp",holothurie:"../../assets/holothurie.webp",crevette:"../../assets/crevette.webp",roches:"../../assets/roches.webp"};
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ph=(t,a,b)=>cl((t-a)/(b-a)),ez=x=>x*x*(3-2*x),E=(t,a,b)=>ez(ph(t,a,b)),mix=(a,b,k)=>a+(b-a)*k,rnd=i=>{const v=Math.sin(i*127.1+311.7)*43758.5453;return v-Math.floor(v)};
 function img(n,x,y,w,a=1,rot=0,sx=1,sy=1){if(a<=0)return;const i=I[n],h=w*i.height/i.width;g.save();g.globalAlpha=a;g.translate(x,y);g.rotate(rot);g.scale(sx,sy);g.drawImage(i,-w/2,-h/2,w,h);g.restore()}
@@ -57,7 +57,7 @@ function passing(t,src,s,a,px,py){if(a<=0)return;
    g.save();g.globalAlpha=a*al;if((k+l)&1){g.translate(1920,y);g.scale(-1,1)}else g.translate(0,y);g.drawImage(LEDGE[((k%3)+3)%3],0,0,m,h);g.restore()}});
  g.strokeStyle='#cdf6ff';g.lineWidth=2.5;for(let i=0;i<26;i++){const u=(t*(1.1+rnd(i)*.6)+rnd(i+9))%1;g.globalAlpha=a*.8*(1-u);g.beginPath();g.arc(px+(rnd(i+1)-.5)*90+Math.sin(u*11+i)*22,py-90-u*(py+60),4+rnd(i+3)*9,0,6.283);g.stroke()}
  g.restore()}
-function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
+function draw0(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
  const [camx0,camy0]=path(CAM,t),z=zoom(t),camx=cl(camx0+Math.sin(t*.7)*6,960/z,W-960/z),camy=camy0+Math.sin(t*.9)*5;
  let q=g.createLinearGradient(0,0,0,H);q.addColorStop(0,'#04102e');q.addColorStop(1,'#0a2a5c');g.fillStyle=q;g.fillRect(0,0,W,H);
  g.save();g.translate(960,540);g.scale(z,z);g.translate(-camx,-camy);
@@ -109,9 +109,13 @@ function init(){FOSSE=cv('fosse',W,H);{const x=FOSSE.getContext('2d');x.globalCo
  ROCHES=cv('roches',2100,Math.round(2100*I.roches.height/I.roches.width));
  FOND=document.createElement('canvas');FOND.width=W;FOND.height=H;const x=FOND.getContext('2d'),bz=1.4;x.drawImage(I.fond_froid,960-W*bz/2,H*1.04-H*bz-42,W*bz,H*bz)}
 // calage sur la voix 20261230_001540_76fe52_idea3_beat02.wav : [instant vidéo, instant de l'animation d'origine]
-const CALAGE=[[0,0],[1.95,2.5],[6.0,7.0],[10.03,11.5],[12.95,15]],DUREE=12.95;
+const CALAGE=[[0,0],[1.95,2.5],[6.0,7.0],[10.03,11.5],[12.95,15]];
+const D=12.95;
 const caler=v=>{let i=1;while(i<CALAGE.length-1&&v>CALAGE[i][0])i++;const [a,x]=CALAGE[i-1],[b,y]=CALAGE[i];return x+(y-x)*Math.max(0,Math.min(1,(v-a)/(b-a)))};
+// appelé par le rendu : t = temps de la vidéo
+let last=0;
+function draw(t){draw0(Math.min(14.99,caler(t)))}
 let t0;
-function loop(n){t0??=n;draw(Math.min(14.99,caler((n-t0)/1000)));requestAnimationFrame(loop)}
+function loop(n){t0??=n;last=n;draw((n-t0)/1000);requestAnimationFrame(loop)}
 Promise.all(Object.entries(srcs).map(([n,u])=>new Promise((ok,ko)=>{const i=new Image();i.onload=ok;i.onerror=ko;i.src=u;I[n]=i}))).then(()=>{init();requestAnimationFrame(loop)});
 </script>

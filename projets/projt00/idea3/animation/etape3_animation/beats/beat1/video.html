@@ -3,7 +3,7 @@
 <canvas id="c" width="1920" height="1080"></canvas>
 <script src="../../points.js"></script>
 <script>
-const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={},D=11;
+const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={};
 const srcs={fond_froid:"../../assets/fond_froid.webp",baudroie:"../../assets/baudroie.webp",calmar:"../../assets/calmar.webp",crevette:"../../assets/crevette.webp",nuage_bleu:"../../assets/nuage_bleu.webp",lanternes:"../../assets/lanternes.webp",dragon:"../../assets/dragon.webp",parois_froides:"../../assets/parois_froides.webp",sonde:"../../assets/sonde.webp",abysse:"../../assets/abysse.webp",parois_loin:"../../assets/parois_loin.webp",meduse_cyan:"../../assets/meduse_cyan.webp",meduse_rose:"../../assets/meduse_rose.webp",cteno:"../../assets/cteno.webp",siphonophore:"../../assets/siphonophore.webp"};
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ph=(t,a,b)=>cl((t-a)/(b-a)),ez=x=>x*x*(3-2*x),E=(t,a,b)=>ez(ph(t,a,b)),mix=(a,b,k)=>a+(b-a)*k,rnd=i=>{const v=Math.sin(i*127.1+311.7)*43758.5453;return v-Math.floor(v)};
 const COL=['#21f6ff','#ff3fd8','#9dff5c','#b07bff','#ffd35c'];
@@ -40,7 +40,7 @@ function frost(t){const a=E(t,8.7,9)*(1-E(t,10,10.4));if(a<=0)return;const out=E
  TXT.forEach(([x,y],i)=>{const k=E(t,8.7+rnd(i)*.35,9.35+rnd(i)*.35),sx=(rnd(i+1)-.5)*2000,sy=(rnd(i+2)-.5)*1100;
   const X=960+mix(sx,x,k)+Math.sin(t*3+i)*2+out*(rnd(i+3)-.5)*900,Y=360+mix(sy,y,k)+Math.cos(t*3+i)*2+out*(rnd(i+4)-.3)*600;
   halo(X,Y,16,'#4fdcff',a*.6);g.globalAlpha=a;g.fillStyle=i%4?'#ffffff':'#a9f1ff';g.beginPath();g.arc(X,Y,5.2,0,TAU);g.fill();g.globalAlpha=1})}
-function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#01030f';g.fillRect(0,0,W,H);
+function draw0(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#01030f';g.fillRect(0,0,W,H);
  const dive=E(t,6.1,8.6),sc=t*45+dive*2900,cold=E(t,7.8,9.2),calm=E(t,7.7,8.9),rise=-dive*1500-Math.max(0,t-6.1)*30;
  // caméra : plongée vers le leurre, puis recul, puis bascule vers le bas
  const back=E(t,1.3,2.8),z=mix(mix(1.25,2.3,E(t,0,1.4)),1,back)+.03*Math.sin(t*.8)+.1*E(t,4.8,5.3)*(1-E(t,5.5,6.6));
@@ -95,9 +95,13 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fill
  g.drawImage(VG,0,0)}
 const VG=document.createElement('canvas');{VG.width=W;VG.height=H;const x=VG.getContext('2d'),q=x.createRadialGradient(960,540,460,960,540,1180);q.addColorStop(0,'#0000');q.addColorStop(1,'rgba(0,0,25,.55)');x.fillStyle=q;x.fillRect(0,0,W,H)}
 // calage sur la voix 20261230_001540_c6fef7_idea3_beat01.wav : [instant vidéo, instant de l'animation d'origine]
-const CALAGE=[[0,0],[1.98,2.6],[2.9,3.8],[3.8,5.0],[5.19,6.2],[6.75,8.0],[9.25,11]],DUREE=9.25;
+const CALAGE=[[0,0],[1.98,2.6],[2.9,3.8],[3.8,5.0],[5.19,6.2],[6.75,8.0],[9.25,11]];
+const D=9.25;
 const caler=v=>{let i=1;while(i<CALAGE.length-1&&v>CALAGE[i][0])i++;const [a,x]=CALAGE[i-1],[b,y]=CALAGE[i];return x+(y-x)*Math.max(0,Math.min(1,(v-a)/(b-a)))};
+// appelé par le rendu : t = temps de la vidéo
+let last=0;
+function draw(t){draw0(Math.min(10.99,caler(t)))}
 let t0;
-function loop(n){t0??=n;draw(Math.min(10.99,caler((n-t0)/1000)));requestAnimationFrame(loop)}
+function loop(n){t0??=n;last=n;draw((n-t0)/1000);requestAnimationFrame(loop)}
 Promise.all(Object.entries(srcs).map(([n,u])=>new Promise((ok,ko)=>{const i=new Image();i.onload=ok;i.onerror=ko;i.src=u;I[n]=i}))).then(()=>requestAnimationFrame(loop));
 </script>

@@ -70,7 +70,7 @@ function passing(t,src,s,a,px,py){if(a<=0)return;
    g.save();g.globalAlpha=a*al;if((k+l)&1){g.translate(1920,y);g.scale(-1,1)}else g.translate(0,y);g.drawImage(LEDGE[((k%3)+3)%3],0,0,m,h);g.restore()}});
  g.strokeStyle='#cdf6ff';g.lineWidth=2.5;for(let i=0;i<26;i++){const u=(t*(1.1+rnd(i)*.6)+rnd(i+9))%1;g.globalAlpha=a*.8*(1-u);g.beginPath();g.arc(px+(rnd(i+1)-.5)*90+Math.sin(u*11+i)*22,py-90-u*(py+60),4+rnd(i+3)*9,0,6.283);g.stroke()}
  g.restore()}
-function draw(t){g.clearRect(0,0,W,H);g.save();
+function draw0(t){g.clearRect(0,0,W,H);g.save();
  const d=E(t,2.6,8),sc=t*55+d*2300,z=1.04+.02*Math.sin(t*.9)+.14*E(t,2,3.1)*(1-E(t,3.2,4))-.02*E(t,10,14);
  g.translate(960,540);g.scale(z,z);g.rotate(Math.sin(t*.5)*.007);g.translate(-960,-540);
  g.drawImage(I.surface_dessous,0,0,W,H);
@@ -95,9 +95,13 @@ function draw(t){g.clearRect(0,0,W,H);g.save();
   const k=E(t,12.3,13.9);halo(960,540,mix(120,225,k),'#ffb22e',.75*E(t,12.3,13.1));halo(960,540,55,'#fff4b0',E(t,12.3,13.1))}
  const q=g.createRadialGradient(960,540,420,960,540,1150);q.addColorStop(0,'#0000');q.addColorStop(1,'rgba(0,0,25,.55)');g.fillStyle=q;g.fillRect(0,0,W,H)}
 // calage sur la voix 20261230_001540_39c4ab_idea2_beat01.wav : [instant vidéo, instant de l'animation d'origine]
-const CALAGE=[[0,0],[4.27,3.2],[7.83,6.2],[10.73,9.0],[14.73,14]],DUREE=14.73;
+const CALAGE=[[0,0],[4.27,3.2],[7.83,6.2],[10.73,9.0],[14.73,14]];
+const D=14.73;
 const caler=v=>{let i=1;while(i<CALAGE.length-1&&v>CALAGE[i][0])i++;const [a,x]=CALAGE[i-1],[b,y]=CALAGE[i];return x+(y-x)*Math.max(0,Math.min(1,(v-a)/(b-a)))};
+// appelé par le rendu : t = temps de la vidéo
+let last=0;
+function draw(t){draw0(Math.min(13.99,caler(t)))}
 let t0;
-function loop(n){t0??=n;draw(Math.min(13.99,caler((n-t0)/1000)));requestAnimationFrame(loop)}
+function loop(n){t0??=n;last=n;draw((n-t0)/1000);requestAnimationFrame(loop)}
 Promise.all(Object.entries(srcs).map(([n,u])=>new Promise((ok,ko)=>{const i=new Image();i.onload=ok;i.onerror=ko;i.src=u;I[n]=i}))).then(()=>requestAnimationFrame(loop));
 </script>

@@ -2,7 +2,7 @@
 <style>html,body{margin:0;height:100%;overflow:hidden;background:#000}canvas{display:block;width:100vw;height:100vh;object-fit:contain}</style>
 <canvas id="c" width="1920" height="1080"></canvas>
 <script>
-const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={},D=12,T0=0;
+const g=c.getContext('2d'),W=1920,H=1080,TAU=Math.PI*2,I={},T0=0;
 const srcs={gouffre:"../../assets/gouffre.webp",falaises:"../../assets/falaises.webp",vase:"../../assets/vase.webp",nuage:"../../assets/nuage.webp",sonde:"../../assets/sonde.webp",gobelet2:"../../assets/gobelet2.webp"};
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ph=(t,a,b)=>cl((t-a)/(b-a)),ez=x=>x*x*(3-2*x),E=(t,a,b)=>ez(ph(t,a,b)),mix=(a,b,k)=>a+(b-a)*k,rnd=i=>{const v=Math.sin(i*127.1+311.7)*43758.5453;return v-Math.floor(v)};
 function img(n,x,y,w,a=1,rot=0,sx=1,sy=1){if(a<=0||w<=0)return;const i=I[n],h=w*(i.height/i.width);g.save();g.globalAlpha=Math.min(1,a);g.translate(x,y);g.rotate(rot);g.scale(sx,sy);g.drawImage(i,-w/2,-h/2,w,h);g.restore()}
@@ -47,7 +47,7 @@ function passing(t,src,s,a,px,py){if(a<=0)return;
    g.save();g.globalAlpha=a*al;if((k+l)&1){g.translate(1920,y);g.scale(-1,1)}else g.translate(0,y);g.drawImage(LEDGE[((k%3)+3)%3],0,0,m,h);g.restore()}});
  g.strokeStyle='#cdf6ff';g.lineWidth=2.5;for(let i=0;i<26;i++){const u=(t*(1.1+rnd(i)*.6)+rnd(i+9))%1;g.globalAlpha=a*.8*(1-u);g.beginPath();g.arc(px+(rnd(i+1)-.5)*90+Math.sin(u*11+i)*22,py-90-u*(py+60),4+rnd(i+3)*9,0,6.283);g.stroke()}
  g.restore()}
-function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#020616';g.fillRect(0,0,W,H);
+function draw0(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fillStyle='#020616';g.fillRect(0,0,W,H);
  const land=E(t,4.9,5.8),near=E(t,0,1.9),press=E(t,2.9,3.6)*(1-E(t,4.8,5.4));
  const fall=t<5.3?t*260+E(t,1,4.5)*1300:5.3*260+1300+(t-5.3)*40;
  // position de la sonde et du gobelet
@@ -87,8 +87,11 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';g.fill
  const n=E(t,1.75,2.25)*(1-E(t,3,3.4));txt('CHALLENGER DEEP',960,190-20*E(t,1.75,2.25),104,n,'center');
  const x=E(t,3.55,4)*(1-E(t,5,5.45));txt('× 1,000',1840,900,180*(.85+.15*x),x)}
 // mise en scène réglée directement sur la voix (5,6 s), à vitesse normale, puis 1,6 s d'atterrissage
-const DUREE=7.2;
+const D=7.2;
+// appelé par le rendu : t = temps de la vidéo
+let last=0;
+function draw(t){draw0(Math.min(D-.01,t))}
 let t0;
-function loop(n){t0??=n;draw(Math.min(DUREE-.01,(n-t0)/1000));requestAnimationFrame(loop)}
+function loop(n){t0??=n;last=n;draw((n-t0)/1000);requestAnimationFrame(loop)}
 Promise.all(Object.entries(srcs).map(([n,u])=>new Promise((ok,ko)=>{const i=new Image();i.onload=ok;i.onerror=ko;i.src=u;I[n]=i}))).then(()=>{init();requestAnimationFrame(loop)});
 </script>
