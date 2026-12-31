@@ -109,7 +109,7 @@ function init(){FOSSE=cv('fosse',W,H);{const x=FOSSE.getContext('2d');x.globalCo
  ROCHES=cv('roches',2100,Math.round(2100*I.roches.height/I.roches.width));
  FOND=document.createElement('canvas');FOND.width=W;FOND.height=H;const x=FOND.getContext('2d'),bz=1.4;x.drawImage(I.fond_froid,960-W*bz/2,H*1.04-H*bz-42,W*bz,H*bz)}
 // calage sur la voix 20261230_001540_76fe52_idea3_beat02.wav : [instant vidéo, instant de l'animation d'origine]
-const CALAGE=[[0,0],[1.95,2.5],[6.0,7.0],[10.03,11.5],[12.32,15]],DUREE=12.32;
+const CALAGE=[[0,0],[1.95,2.5],[6.0,7.0],[10.03,11.5],[12.95,15]],DUREE=12.95;
 const caler=v=>{let i=1;while(i<CALAGE.length-1&&v>CALAGE[i][0])i++;const [a,x]=CALAGE[i-1],[b,y]=CALAGE[i];return x+(y-x)*Math.max(0,Math.min(1,(v-a)/(b-a)))};
 let t0;
 function loop(n){t0??=n;draw(Math.min(14.99,caler((n-t0)/1000)));requestAnimationFrame(loop)}

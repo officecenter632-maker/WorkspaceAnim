@@ -53,7 +53,7 @@ function draw(t){g.globalAlpha=1;g.globalCompositeOperation='source-over';
  cloud(1,E(t,0,1.8));
  txt('1 cell',1800,930,130,E(t,4,4.5)*(1-E(t,6.3,6.8)))}
 // calage sur la voix 20261230_001540_a1ffc3_idea4_beat02.wav : [instant vidéo, instant de l'animation d'origine]
-const CALAGE=[[0,0],[2.63,3.5],[5.83,7.0],[8.28,10.0],[9.28,13]],DUREE=9.28;
+const CALAGE=[[0,0],[2.63,3.5],[5.83,7.0],[8.28,10.0],[10.78,13]],DUREE=10.78;
 const caler=v=>{let i=1;while(i<CALAGE.length-1&&v>CALAGE[i][0])i++;const [a,x]=CALAGE[i-1],[b,y]=CALAGE[i];return x+(y-x)*Math.max(0,Math.min(1,(v-a)/(b-a)))};
 let t0;
 function loop(n){t0??=n;draw(Math.min(12.99,caler((n-t0)/1000)));requestAnimationFrame(loop)}

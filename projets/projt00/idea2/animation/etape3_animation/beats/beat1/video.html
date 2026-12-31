@@ -95,7 +95,7 @@ function draw(t){g.clearRect(0,0,W,H);g.save();
   const k=E(t,12.3,13.9);halo(960,540,mix(120,225,k),'#ffb22e',.75*E(t,12.3,13.1));halo(960,540,55,'#fff4b0',E(t,12.3,13.1))}
  const q=g.createRadialGradient(960,540,420,960,540,1150);q.addColorStop(0,'#0000');q.addColorStop(1,'rgba(0,0,25,.55)');g.fillStyle=q;g.fillRect(0,0,W,H)}
 // calage sur la voix 20261230_001540_39c4ab_idea2_beat01.wav : [instant vidéo, instant de l'animation d'origine]
-const CALAGE=[[0,0],[4.27,3.2],[7.83,6.2],[10.73,9.0],[12.96,14]],DUREE=12.96;
+const CALAGE=[[0,0],[4.27,3.2],[7.83,6.2],[10.73,9.0],[14.73,14]],DUREE=14.73;
 const caler=v=>{let i=1;while(i<CALAGE.length-1&&v>CALAGE[i][0])i++;const [a,x]=CALAGE[i-1],[b,y]=CALAGE[i];return x+(y-x)*Math.max(0,Math.min(1,(v-a)/(b-a)))};
 let t0;
 function loop(n){t0??=n;draw(Math.min(13.99,caler((n-t0)/1000)));requestAnimationFrame(loop)}
